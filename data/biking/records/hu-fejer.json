@@ -1,0 +1,408 @@
+{
+ "regionId": "hu-fejer",
+ "region": "Fejér",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  46.70206,
+  18.09484,
+  47.56185,
+  18.96797
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 29 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "hu-fejer-fejer",
+   "slug": "hu-fejer-fejer",
+   "name": "Fejér",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-fejer-muskatli-utca",
+   "slug": "muskatli-utca",
+   "name": "Muskátli utca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Fejér",
+   "parentAreaId": "hu-fejer-fejer",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Fejér, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hu-fejer-szolohegy-utca",
+   "slug": "szolohegy-utca",
+   "name": "Szőlőhegy utca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Fejér",
+   "parentAreaId": "hu-fejer-fejer",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Fejér, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hu-fejer-arok-utca",
+   "slug": "arok-utca",
+   "name": "Árok utca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Fejér",
+   "parentAreaId": "hu-fejer-fejer",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Fejér, MTB scale 0, 0.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Benőtt",
+   "parent": "Fejér",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Bokréta utca",
+   "parent": "Fejér",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Bálint major",
+   "parent": "Fejér",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Békás köz",
+   "parent": "Fejér",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Csalogány utca",
+   "parent": "Fejér",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Cserhegyi út",
+   "parent": "Fejér",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Cserti utca",
+   "parent": "Fejér",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Csicsóka utca",
+   "parent": "Fejér",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Estike utca",
+   "parent": "Fejér",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Gerle utca",
+   "parent": "Fejér",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Gémes utca",
+   "parent": "Fejér",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hegyalja utca",
+   "parent": "Fejér",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hárshegyi út",
+   "parent": "Fejér",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Keserűkút utca",
+   "parent": "Fejér",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lajka köz",
+   "parent": "Fejér",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Mihályvár utca",
+   "parent": "Fejér",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Muskátli felső utca",
+   "parent": "Fejér",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Mély utca",
+   "parent": "Fejér",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Napsugár utca",
+   "parent": "Fejér",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Szarvas-árok",
+   "parent": "Fejér",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Szlanka utca",
+   "parent": "Fejér",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Óvoda köz",
+   "parent": "Fejér",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ördögárok utca",
+   "parent": "Fejér",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Örvényes utca",
+   "parent": "Fejér",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Újhegyi dűlő",
+   "parent": "Fejér",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Alkony utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Angyali sziget",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baglyas dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bolha utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunszvik sétány",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Csergezán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Csákvári utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erdei Tornapálya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fennsík utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Generosa utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hadi út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hajnal utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harmatos-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hosszúréti dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ibolya utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Idamajor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jánoshegy dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kölcsey Ferenc utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Malom-út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mellár-dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nagy út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otelló utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pentele híd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Remete-szurdok tanösvény",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schüller út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tótasszonyi út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tőkeföld alsó dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uszkár utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vendel dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

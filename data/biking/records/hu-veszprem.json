@@ -1,0 +1,374 @@
+{
+ "regionId": "hu-veszprem",
+ "region": "Veszprém",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  46.64925,
+  17.09801,
+  47.49317,
+  18.22962
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 36 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "hu-veszprem-veszprem",
+   "slug": "hu-veszprem-veszprem",
+   "name": "Veszprém",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-veszprem-arany-janos-utca",
+   "slug": "arany-janos-utca",
+   "name": "Arany János utca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Veszprém",
+   "parentAreaId": "hu-veszprem-veszprem",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Veszprém, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hu-veszprem-baglyas-dulo",
+   "slug": "baglyas-dulo",
+   "name": "Baglyas dűlő",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Veszprém",
+   "parentAreaId": "hu-veszprem-veszprem",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Veszprém, IMBA 1, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "409",
+   "parent": "Veszprém",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ady Endre sétány",
+   "parent": "Veszprém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Berki sétaút",
+   "parent": "Veszprém",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Béke utca",
+   "parent": "Veszprém",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Csarabos tanösvény",
+   "parent": "Veszprém",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Csurgó utca",
+   "parent": "Veszprém",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Faképi útja",
+   "parent": "Veszprém",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Gátorja dűlő",
+   "parent": "Veszprém",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Harmat utca",
+   "parent": "Veszprém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Iglói utca",
+   "parent": "Veszprém",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Izabella út",
+   "parent": "Veszprém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Keresztút",
+   "parent": "Veszprém",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kertekalja utca",
+   "parent": "Veszprém",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Kálvária",
+   "parent": "Veszprém",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Kőhíd",
+   "parent": "Veszprém",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Levélkúti-árok",
+   "parent": "Veszprém",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Major út",
+   "parent": "Veszprém",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Mély út",
+   "parent": "Veszprém",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Nagyhorog",
+   "parent": "Veszprém",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Öreghegy út",
+   "parent": "Veszprém",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Almakuti dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B- nyiladék",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bajor Gizi sétány",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benőtt!",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Csarabos tanösvény (piros U)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Egykori Hódoséri kisvasút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Egykori Rédei kisvasút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erdőalja utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evetes-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farkashegy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felső út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fenyves allé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fényeshegy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gáz út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hadi út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidegkúti XC út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ibolya utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kéki-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lipka út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mellár-dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Móricházi út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pincesor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pincesor utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radosi utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Régi Franciavágási kisvasút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rézbükki út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szentimre puszta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szőlőhegy utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sárkány-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vasvirág utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veszprémvölgyi utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Világosvár",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zala út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "vadlán út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ízek útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Öreghegy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

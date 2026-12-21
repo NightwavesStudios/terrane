@@ -1,0 +1,53 @@
+{
+ "regionId": "hu-kaposvar",
+ "region": "Kaposvár",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  46.24757,
+  17.70696,
+  46.45406,
+  17.88053
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Fenyves köz",
+   "parent": "Kaposvár",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Jászai Mari utca",
+   "parent": "Kaposvár",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Málna utca",
+   "parent": "Kaposvár",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Szőlőhegyi utca",
+   "parent": "Kaposvár",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Fűzfa utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

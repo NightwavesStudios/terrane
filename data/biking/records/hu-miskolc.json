@@ -1,0 +1,43 @@
+{
+ "regionId": "hu-miskolc",
+ "region": "Miskolc",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  48.00274,
+  20.47281,
+  48.22279,
+  20.90332
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "összekötő",
+   "parent": "Miskolc",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kis-Répáskúti-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pénz-pataki-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vadász-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

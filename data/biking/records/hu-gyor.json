@@ -1,0 +1,55 @@
+{
+ "regionId": "hu-gyor",
+ "region": "Gyôr",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  47.58685,
+  17.50483,
+  47.73706,
+  17.80409
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alsó-Paperdő utca",
+   "parent": "Gyôr",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rigó utca",
+   "parent": "Gyôr",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rákóczi dűlő",
+   "parent": "Gyôr",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bierbauer Lipót utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felső-Paperdő utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kiáltóhegyi utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

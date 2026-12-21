@@ -1,0 +1,100 @@
+{
+ "regionId": "hu-eger",
+ "region": "Eger",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  47.81139,
+  20.2966,
+  48.04552,
+  20.46504
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "hu-eger-eger",
+   "slug": "hu-eger-eger",
+   "name": "Eger",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-eger-kalman-hegyi-ut",
+   "slug": "kalman-hegyi-ut",
+   "name": "K\u00e1lm\u00e1n-hegyi \u00fat",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eger",
+   "parentAreaId": "hu-eger-eger",
+   "routes": [
+    "Eger-B\u00e1nk\u00fat piros MTB",
+    "Horizont ker\u00e9kp\u00e1ros \u00fatvonal (07. B\u00e1nk\u00fat\u2013Eger)"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 10.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Eger, difficulty not published, 10.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ak\u00e1cfa utca",
+   "parent": "Eger",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "B\u00e9l-k\u0151 tan\u00f6sv\u00e9ny",
+   "parent": "Eger",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Eszperant\u00f3 s\u00e9t\u00e1ny",
+   "parent": "Eger",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "V\u00e1rk\u00fat utca",
+   "parent": "Eger",
+   "lengthKm": 0.14,
+   "reason": "length"
+  }
+ ]
+}
