@@ -2559,3 +2559,21 @@ Withheld entries this batch: **2,866 in total — 1,857 duplicates, 1,009 under 
 Totals after batch 103 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,640 published trails** (8,366 official, 98,274 map-only), **1,185 riding areas**, **99,760 withheld**, **3,006 sources**. Queue: **3,534 regions — 3,113 done, 0 failed, 421 queued** (next is `ph-lanao-del-norte`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl ended at 17:45 UTC, when the 17:45 UTC idle hour opened (remote `main` was idle since 16:45 UTC). The commit is therefore pushed once at 17:47 UTC, with no wait needed.
+
+## Batch 104: 30 more Philippines regions
+
+At the start of the round (17:47 UTC on 2026-12-21), remote `main` was `b880ecfe` (this chat's own batch 103 push at 17:47 UTC), so its idle hour opened at 18:47 UTC.
+
+Batch 104 worked the next 30 admin-1 entries in queue order on 2026-12-21, all Philippines regions: Lanao del Norte, Zamboanga del Sur, Misamis Occidental, Zamboanga del Norte, Zamboanga, Lanao del Sur, Maguindanao, Cotabato, Sultan Kudarat, Sarangani, General Santos, Davao del Sur, Davao, Compostela Valley, Davao Oriental, Southern Leyte, Leyte, Eastern Samar, Biliran, Samar, Aurora, Quezon, Camarines Norte, Camarines Sur, Albay, Sorsogon, Lucena, Batangas, Cavite and Las Pinas. The queue next continues at `ph-paranaque` in the Philippines.
+
+The crawl run (17:48 to 19:13 UTC) finished 30/30 with 0 failed and no retries needed. The Philippines extract (617 MB) was deleted after the crawl; `.cache/biking/crawl` remains 7.7 MB.
+
+Official check — Philippines: unchanged from batch 103; Geoportal Philippines (NAMRIA) carries base maps, land cover and roads with no cycling or mountain-bike route lines; OpenRoads Geostore (openroads.gov.ph) stores road-project KML only; the Department of Tourism and DENR publish destination pages in text with no route files; community GPX on waypoints.ph and club event GPX on audax.ph are not official. Sources: https://geoportal.gov.ph/, https://openroads.gov.ph/, https://data.humdata.org/dataset/hotosm_phl_roads.
+
+No official route-line feed was found for these 30 regions, so mapped trails stay map-only with the existing badge. The crawl found only 33 candidate trails, all withheld. The overlap filter withheld 26 as duplicates at the same name and point of existing records: Cavite 4, Batangas 3, Samar 6, Leyte 5, Davao 2 and one each in Davao del Sur, Southern Leyte, Aurora, Quezon, Albay and Las Pinas (for example 3Skulls MTB Trail and Talipusngo to Nuestra Senora Dela Paz Track in both Batangas and Cavite, Bamboo Trail in Cavite and Las Pinas, and Dhakal Road in Leyte and Samar). The length filter withheld the other 7, all in Cavite, as under 0.35 km (Alleyway 2, 5 and 16, Callejon 4, Commerce Avenue, SM City Dasmariñas and To JAC Farm MTB Trail). **No trail and no riding area were published in this batch** — the mapping has no qualifying trails for the other 18 regions. Batch 104 adds **0 published trails, 0 riding areas and 33 withheld entries**, and adds 30 official-check sources. The 0.35 km cut and the overlap filter were not changed.
+
+Withheld entries this batch, split by reason: **duplicates 26, under 0.35 km 7, other reasons 0.**
+
+Totals after batch 104 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,640 published trails** (8,366 official, 98,274 map-only), **1,185 riding areas**, **99,793 withheld**, **3,036 sources**. Queue: **3,534 regions — 3,143 done, 0 failed, 391 queued** (next is `ph-paranaque`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl ended at 19:13 UTC, after the 18:47 UTC idle hour had opened (remote `main` was idle since 17:47 UTC). The commit is therefore pushed once at 19:15 UTC, with no wait needed.
