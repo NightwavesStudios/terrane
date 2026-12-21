@@ -1,0 +1,35 @@
+{
+ "regionId": "mg-boeny",
+ "region": "Boeny",
+ "country": "Madagascar",
+ "generated": "2026-12-21",
+ "bbox": [
+  -17.239,
+  44.87778,
+  -15.19508,
+  47.35139
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Vieux Pont de Kamoro",
+   "parent": "Boeny",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Piste d'accès canyon d'Ankarokaroka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
