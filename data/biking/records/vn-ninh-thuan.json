@@ -1,0 +1,35 @@
+{
+ "regionId": "vn-ninh-thuan",
+ "region": "Ninh Thuận",
+ "country": "Vietnam",
+ "generated": "2026-12-21",
+ "bbox": [
+  11.31013,
+  108.60699,
+  12.18114,
+  109.24293
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Đường đi suối Ba Li",
+   "parent": "Ninh Thuận",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Đường quanh hồ Tân Giang",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
