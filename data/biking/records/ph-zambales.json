@@ -1,0 +1,55 @@
+{
+ "regionId": "ph-zambales",
+ "region": "Zambales",
+ "country": "Philippines",
+ "generated": "2026-12-21",
+ "bbox": [
+  14.75642,
+  119.8672,
+  15.85252,
+  120.46007
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bike Trail Ways",
+   "parent": "Zambales",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "J. Antonio Street",
+   "parent": "Zambales",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Off-Road Trail",
+   "parent": "Zambales",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Buddy's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Off-Road Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

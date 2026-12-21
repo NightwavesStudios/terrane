@@ -1,0 +1,35 @@
+{
+ "regionId": "ph-pangasinan",
+ "region": "Pangasinan",
+ "country": "Philippines",
+ "generated": "2026-12-21",
+ "bbox": [
+  15.61403,
+  119.75571,
+  16.38736,
+  120.92598
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Santan Street",
+   "parent": "Pangasinan",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

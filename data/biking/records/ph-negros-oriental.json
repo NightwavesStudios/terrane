@@ -1,0 +1,39 @@
+{
+ "regionId": "ph-negros-oriental",
+ "region": "Negros Oriental",
+ "country": "Philippines",
+ "generated": "2026-12-21",
+ "bbox": [
+  9.0353,
+  122.5971,
+  10.4451,
+  123.36573
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Lahar Access Road",
+   "parent": "Negros Oriental",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Dumaguete Sikad Trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pamplona Plantation Golf and Country Club trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
