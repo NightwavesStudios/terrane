@@ -1,0 +1,35 @@
+{
+ "regionId": "ug-buikwe",
+ "region": "Buikwe",
+ "country": "Uganda",
+ "generated": "2026-12-21",
+ "bbox": [
+  -0.4621,
+  32.60502,
+  0.587,
+  33.27285
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Old Kampala Road",
+   "parent": "Buikwe",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Old Gate to Bishop Tucker Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
