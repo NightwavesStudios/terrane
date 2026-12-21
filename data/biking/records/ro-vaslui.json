@@ -1,0 +1,53 @@
+{
+ "regionId": "ro-vaslui",
+ "region": "Vaslui",
+ "country": "Romania",
+ "generated": "2026-12-21",
+ "bbox": [
+  45.99626,
+  27.20483,
+  46.97385,
+  28.24735
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Strada Cotroceni",
+   "parent": "Vaslui",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Petru Ionescu",
+   "parent": "Vaslui",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Mânjești-Târzii",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poiana Șcheii-Grajduri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TC - MTB Trail - Chiţoc - Corbu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TC - MTB Trail - Lipovăţ - Corbu",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

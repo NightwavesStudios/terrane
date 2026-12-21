@@ -1,0 +1,51 @@
+{
+ "regionId": "ro-galati",
+ "region": "Galati",
+ "country": "Romania",
+ "generated": "2026-12-21",
+ "bbox": [
+  45.39542,
+  27.25031,
+  46.12755,
+  28.21515
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "poteca suspendata",
+   "parent": "Galati",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Brateș trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siret Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vișinului",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pastragoti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "tiglina bike trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "regionId": "ro-maramures",
+ "region": "Maramures",
+ "country": "Romania",
+ "generated": "2026-12-21",
+ "bbox": [
+  47.30486,
+  22.96602,
+  48.00575,
+  25.0323
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "ro-maramures-maramures",
+   "slug": "ro-maramures-maramures",
+   "name": "Maramures",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ro-maramures-drum-taf",
+   "slug": "drum-taf",
+   "name": "Drum TAF",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Maramures",
+   "parentAreaId": "ro-maramures-maramures",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Maramures, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Downhill Șuior 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drum forestier Bulat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drum forestier Igniș",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route 66",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugau-Cabana Agris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valea Dragoș - Casa Laborator - Vârful Pietrosul Rodnei",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

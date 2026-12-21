@@ -1,0 +1,43 @@
+{
+ "regionId": "ro-botosani",
+ "region": "Botosani",
+ "country": "Romania",
+ "generated": "2026-12-21",
+ "bbox": [
+  47.42667,
+  26.10253,
+  48.27483,
+  27.43134
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Strada Cetăților",
+   "parent": "Botosani",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "DF Dealul Mânăstirii",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Frații Poroh",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Zorilor",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

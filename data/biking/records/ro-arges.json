@@ -1,0 +1,113 @@
+{
+ "regionId": "ro-arges",
+ "region": "Arges",
+ "country": "Romania",
+ "generated": "2026-12-21",
+ "bbox": [
+  44.38768,
+  24.43782,
+  45.6029,
+  25.33394
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "ro-arges-arges",
+   "slug": "ro-arges-arges",
+   "name": "Arges",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ro-arges-traseu-cruce-rosie",
+   "slug": "traseu-cruce-rosie",
+   "name": "traseu cruce rosie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Arges",
+   "parentAreaId": "ro-arges-arges",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Arges, difficulty not published, 3.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banda albastra Cab. Negoiu (aprox) - Vf. Serbota",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cabana Negoiu - Saua Cleopatrei (triunghi albastru)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cojocaru (Valea Dâmboviței) - Cabana Garofița Pietrei Craiului",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drumul Frunteș",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forestier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plaiul lui Pătru (marcaj TR)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podu Dâmboviței-Fundățica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poteca Leilor Albastri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Pleșei",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
