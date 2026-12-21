@@ -1,0 +1,43 @@
+{
+ "regionId": "hu-szeged",
+ "region": "Szeged",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  46.1453,
+  20.0098,
+  46.35508,
+  20.27093
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Olajbányász tér",
+   "parent": "Szeged",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Körtöltés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neszürjhegyi kertsor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tisza-Maros sétány",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

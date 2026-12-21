@@ -1,0 +1,43 @@
+{
+ "regionId": "hu-bekes",
+ "region": "Békés",
+ "country": "Hungary",
+ "generated": "2026-12-21",
+ "bbox": [
+  46.23134,
+  20.40788,
+  47.23598,
+  21.67137
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Szent István sétány",
+   "parent": "Békés",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Körgát",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szabolcs utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wagner utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
