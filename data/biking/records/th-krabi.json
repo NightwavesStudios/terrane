@@ -1,0 +1,49 @@
+{
+ "regionId": "th-krabi",
+ "region": "Krabi",
+ "country": "Thailand",
+ "generated": "2026-12-21",
+ "bbox": [
+  7.46723,
+  98.62208,
+  8.67464,
+  99.3457
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Lob Koh Road",
+   "parent": "Krabi",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "road to Poseidon Dive Center",
+   "parent": "Krabi",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "3- Ban Khao Khao pass หุบบ้านเขาขาว",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Passes 2 and 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "หุบบ้านควนนกฮัง 2-Ban Khuan NokHang pass -ramp",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

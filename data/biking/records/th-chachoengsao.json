@@ -1,0 +1,81 @@
+{
+ "regionId": "th-chachoengsao",
+ "region": "Chachoengsao",
+ "country": "Thailand",
+ "generated": "2026-12-21",
+ "bbox": [
+  13.17173,
+  100.84097,
+  13.97439,
+  101.99634
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "th-chachoengsao-chachoengsao",
+   "slug": "th-chachoengsao-chachoengsao",
+   "name": "Chachoengsao",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "th-chachoengsao-trail-2ec0e965",
+   "slug": "trail-2ec0e965",
+   "name": "เส้นทางศึกษาธรรมชาติ",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Chachoengsao",
+   "parentAreaId": "th-chachoengsao-chachoengsao",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paving_stones",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Chachoengsao, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Garmin Chonburi Thailand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overgrown in wet season",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
