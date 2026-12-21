@@ -1,0 +1,78 @@
+{
+ "regionId": "by-mogilev",
+ "region": "Mogilev",
+ "country": "Belarus",
+ "generated": "2026-12-21",
+ "bbox": [
+  52.67919,
+  28.08901,
+  54.45425,
+  32.71953
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "by-mogilev-mogilev",
+   "slug": "by-mogilev-mogilev",
+   "name": "Mogilev",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "by-mogilev-trail-f74e8f14",
+   "slug": "trail-f74e8f14",
+   "name": "\u0431\u0430\u043b\u044c\u043d\u0456\u0447\u043a\u0430",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mogilev",
+   "parentAreaId": "by-mogilev-mogilev",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 3.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mogilev, MTB scale 4, 3.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

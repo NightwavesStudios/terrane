@@ -1,0 +1,35 @@
+{
+ "regionId": "by-vitebsk",
+ "region": "Vitebsk",
+ "country": "Belarus",
+ "generated": "2026-12-21",
+ "bbox": [
+  54.22506,
+  26.17032,
+  56.15681,
+  31.17902
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "вуліца 1 Мая",
+   "parent": "Vitebsk",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Аварыйны",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

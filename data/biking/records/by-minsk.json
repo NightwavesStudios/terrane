@@ -1,0 +1,45 @@
+{
+ "regionId": "by-minsk",
+ "region": "Minsk",
+ "country": "Belarus",
+ "generated": "2026-12-21",
+ "bbox": [
+  52.36073,
+  26.07565,
+  55.00207,
+  29.49193
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Траса 44",
+   "parent": "Minsk",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Траса 62",
+   "parent": "Minsk",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Белы Мост",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "вуліца 1 Мая",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
