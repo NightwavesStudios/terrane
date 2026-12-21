@@ -1,0 +1,145 @@
+{
+ "regionId": "tw-taipei-city",
+ "region": "Taipei City",
+ "country": "Taiwan",
+ "trails": [
+  {
+   "id": "tw-taipei-city-yumen-street",
+   "slug": "yumen-street-tw-taipei-city",
+   "name": "玉門街",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Taipei City",
+   "parentAreaId": "tw-taipei-city-taipei-city",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "1",
+     "4"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Taipei City, MTB scale 4, 0.9 km.",
+   "accessSourceId": "osm",
+   "regionId": "tw-taipei-city",
+   "region": "Taipei City",
+   "country": "Taiwan",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 121.49888,
+    "lat": 25.1532
+   },
+   "geometryFile": "tw-taipei-city.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "tw-taipei-city-taipei-city",
+   "slug": "tw-taipei-city-taipei-city",
+   "name": "Taipei City",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "tw-taipei-city",
+   "region": "Taipei City",
+   "country": "Taiwan"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "三民路60巷",
+   "region": "Taipei City",
+   "parentArea": "Taipei City",
+   "lengthKm": 0.01,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "汀州路四段23巷",
+   "region": "Taipei City",
+   "parentArea": "Taipei City",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "石牌路二段315巷",
+   "region": "Taipei City",
+   "parentArea": "Taipei City",
+   "lengthKm": 0.12,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "通化街123巷",
+   "region": "Taipei City",
+   "parentArea": "Taipei City",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "通化街175巷10弄",
+   "region": "Taipei City",
+   "parentArea": "Taipei City",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "成功路五段120巷",
+   "region": "Taipei City",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

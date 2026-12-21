@@ -1,0 +1,35 @@
+{
+ "regionId": "tw-taitung",
+ "region": "Taitung",
+ "country": "Taiwan",
+ "generated": "2026-12-21",
+ "bbox": [
+  22.00776,
+  120.74915,
+  23.43873,
+  121.58888
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "都蘭山步道",
+   "parent": "lwn",
+   "lengthKm": 3.44,
+   "reason": "same name as Taitung"
+  },
+  {
+   "name": "利嘉林道",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

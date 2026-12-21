@@ -1,0 +1,43 @@
+{
+ "regionId": "tw-yilan",
+ "region": "Yilan",
+ "country": "Taiwan",
+ "generated": "2026-12-21",
+ "bbox": [
+  24.3258,
+  121.31645,
+  24.99744,
+  121.97233
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "三民路60巷",
+   "parent": "Yilan",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "110線林道",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "思村路",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "成福路222巷",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

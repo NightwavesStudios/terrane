@@ -1,0 +1,99 @@
+{
+ "regionId": "tw-taichung-city",
+ "region": "Taichung City",
+ "country": "Taiwan",
+ "generated": "2026-12-21",
+ "bbox": [
+  24.01076,
+  120.47539,
+  24.45598,
+  121.4567
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "tw-taichung-city-taichung-city",
+   "slug": "tw-taichung-city-taichung-city",
+   "name": "Taichung City",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "tw-taichung-city-trail-4f46b131",
+   "slug": "trail-4f46b131",
+   "name": "農路",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Taichung City",
+   "parentAreaId": "tw-taichung-city-taichung-city",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "6",
+    "values": [
+     "6"
+    ]
+   },
+   "lengthKm": 2.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Taichung City, MTB scale 6, 2.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "綠川西街188巷",
+   "parent": "Taichung City",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "西安街157巷",
+   "parent": "Taichung City",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "北田路323巷",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "長龍路三段50巷",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

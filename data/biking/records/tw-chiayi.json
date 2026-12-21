@@ -1,0 +1,86 @@
+{
+ "regionId": "tw-chiayi",
+ "region": "Chiayi",
+ "country": "Taiwan",
+ "generated": "2026-12-21",
+ "bbox": [
+  23.2252,
+  120.00766,
+  23.64006,
+  120.96216
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "tw-chiayi-chiayi",
+   "slug": "tw-chiayi-chiayi",
+   "name": "Chiayi",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "tw-chiayi-trail-621b9ddd",
+   "slug": "trail-621b9ddd",
+   "name": "\u795e\u963f\u53e4\u9053",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Chiayi",
+   "parentAreaId": "tw-chiayi-chiayi",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "3",
+     "5"
+    ]
+   },
+   "lengthKm": 12.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Chiayi, MTB scale 5, 12.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\u5efa\u696d\u8def78\u5df7",
+   "parent": "Chiayi",
+   "lengthKm": 0.11,
+   "reason": "length"
+  }
+ ]
+}

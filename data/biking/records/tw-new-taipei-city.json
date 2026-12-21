@@ -1,0 +1,174 @@
+{
+ "regionId": "tw-new-taipei-city",
+ "region": "New Taipei City",
+ "country": "Taiwan",
+ "generated": "2026-12-21",
+ "bbox": [
+  24.68108,
+  121.28741,
+  25.28742,
+  122.00538
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [
+  {
+   "id": "tw-new-taipei-city-new-taipei-city",
+   "slug": "tw-new-taipei-city-new-taipei-city",
+   "name": "New Taipei City",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "tw-new-taipei-city-yumen-street",
+   "slug": "yumen-street",
+   "name": "文化路",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "New Taipei City",
+   "parentAreaId": "tw-new-taipei-city-new-taipei-city",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2",
+     "4",
+     "6"
+    ]
+   },
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in New Taipei City, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "三俊街81巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "三民路60巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "介壽路二段1141巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "汀州路四段23巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街18巷1弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街18巷2弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街18巷3弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街18巷4弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街18巷5弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街18巷6弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "瑞發街2巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "石牌路二段315巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "通化街123巷",
+   "parent": "New Taipei City",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "通化街175巷10弄",
+   "parent": "New Taipei City",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "成功路五段120巷",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "成福路222巷",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
