@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 2873,
+  "done": 2903,
   "failed": 0,
-  "queued": 661,
+  "queued": 631,
   "trails": 107785,
   "official": 8257,
   "mapOnly": 99528,
-  "withheld": 94764,
+  "withheld": 94779,
   "areas": 1162,
-  "empty": 2233
+  "empty": 2263
  },
  "queued": [
-  {
-   "id": "ro-ialomita",
-   "region": "Ialomita",
-   "country": "Romania"
-  },
-  {
-   "id": "ro-bucharest",
-   "region": "Bucharest",
-   "country": "Romania"
-  },
-  {
-   "id": "vn-kon-tum",
-   "region": "Kon Tum",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ak-nong",
-   "region": "Đắk Nông",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ak-lak",
-   "region": "Đắk Lắk",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-gia-lai",
-   "region": "Gia Lai",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-binh-phuoc",
-   "region": "Bình Phước",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-tay-ninh",
-   "region": "Tây Ninh",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-long-an",
-   "region": "Long An",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ong-thap",
-   "region": "Ðong Tháp",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-an-giang",
-   "region": "An Giang",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-kien-giang",
-   "region": "Kiên Giang",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ien-bien",
-   "region": "Điện Biên",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-son-la",
-   "region": "Son La",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-thanh-hoa",
-   "region": "Thanh Hóa",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-nghe-an",
-   "region": "Nghệ An",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ha-tinh",
-   "region": "Ha Tinh",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-quang-binh",
-   "region": "Quảng Bình",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-quang-tri",
-   "region": "Quảng Trị",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-thua-thien-hue",
-   "region": "Thừa Thiên - Huế",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-quang-nam",
-   "region": "Quàng Nam",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ha-giang",
-   "region": "Hà Giang",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-cao-bang",
-   "region": "Cao Bằng",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-lao-cai",
-   "region": "Lào Cai",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-lai-chau",
-   "region": "Lai Chau",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-lang-son",
-   "region": "Lạng Sơn",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-quang-ninh",
-   "region": "Quảng Ninh",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-soc-trang",
-   "region": "Sóc Trăng",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-tien-giang",
-   "region": "Tiền Giang",
-   "country": "Vietnam"
-  },
-  {
-   "id": "vn-ba-ria-vung-tau",
-   "region": "Bà Rịa - Vũng Tàu",
-   "country": "Vietnam"
-  },
   {
    "id": "vn-ho-chi-minh-city",
    "region": "Hồ Chí Minh city",
@@ -55364,6 +55214,30 @@
    "sourceType": "The only official route-line feeds found for Romania are the Piatra Craiului National Park bike-trails page (11 MTB routes with GPX) and the Munții Măcinului National Park cycling-routes page (10 routes with GPX), already in the Romania country record from batch 24 and not republished; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva and county park pages did not respond or held no route files; mmediu.ro and romaniatourism.com publish text pages with no route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
+   "id": "ro-bucharest",
+   "region": "Bucharest",
+   "country": "Romania",
+   "extract": "europe/romania/romania",
+   "bbox": [
+    44.32639,
+    25.97583,
+    44.59263,
+    26.21066
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no new reusable MTB route-line feed beyond the two already-harvested park feeds: the earlier official survey found two official national park GPX feeds — Piatra Craiului (11 MTB routes with GPX) and Munții Măcinului (10 cycling routes with GPX) — which batch 24 already harvested into the Romania country record, so those 21 official trails are not republished here; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva (romsilva.ro) and the county park pages did not respond or held no route files; the Ministry of Environment (mmediu.ro) and romaniatourism.com publish text pages with no GPX, KML, GeoJSON or cycling links; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no new reusable MTB route-line feed beyond the two already-harvested park feeds: the earlier official survey found two official national park GPX feeds — Piatra Craiului (11 MTB routes with GPX) and Munții Măcinului (10 cycling routes with GPX) — which batch 24 already harvested into the Romania country record, so those 21 official trails are not republished here; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva (romsilva.ro) and the county park pages did not respond or held no route files; the Ministry of Environment (mmediu.ro) and romaniatourism.com publish text pages with no GPX, KML, GeoJSON or cycling links; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The only official route-line feeds found for Romania are the Piatra Craiului National Park bike-trails page (11 MTB routes with GPX) and the Munții Măcinului National Park cycling-routes page (10 routes with GPX), already in the Romania country record from batch 24 and not republished; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva and county park pages did not respond or held no route files; mmediu.ro and romaniatourism.com publish text pages with no route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
    "id": "ro-buzau",
    "region": "Buzau",
    "country": "Romania",
@@ -55673,6 +55547,30 @@
    "withheld": 23,
    "areas": 0,
    "note": "no new reusable MTB route-line feed beyond the two already-harvested park feeds: the earlier official survey found two official national park GPX feeds — Piatra Craiului (11 MTB routes with GPX) and Munții Măcinului (10 cycling routes with GPX) — which batch 24 already harvested into the Romania country record, so those 21 official trails are not republished here; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva (romsilva.ro) and the county park pages check for other official feeds did not respond or held no route files; the Ministry of Environment (mmediu.ro) and romaniatourism.com publish text pages with no GPX, KML, GeoJSON or cycling links; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "The only official route-line feeds found for Romania are the Piatra Craiului National Park bike-trails page (11 MTB routes with GPX) and the Munții Măcinului National Park cycling-routes page (10 routes with GPX), already in the Romania country record from batch 24 and not republished; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva and county park pages did not respond or held no route files; mmediu.ro and romaniatourism.com publish text pages with no route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "ro-ialomita",
+   "region": "Ialomita",
+   "country": "Romania",
+   "extract": "europe/romania/romania",
+   "bbox": [
+    44.35471,
+    26.26964,
+    44.86507,
+    28.11025
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no new reusable MTB route-line feed beyond the two already-harvested park feeds: the earlier official survey found two official national park GPX feeds — Piatra Craiului (11 MTB routes with GPX) and Munții Măcinului (10 cycling routes with GPX) — which batch 24 already harvested into the Romania country record, so those 21 official trails are not republished here; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva (romsilva.ro) and the county park pages did not respond or held no route files; the Ministry of Environment (mmediu.ro) and romaniatourism.com publish text pages with no GPX, KML, GeoJSON or cycling links; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no new reusable MTB route-line feed beyond the two already-harvested park feeds: the earlier official survey found two official national park GPX feeds — Piatra Craiului (11 MTB routes with GPX) and Munții Măcinului (10 cycling routes with GPX) — which batch 24 already harvested into the Romania country record, so those 21 official trails are not republished here; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva (romsilva.ro) and the county park pages did not respond or held no route files; the Ministry of Environment (mmediu.ro) and romaniatourism.com publish text pages with no GPX, KML, GeoJSON or cycling links; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
    "sourceType": "The only official route-line feeds found for Romania are the Piatra Craiului National Park bike-trails page (11 MTB routes with GPX) and the Munții Măcinului National Park cycling-routes page (10 routes with GPX), already in the Romania country record from batch 24 and not republished; the Ministry of Tourism (turism.gov.ro), data.gov.ro, Romsilva and county park pages did not respond or held no route files; mmediu.ro and romaniatourism.com publish text pages with no route files; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
@@ -69709,6 +69607,678 @@
    "areas": 1,
    "note": "no accessible named route-line feed: official tourism pages describe cycling destinations without named trail geometry or GPX/KML. Map fallback: 21 mapped trails stay map-only.",
    "sourceType": "official tourism web pages; no accessible named route-line feed"
+  },
+  {
+   "id": "vn-ak-lak",
+   "region": "Đắk Lắk",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    12.15187,
+    107.4604,
+    13.38854,
+    109.0373
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-ak-nong",
+   "region": "Đắk Nông",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    11.74344,
+    107.22782,
+    12.72074,
+    108.12989
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-an-giang",
+   "region": "An Giang",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    10.19961,
+    104.72442,
+    10.9469,
+    105.58299
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-ba-ria-vung-tau",
+   "region": "Bà Rịa - Vũng Tàu",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    10.32319,
+    106.99147,
+    10.80151,
+    107.58652
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-binh-phuoc",
+   "region": "Bình Phước",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    11.28363,
+    106.394,
+    12.31059,
+    107.40035
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-cao-bang",
+   "region": "Cao Bằng",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    22.37551,
+    105.29593,
+    23.099,
+    106.79873
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-gia-lai",
+   "region": "Gia Lai",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    12.99624,
+    107.43538,
+    14.64061,
+    108.87669
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-ha-giang",
+   "region": "Hà Giang",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    22.16774,
+    104.36162,
+    23.36628,
+    105.56764
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-ha-tinh",
+   "region": "Ha Tinh",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    17.90842,
+    105.07997,
+    18.75898,
+    106.51856
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-ien-bien",
+   "region": "Điện Biên",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    20.82436,
+    102.11866,
+    22.57563,
+    103.56932
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-kien-giang",
+   "region": "Kiên Giang",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    9.40581,
+    103.84604,
+    10.53336,
+    105.52853
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-kon-tum",
+   "region": "Kon Tum",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    13.92164,
+    107.31994,
+    15.41012,
+    108.61816
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-lai-chau",
+   "region": "Lai Chau",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    21.88691,
+    102.32465,
+    22.79039,
+    103.80176
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-lang-son",
+   "region": "Lạng Sơn",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    21.36053,
+    106.11397,
+    22.44618,
+    107.33358
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-lao-cai",
+   "region": "Lào Cai",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    21.70917,
+    103.54456,
+    22.82502,
+    104.64822
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-long-an",
+   "region": "Long An",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    10.41381,
+    105.5236,
+    11.02457,
+    106.74407
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-nghe-an",
+   "region": "Nghệ An",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    18.57021,
+    103.84842,
+    19.99237,
+    105.80624
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-ong-thap",
+   "region": "Ðong Tháp",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    10.30144,
+    105.20915,
+    10.963,
+    105.96297
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-quang-binh",
+   "region": "Quảng Bình",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    16.95064,
+    105.59415,
+    18.07078,
+    107.0075
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-quang-nam",
+   "region": "Quàng Nam",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    14.95648,
+    107.14879,
+    16.09344,
+    108.76157
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-quang-ninh",
+   "region": "Quảng Ninh",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    20.70425,
+    106.43937,
+    21.65821,
+    107.9983
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-quang-tri",
+   "region": "Quảng Trị",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    16.29081,
+    106.53355,
+    17.16222,
+    107.41163
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-soc-trang",
+   "region": "Sóc Trăng",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    8.65107,
+    105.5693,
+    9.9167,
+    106.66871
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-son-la",
+   "region": "Son La",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    20.57415,
+    103.22422,
+    22.04196,
+    105.0931
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-tay-ninh",
+   "region": "Tây Ninh",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    10.96073,
+    105.79042,
+    11.7705,
+    106.48996
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-thanh-hoa",
+   "region": "Thanh Hóa",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    19.27432,
+    104.35981,
+    20.64262,
+    106.07056
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-thua-thien-hue",
+   "region": "Thừa Thiên - Huế",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    16.01406,
+    107.06264,
+    16.75003,
+    108.20436
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
+  },
+  {
+   "id": "vn-tien-giang",
+   "region": "Tiền Giang",
+   "country": "Vietnam",
+   "extract": "asia/vietnam/vietnam",
+   "bbox": [
+    10.22651,
+    105.83931,
+    10.59227,
+    106.79542
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable MTB route-line feed: the earlier official check found no accessible named route-line feed — Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages in this round with no GPX, KML, GeoJSON or cycling route links; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads only; private and community trail sites with GPX are not official. No map-data trails were found.",
+   "sourceType": "Vietnam National Administration of Tourism pages (vietnam.travel) describe cycling destinations without named trail geometry or GPX/KML; the Ministry of Culture, Sports and Tourism (bvhttdl.gov.vn) and dulichvietnam.com.vn publish text pages with no route files; the national open data portal data.gov.vn and tcvn.gov.vn did not respond and vietnamnews.vn returned 403; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   },
   {
    "id": "vu-malampa",
