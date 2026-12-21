@@ -1,0 +1,39 @@
+{
+ "regionId": "sm-serravalle",
+ "region": "Serravalle",
+ "country": "San Marino",
+ "generated": "2026-12-21",
+ "bbox": [
+  43.95197,
+  12.42725,
+  43.98257,
+  12.49074
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-21"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Via Pegge",
+   "parent": "Serravalle",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero V3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bruciato di sotto",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
