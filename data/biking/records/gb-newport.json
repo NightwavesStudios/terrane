@@ -1,0 +1,117 @@
+{
+ "regionId": "gb-newport",
+ "region": "Newport",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.50775,
+  -3.11004,
+  51.64961,
+  -2.78975
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-newport-newport",
+   "slug": "gb-newport-newport",
+   "name": "Newport",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-newport-cafall-trail",
+   "slug": "cafall-trail",
+   "name": "Cafall Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Newport",
+   "parentAreaId": "gb-newport-newport",
+   "routes": [
+    "Cafall"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Newport, MTB scale 2, 4.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Groes Road",
+   "parent": "Newport",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Percoed Lane",
+   "parent": "Newport",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Heol Pont y Cwcw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedalhounds DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pwca Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twrch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twrch Trail (Airstream 1)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twrch Trail (Airstream 2 Freeride)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

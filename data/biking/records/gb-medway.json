@@ -1,0 +1,107 @@
+{
+ "regionId": "gb-medway",
+ "region": "Medway",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.31211,
+  0.44535,
+  51.49168,
+  0.72315
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-medway-medway",
+   "slug": "gb-medway-medway",
+   "name": "Medway",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-medway-pilgrims-way",
+   "slug": "pilgrims-way",
+   "name": "Pilgrims Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Medway",
+   "parentAreaId": "gb-medway-medway",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Medway, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ham Wall",
+   "parent": "Medway",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chapel Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hurstwood Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parbrook Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pickle's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roper's Green Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Star Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "To Solomons Farm RS347",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

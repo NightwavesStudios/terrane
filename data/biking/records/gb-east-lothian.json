@@ -1,0 +1,168 @@
+{
+ "regionId": "gb-east-lothian",
+ "region": "East Lothian",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  55.82166,
+  -3.06119,
+  56.06485,
+  -2.3604
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-east-lothian-east-lothian",
+   "slug": "gb-east-lothian-east-lothian",
+   "name": "East Lothian",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-east-lothian-becky-s-strip",
+   "slug": "becky-s-strip",
+   "name": "Becky's Strip",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "East Lothian",
+   "parentAreaId": "gb-east-lothian-east-lothian",
+   "routes": [
+    "John Muir Way"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in East Lothian, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-east-lothian-carriage-drive",
+   "slug": "carriage-drive",
+   "name": "Carriage Drive",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "East Lothian",
+   "parentAreaId": "gb-east-lothian-east-lothian",
+   "routes": [
+    "Go East Lothian Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in East Lothian, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Dovecot Brae",
+   "parent": "East Lothian",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Electric Bridge",
+   "parent": "East Lothian",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Bridge",
+   "parent": "East Lothian",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lovers' Walk",
+   "parent": "East Lothian",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mullender Walk",
+   "parent": "East Lothian",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rotary Way",
+   "parent": "East Lothian",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "The Carriage Drive",
+   "parent": "East Lothian",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ware Road",
+   "parent": "East Lothian",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "the White Bridge",
+   "parent": "East Lothian",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Brickworks Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pencaitland Railway Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Esk Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

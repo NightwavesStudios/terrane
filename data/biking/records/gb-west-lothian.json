@@ -1,0 +1,217 @@
+{
+ "regionId": "gb-west-lothian",
+ "region": "West Lothian",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  55.76962,
+  -3.82061,
+  56.00559,
+  -3.39051
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-west-lothian-west-lothian",
+   "slug": "gb-west-lothian-west-lothian",
+   "name": "West Lothian",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-west-lothian-covenanter-road",
+   "slug": "covenanter-road",
+   "name": "Covenanter Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "West Lothian",
+   "parentAreaId": "gb-west-lothian-west-lothian",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in West Lothian, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-west-lothian-forth-and-clyde-canal-towpath",
+   "slug": "forth-and-clyde-canal-towpath",
+   "name": "Forth and Clyde Canal Towpath",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "West Lothian",
+   "parentAreaId": "gb-west-lothian-west-lothian",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in West Lothian, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-west-lothian-union-canal-towpath",
+   "slug": "union-canal-towpath",
+   "name": "Union Canal Towpath",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "West Lothian",
+   "parentAreaId": "gb-west-lothian-west-lothian",
+   "routes": [
+    "Great North Trail (Central Belt)"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 20.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in West Lothian, difficulty not published, 20.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bleachfield",
+   "parent": "West Lothian",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Route - Red Route",
+   "parent": "West Lothian",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Clifton Road",
+   "parent": "West Lothian",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Fisher's Brae",
+   "parent": "West Lothian",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Fishers' Road",
+   "parent": "West Lothian",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Larchwood Path",
+   "parent": "West Lothian",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lochshot Burn Path",
+   "parent": "West Lothian",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Mall Path",
+   "parent": "West Lothian",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Nethermill Bridge",
+   "parent": "West Lothian",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Summerford Road",
+   "parent": "West Lothian",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hospital Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kinneil Woods Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mumrills Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Avon Heritage Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thieves Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wallacestone Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
