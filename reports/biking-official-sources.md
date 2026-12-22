@@ -2842,3 +2842,29 @@ Withheld entries this batch, split by reason: **duplicates 16, under 0.35 km 11,
 Totals after batch 115 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,101 withheld**, **3,344 sources**. Queue: **3,534 regions — 3,451 done, 0 failed, 83 queued** (next is `xk-zvecan`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl finished at 11:43 UTC, after the 11:22 UTC idle hour opened (remote `main` was idle since 10:22 UTC). The commit was pushed once at 11:46 UTC.
+
+## Batch 116: last 19 Kosovo, 3 Montserrat, 4 Northern Mariana Islands and first 4 Saint Kitts and Nevis regions
+
+Remote `main` at the start was `4272636b` (this chat's own batch 115 push at 11:46 UTC), so the idle hour opens at 12:46 UTC.
+
+Official checks for the three new countries (all map-only, no official route-line feed with an open reuse licence):
+
+- **Montserrat (`ms`)** — Montserrat Government (gov.ms), Montserrat Land Info (landinfo.gov.ms) and the Montserrat Tourist Board. Land Info is an online mapping portal of roads, buildings, aerial photography and vegetation that produced trail and hike-route maps for the Tourist Board as printed products, with no downloadable cycling route layer, GPX, KML or GeoJSON; the Physical Development Plan is a PDF policy document with Policy RL8 for a future mountain bike trail; tourism pages describe hikes in text; HDX layers are OSM roads only.
+- **Northern Mariana Islands (`mp`)** — CNMI Government, Marianas Visitors Authority (mymarianas.com) and the Department of Public Works. mymarianas.com publishes an interactive points-of-interest and hiking-trail map and event text with no route lines or GPX; the CNMI Tourism Master Plan is a PDF in text about trails opened by residents and businesses; the CNMI 20-Year Highway Master Plan is a PDF that proposes future bike lanes and paths; the Shoreline Public Access Guide is a PDF listing pathways; HDX layers are OSM roads only.
+- **Saint Kitts and Nevis (`kn`)** — St Kitts Tourism Authority (visitstkitts.com), the Nevis Tourism Authority, the Department of Environment (environment.gov.kn) and the Government. Tourism sites describe cycling tours and bike trails in text with no route geometry or GPX; the Department of Environment publishes protected-area pages in text; the Basseterre Valley National Park Management Plan is a PDF proposing multi-use trails; the UNEP non-motorized transport brief is a PDF in text; community Bikemap routes are not official; HDX layers are OSM roads only.
+
+Batch work: first 30 entries of the queue starting at `xk-zvecan` — last 19 Kosovo (Zvecan, Istok, Pristina, Kosovska Kamenica, Pec, Orahovac, Srbica, Klina, Kosovska Mitrovica, Glogovac, Malisevo, Suva Reka, Urosevac, Novo Brdo, Obilic, Kosovo Polje, Lipljan, Stimlje, Vucitrn), 3 Montserrat (Saint Peter, Saint Anthony, Saint Georges), 4 Northern Mariana Islands (Rota, Tinian, Saipan, Northern Islands) and first 4 Saint Kitts and Nevis (Saint Paul Charlestown, Saint John Figtree, Saint George Gingerland, Saint James Windward). The queue next continues at `kn-saint-thomas-lowland` in Saint Kitts and Nevis.
+
+The crawl started at 11:46 UTC and finished 30/30 with 0 failed at 12:35 UTC. It fetched the 31 MB europe/kosovo extract, the 798 MB central-america extract (Montserrat and Saint Kitts and Nevis) and the 5 MB american-oceania extract (Northern Mariana Islands) and deleted them afterwards (834 MB deleted). The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+The crawl found 5 candidate OSM trails in Kosovo, all map-only. None was published: 4 were withheld as duplicates of the parent country record `kosovo-xk` and 1 was under the 0.35 km cut. The other 29 regions found no named mountain-bike trail.
+
+Batch 116 adds **0 published trails, 0 riding areas and 30 official-check sources** (one per region).
+
+Withheld entries this batch, split by reason: **duplicates 4, under 0.35 km 1, other reasons 0** (5 in total):
+- Duplicates (4): "Hunters Trail" and "Rrezja" in Pristina (2) and "Shetitore Enver Zymberi" in Kosovska Mitrovica and Vucitrn (2). All 4 matched the parent country record `kosovo-xk` (Hunters Trail 1.31 km, Rrezja 2.81 km, Shetitore Enver Zymberi 0.84 km) at the same name and point.
+- Under 0.35 km (1): "Sabit Vllahiu" in Pristina.
+
+Totals after batch 116 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,106 withheld**, **3,374 sources**. Queue: **3,534 regions — 3,481 done, 0 failed, 53 queued** (next is `kn-saint-thomas-lowland`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl ended at 12:35 UTC, before the 12:46 UTC idle hour opened (remote `main` was idle since 11:46 UTC). The commit was therefore held and pushed once at 12:46 UTC.
