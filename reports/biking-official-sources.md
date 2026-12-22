@@ -2739,3 +2739,25 @@ Duplicate match line: all 19 duplicates matched the parent `ukraine` record at t
 Totals after batch 111 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,659 published trails** (8,366 official, 98,293 map-only), **1,203 riding areas**, **100,061 withheld**, **3,224 sources**. Queue: **3,534 regions — 3,331 done, 22 failed, 181 queued** (next is `pw-airai`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl ended at 06:08 UTC, before the 06:45 UTC idle hour opened (remote `main` was idle since 05:45 UTC). The commit was therefore held and pushed once at 06:45 UTC.
+
+## Batch 112: 22 re-queued Nauru, Wallis and Futuna and Palau regions plus 8 more Palau regions
+
+At the start of the round (06:45 UTC on 2026-12-22), remote `main` was `dedb70a3` (this chat's own batch 111 push at 06:45 UTC), so its idle hour opens at 07:45 UTC.
+
+Guard change in `scripts/biking/crawl.mjs`: the 1 MB minimum extract size (`MIN_EXTRACT_BYTES = 1_000_000`) no longer blocks small countries by itself. An extract under 1 MB is now accepted only when both checks pass: (1) the downloaded file size equals the size Geofabrik publishes for that file (`remoteExtractSize`), and (2) the file opens and parses to the end as a valid extract through the new `scripts/biking/check-extract.py` helper, which reads it with osmium and fails on a parse error or when zero objects are parsed. The same rule applies to a small extract already in the cache. If either check fails, the file is still rejected with the same `the extract ... could not be fetched` error as before. Extracts of 1 MB or more keep the old path unchanged (byte-range download, size equality check, and md5 check when Geofabrik publishes one). No other guard, gate or test was changed. Tested on the Palau extract: the full 823,880-byte file parsed (exit 0) and a 100 KB truncated copy failed with "PBF error: unexpected EOF" (exit 1).
+
+Before the crawl, the 22 regions marked failed for the extract size reason in batch 111 were removed from `ledger.failed` and put back at the head of the queue in their original queue order (the 14 Nauru regions, the 3 Wallis and Futuna regions and the 5 Palau regions Peleliu, Koror, Ngeremlengui, Ngatpang and Aimeliik), with the rest of the queue kept in order after them.
+
+Batch 112 then worked the first 30 entries of that queue: those 22 re-queued regions plus the next 8 Palau regions (Airai, Ngchesar, Melekeok, Ngiwal, Ngaraard, Ngarchelong, Ngardmau, Hatobohei). The queue next continues at `pw-sonsorol` in Palau.
+
+The crawl run started at 06:47 UTC and finished 30/30 with 0 failed at 06:48 UTC. It accepted and parsed the Nauru (268 KB), Wallis and Futuna (620 KB) and Palau (824 KB) extracts, used them for their regions, and deleted them afterwards (2 MB; the log rounds to 1 MB per extract). No extract was rejected. `.cache/biking/crawl` holds 6.0 MB.
+
+Official check — Nauru, Wallis and Futuna and Palau: unchanged from batch 111. Nauru publishes trail maintenance in text news only (Eaguabaran, Ganakoro, Chiselled Arched and Hambruch trails); Wallis and Futuna publishes island and tourist maps as PDF only; PALARIS in Palau publishes the Palau_HikingTrails_2022 hiking-trail layer and other geodata free of charge, but no cycling or MTB route layer. Sources: https://nauru.gov.nr/, https://wallis-futuna.travel/cartes, https://www.palaugov.pw/palaris, https://data.humdata.org/dataset/hotosm_wlf_roads, https://data.humdata.org/dataset/hotosm_plw_roads.
+
+The crawl found no named mountain-bike trail in any of the 30 regions. Batch 112 adds **0 published trails, 0 riding areas and 0 withheld entries**, and adds 30 official-check sources (one per region, now that all 30 regions are finished). The 0.35 km cut and the overlap filter were not changed.
+
+Withheld entries this batch, split by reason: **duplicates 0, under 0.35 km 0, other reasons 0.**
+
+Totals after batch 112 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,659 published trails** (8,366 official, 98,293 map-only), **1,203 riding areas**, **100,061 withheld**, **3,254 sources**. Queue: **3,534 regions — 3,361 done, 0 failed, 173 queued** (next is `pw-sonsorol`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl ended at 06:48 UTC, before the 07:45 UTC idle hour opened (remote `main` was idle since 06:45 UTC). The commit was therefore held and pushed once at 07:45 UTC.

@@ -214,15 +214,36 @@ async function fetchInParts(url, file, expected) {
  * `PBF error: unexpected EOF`. The file is kept only when its size is the size
  * the server states, and a short file is fetched again in parts.
  */
+/** True when the extract opens and parses to the end with osmium. */
+async function extractParses(file) {
+  const result = await run("python3", ["scripts/biking/check-extract.py", file]);
+  return result.status === 0;
+}
+
+/**
+ * A small extract (under MIN_EXTRACT_BYTES) is accepted only when both checks
+ * pass: its size equals the size Geofabrik states for it, and the file opens
+ * and parses as a valid extract. Any other small file is rejected as before.
+ */
+async function smallExtractOk(file, expected) {
+  if (expected === null || !existsSync(file)) return false;
+  if (statSync(file).size !== expected) return false;
+  return extractParses(file);
+}
+
 export async function ensureExtract(extract) {
   const file = path.join(CACHE_DIR, cacheName(extract));
   const url = `${EXTRACT_ROOT}/${extract}-latest.osm.pbf`;
   mkdirSync(CACHE_DIR, { recursive: true });
   const expected = await remoteExtractSize(url);
-  if (existsSync(file) && statSync(file).size > MIN_EXTRACT_BYTES) {
-    if (expected === null || statSync(file).size === expected) return file;
-    console.log(`crawl: discard a short copy of ${url}`);
-    rmSync(file, { force: true });
+  if (existsSync(file)) {
+    if (statSync(file).size > MIN_EXTRACT_BYTES) {
+      if (expected === null || statSync(file).size === expected) return file;
+      console.log(`crawl: discard a short copy of ${url}`);
+      rmSync(file, { force: true });
+    } else if (await smallExtractOk(file, expected)) {
+      return file;
+    }
   }
   console.log(`crawl: fetch ${url}${expected ? ` (${(expected / 1e6).toFixed(0)} MB)` : ""}`);
   const wanted = await remoteMd5(url);
@@ -232,12 +253,17 @@ export async function ensureExtract(extract) {
     } else {
       await run("curl", ["-fsL", "--retry", "3", "-o", file, url], { stdio: "ignore" });
     }
-    if (!existsSync(file) || statSync(file).size <= MIN_EXTRACT_BYTES) {
+    if (!existsSync(file)) {
       throw new Error(`the extract ${url} could not be fetched`);
     }
-    if (expected !== null && statSync(file).size !== expected) {
+    const size = statSync(file).size;
+    if (size <= MIN_EXTRACT_BYTES) {
+      if (!(await smallExtractOk(file, expected))) {
+        throw new Error(`the extract ${url} could not be fetched`);
+      }
+    } else if (expected !== null && size !== expected) {
       throw new Error(
-        `the extract ${url} is ${statSync(file).size} bytes, not the ${expected} the server states`,
+        `the extract ${url} is ${size} bytes, not the ${expected} the server states`,
       );
     }
     if (!wanted) return file;
