@@ -1,0 +1,45 @@
+{
+ "regionId": "ke-coast",
+ "region": "Coast",
+ "country": "Kenya",
+ "generated": "2026-12-22",
+ "bbox": [
+  -4.6775,
+  37.57789,
+  -0.02382,
+  41.53594
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Forty Thives Acces Road",
+   "parent": "Coast",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "kanana primary",
+   "parent": "Coast",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Doa-Doa Safari Club Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "To Rama Huts",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

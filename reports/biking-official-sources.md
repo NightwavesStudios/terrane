@@ -2896,3 +2896,40 @@ Withheld entries this batch, split by reason: **duplicates 5, under 0.35 km 0, o
 Totals after batch 117 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,111 withheld**, **3,404 sources**. Queue: **3,534 regions — 3,511 done, 0 failed, 23 queued** (next is `gs-south-georgia-and-the-south-sandwich-islands`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl finished at 16:16 UTC, after the 13:46 UTC idle hour opened (remote `main` was idle since 12:46 UTC). The commit was pushed once at 16:19 UTC.
+
+## Batch 118: last 23 queued regions plus 39 refilled Natural Earth admin-1 areas (Tunisia, Slovakia, Kenya)
+
+Remote `main` at the start was `0d2d84a5` (this chat's own batch 117 push at 16:18 UTC), so the idle hour opened at 17:18 UTC.
+
+Queue refill before the crawl: only 23 regions were queued (South Georgia, Trinidad and Tobago, Turks and Caicos Islands), so the queue was refilled first from the same sources. `scripts/biking/refill-queue-admin1.mjs` added 39 admin-1 areas from Natural Earth 10m Admin 1 States/Provinces (public domain, https://www.naturalearthdata.com/about/terms-of-use/) for three countries that had only reviewed local areas and a country row:
+
+- Tunisia (`TN`, extract `africa/tunisia/tunisia`, 85 MB): 23 governorates — Tataouine, Médenine, Jendouba, Kebili, Tozeur, Gafsa, Kassérine, Le Kef, Gabès, Sfax, Mahdia, Monastir, Sousse, Nabeul, Ben Arous (Tunis Sud), Tunis, Manubah, Bizerte, Béja, Siliana, Sidi Bou Zid, Kairouan, Zaghouan.
+- Slovakia (`SK`, extract `europe/slovakia/slovakia`, 350 MB): 8 regions — Žilinský, Prešov, Košický, Bratislavský, Trnavský, Trenciansky, Banskobystrický, Nitriansky.
+- Kenya (`KE`, extract `africa/kenya/kenya`, 352 MB): 8 regions — Rift Valley, Eastern, North-Eastern, Coast, Nyanza, Western, Nairobi, Central.
+
+Each new entry uses the country's Geofabrik extract and a bbox computed from the Natural Earth geometry; names already present in the queue were skipped and existing ids are never added twice. The queue grew from 3,534 to 3,573 regions and `queue.json` now notes this refill layer. The refill tool is `scripts/biking/refill-queue-admin1.mjs` (idempotent, `--countries TN,SK,KE`).
+
+Official checks for the three new countries and the three remaining queued ones (all map-only, no official route-line feed with an open reuse licence):
+
+- **South Georgia and the South Sandwich Islands (`gs`)** — GSGSSI (gov.gs) visitor and permit guidance and British Antarctic Survey maps are text/PDF; no public waymarked cycling network; no GPX, KML or GeoJSON; HDX layers hold general tracks only.
+- **Trinidad and Tobago (`tt`)** — Tobago House of Assembly tourism (visittobago.gov.tt) describes mountain biking in text and links Tobago Mountain Bike Tours, a private operator with no open reuse licence; no official route-line files; HDX layers are OSM roads only.
+- **Turks and Caicos Islands (`tc`)** — Turks and Caicos Data Portal (dataportal.gov.tc) and government pages hold ocean, reef, tourism and administrative data with no cycling route layer found; no dedicated cycle routes; HDX layers are OSM roads only.
+- **Tunisia (`tn`)** — ONTT publishes a cycling-circuit catalogue as PDF with cue sheets, not route files; data.gov.tn, data.transport.tn and Ageos OpenGeoData hold no cycling route layer found; private/community GPX sites are not official.
+- **Slovakia (`sk`)** — cykloportal.sk offers GPX per marked route, but the portal is run by the Slovak Cycling Club and states the data are its property for non-commercial use only, with any further use or distribution requiring written consent, so there is no open reuse licence; slovakia.travel links to that portal and publishes text; oma.sk is community data.
+- **Kenya (`ke`)** — KWS (kws.go.ke) confirms cycling on dust roads and two circuits in Hell's Gate National Park in text with no names, lines or files; KTB and tourkenya.go.ke pages are text; Kenya Roads Board maps show road inventory; WRTI holds wildlife datasets; private Trailforks and Wikiloc are not official.
+
+Batch work: every queued region after the refill, in queue order (62 regions): South Georgia (1), all 16 remaining Trinidad and Tobago regions, all 6 Turks and Caicos Islands regions, the 23 Tunisia governorates, the 8 Slovakia regions and the 8 Kenya regions.
+
+The crawl started at 16:22 UTC. The main run fetched the 1,596 MB australia-oceania extract (South Georgia), the 798 MB central-america extract (22 Trinidad and Tobago and Turks and Caicos regions), the 85 MB africa/tunisia extract, the 350 MB europe/slovakia extract and the 352 MB africa/kenya extract. The shared runner restarted at 18:02 UTC after 55 of 62 regions were done; the 7 missing Kenya regions were resumed with `--batch 30 --ids ke-eastern-kenya,ke-north-eastern,ke-coast,ke-nyanza,ke-western-kenya,ke-nairobi,ke-central-kenya --concurrency 3` at 18:03 UTC and finished at 18:22 UTC, 62/62 with 0 failed. The crawl deleted the tunisia, slovakia and kenya extracts (787 MB); the australia-oceania and central-america extracts were removed after the batch. The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+The crawl found candidate OSM trails in Tunisia, Slovakia and Kenya (all map-only) and a few in Trinidad and Tobago. None was published: every candidate duplicated what an existing country or nearby region record already holds at the same name and point, or was shorter than the 0.35 km cut. The other regions found no named mountain-bike trail.
+
+Batch 118 adds **0 published trails, 0 riding areas and 62 official-check sources** (one per region).
+
+Withheld entries this batch, split by reason: **duplicates 138, under 0.35 km 104, other reasons 0** (242 in total):
+- Duplicates (138): 100 in the 8 Slovakia regions, 30 in the 8 Kenya regions, 7 in 5 Tunisia governorates and 1 in Tobago (Sangre Grande). They matched existing records at the same name and point: `slovakia` (84) plus neighbouring SK/CZ/HU/PL/DE/CH/RO/BC/ZA records (16), `kenya` (26) and `nairobi-kenya` (4), `tunisia` (5) plus 2 in nearby records, and `trinidad-and-tobago-tt` (1).
+- Under 0.35 km (104): candidates in Slovakia, Kenya, Tunisia and Tobago that were cut at the length filter during the crawl.
+
+Totals after batch 118 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,353 withheld**, **3,466 sources**. Queue: **3,573 regions — 3,573 done, 0 failed, 0 queued** (queue empty; the next round must refill it from the remaining Natural Earth admin-1 countries, such as the United Kingdom, Italy, France, Russia, Turkey and the United States, before the crawl starts). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl finished at 18:22 UTC, after the 17:18 UTC idle hour opened (remote `main` was idle since 16:18 UTC). The commit was pushed once at 18:25 UTC.

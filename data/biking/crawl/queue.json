@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "note": "The world queue for the biking crawl. One entry is one riding region: a bbox inside a Geofabrik OpenStreetMap extract. The first entries are the reviewed local riding areas (level area). The rest cover every country: a country is one level-country entry, and a big country is split into its first-level states or areas (level state). Bbox is south,west,north,east. The crawl works the queue in batches and writes what it did to ledger.json, so a later run continues where the last one stopped. A region whose extract does not exist is recorded as a failure, not dropped. Next layer added 2026-12-17: 2956 admin-1 areas from Natural Earth 10m Admin 1 States/Provinces (public domain, https://www.naturalearthdata.com/about/terms-of-use/) for 174 countries that had only a country-level entry. Countries that already had state or reviewed local area entries were left unchanged. 24 small countries and territories have only a country-level Natural Earth admin1 row or none, so they stay at country level (KI, FK, EH, AQ, PR, VA, CP, HM, PN, TK, NF, TV, NU, MC, AW, IO, VG, KY, CW, GU, IM, JE, BL, SX).",
+ "updated": "2026-12-22",
+ "note": "The world queue for the biking crawl. One entry is one riding region: a bbox inside a Geofabrik OpenStreetMap extract. The first entries are the reviewed local riding areas (level area). The rest cover every country: a country is one level-country entry, and a big country is split into its first-level states or areas (level state). Bbox is south,west,north,east. The crawl works the queue in batches and writes what it did to ledger.json, so a later run continues where the last one stopped. A region whose extract does not exist is recorded as a failure, not dropped. Next layer added 2026-12-17: 2956 admin-1 areas from Natural Earth 10m Admin 1 States/Provinces (public domain, https://www.naturalearthdata.com/about/terms-of-use/) for 174 countries that had only a country-level entry. Countries that already had state or reviewed local area entries were left unchanged. 24 small countries and territories have only a country-level Natural Earth admin1 row or none, so they stay at country level (KI, FK, EH, AQ, PR, VA, CP, HM, PN, TK, NF, TV, NU, MC, AW, IO, VG, KY, CW, GU, IM, JE, BL, SX). Refill added 2026-12-22: 39 Natural Earth 10m Admin 1 areas (public domain, https://www.naturalearthdata.com/about/terms-of-use/) for TN, SK, KE: Tunisia (TN): 23 added, 0 skipped of 23 Natural Earth admin1 features, extract africa/tunisia/tunisia; Slovakia (SK): 8 added, 0 skipped of 8 Natural Earth admin1 features, extract europe/slovakia/slovakia; Kenya (KE): 8 added, 0 skipped of 8 Natural Earth admin1 features, extract africa/kenya/kenya.",
  "world": {
   "source": "https://download.geofabrik.de/index-v1.json",
   "retrieved": "2026-12-15",
@@ -17,6 +17,17 @@
    "retrieved": "2026-12-17",
    "entries": 2956,
    "countries": 174
+  },
+  "refill": {
+   "date": "2026-12-22",
+   "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson",
+   "licence": "public-domain",
+   "entries": 39,
+   "countries": [
+    "TN",
+    "SK",
+    "KE"
+   ]
   }
  },
  "regions": [
@@ -49494,6 +49505,552 @@
     -71.21923,
     21.34138,
     -71.19249
+   ]
+  },
+  {
+   "id": "tn-tataouine",
+   "region": "Tataouine",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    30.22891,
+    8.33263,
+    33.26076,
+    11.43763
+   ]
+  },
+  {
+   "id": "tn-medenine",
+   "region": "Médenine",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    32.26222,
+    9.74068,
+    33.89631,
+    11.56413
+   ]
+  },
+  {
+   "id": "tn-jendouba",
+   "region": "Jendouba",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.35313,
+    8.16785,
+    37.01886,
+    9.07374
+   ]
+  },
+  {
+   "id": "tn-kebili",
+   "region": "Kebili",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    32.52636,
+    7.70829,
+    34.20479,
+    9.98785
+   ]
+  },
+  {
+   "id": "tn-tozeur",
+   "region": "Tozeur",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    33.4107,
+    7.47983,
+    34.53636,
+    8.66922
+   ]
+  },
+  {
+   "id": "tn-gafsa",
+   "region": "Gafsa",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    34.09094,
+    8.02755,
+    34.75064,
+    9.56286
+   ]
+  },
+  {
+   "id": "tn-kasserine",
+   "region": "Kassérine",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    34.63742,
+    8.24888,
+    35.78474,
+    9.32696
+   ]
+  },
+  {
+   "id": "tn-le-kef",
+   "region": "Le Kef",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    35.62141,
+    8.24144,
+    36.43814,
+    9.15022
+   ]
+  },
+  {
+   "id": "tn-gabes",
+   "region": "Gabès",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    33.28745,
+    9.25931,
+    34.29266,
+    10.46022
+   ]
+  },
+  {
+   "id": "tn-sfax",
+   "region": "Sfax",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    34.15541,
+    9.71365,
+    35.27211,
+    11.3048
+   ]
+  },
+  {
+   "id": "tn-mahdia",
+   "region": "Mahdia",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    35.09284,
+    10.17424,
+    35.5762,
+    11.16078
+   ]
+  },
+  {
+   "id": "tn-monastir",
+   "region": "Monastir",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    35.45809,
+    10.47975,
+    35.78962,
+    11.05502
+   ]
+  },
+  {
+   "id": "tn-sousse",
+   "region": "Sousse",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    35.41766,
+    10.15946,
+    36.37458,
+    10.69134
+   ]
+  },
+  {
+   "id": "tn-nabeul",
+   "region": "Nabeul",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.35033,
+    10.3393,
+    37.08747,
+    11.13623
+   ]
+  },
+  {
+   "id": "tn-ben-arous-tunis-sud",
+   "region": "Ben Arous (Tunis Sud)",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.44331,
+    9.97141,
+    36.81607,
+    10.41675
+   ]
+  },
+  {
+   "id": "tn-tunis",
+   "region": "Tunis",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.68538,
+    9.9973,
+    36.89184,
+    10.34718
+   ]
+  },
+  {
+   "id": "tn-manubah",
+   "region": "Manubah",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.57035,
+    9.55304,
+    37.12893,
+    10.337
+   ]
+  },
+  {
+   "id": "tn-bizerte",
+   "region": "Bizerte",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.72437,
+    9.07436,
+    37.3452,
+    10.27215
+   ]
+  },
+  {
+   "id": "tn-beja",
+   "region": "Béja",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.35499,
+    8.896,
+    37.16681,
+    9.85612
+   ]
+  },
+  {
+   "id": "tn-siliana",
+   "region": "Siliana",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    35.48068,
+    8.91732,
+    36.45421,
+    9.75757
+   ]
+  },
+  {
+   "id": "tn-sidi-bou-zid",
+   "region": "Sidi Bou Zid",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    34.23729,
+    8.8059,
+    35.49334,
+    10.06066
+   ]
+  },
+  {
+   "id": "tn-kairouan",
+   "region": "Kairouan",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    35.01399,
+    9.27218,
+    36.13314,
+    10.30566
+   ]
+  },
+  {
+   "id": "tn-zaghouan",
+   "region": "Zaghouan",
+   "country": "Tunisia",
+   "countryCode": "TN",
+   "level": "admin1",
+   "extract": "africa/tunisia/tunisia",
+   "bbox": [
+    36.00907,
+    9.57216,
+    36.65143,
+    10.36617
+   ]
+  },
+  {
+   "id": "sk-zilinsky",
+   "region": "Žilinský",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.74416,
+    18.36159,
+    49.60178,
+    20.05405
+   ]
+  },
+  {
+   "id": "sk-presov",
+   "region": "Prešov",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.76013,
+    19.86829,
+    49.44944,
+    22.53964
+   ]
+  },
+  {
+   "id": "sk-kosicky",
+   "region": "Košický",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.33377,
+    20.18051,
+    49.01458,
+    22.3708
+   ]
+  },
+  {
+   "id": "sk-bratislavsky",
+   "region": "Bratislavský",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.00544,
+    16.84448,
+    48.65623,
+    17.53219
+   ]
+  },
+  {
+   "id": "sk-trnavsky",
+   "region": "Trnavský",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    47.77367,
+    16.94504,
+    48.86606,
+    17.99258
+   ]
+  },
+  {
+   "id": "sk-trenciansky",
+   "region": "Trenciansky",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.49177,
+    17.35732,
+    49.33019,
+    18.83299
+   ]
+  },
+  {
+   "id": "sk-banskobystricky",
+   "region": "Banskobystrický",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.06058,
+    18.48867,
+    48.94239,
+    20.46597
+   ]
+  },
+  {
+   "id": "sk-nitriansky",
+   "region": "Nitriansky",
+   "country": "Slovakia",
+   "countryCode": "SK",
+   "level": "admin1",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    47.75001,
+    17.71925,
+    48.7163,
+    19.07365
+   ]
+  },
+  {
+   "id": "ke-rift-valley",
+   "region": "Rift Valley",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -3.19215,
+    33.97708,
+    5.03038,
+    38.05698
+   ]
+  },
+  {
+   "id": "ke-eastern-kenya",
+   "region": "Eastern (Kenya)",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -3.06777,
+    36.04532,
+    4.44965,
+    39.45152
+   ]
+  },
+  {
+   "id": "ke-north-eastern",
+   "region": "North-Eastern",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -2.07812,
+    38.6648,
+    4.28493,
+    41.88502
+   ]
+  },
+  {
+   "id": "ke-coast",
+   "region": "Coast",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -4.6775,
+    37.57789,
+    -0.02382,
+    41.53594
+   ]
+  },
+  {
+   "id": "ke-nyanza",
+   "region": "Nyanza",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -1.41241,
+    33.89481,
+    0.3066,
+    35.32656
+   ]
+  },
+  {
+   "id": "ke-western-kenya",
+   "region": "Western (Kenya)",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -0.1157,
+    33.89047,
+    1.10302,
+    35.17091
+   ]
+  },
+  {
+   "id": "ke-nairobi",
+   "region": "Nairobi",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -1.41712,
+    36.67624,
+    -1.13936,
+    37.13151
+   ]
+  },
+  {
+   "id": "ke-central-kenya",
+   "region": "Central (Kenya)",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "level": "admin1",
+   "extract": "africa/kenya/kenya",
+   "bbox": [
+    -1.29821,
+    36.20004,
+    0.11849,
+    37.49247
    ]
   }
  ]

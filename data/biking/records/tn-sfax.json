@@ -1,0 +1,35 @@
+{
+ "regionId": "tn-sfax",
+ "region": "Sfax",
+ "country": "Tunisia",
+ "generated": "2026-12-22",
+ "bbox": [
+  34.15541,
+  9.71365,
+  35.27211,
+  11.3048
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ouled Kacem - El Hsar",
+   "parent": "Sfax",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sidi Fonkhal - Karen Khalifa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
