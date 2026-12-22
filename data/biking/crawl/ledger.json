@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 3391,
+  "done": 3421,
   "failed": 0,
-  "queued": 143,
-  "trails": 107896,
+  "queued": 113,
+  "trails": 107898,
   "official": 8257,
-  "mapOnly": 99639,
-  "withheld": 98118,
-  "areas": 1188,
-  "empty": 2725
+  "mapOnly": 99641,
+  "withheld": 98130,
+  "areas": 1190,
+  "empty": 2753
  },
  "queued": [
-  {
-   "id": "ai-the-farrington",
-   "region": "The Farrington",
-   "country": "Anguilla"
-  },
-  {
-   "id": "ai-sandy-hill",
-   "region": "Sandy Hill",
-   "country": "Anguilla"
-  },
-  {
-   "id": "ai-island-harbour",
-   "region": "Island Harbour",
-   "country": "Anguilla"
-  },
-  {
-   "id": "ai-george-hill",
-   "region": "George Hill",
-   "country": "Anguilla"
-  },
-  {
-   "id": "ai-the-quarter",
-   "region": "The Quarter",
-   "country": "Anguilla"
-  },
-  {
-   "id": "ag-saint-paul",
-   "region": "Saint Paul",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-saint-philip",
-   "region": "Saint Philip",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-saint-peter",
-   "region": "Saint Peter",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-saint-george",
-   "region": "Saint George",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-saint-john-antigua-and-barbuda",
-   "region": "Saint John (Antigua and Barbuda)",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-saint-mary-antigua-and-barbuda",
-   "region": "Saint Mary (Antigua and Barbuda)",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-barbuda",
-   "region": "Barbuda",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "ag-redonda",
-   "region": "Redonda",
-   "country": "Antigua and Barbuda"
-  },
-  {
-   "id": "bb-saint-joseph",
-   "region": "Saint Joseph",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-andrew-barbados",
-   "region": "Saint Andrew (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-peter-barbados",
-   "region": "Saint Peter (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-lucy",
-   "region": "Saint Lucy",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-james-barbados",
-   "region": "Saint James (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-michael",
-   "region": "Saint Michael",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-christ-church",
-   "region": "Christ Church",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-philip-barbados",
-   "region": "Saint Philip (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-john-barbados",
-   "region": "Saint John (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-george-barbados",
-   "region": "Saint George (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "bb-saint-thomas-barbados",
-   "region": "Saint Thomas (Barbados)",
-   "country": "Barbados"
-  },
-  {
-   "id": "km-mouhili",
-   "region": "Moûhîlî",
-   "country": "Comoros"
-  },
-  {
-   "id": "km-andjouan",
-   "region": "Andjouân",
-   "country": "Comoros"
-  },
-  {
-   "id": "km-andjazidja",
-   "region": "Andjazîdja",
-   "country": "Comoros"
-  },
-  {
-   "id": "dm-saint-patrick",
-   "region": "Saint Patrick",
-   "country": "Dominica"
-  },
-  {
-   "id": "dm-saint-david",
-   "region": "Saint David",
-   "country": "Dominica"
-  },
-  {
-   "id": "dm-saint-andrew-dominica",
-   "region": "Saint Andrew (Dominica)",
-   "country": "Dominica"
-  },
   {
    "id": "dm-saint-john-dominica",
    "region": "Saint John (Dominica)",
@@ -2006,6 +1856,198 @@
    "note": "empty after a widened scan of the extract: named highway=path|track|cycleway|bridleway ways with mtb:scale, mtb:scale:imba, mtb:type, mtb=yes or bicycle=yes, and member ways of route=mtb or mtb/bicycle-tagged route relations (named or unnamed), in the bbox; no candidate way; do not retry"
   },
   {
+   "id": "ag-barbuda",
+   "region": "Barbuda",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.54556,
+    -61.87385,
+    17.72769,
+    -61.72777
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-redonda",
+   "region": "Redonda",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    16.93197,
+    -62.34826,
+    16.9409,
+    -62.34292
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-saint-george",
+   "region": "Saint George",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.07143,
+    -61.80584,
+    17.16494,
+    -61.75584
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-saint-john-antigua-and-barbuda",
+   "region": "Saint John (Antigua and Barbuda)",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.04286,
+    -61.89415,
+    17.16877,
+    -61.77421
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-saint-mary-antigua-and-barbuda",
+   "region": "Saint Mary (Antigua and Barbuda)",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.00483,
+    -61.89037,
+    17.0949,
+    -61.80407
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-saint-paul",
+   "region": "Saint Paul",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    16.98924,
+    -61.81503,
+    17.06429,
+    -61.72623
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-saint-peter",
+   "region": "Saint Peter",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.0602,
+    -61.77421,
+    17.14151,
+    -61.70861
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ag-saint-philip",
+   "region": "Saint Philip",
+   "country": "Antigua and Barbuda",
+   "extract": "central-america/central-america",
+   "bbox": [
+    17.02782,
+    -61.73339,
+    17.10053,
+    -61.66759
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX with walking routes in text, not cycling route lines; the Barbuda National Sites of Interest map is a PDF map JPG/PDF without GPX, KML or GeoJSON; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers with no open reuse licence; the Antigua and Barbuda Cycling Federation lists events and routes in text; HDX layers are OSM roads only; community trail sites are not official. No map-data trails were found.",
+   "sourceType": "visitantiguabarbuda.com publishes the Hike 365 hiking guide as PDF and DOCX and promotes cycling through commercial operators; government map pages are PDF; HDX layers are OSM roads; no official route-line files"
+  },
+  {
    "id": "ai-blowing-point",
    "region": "Blowing Point",
    "country": "Anguilla",
@@ -2039,6 +2081,54 @@
     -63.01352,
     18.29725,
     -62.92568
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "sourceType": "ivisitanguilla.com describes cycling and rental outfitters in text; the Anguilla Government publishes no trail or cycling layer; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ai-george-hill",
+   "region": "George Hill",
+   "country": "Anguilla",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.20276,
+    -63.07263,
+    18.21915,
+    -63.06131
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "sourceType": "ivisitanguilla.com describes cycling and rental outfitters in text; the Anguilla Government publishes no trail or cycling layer; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ai-island-harbour",
+   "region": "Island Harbour",
+   "country": "Anguilla",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.26734,
+    -63.00755,
+    18.2749,
+    -62.99452
    ],
    "batch": "2026-12-21",
    "finished": "2026-12-21",
@@ -2126,6 +2216,30 @@
    "sourceType": "ivisitanguilla.com describes cycling and rental outfitters in text; the Anguilla Government publishes no trail or cycling layer; HDX layers are OSM roads; no official route-line files"
   },
   {
+   "id": "ai-sandy-hill",
+   "region": "Sandy Hill",
+   "country": "Anguilla",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.21503,
+    -63.03423,
+    18.25619,
+    -62.99441
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "sourceType": "ivisitanguilla.com describes cycling and rental outfitters in text; the Anguilla Government publishes no trail or cycling layer; HDX layers are OSM roads; no official route-line files"
+  },
+  {
    "id": "ai-south-hill",
    "region": "South Hill",
    "country": "Anguilla",
@@ -2159,6 +2273,54 @@
     -63.04811,
     18.27197,
     -62.9952
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "sourceType": "ivisitanguilla.com describes cycling and rental outfitters in text; the Anguilla Government publishes no trail or cycling layer; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ai-the-farrington",
+   "region": "The Farrington",
+   "country": "Anguilla",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.19885,
+    -63.06139,
+    18.22791,
+    -63.03043
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Anguilla Tourist Board site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; the Anguilla Government publishes no cycling or trail route layer; guided trail cycling tours are commercial offers; the Anguilla geodata and HDX layers are OSM roads and boundaries only; community and GIS reseller sites are not official. No map-data trails were found.",
+   "sourceType": "ivisitanguilla.com describes cycling and rental outfitters in text; the Anguilla Government publishes no trail or cycling layer; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "ai-the-quarter",
+   "region": "The Quarter",
+   "country": "Anguilla",
+   "extract": "central-america/central-america",
+   "bbox": [
+    18.22672,
+    -63.04697,
+    18.23516,
+    -63.0293
    ],
    "batch": "2026-12-21",
    "finished": "2026-12-21",
@@ -6771,6 +6933,270 @@
    "areas": 1,
    "note": "Official LDBV Mountainbikewege cover 438 published trails; all map-only fill was withheld because the region has an official source.",
    "sourceType": "official LDBV OpenData Freizeitwege Mountainbikewege; no OpenStreetMap map fill"
+  },
+  {
+   "id": "bb-christ-church",
+   "region": "Christ Church",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.05117,
+    -59.60027,
+    13.12943,
+    -59.47578
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-andrew-barbados",
+   "region": "Saint Andrew (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.20984,
+    -59.60605,
+    13.28967,
+    -59.54582
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-george-barbados",
+   "region": "Saint George (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.10819,
+    -59.58711,
+    13.1825,
+    -59.50871
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-james-barbados",
+   "region": "Saint James (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.13641,
+    -59.65081,
+    13.24493,
+    -59.60103
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-john-barbados",
+   "region": "Saint John (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.14576,
+    -59.54021,
+    13.21752,
+    -59.46768
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-joseph",
+   "region": "Saint Joseph",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.18007,
+    -59.58098,
+    13.24381,
+    -59.51806
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-lucy",
+   "region": "Saint Lucy",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.27386,
+    -59.6542,
+    13.34455,
+    -59.57592
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-michael",
+   "region": "Saint Michael",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.08412,
+    -59.64061,
+    13.16132,
+    -59.56884
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-peter-barbados",
+   "region": "Saint Peter (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.23723,
+    -59.65292,
+    13.30439,
+    -59.56896
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-philip-barbados",
+   "region": "Saint Philip (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.08649,
+    -59.51311,
+    13.18654,
+    -59.42691
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "bb-saint-thomas-barbados",
+   "region": "Saint Thomas (Barbados)",
+   "country": "Barbados",
+   "extract": "central-america/central-america",
+   "bbox": [
+    13.15026,
+    -59.6253,
+    13.21702,
+    -59.55429
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: visitbarbados.org lists cycling and biking in text without route geometry or GPX; the Physical Development Plan Amended 2023 published by the Town and Country Planning Department is a PDF that says mountain biking trails will be explored as a future tourist attraction and shows no trail lines; the Barbados Trailway Project by the Future Centre Trust is a rail-to-trail path proposal with maps shown as page images and a PDF project brief, not an official cycling route file with an open licence; HDX layers are OSM roads only; commercial guides and community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "visitbarbados.org describes cycling in text; the Physical Development Plan is a PDF policy document with no trail layer; the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads; no official route-line files"
   },
   {
    "id": "bd-barisal",
@@ -16957,6 +17383,78 @@
    "areas": 1,
    "note": "Denmark already has an official MTB route-line feed — GeoFA Facilitet_linje rute_ty_k=4 (Mountainbikerute), harvested into the parent Denmark country record (216 official trails among 1,546 trails); those official and map-only trails are already published in the parent record and are not republished for these five admin-1 regions; Naturstyrelsen Friluftsguiden also lists cycling and official state MTB tracks with per-track GPX downloads, but the nationwide MTB register is GeoFA and it is held in the parent record; OSM/HDX road layers hold general roads only; private and community trail sites are not official. Map fallback: 19 mapped trails stay map-only.",
    "sourceType": "The GeoFA Facilitet_linje Mountainbikerute register (CC-BY-4.0) was already harvested into the parent Denmark country record; the five admin-1 regions are part of that country record and its official and map-only trails are not republished; Naturstyrelsen Friluftsguiden publishes per-track GPX downloads for official state MTB tracks; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites are not official"
+  },
+  {
+   "id": "dm-saint-andrew-dominica",
+   "region": "Saint Andrew (Dominica)",
+   "country": "Dominica",
+   "extract": "central-america/central-america",
+   "bbox": [
+    15.44487,
+    -61.44921,
+    15.6331,
+    -61.26863
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Waitukubuli National Trail site of the Forestry, Wildlife and Parks Division describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; the Government portal pages and the Forestry tourism sites list hiking segments and ecotourism sites in text; the Forestry pages describe the trail as a long-distance walking trail; Dominica has no published cycling or MTB route-line layer; HDX layers are OSM roads only; community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Waitukubuli National Trail site of the Forestry, Wildlife and Parks Division describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; the Government portal pages and the Forestry tourism sites list hiking segments and ecotourism sites in text; the Forestry pages describe the trail as a long-distance walking trail; Dominica has no published cycling or MTB route-line layer; HDX layers are OSM roads only; community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "waitukubulitrail.dm and forestry.gov.dm describe the national hiking trail in text and publish segment maps as PDF; the Government portal is text; HDX layers are OSM roads; no official cycling route-line files"
+  },
+  {
+   "id": "dm-saint-david",
+   "region": "Saint David",
+   "country": "Dominica",
+   "extract": "central-america/central-america",
+   "bbox": [
+    15.31666,
+    -61.33457,
+    15.50991,
+    -61.24926
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Waitukubuli National Trail site of the Forestry, Wildlife and Parks Division describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; the Government portal pages and the Forestry tourism sites list hiking segments and ecotourism sites in text; the Forestry pages describe the trail as a long-distance walking trail; Dominica has no published cycling or MTB route-line layer; HDX layers are OSM roads only; community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Waitukubuli National Trail site of the Forestry, Wildlife and Parks Division describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; the Government portal pages and the Forestry tourism sites list hiking segments and ecotourism sites in text; the Forestry pages describe the trail as a long-distance walking trail; Dominica has no published cycling or MTB route-line layer; HDX layers are OSM roads only; community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "waitukubulitrail.dm and forestry.gov.dm describe the national hiking trail in text and publish segment maps as PDF; the Government portal is text; HDX layers are OSM roads; no official cycling route-line files"
+  },
+  {
+   "id": "dm-saint-patrick",
+   "region": "Saint Patrick",
+   "country": "Dominica",
+   "extract": "central-america/central-america",
+   "bbox": [
+    15.2117,
+    -61.35661,
+    15.33267,
+    -61.25373
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the Waitukubuli National Trail site of the Forestry, Wildlife and Parks Division describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; the Government portal pages and the Forestry tourism sites list hiking segments and ecotourism sites in text; the Forestry pages describe the trail as a long-distance walking trail; Dominica has no published cycling or MTB route-line layer; HDX layers are OSM roads only; community GPX sites are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the Waitukubuli National Trail site of the Forestry, Wildlife and Parks Division describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; the Government portal pages and the Forestry tourism sites list hiking segments and ecotourism sites in text; the Forestry pages describe the trail as a long-distance walking trail; Dominica has no published cycling or MTB route-line layer; HDX layers are OSM roads only; community GPX sites are not official. No map-data trails were found.",
+   "sourceType": "waitukubulitrail.dm and forestry.gov.dm describe the national hiking trail in text and publish segment maps as PDF; the Government portal is text; HDX layers are OSM roads; no official cycling route-line files"
   },
   {
    "id": "do-azua",
@@ -31753,6 +32251,78 @@
    "withheld": 0,
    "areas": 1,
    "note": "trails publish as map data only"
+  },
+  {
+   "id": "km-andjazidja",
+   "region": "Andjazîdja",
+   "country": "Comoros",
+   "extract": "africa/comores/comores",
+   "bbox": [
+    -11.93287,
+    43.21323,
+    -11.36126,
+    43.49879
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines, GPX, KML or GeoJSON; the national parks agency (parcs-nationaux-des-comores.org) publishes park pages for Mont Ntringui and the other parks in text without route geometry or downloadable files; government pages publish no cycling or MTB route layer; HDX layers are OSM roads only; community GPX sites and private guide books are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines, GPX, KML or GeoJSON; the national parks agency (parcs-nationaux-des-comores.org) publishes park pages for Mont Ntringui and the other parks in text without route geometry or downloadable files; government pages publish no cycling or MTB route layer; HDX layers are OSM roads only; community GPX sites and private guide books are not official. No map-data trails were found.",
+   "sourceType": "comorostourism.com describes hiking trails in text; ANAP national park pages are text with no route files; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "km-andjouan",
+   "region": "Andjouân",
+   "country": "Comoros",
+   "extract": "africa/comores/comores",
+   "bbox": [
+    -12.3803,
+    44.20639,
+    -12.06414,
+    44.52906
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines, GPX, KML or GeoJSON; the national parks agency (parcs-nationaux-des-comores.org) publishes park pages for Mont Ntringui and the other parks in text without route geometry or downloadable files; government pages publish no cycling or MTB route layer; HDX layers are OSM roads only; community GPX sites and private guide books are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines, GPX, KML or GeoJSON; the national parks agency (parcs-nationaux-des-comores.org) publishes park pages for Mont Ntringui and the other parks in text without route geometry or downloadable files; government pages publish no cycling or MTB route layer; HDX layers are OSM roads only; community GPX sites and private guide books are not official. No map-data trails were found.",
+   "sourceType": "comorostourism.com describes hiking trails in text; ANAP national park pages are text with no route files; HDX layers are OSM roads; no official route-line files"
+  },
+  {
+   "id": "km-mouhili",
+   "region": "Moûhîlî",
+   "country": "Comoros",
+   "extract": "africa/comores/comores",
+   "bbox": [
+    -12.37347,
+    43.62989,
+    -12.23691,
+    43.86158
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines, GPX, KML or GeoJSON; the national parks agency (parcs-nationaux-des-comores.org) publishes park pages for Mont Ntringui and the other parks in text without route geometry or downloadable files; government pages publish no cycling or MTB route layer; HDX layers are OSM roads only; community GPX sites and private guide books are not official. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines, GPX, KML or GeoJSON; the national parks agency (parcs-nationaux-des-comores.org) publishes park pages for Mont Ntringui and the other parks in text without route geometry or downloadable files; government pages publish no cycling or MTB route layer; HDX layers are OSM roads only; community GPX sites and private guide books are not official. No map-data trails were found.",
+   "sourceType": "comorostourism.com describes hiking trails in text; ANAP national park pages are text with no route files; HDX layers are OSM roads; no official route-line files"
   },
   {
    "id": "kosovo-xk",

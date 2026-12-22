@@ -2786,3 +2786,32 @@ Withheld entries this batch, split by reason: **duplicates 1, under 0.35 km 0, o
 Totals after batch 113 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,659 published trails** (8,366 official, 98,293 map-only), **1,203 riding areas**, **100,062 withheld**, **3,284 sources**. Queue: **3,534 regions — 3,391 done, 0 failed, 143 queued** (next is `ai-the-farrington`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl ended at 08:17 UTC, before the 08:45 UTC idle hour opened (remote `main` was idle since 07:45 UTC). The commit was therefore held and pushed once at 08:45 UTC.
+
+## Batch 114: last 5 Anguilla, 8 Antigua and Barbuda, 11 Barbados, 3 Comoros and first 3 Dominica regions
+
+Remote `main` at the start was `db613753` (this chat's own batch 113 push at 08:45 UTC), so the idle hour opens at 09:45 UTC.
+
+Official checks for the four new countries (all map-only, no official route-line feed):
+
+- **Antigua and Barbuda (`ag`)** — Antigua and Barbuda Tourism Authority (visitantiguabarbuda.com), the Government and the Forestry Unit. The tourism authority publishes the Hike 365 hiking trail guide as PDF and DOCX in text; the Barbuda National Sites of Interest map is PDF; cycling is promoted through commercial tour operators and rental shops whose GPX files are private offers without an open reuse licence; the Antigua and Barbuda Cycling Federation lists events in text; HDX layers are OSM roads only.
+- **Barbados (`bb`)** — Barbados Government (townplanning.gov.bb), Barbados Tourism Marketing Inc (visitbarbados.org) and the Barbados Trailway Project (Future Centre Trust). visitbarbados.org lists cycling in text; the Physical Development Plan Amended 2023 is a PDF policy document with no trail layer (mountain-bike trails are a future aim); the Barbados Trailway is a Future Centre Trust project with page maps and a PDF brief; HDX layers are OSM roads only.
+- **Comoros (`km`)** — Office National du Tourisme des Comores (comorostourism.com), the Agence Nationale pour la Promotion des Aires Protegees (ANAP) and the Union of the Comoros Government. The tourism office describes hiking trails on Ngazidja, Ndzuani and Mwali in text with no route lines or GPX; ANAP publishes national park pages (Mont Ntringui and others) in text with no route geometry; HDX layers are OSM roads only.
+- **Dominica (`dm`)** — Dominica Government and the Forestry, Wildlife and Parks Division (waitukubulitrail.dm, forestry.gov.dm) and Discover Dominica Authority. The Waitukubuli National Trail site describes the 14-segment hiking trail in text and publishes segment maps as PDF only, with no GPX, KML or GeoJSON; Forestry tourism pages list hiking segments and ecotourism sites in text; HDX layers are OSM roads only.
+
+Batch work: first 30 entries of the queue starting at `ai-the-farrington` — last 5 Anguilla (The Farrington, Sandy Hill, Island Harbour, George Hill, The Quarter), 8 Antigua and Barbuda (Saint Paul, Saint Philip, Saint Peter, Saint George, Saint John, Saint Mary, Barbuda, Redonda), 11 Barbados (Saint Joseph, Saint Andrew, Saint Peter, Saint Lucy, Saint James, Saint Michael, Christ Church, Saint Philip, Saint John, Saint George, Saint Thomas), 3 Comoros (Moheli, Anjouan, Ngazidja) and first 3 Dominica (Saint Patrick, Saint David, Saint Andrew). The queue next continues at `dm-saint-john-dominica` in Dominica.
+
+The crawl started at 08:45 UTC and downloaded the 798 MB central-america extract and the 4 MB Comoros extract. A cloud runner restart at 09:52 UTC stopped the main crawl after 18 of 30 regions; the 12 missing regions (6 Barbados, 3 Comoros, 3 Dominica) were resumed with `--ids` at 09:53 UTC on the cached central-america extract. The batch finished 30/30 with 0 failed at 10:20 UTC. The 798 MB central-america and 4 MB Comoros extracts were deleted. The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+Published: **2 map-only trails and 2 riding areas** in Barbados — "Barbados Trailway" in Saint Michael (0.52 km, slug `barbados-trailway`, area "Saint Michael") and "Barbados Trailway" in Saint Philip (0.93 km, slug `barbados-trailway`, area "Saint Philip (Barbados)"). The trail comes from OSM ways of the rail-to-trail path and publishes with the map-only badge. Antigua and Barbuda, Anguilla, Comoros and Dominica added nothing.
+
+The overlap filter dropped 7 entries from the batch records (`bb-christ-church` 1, `bb-saint-andrew-barbados` 1, `bb-saint-george-barbados` 1, `bb-saint-joseph` 1, `bb-saint-thomas-barbados` 1, `km-andjazidja` 2).
+
+Withheld entries this batch, split by reason: **duplicates 7, under 0.35 km 5, other reasons 0** (12 in total):
+- Duplicates (7): "Barbados Trailway" in Christ Church and Saint George (2), "Rasta Patch Hiking Trail" in Saint Joseph, Saint Andrew and Saint Thomas (3), and "Montée du Karthala الطريق الجبلية قرطالة" and "Rando" in Ngazidja (2). All 7 matched the parent country records: 5 matched `barbados-bb` (Barbados Trailway 2.16 km, Rasta Patch Hiking Trail 0.82 km) and 2 matched `comoros-km` (Montée du Karthala 12.79 km, Rando 4.43 km), each at the same name and point.
+- Under 0.35 km (5): "Round-the-Mountain" in Saint Joseph and Saint Andrew, "Patrick's Lane" in Saint Lucy, and "To Ma Joe Basin road" in Saint David and Saint Andrew (Dominica).
+
+Batch 114 adds **2 published trails, 2 riding areas and 30 official-check sources** (one per region).
+
+Totals after batch 114 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,074 withheld**, **3,314 sources**. Queue: **3,534 regions — 3,421 done, 0 failed, 113 queued** (next is `dm-saint-john-dominica`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl finished at 10:20 UTC, after the 09:45 UTC idle hour opened (remote `main` was idle since 08:45 UTC). The commit was pushed once at 10:21 UTC.
