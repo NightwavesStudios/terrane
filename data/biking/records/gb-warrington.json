@@ -1,0 +1,169 @@
+{
+ "regionId": "gb-warrington",
+ "region": "Warrington",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.3123,
+  -2.68058,
+  53.46242,
+  -2.42879
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-warrington-warrington",
+   "slug": "gb-warrington-warrington",
+   "name": "Warrington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-warrington-sutch-lane",
+   "slug": "sutch-lane",
+   "name": "Sutch Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Warrington",
+   "parentAreaId": "gb-warrington-warrington",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Warrington, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bobs Lane",
+   "parent": "Warrington",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Canal Bank",
+   "parent": "Warrington",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Dood's Lane",
+   "parent": "Warrington",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Ellison Street",
+   "parent": "Warrington",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Jurby Court",
+   "parent": "Warrington",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Norton Lane",
+   "parent": "Warrington",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Padstow Square",
+   "parent": "Warrington",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Red Brow Lane",
+   "parent": "Warrington",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sycamore Lane",
+   "parent": "Warrington",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tavlin Avenue",
+   "parent": "Warrington",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel Top North",
+   "parent": "Warrington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Union Square",
+   "parent": "Warrington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Volans Drive",
+   "parent": "Warrington",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Walton Lea Road",
+   "parent": "Warrington",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Cinder Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Pewterspear Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

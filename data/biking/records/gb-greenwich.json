@@ -1,0 +1,85 @@
+{
+ "regionId": "gb-greenwich",
+ "region": "Greenwich",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.4226,
+  -0.02674,
+  51.5028,
+  0.12139
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-greenwich-greenwich",
+   "slug": "gb-greenwich-greenwich",
+   "name": "Greenwich",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-greenwich-king-john-s-walk",
+   "slug": "king-john-s-walk",
+   "name": "King John's Walk",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Greenwich",
+   "parentAreaId": "gb-greenwich-greenwich",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Greenwich, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Crown Woods Lane",
+   "parent": "Greenwich",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Wrekin Road",
+   "parent": "Greenwich",
+   "lengthKm": 0.01,
+   "reason": "length"
+  }
+ ]
+}

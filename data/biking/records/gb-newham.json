@@ -1,0 +1,61 @@
+{
+ "regionId": "gb-newham",
+ "region": "Newham",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.49112,
+  -0.01103,
+  51.56347,
+  0.09953
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "AVA Road 1",
+   "parent": "Newham",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Leyton Road",
+   "parent": "Newham",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Library Road",
+   "parent": "Newham",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "The Greenway",
+   "parent": "Newham",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Long Wall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roding Valley Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Avenue",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

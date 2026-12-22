@@ -1,0 +1,147 @@
+{
+ "regionId": "gb-reading",
+ "region": "Reading",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.41193,
+  -1.08377,
+  51.48911,
+  -0.96454
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-reading-reading",
+   "slug": "gb-reading-reading",
+   "name": "Reading",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-reading-kennet-side",
+   "slug": "kennet-side",
+   "name": "Kennet Side",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Reading",
+   "parentAreaId": "gb-reading-reading",
+   "routes": [
+    "King Alfred's Way"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Reading, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Berkeley Avenue",
+   "parent": "Reading",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge Street",
+   "parent": "Reading",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Christchurch Bridge",
+   "parent": "Reading",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Drake Way",
+   "parent": "Reading",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Drake Way cycle path",
+   "parent": "Reading",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Fobney Street",
+   "parent": "Reading",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lindisfarne Way",
+   "parent": "Reading",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "London Street",
+   "parent": "Reading",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Southcote Farm Lane",
+   "parent": "Reading",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "The Riverside",
+   "parent": "Reading",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "The Warren",
+   "parent": "Reading",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Yield Hall Place",
+   "parent": "Reading",
+   "lengthKm": 0.01,
+   "reason": "length"
+  }
+ ]
+}

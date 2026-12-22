@@ -1,0 +1,55 @@
+{
+ "regionId": "gb-telford-and-wrekin",
+ "region": "Telford and Wrekin",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  52.60702,
+  -2.66316,
+  52.82158,
+  -2.32396
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Lloyds Meadow",
+   "parent": "Telford and Wrekin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Monarch's Way",
+   "parent": "Telford and Wrekin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "School Lane",
+   "parent": "Telford and Wrekin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Higford Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kynnersley Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Telford Way",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

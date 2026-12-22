@@ -1,0 +1,126 @@
+{
+ "regionId": "gb-kingston-upon-thames",
+ "region": "Kingston upon Thames",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.3241,
+  -0.31501,
+  51.43345,
+  -0.22479
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-kingston-upon-thames-kingston-upon-thames",
+   "slug": "gb-kingston-upon-thames-kingston-upon-thames",
+   "name": "Kingston upon Thames",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-kingston-upon-thames-public-bridleway-29",
+   "slug": "public-bridleway-29",
+   "name": "Public Bridleway 29",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kingston upon Thames",
+   "parentAreaId": "gb-kingston-upon-thames-kingston-upon-thames",
+   "routes": [],
+   "trailType": "bridleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Bridleway in Kingston upon Thames, MTB scale 0, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-kingston-upon-thames-the-tamsin-trail",
+   "slug": "the-tamsin-trail",
+   "name": "The Tamsin Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kingston upon Thames",
+   "parentAreaId": "gb-kingston-upon-thames-kingston-upon-thames",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kingston upon Thames, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Green Lane",
+   "parent": "Kingston upon Thames",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Robin Hood Road",
+   "parent": "Kingston upon Thames",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tolworth Close",
+   "parent": "Kingston upon Thames",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Barge Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
