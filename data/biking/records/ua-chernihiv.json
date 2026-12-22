@@ -1,0 +1,134 @@
+{
+ "regionId": "ua-chernihiv",
+ "region": "Chernihiv",
+ "country": "Ukraine",
+ "generated": "2026-12-22",
+ "bbox": [
+  50.34308,
+  30.50814,
+  52.36895,
+  33.48698
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "ua-chernihiv-chernihiv",
+   "slug": "ua-chernihiv-chernihiv",
+   "name": "Chernihiv",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ua-chernihiv-dh",
+   "slug": "dh",
+   "name": "DH -",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Chernihiv",
+   "parentAreaId": "ua-chernihiv-chernihiv",
+   "routes": [
+    "DH - Болотна"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "5"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Chernihiv, MTB scale 5, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ua-chernihiv-trail-76c57743",
+   "slug": "trail-76c57743",
+   "name": "Рябий місток",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Chernihiv",
+   "parentAreaId": "ua-chernihiv-chernihiv",
+   "routes": [
+    "Гонка пам'яті Ігоря Стрижакова"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Chernihiv, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "0.0m-0.2m",
+   "parent": "Chernihiv",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Потерна №3",
+   "parent": "Chernihiv",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Потерна №4",
+   "parent": "Chernihiv",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "DH A-line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail - Джерело",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

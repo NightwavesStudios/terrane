@@ -1,0 +1,93 @@
+{
+ "regionId": "ua-rivne",
+ "region": "Rivne",
+ "country": "Ukraine",
+ "generated": "2026-12-22",
+ "bbox": [
+  50.01312,
+  25.06346,
+  51.92851,
+  27.70516
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "ua-rivne-rivne",
+   "slug": "ua-rivne-rivne",
+   "name": "Rivne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ua-rivne-trail-610cbbcf",
+   "slug": "trail-610cbbcf",
+   "name": "Змійка",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rivne",
+   "parentAreaId": "ua-rivne-rivne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 5.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rivne, MTB scale 0, 5.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "MTB trail",
+   "parent": "Rivne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "\"100 миль\" грунтовий марафон",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB spot",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
