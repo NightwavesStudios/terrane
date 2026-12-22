@@ -1,0 +1,55 @@
+{
+ "regionId": "gb-darlington",
+ "region": "Darlington",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  54.44159,
+  -1.68178,
+  54.59998,
+  -1.39699
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Church Lane",
+   "parent": "Darlington",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "L.&N.E.R. Darlington & Tebay Branch",
+   "parent": "Darlington",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Salters Lane",
+   "parent": "Darlington",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ketton Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Lens Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Patches Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

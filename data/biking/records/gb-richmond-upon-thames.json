@@ -1,0 +1,121 @@
+{
+ "regionId": "gb-richmond-upon-thames",
+ "region": "Richmond upon Thames",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.38436,
+  -0.38442,
+  51.48725,
+  -0.21267
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-richmond-upon-thames-richmond-upon-thames",
+   "slug": "gb-richmond-upon-thames-richmond-upon-thames",
+   "name": "Richmond upon Thames",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-richmond-upon-thames-barge-walk",
+   "slug": "barge-walk",
+   "name": "Barge Walk",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Richmond upon Thames",
+   "parentAreaId": "gb-richmond-upon-thames-richmond-upon-thames",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Richmond upon Thames, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cholmondeley Walk",
+   "parent": "Richmond upon Thames",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Church Street",
+   "parent": "Richmond upon Thames",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Great West Road",
+   "parent": "Richmond upon Thames",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Green Lane",
+   "parent": "Richmond upon Thames",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Robin Hood Road",
+   "parent": "Richmond upon Thames",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Thames Path - northern Bank",
+   "parent": "Richmond upon Thames",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Approach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thames Towpath",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Tamsin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
