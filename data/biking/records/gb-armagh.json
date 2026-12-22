@@ -1,0 +1,45 @@
+{
+ "regionId": "gb-armagh",
+ "region": "Armagh",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  54.17366,
+  -6.88218,
+  54.46412,
+  -6.36002
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Newry Canal Towpath",
+   "parent": "Armagh",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Section 1",
+   "parent": "Armagh",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Craigavon Mountain Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Portadown Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

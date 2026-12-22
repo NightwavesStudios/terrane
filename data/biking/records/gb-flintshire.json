@@ -1,0 +1,59 @@
+{
+ "regionId": "gb-flintshire",
+ "region": "Flintshire",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.06637,
+  -3.38211,
+  53.35179,
+  -2.91145
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Croes Attilla",
+   "parent": "Flintshire",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Green Lane East",
+   "parent": "Flintshire",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sarn Lane",
+   "parent": "Flintshire",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Bumpers Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Byway Open to All Traffic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hwlfa Llwyn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Other Route of Public Access",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

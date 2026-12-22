@@ -1,0 +1,175 @@
+{
+ "regionId": "gb-wrexham",
+ "region": "Wrexham",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  52.7791,
+  -3.39074,
+  53.1446,
+  -2.71624
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 18 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-wrexham-wrexham",
+   "slug": "gb-wrexham-wrexham",
+   "name": "Wrexham",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-wrexham-freeride-trail",
+   "slug": "freeride-trail",
+   "name": "Freeride Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wrexham",
+   "parentAreaId": "gb-wrexham-wrexham",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Wrexham, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "BDS",
+   "parent": "Wrexham",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "From Dusk Till Dawn \\ The Michelin (RED)",
+   "parent": "Wrexham",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Pipeline (Red)",
+   "parent": "Wrexham",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sarn Lane",
+   "parent": "Wrexham",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "B Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BONT'E",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Jims (Black Grade)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dave the Fox (Black Route)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ffordd Pen Bwlch Llandrillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JJ's Jumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Julia's Trail (RED Grade)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Llangollen Rural 73",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northshore Island (Blue Grade)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parallel Universe (Black)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Penbrongyll Farm Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squirell Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "True Blue (Blue Grade)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitestones",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

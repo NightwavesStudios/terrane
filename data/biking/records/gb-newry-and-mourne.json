@@ -1,0 +1,123 @@
+{
+ "regionId": "gb-newry-and-mourne",
+ "region": "Newry and Mourne",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  54.03457,
+  -6.67253,
+  54.27689,
+  -5.86583
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-newry-and-mourne-newry-and-mourne",
+   "slug": "gb-newry-and-mourne-newry-and-mourne",
+   "name": "Newry and Mourne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-newry-and-mourne-main-boardwalk",
+   "slug": "main-boardwalk",
+   "name": "Main Boardwalk",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Newry and Mourne",
+   "parentAreaId": "gb-newry-and-mourne-newry-and-mourne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "wood",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Newry and Mourne, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Castle Wheelin'",
+   "parent": "Newry and Mourne",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Annesley's Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Wood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Lagoon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dolly's Chute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moorish Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Newry Canal towpath",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Close Loanen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Great Escarpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Them's the Lakes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Water Rapide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wild Forest Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

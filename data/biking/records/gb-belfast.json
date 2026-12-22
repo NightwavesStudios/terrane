@@ -1,0 +1,185 @@
+{
+ "regionId": "gb-belfast",
+ "region": "Belfast",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  54.54024,
+  -6.06588,
+  54.66302,
+  -5.80781
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-belfast-belfast",
+   "slug": "gb-belfast-belfast",
+   "name": "Belfast",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-belfast-green-trail",
+   "slug": "green-trail",
+   "name": "Green Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belfast",
+   "parentAreaId": "gb-belfast-belfast",
+   "routes": [
+    "Green Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Belfast, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Designated Footpath 9",
+   "parent": "Belfast",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Fraser Street",
+   "parent": "Belfast",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Glas Na Bradan Glen",
+   "parent": "Belfast",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Glen Road",
+   "parent": "Belfast",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Minnowburn Trail",
+   "parent": "Belfast",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "North Foreshore Path",
+   "parent": "Belfast",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Path Between Comber Greenway and South Sperrin",
+   "parent": "Belfast",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pond Trail",
+   "parent": "Belfast",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sand pit Trail",
+   "parent": "Belfast",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sandy Path",
+   "parent": "Belfast",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Terrace Hill Trail",
+   "parent": "Belfast",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fanplastic (Red Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kennel Hill Public Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laganside Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lisnabreeny Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lose Your Barnett (Red Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Wood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentine (Red Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Standing Stone Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfhill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
