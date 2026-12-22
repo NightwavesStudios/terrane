@@ -1,0 +1,129 @@
+{
+ "regionId": "gb-blackpool",
+ "region": "Blackpool",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.7458,
+  -3.05663,
+  53.93195,
+  -2.94528
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-blackpool-blackpool",
+   "slug": "gb-blackpool-blackpool",
+   "name": "Blackpool",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-blackpool-lower-walk",
+   "slug": "lower-walk",
+   "name": "Lower Walk",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Blackpool",
+   "parentAreaId": "gb-blackpool-blackpool",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Blackpool, difficulty not published, 5.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-blackpool-sluice-lane",
+   "slug": "sluice-lane",
+   "name": "Sluice Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Blackpool",
+   "parentAreaId": "gb-blackpool-blackpool",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Blackpool, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-blackpool-west-moss-lane",
+   "slug": "west-moss-lane",
+   "name": "West Moss Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Blackpool",
+   "parentAreaId": "gb-blackpool-blackpool",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Blackpool, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Fir Grove",
+   "parent": "Blackpool",
+   "lengthKm": 0.01,
+   "reason": "length"
+  }
+ ]
+}

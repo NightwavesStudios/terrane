@@ -1,0 +1,41 @@
+{
+ "regionId": "gb-south-ayrshire",
+ "region": "South Ayrshire",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  54.99372,
+  -5.05028,
+  55.59131,
+  -4.42657
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Old Loans Road",
+   "parent": "South Ayrshire",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Smugglers Trail",
+   "parent": "South Ayrshire",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Dershalloch Windfarm",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

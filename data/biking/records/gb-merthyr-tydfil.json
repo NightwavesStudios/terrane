@@ -1,0 +1,81 @@
+{
+ "regionId": "gb-merthyr-tydfil",
+ "region": "Merthyr Tydfil",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.64858,
+  -3.43829,
+  51.82771,
+  -3.27527
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-merthyr-tydfil-merthyr-tydfil",
+   "slug": "gb-merthyr-tydfil-merthyr-tydfil",
+   "name": "Merthyr Tydfil",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-merthyr-tydfil-trefil-road",
+   "slug": "trefil-road",
+   "name": "Trefil Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Merthyr Tydfil",
+   "parentAreaId": "gb-merthyr-tydfil-merthyr-tydfil",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Merthyr Tydfil, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Dare Valley Cycle Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kermit (to uplift)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

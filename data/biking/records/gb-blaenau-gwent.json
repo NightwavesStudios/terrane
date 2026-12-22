@@ -1,0 +1,47 @@
+{
+ "regionId": "gb-blaenau-gwent",
+ "region": "Blaenau Gwent",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  51.70036,
+  -3.29284,
+  51.81467,
+  -3.10676
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "BOAT 331/182",
+   "parent": "Blaenau Gwent",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "BOAT 331/183",
+   "parent": "Blaenau Gwent",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "The Backs",
+   "parent": "Blaenau Gwent",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Maescnew Farm Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

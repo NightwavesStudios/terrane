@@ -1,0 +1,170 @@
+{
+ "regionId": "gb-halton-united-kingdom",
+ "region": "Halton (United Kingdom)",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.29139,
+  -2.81033,
+  53.38827,
+  -2.56945
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-halton-united-kingdom-halton-united-kingdom",
+   "slug": "gb-halton-united-kingdom-halton-united-kingdom",
+   "name": "Halton (United Kingdom)",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-halton-united-kingdom-old-pewterspear-lane",
+   "slug": "old-pewterspear-lane",
+   "name": "Old Pewterspear Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Halton (United Kingdom)",
+   "parentAreaId": "gb-halton-united-kingdom-halton-united-kingdom",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Halton (United Kingdom), difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-halton-united-kingdom-sandy-lane",
+   "slug": "sandy-lane",
+   "name": "Sandy Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Halton (United Kingdom)",
+   "parentAreaId": "gb-halton-united-kingdom-halton-united-kingdom",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Halton (United Kingdom), difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Grassy Lane",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Norton Lane",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Padstow Square",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Red Brow Lane",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sharp Street",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Townfield Lane",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wallace Street",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Walton Lea Road",
+   "parent": "Halton (United Kingdom)",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hare's Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lighthouse Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lordship Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moorditch Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel Top North",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

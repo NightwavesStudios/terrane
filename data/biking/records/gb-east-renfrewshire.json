@@ -1,0 +1,45 @@
+{
+ "regionId": "gb-east-renfrewshire",
+ "region": "East Renfrewshire",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  55.68554,
+  -4.51794,
+  55.81912,
+  -4.21894
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Cathkin Braes MTB Track (Blue)",
+   "parent": "East Renfrewshire",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Cathkin Braes MTB track (Green)",
+   "parent": "East Renfrewshire",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Blackwood Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "regionId": "gb-dundee",
+ "region": "Dundee",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  56.45213,
+  -3.07934,
+  56.51818,
+  -2.81934
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-dundee-dundee",
+   "slug": "gb-dundee-dundee",
+   "name": "Dundee",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-dundee-bullionfield",
+   "slug": "bullionfield",
+   "name": "Bullionfield",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dundee",
+   "parentAreaId": "gb-dundee-dundee",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dundee, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-dundee-docks-way",
+   "slug": "docks-way",
+   "name": "Docks Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dundee",
+   "parentAreaId": "gb-dundee-dundee",
+   "routes": [
+    "Green Circular Route"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 1.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Dundee, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-dundee-school-loan",
+   "slug": "school-loan",
+   "name": "School Loan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dundee",
+   "parentAreaId": "gb-dundee-dundee",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dundee, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ardler Woodland Walk",
+   "parent": "Dundee",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Glasshouse Link",
+   "parent": "Dundee",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Green Circular",
+   "parent": "Dundee",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Kingoodie Quarry",
+   "parent": "Dundee",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Roodyards Road",
+   "parent": "Dundee",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Swarbrick's Stroll",
+   "parent": "Dundee",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Claverhouse Old Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Railway Path",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

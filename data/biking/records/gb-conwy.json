@@ -1,0 +1,339 @@
+{
+ "regionId": "gb-conwy",
+ "region": "Conwy",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  52.93669,
+  -4.00825,
+  53.33759,
+  -3.46154
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 33 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-conwy-conwy",
+   "slug": "gb-conwy-conwy",
+   "name": "Conwy",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-conwy-mountain-lane",
+   "slug": "mountain-lane",
+   "name": "Mountain Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Conwy",
+   "parentAreaId": "gb-conwy-conwy",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Conwy, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-conwy-roman-road",
+   "slug": "roman-road",
+   "name": "Roman Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Conwy",
+   "parentAreaId": "gb-conwy-conwy",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Conwy, difficulty not published, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-conwy-sarn-helen",
+   "slug": "sarn-helen",
+   "name": "Sarn Helen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Conwy",
+   "parentAreaId": "gb-conwy-conwy",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Conwy, MTB scale 2, 2.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Arth Araf",
+   "parent": "Conwy",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bwlch y Groes track",
+   "parent": "Conwy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Caerhun BR67",
+   "parent": "Conwy",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Constitution Hill",
+   "parent": "Conwy",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Conwy Suspension Bridge",
+   "parent": "Conwy",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Croeso Bach",
+   "parent": "Conwy",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ffastis Un",
+   "parent": "Conwy",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Mocha",
+   "parent": "Conwy",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Paradwys Picsi",
+   "parent": "Conwy",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Pen y Parc Bach",
+   "parent": "Conwy",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Quarry Incline",
+   "parent": "Conwy",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Roced Poced",
+   "parent": "Conwy",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "School Lane",
+   "parent": "Conwy",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bacwn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bendigedig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Casper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chopsy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creigiau Pandora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Croeso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Croeso i Machno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cyffty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cynffon y Draig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dal Ati",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dawns Stwmp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dringfa Fach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dwsin Drwg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Endor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fedw Deg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ffastis Dau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ffastis Tri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gwel y Grib",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hanner a hanner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Igam Ogam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moch yn Hedfan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parc a Reid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedlo Cyflym",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pen Top",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pen y Parc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pont Banog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radar Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reid Rydd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reid ar Ras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sbwng",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Sych",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
