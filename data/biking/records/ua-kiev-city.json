@@ -1,0 +1,67 @@
+{
+ "regionId": "ua-kiev-city",
+ "region": "Kiev City",
+ "country": "Ukraine",
+ "generated": "2026-12-22",
+ "bbox": [
+  50.01416,
+  30.18599,
+  50.66815,
+  30.84605
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "0.0m-0.2m",
+   "parent": "Kiev City",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Потерна №3",
+   "parent": "Kiev City",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Потерна №4",
+   "parent": "Kiev City",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "DH -",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH - 5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH A-line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mini downhill track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail - Джерело",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Бігова",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

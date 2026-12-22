@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 3534,
-  "done": 3323,
-  "failed": 0,
-  "queued": 211,
-  "trails": 107892,
+  "done": 3331,
+  "failed": 22,
+  "queued": 181,
+  "trails": 107896,
   "official": 8257,
-  "mapOnly": 99635,
-  "withheld": 98086,
-  "areas": 1184,
-  "empty": 2661
+  "mapOnly": 99639,
+  "withheld": 98117,
+  "areas": 1188,
+  "empty": 2665
  },
  "queued": [
-  {
-   "id": "ua-mykolayiv",
-   "region": "Mykolayiv",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-poltava",
-   "region": "Poltava",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-khmel-nyts-kyy",
-   "region": "Khmel'nyts'kyy",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-ternopil",
-   "region": "Ternopil'",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-dnipropetrovs-k",
-   "region": "Dnipropetrovs'k",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-cherkasy",
-   "region": "Cherkasy",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-kirovohrad",
-   "region": "Kirovohrad",
-   "country": "Ukraine"
-  },
-  {
-   "id": "ua-kiev-city",
-   "region": "Kiev City",
-   "country": "Ukraine"
-  },
-  {
-   "id": "nr-anetan",
-   "region": "Anetan",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-ewa",
-   "region": "Ewa",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-baiti",
-   "region": "Baiti",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-uaboe",
-   "region": "Uaboe",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-nibok",
-   "region": "Nibok",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-denigomodu",
-   "region": "Denigomodu",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-aiwo",
-   "region": "Aiwo",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-boe",
-   "region": "Boe",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-yaren",
-   "region": "Yaren",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-meneng",
-   "region": "Meneng",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-anibare",
-   "region": "Anibare",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-ijuw",
-   "region": "Ijuw",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-anabar",
-   "region": "Anabar",
-   "country": "Nauru"
-  },
-  {
-   "id": "nr-buada",
-   "region": "Buada",
-   "country": "Nauru"
-  },
-  {
-   "id": "wf-sigave",
-   "region": "Sigave",
-   "country": "Wallis and Futuna"
-  },
-  {
-   "id": "wf-alo",
-   "region": "Alo",
-   "country": "Wallis and Futuna"
-  },
-  {
-   "id": "wf-uvea",
-   "region": "`Uvea",
-   "country": "Wallis and Futuna"
-  },
-  {
-   "id": "pw-peleliu",
-   "region": "Peleliu",
-   "country": "Palau"
-  },
-  {
-   "id": "pw-koror",
-   "region": "Koror",
-   "country": "Palau"
-  },
-  {
-   "id": "pw-ngeremlengui",
-   "region": "Ngeremlengui",
-   "country": "Palau"
-  },
-  {
-   "id": "pw-ngatpang",
-   "region": "Ngatpang",
-   "country": "Palau"
-  },
-  {
-   "id": "pw-aimeliik",
-   "region": "Aimeliik",
-   "country": "Palau"
-  },
   {
    "id": "pw-airai",
    "region": "Airai",
@@ -70554,6 +70404,30 @@
    "sourceType": "TANAPA publishes a cycling guidelines PDF and text route descriptions, and its tourist guide maps are PDF park maps with no route-line files; the Tanzania Tourist Board and Ngorongoro Conservation Area Authority publish destination and park pages in text; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community sites such as Trailforks are not official"
   },
   {
+   "id": "ua-cherkasy",
+   "region": "Cherkasy",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    48.45332,
+    29.5928,
+    50.25145,
+    32.85544
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
    "id": "ua-chernihiv",
    "region": "Chernihiv",
    "country": "Ukraine",
@@ -70597,6 +70471,30 @@
    "official": 0,
    "mapOnly": 1,
    "withheld": 1,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
+   "id": "ua-dnipropetrovs-k",
+   "region": "Dnipropetrovs'k",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    47.4739,
+    32.98376,
+    49.18304,
+    36.92718
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 13,
    "areas": 1,
    "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
@@ -70698,6 +70596,30 @@
    "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
   },
   {
+   "id": "ua-khmel-nyts-kyy",
+   "region": "Khmel'nyts'kyy",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    48.45159,
+    26.14841,
+    50.58714,
+    27.88897
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
    "id": "ua-kiev",
    "region": "Kiev",
    "country": "Ukraine",
@@ -70717,6 +70639,54 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 10,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
+   "id": "ua-kiev-city",
+   "region": "Kiev City",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    50.01416,
+    30.18599,
+    50.66815,
+    30.84605
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 9,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
+   "id": "ua-kirovohrad",
+   "region": "Kirovohrad",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    47.74753,
+    29.73816,
+    49.2618,
+    33.91946
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
    "areas": 0,
    "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
    "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
@@ -70770,6 +70740,30 @@
    "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
   },
   {
+   "id": "ua-mykolayiv",
+   "region": "Mykolayiv",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    46.42988,
+    30.20899,
+    48.22098,
+    33.13661
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
    "id": "ua-odessa",
    "region": "Odessa",
    "country": "Ukraine",
@@ -70791,6 +70785,30 @@
    "withheld": 0,
    "areas": 1,
    "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
+   "id": "ua-poltava",
+   "region": "Poltava",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    48.74628,
+    32.0695,
+    50.5466,
+    35.47507
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. No map-data trails were found.",
    "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
   },
   {
@@ -70837,6 +70855,30 @@
    "official": 0,
    "mapOnly": 1,
    "withheld": 0,
+   "areas": 1,
+   "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
+  },
+  {
+   "id": "ua-ternopil",
+   "region": "Ternopil'",
+   "country": "Ukraine",
+   "extract": "europe/ukraine/ukraine",
+   "bbox": [
+    48.51011,
+    24.70705,
+    50.26525,
+    26.38054
+   ],
+   "batch": "2026-12-21",
+   "finished": "2026-12-21",
+   "access": "map-only",
+   "accessScope": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 4,
    "areas": 1,
    "note": "no reusable official MTB route-line feed was found: the national tourism routes portal map.tourism.gov.ua publishes route pages in text with no GPX, KML or GeoJSON downloads; the data.gov.ua open portal and the Kyiv city open data portal publish the Kyiv bicycle network as GeoJSON with a free-use licence, but it is a city street layer of bike lanes, shared lanes and paths, not mountain-bike trails; the Zakarpattia regional tourism register is a PDF and page list without route geometry; the Kremenetski Hory national park cycling routes are text pages; the from-park-to-park project GPX files sit in a Google Drive folder for a community grant project and karpaty.rocks is a private GPS archive (OSM-derived); OSM/HDX roads hold general roads only. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "map.tourism.gov.ua publishes route pages in text with no route files; data.gov.ua and data.kyivcity.gov.ua hold a Kyiv city bicycle-lane GeoJSON (street lanes, shared lanes and paths) with free-use terms, not MTB trails; the Zakarpattia tourism register is a PDF list; national park cycling pages are text; the from-park-to-park GPX is a community grant project on Google Drive and karpaty.rocks is a private OSM-derived archive; OSM/HDX road layers hold general roads only"
@@ -80223,5 +80265,336 @@
    "sourceType": "The Zimbabwe Tourism Authority and ZimParks (Zimbabwe Parks and Wildlife Management Authority) portals publish park, destination and activity information with no downloadable trail or cycling route files or open route export; no national open data portal with cycling route geometry was found; OSM/HDX road layers hold general roads with no trail or cycling route layer; private and community trail sites such as Trailforks, Wikiloc and Komoot are not official"
   }
  ],
- "failed": []
+ "failed": [
+  {
+   "id": "nr-aiwo",
+   "region": "Aiwo",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.53697,
+    166.90699,
+    -0.5242,
+    166.91792
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-anabar",
+   "region": "Anabar",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.50418,
+    166.93881,
+    -0.49041,
+    166.95558
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-anetan",
+   "region": "Anetan",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.50418,
+    166.9312,
+    -0.49041,
+    166.93899
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-anibare",
+   "region": "Anibare",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.53338,
+    166.93547,
+    -0.50418,
+    166.95826
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-baiti",
+   "region": "Baiti",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.51652,
+    166.91807,
+    -0.49567,
+    166.93805
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-boe",
+   "region": "Boe",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.54754,
+    166.91199,
+    -0.53508,
+    166.92009
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-buada",
+   "region": "Buada",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.5388,
+    166.91616,
+    -0.52069,
+    166.93614
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-denigomodu",
+   "region": "Denigomodu",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.52484,
+    166.90699,
+    -0.51211,
+    166.92038
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-ewa",
+   "region": "Ewa",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.51052,
+    166.92513,
+    -0.49334,
+    166.93899
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-ijuw",
+   "region": "Ijuw",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.51133,
+    166.93899,
+    -0.49798,
+    166.9574
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-meneng",
+   "region": "Meneng",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.55185,
+    166.92529,
+    -0.52982,
+    166.9532
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-nibok",
+   "region": "Nibok",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.52519,
+    166.91031,
+    -0.50018,
+    166.9368
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-uaboe",
+   "region": "Uaboe",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.5202,
+    166.91342,
+    -0.49839,
+    166.93724
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "nr-yaren",
+   "region": "Yaren",
+   "country": "Nauru",
+   "extract": "australia-oceania/nauru/nauru",
+   "bbox": [
+    -0.55067,
+    166.91635,
+    -0.53438,
+    166.93264
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/nauru/nauru-latest.osm.pbf could not be fetched (persistent): the Nauru extract is 268 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "pw-aimeliik",
+   "region": "Aimeliik",
+   "country": "Palau",
+   "extract": "australia-oceania/palau/palau",
+   "bbox": [
+    7.39744,
+    134.48292,
+    7.47029,
+    134.56573
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/palau/palau-latest.osm.pbf could not be fetched (persistent): the Palau extract is 824 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "pw-koror",
+   "region": "Koror",
+   "country": "Palau",
+   "extract": "australia-oceania/palau/palau",
+   "bbox": [
+    7.21914,
+    134.34718,
+    7.3627,
+    134.52735
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/palau/palau-latest.osm.pbf could not be fetched (persistent): the Palau extract is 824 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "pw-ngatpang",
+   "region": "Ngatpang",
+   "country": "Palau",
+   "extract": "australia-oceania/palau/palau",
+   "bbox": [
+    7.432,
+    134.48756,
+    7.52353,
+    134.58068
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/palau/palau-latest.osm.pbf could not be fetched (persistent): the Palau extract is 824 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "pw-ngeremlengui",
+   "region": "Ngeremlengui",
+   "country": "Palau",
+   "extract": "australia-oceania/palau/palau",
+   "bbox": [
+    7.47403,
+    134.51157,
+    7.58984,
+    134.61991
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/palau/palau-latest.osm.pbf could not be fetched (persistent): the Palau extract is 824 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "pw-peleliu",
+   "region": "Peleliu",
+   "country": "Palau",
+   "extract": "australia-oceania/palau/palau",
+   "bbox": [
+    6.98432,
+    134.23048,
+    7.07453,
+    134.285
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/palau/palau-latest.osm.pbf could not be fetched (persistent): the Palau extract is 824 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "wf-alo",
+   "region": "Alo",
+   "country": "Wallis and Futuna",
+   "extract": "australia-oceania/wallis-et-futuna/wallis-et-futuna",
+   "bbox": [
+    -14.37892,
+    -178.13709,
+    -14.25555,
+    -177.97672
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/wallis-et-futuna/wallis-et-futuna-latest.osm.pbf could not be fetched (persistent): the Wallis and Futuna extract is 620 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "wf-sigave",
+   "region": "Sigave",
+   "country": "Wallis and Futuna",
+   "extract": "australia-oceania/wallis-et-futuna/wallis-et-futuna",
+   "bbox": [
+    -14.31315,
+    -178.18574,
+    -14.2326,
+    -178.12655
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/wallis-et-futuna/wallis-et-futuna-latest.osm.pbf could not be fetched (persistent): the Wallis and Futuna extract is 620 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  },
+  {
+   "id": "wf-uvea",
+   "region": "`Uvea",
+   "country": "Wallis and Futuna",
+   "extract": "australia-oceania/wallis-et-futuna/wallis-et-futuna",
+   "bbox": [
+    -13.35027,
+    -176.19957,
+    -13.20892,
+    -176.1256
+   ],
+   "batch": "2026-12-22",
+   "failed": "2026-12-22",
+   "error": "the extract https://download.geofabrik.de/australia-oceania/wallis-et-futuna/wallis-et-futuna-latest.osm.pbf could not be fetched (persistent): the Wallis and Futuna extract is 620 KB, under the crawler 1 MB minimum extract size; the guard was not lowered"
+  }
+ ]
 }

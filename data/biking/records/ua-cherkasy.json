@@ -1,0 +1,79 @@
+{
+ "regionId": "ua-cherkasy",
+ "region": "Cherkasy",
+ "country": "Ukraine",
+ "generated": "2026-12-22",
+ "bbox": [
+  48.45332,
+  29.5928,
+  50.25145,
+  32.85544
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "ua-cherkasy-cherkasy",
+   "slug": "ua-cherkasy-cherkasy",
+   "name": "Cherkasy",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ua-cherkasy-trail-47ddb9dc",
+   "slug": "trail-47ddb9dc",
+   "name": "\u0411\u0456\u0433\u043e\u0432\u0430",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cherkasy",
+   "parentAreaId": "ua-cherkasy-cherkasy",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 16.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Cherkasy, MTB scale 0, 16.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

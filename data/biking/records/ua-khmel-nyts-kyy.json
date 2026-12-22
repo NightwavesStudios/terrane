@@ -1,0 +1,77 @@
+{
+ "regionId": "ua-khmel-nyts-kyy",
+ "region": "Khmel'nyts'kyy",
+ "country": "Ukraine",
+ "generated": "2026-12-22",
+ "bbox": [
+  48.45159,
+  26.14841,
+  50.58714,
+  27.88897
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "ua-khmel-nyts-kyy-khmel-nyts-kyy",
+   "slug": "ua-khmel-nyts-kyy-khmel-nyts-kyy",
+   "name": "Khmel'nyts'kyy",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ua-khmel-nyts-kyy-trail-3ece3f71",
+   "slug": "trail-3ece3f71",
+   "name": "Перекопано",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Khmel'nyts'kyy",
+   "parentAreaId": "ua-khmel-nyts-kyy-khmel-nyts-kyy",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Khmel'nyts'kyy, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\"100 миль\" грунтовий марафон",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "regionId": "ua-ternopil",
+ "region": "Ternopil'",
+ "country": "Ukraine",
+ "generated": "2026-12-22",
+ "bbox": [
+  48.51011,
+  24.70705,
+  50.26525,
+  26.38054
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "ua-ternopil-ternopil",
+   "slug": "ua-ternopil-ternopil",
+   "name": "Ternopil'",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ua-ternopil-trail-34da6702",
+   "slug": "trail-34da6702",
+   "name": "Стежка",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ternopil'",
+   "parentAreaId": "ua-ternopil-ternopil",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ternopil', MTB scale 1, 2.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "MTB trail",
+   "parent": "Ternopil'",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Вовчинець фрірайд",
+   "parent": "lcn",
+   "lengthKm": 0.97,
+   "reason": "same name as Ternopil'"
+  },
+  {
+   "name": "DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB spot",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
