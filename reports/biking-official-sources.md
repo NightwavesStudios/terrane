@@ -2761,3 +2761,28 @@ Withheld entries this batch, split by reason: **duplicates 0, under 0.35 km 0, o
 Totals after batch 112 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,659 published trails** (8,366 official, 98,293 map-only), **1,203 riding areas**, **100,061 withheld**, **3,254 sources**. Queue: **3,534 regions — 3,361 done, 0 failed, 173 queued** (next is `pw-sonsorol`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl ended at 06:48 UTC, before the 07:45 UTC idle hour opened (remote `main` was idle since 06:45 UTC). The commit was therefore held and pushed once at 07:45 UTC.
+
+## Batch 113: last 3 Palau, 2 Saint Helena, 11 Cook Islands, 5 American Samoa and 9 Anguilla regions
+
+Remote `main` at the start was `13105685` (this chat's own batch 112 push at 07:45 UTC), so the idle hour opens at 08:45 UTC.
+
+Official checks for the four new countries (all map-only, no official route-line feed):
+
+- **Saint Helena, Ascension and Tristan da Cunha (`sh`)** — St Helena Government (sainthelena.gov.sh), Ascension Island Government (ascension.gov.ac) and Tristan da Cunha Government (tristandc.com). The government sites publish trail opening news and walking-trail pages in text, the Ascension visitor guide as PDF, and the Letterbox Walks as text; there is no cycling route layer, GPX, KML or GeoJSON. Mountain-bike trail maps on Saint Helena come from private rental operator Island Packers with no open reuse licence. OSM/HDX layers are general roads only.
+- **Cook Islands (`ck`)** — Cook Islands Tourism (cookislands.travel), Infrastructure Cook Islands and the island administrations. The tourism site describes cycling and guided mountain-bike treks in text with no route lines or GPX; Infrastructure Cook Islands publishes the National Roads and Drainage Policy as PDF and road data with no cycling trail layer; island plans mention walkway and cycle trails as proposals in PDF text. Commercial GPX sites are not official; HDX layers are OSM roads only.
+- **American Samoa (`as`)** — National Park Service National Park of American Samoa (nps.gov/npsa), American Samoa Government and Visit American Samoa (visitamericansamoa.org). NPS trail pages list hiking trails in text and the park visitor guides and maps are PDF or JPG, with no GPX, KML or GeoJSON; the park compendium allows bicycles only on public roads and closes Mt. Alava Road to bicycle use; the tourism site describes walking and biking in text. HDX layers are OSM roads only; community trail apps are not official.
+- **Anguilla (`ai`)** — Anguilla Tourist Board (ivisitanguilla.com) and the Anguilla Government. The tourism site describes road cycling and lists bike rental outfitters in text with no route geometry or GPX; guided trail cycling tours are commercial offers; the Anguilla Government publishes no cycling or trail route layer; HDX layers are OSM roads and boundaries only.
+
+Batch work: first 30 entries of the queue starting at `pw-sonsorol` — 3 Palau (Sonsorol, Angaur, Kayangel), 2 Saint Helena (Tristan da Cunha, Ascension), 11 Cook Islands (Mangaia, Mitiaro, Penrhyn, Rarotonga, Mauke, Atiu, Aitutaki, Pukapuka, Manihiki, Rakahanga, Palmerston), 5 American Samoa (Western, Eastern, Manu's, Rose Atoll, Swain's Island) and 9 Anguilla (East End, Stoney Ground, North Side, The Valley, North Hill, Sandy Ground, South Hill, West End, Blowing Point). The queue next continues at `ai-the-farrington` in Anguilla.
+
+The crawl finished 30/30 with 0 failed in the run that started at 07:46 UTC and ended at 08:17 UTC (the central-america extract of 798 MB was fetched for the Anguilla regions and deleted, plus the small Cook Islands, American Samoa and Palau extracts; 806 MB deleted). The extract guard (1 MB, with the published-size and osmium-parse checks) was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+The crawl found one candidate trail: "Mount ‘Alava Trail" in Eastern American Samoa. It was withheld because the parent country record `american-samoa-as` already holds "Mount ‘Alava Trail" (5.68 km) at the same point. The overlap filter also dropped 1 entry from `as-eastern-american-samoa`. No trail was published in the 30 regions of this batch.
+
+Batch 113 adds **0 published trails, 0 riding areas and 30 official-check sources** (one per region).
+
+Withheld entries this batch, split by reason: **duplicates 1, under 0.35 km 0, other reasons 0.** The single duplicate is "Mount ‘Alava Trail" in Eastern American Samoa and it matched the earlier country record `american-samoa-as` (same name and point).
+
+Totals after batch 113 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,659 published trails** (8,366 official, 98,293 map-only), **1,203 riding areas**, **100,062 withheld**, **3,284 sources**. Queue: **3,534 regions — 3,391 done, 0 failed, 143 queued** (next is `ai-the-farrington`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl ended at 08:17 UTC, before the 08:45 UTC idle hour opened (remote `main` was idle since 07:45 UTC). The commit was therefore held and pushed once at 08:45 UTC.
