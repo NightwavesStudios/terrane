@@ -2868,3 +2868,31 @@ Withheld entries this batch, split by reason: **duplicates 4, under 0.35 km 1, o
 Totals after batch 116 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,106 withheld**, **3,374 sources**. Queue: **3,534 regions — 3,481 done, 0 failed, 53 queued** (next is `kn-saint-thomas-lowland`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl ended at 12:35 UTC, before the 12:46 UTC idle hour opened (remote `main` was idle since 11:46 UTC). The commit was therefore held and pushed once at 12:46 UTC.
+
+## Batch 117: last 10 Saint Kitts and Nevis, 11 Saint Lucia, Saint Martin, 2 Saint Pierre and Miquelon and first 6 Saint Vincent and the Grenadines regions
+
+Remote `main` at the start was `c60c6111` (this chat's own batch 116 push at 12:46 UTC), so the idle hour opens at 13:46 UTC.
+
+Official checks for the four new countries (all map-only, no official route-line feed with an open reuse licence):
+
+- **Saint Lucia (`lc`)** — Government of Saint Lucia (govt.lc), Saint Lucia Tourism Authority (stlucia.org) and the Pitons Management Area. The tourism site describes the Anse Mamin forest bike trails in text and links to Bike St. Lucia, a private resort operator on the Anse Chastanet estate whose trail map and trails are a commercial offer with no open reuse licence and no GPX, KML or GeoJSON; government pages publish trail access news and hiking pages in text; the Pitons Management Area Management Plan is a PDF with hiking trail descriptions; Data.govt.lc publishes weather and administrative data with no cycling route layer found; HDX layers are OSM roads only.
+- **Saint Martin (`mf`)** — Collectivite de Saint-Martin and the Saint-Martin Tourist Office. Visitor and hiking information is text and PDF with no cycling route-line layer, GPX, KML or GeoJSON, and the territory publishes no open cycling or trail dataset; HDX layers are OSM roads only.
+- **Saint Pierre and Miquelon (`pm`)** — Collectivite Territoriale (spm-ct975.fr), the open data portal data-spm.fr and the natural heritage portal (spm-patrimoine-naturel.fr). The Collectivite publishes sentier pages in text and the PTIPR walking-trails plan as PDF; data-spm.fr publishes vectors of the hiking trails (l_ptipr_l_975) from geospm.com and trail start and end points, all for walking trails, with no cycling or mountain-bike route layer; the heritage portal publishes pedestrian trail maps as PDF; HDX layers are OSM roads only.
+- **Saint Vincent and the Grenadines (`vc`)** — National Parks, Rivers and Beaches Authority (nationalparks.gov.vc), Discover SVG (discoversvg.com) and the Government. The Authority publishes hiking and adventure trail pages (La Soufriere Cross Country Trail, Vermont Nature Trail, Cumberland Trail, Falls of Baleine) in text with no route lines, GPX, KML or GeoJSON; a cruise brochure PDF names a private biking operator; Discover SVG describes bike trips in text; HDX layers are OSM roads only.
+
+Batch work: first 30 entries of the queue starting at `kn-saint-thomas-lowland` — last 10 Saint Kitts and Nevis (Saint Thomas Lowland, Saint Paul Capesterre, Saint Anne Sandy Point, Saint Thomas Middle Island, Trinity Palmetto Point, Saint George Basseterre, Saint Peter Basseterre, Saint Mary Cayon, Christ Church Nichola Town, Saint John Capesterre), 11 Saint Lucia (Gros Islet, Castries, Anse-la-Raye, Soufriere, Choiseul, Laborie, Vieux Fort, Micoud, Praslin, Dennery, Dauphin), Saint Martin, 2 Saint Pierre and Miquelon (Saint-Pierre, Miquelon-Langlade) and first 6 Saint Vincent and the Grenadines (Grenadines, Saint Andrew, Saint George, Charlotte, Saint David, Saint Patrick). The queue next continues at `gs-south-georgia-and-the-south-sandwich-islands`.
+
+The crawl started at 12:46 UTC. A cloud runner restart at 13:41 UTC stopped the main crawl after 6 of 30 regions; the 24 missing regions were resumed with `--batch 30 --ids` at 13:42 UTC on the cached 798 MB central-america extract. The batch finished 30/30 with 0 failed at 16:16 UTC. For Saint-Pierre and Miquelon the crawl fetched the 6471 MB north-america/canada extract and scanned it for both regions; that extract and the 798 MB central-america extract were deleted afterwards (7269 MB deleted). The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+The crawl found 5 candidate OSM trails, all map-only: "Beach Drive" in Gros Islet and Dauphin (Saint Lucia), "The Base" in Vieux Fort (Saint Lucia), "Rue Duzant" and "Sentry Hill Trail" in Saint Martin. All 5 were withheld as duplicates of existing country records, so nothing was published. The other 25 regions found no named mountain-bike trail.
+
+Batch 117 adds **0 published trails, 0 riding areas and 30 official-check sources** (one per region).
+
+Withheld entries this batch, split by reason: **duplicates 5, under 0.35 km 0, other reasons 0** (5 in total):
+- "Beach Drive" in Gros Islet and Dauphin (2) and "The Base" in Vieux Fort (1) matched the parent country record `saint-lucia-lc` (Beach Drive 1.08 km, The Base 1.46 km) at the same name and point.
+- "Rue Duzant" in Saint Martin matched the parent country record `saint-martin-mf` (0.39 km) at the same name and point.
+- "Sentry Hill Trail" in Saint Martin matched the earlier country record `sint-maarten-sx` (1.12 km) at the same name and point.
+
+Totals after batch 117 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,661 published trails** (8,366 official, 98,295 map-only), **1,205 riding areas**, **100,111 withheld**, **3,404 sources**. Queue: **3,534 regions — 3,511 done, 0 failed, 23 queued** (next is `gs-south-georgia-and-the-south-sandwich-islands`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl finished at 16:16 UTC, after the 13:46 UTC idle hour opened (remote `main` was idle since 12:46 UTC). The commit was pushed once at 16:19 UTC.
