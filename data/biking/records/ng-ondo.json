@@ -1,0 +1,123 @@
+{
+ "regionId": "ng-ondo",
+ "region": "Ondo",
+ "country": "Nigeria",
+ "generated": "2026-12-22",
+ "bbox": [
+  5.85478,
+  4.35491,
+  7.77043,
+  6.0284
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "ng-ondo-ondo",
+   "slug": "ng-ondo-ondo",
+   "name": "Ondo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ng-ondo-highway-path",
+   "slug": "highway-path",
+   "name": "Highway path",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ondo",
+   "parentAreaId": "ng-ondo-ondo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ondo, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Drainage Way",
+   "parent": "Ondo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "International building road",
+   "parent": "Ondo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Walk way to STAFF BUILDING",
+   "parent": "Ondo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "school of management road",
+   "parent": "Ondo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "walk way from/to STAFF BUILDING",
+   "parent": "Ondo",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farmland Footpath",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foot path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highway Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highway-foot",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

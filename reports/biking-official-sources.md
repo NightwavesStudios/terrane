@@ -2663,3 +2663,25 @@ Duplicate match line: all 16 duplicates matched a parent country record at the s
 Totals after batch 108 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,641 published trails** (8,366 official, 98,275 map-only), **1,186 riding areas**, **99,953 withheld**, **3,156 sources**. Queue: **3,534 regions — 3,263 done, 0 failed, 271 queued** (next is `ng-lagos`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The resumed crawl finished at 02:02 UTC, after the 00:53 UTC idle hour had opened (remote `main` was idle since 23:53 UTC). The commit is therefore pushed once when the gates pass, with no wait needed.
+
+## Batch 109: 30 more Nigeria regions
+
+At the start of the round (02:04 UTC on 2026-12-22), remote `main` was `254741a3` (this chat's own batch 108 push at 02:04 UTC), so its idle hour opened at 03:04 UTC.
+
+Batch 109 worked the next 30 admin-1 entries in queue order: 30 more Nigeria regions (Lagos, Borno, Adamawa, Taraba, Benue, Cross River, Sokoto, Zamfara, Yobe, Katsina, Jigawa, Ondo, Delta, Bayelsa, Rivers, Akwa Ibom, Abia, Ebonyi, Anambra, Edo, Bauchi, Plateau (Nigeria), Nassarawa, Gombe, Enugu, Kogi, Osun, Imo, Ekiti, Kaduna). The queue next continues at `ng-kano` in Nigeria.
+
+The crawl run started at 02:05 UTC and finished 28 of 30 regions before a cloud runner restart at 03:51 UTC stopped it (0 failed, Nigeria extract still cached). The 2 missing regions (Ekiti and Kaduna) were resumed with `--retry --batch 2 --concurrency 2`, and the batch finished 30/30 with 0 failed at 04:07 UTC. The Nigeria extract (722 MB) was deleted afterwards; `.cache/biking/crawl` remains 7.7 MB.
+
+Official check — Nigeria: unchanged from batch 108; the Nigerian Tourism Development Authority (ntda.gov.ng) and the Federal Ministry of Tourism publish text pages with no route files; the Office of the Surveyor-General of the Federation (osgof.gov.ng) provides maps on request and publishes no trail or cycling layer; the Ride Abuja GPX comes from 76 Cycling Club, a private club event; Bikemap, Trailforks and other community GPX sites are not official; HDX and AmeriGEOSS road layers are OpenStreetMap or main-road data only. Sources: https://ntda.gov.ng/about.us.php, https://osgof.gov.ng/, https://data.humdata.org/dataset/hotosm_nga_roads.
+
+No official route-line feed was found for these 30 regions, so the one mapped trail stays map-only with the existing badge. After the filters, batch 109 adds **1 published trail and 1 riding area, and 35 withheld entries**, and adds 30 official-check sources. The 0.35 km cut and the overlap filter were not changed.
+
+Published: `ng-ondo-highway-path` in Ondo (Nigeria), a 0.36 km map-only trail named "Highway path", with the Ondo riding area that holds it.
+
+Withheld entries this batch, split by reason: **duplicates 13, under 0.35 km 22, other reasons 0.** The 13 duplicates repeat existing records at the same name and point, all in Nigeria: Ondo 5 (Access Road, Farmland Footpath, Foot path, Highway Road, Highway-foot), Osun 6 (Access Road, Farmland Footpath, Foot path, Highway Road, Highway-Path, Highway-foot), Nassarawa 1 and Plateau (Nigeria) 1 (both Highway Path). The 22 under-0.35 km trails are Ondo 5 (Drainage Way, International building road, Walk way to STAFF BUILDING, school of management road, walk way from/to STAFF BUILDING), Edo 5 (the same five names), Ekiti 4 (the same four campus names), Kaduna 2 (Folawiyo Bridge, Road 1), Cross River 1 (Foot path), Katsina 1 and Jigawa 1 (both Lokon KwaKwalati), Delta 1 (Drainage Way), Gombe 1 (chapel road) and Osun 1 (High-Path).
+
+Duplicate match line: all 13 duplicates matched the parent `nigeria` country record at the same name and point. Some of those names (Access Road, Foot path) also exist in other country or region records, but the matching country record is `nigeria`.
+
+Totals after batch 109 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **106,642 published trails** (8,366 official, 98,276 map-only), **1,187 riding areas**, **99,988 withheld**, **3,186 sources**. Queue: **3,534 regions — 3,293 done, 0 failed, 241 queued** (next is `ng-kano`). `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The resumed crawl finished at 04:07 UTC, after the 03:04 UTC idle hour had opened (remote `main` was idle since 02:04 UTC). The commit is therefore pushed once when the gates pass, with no wait needed.
