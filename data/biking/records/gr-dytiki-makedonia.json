@@ -1,0 +1,85 @@
+{
+ "regionId": "gr-dytiki-makedonia",
+ "region": "Dytiki Makedonia",
+ "country": "Greece",
+ "generated": "2026-12-23",
+ "bbox": [
+  39.79519,
+  20.73955,
+  40.92799,
+  22.17108
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "gr-dytiki-makedonia-dytiki-makedonia",
+   "slug": "gr-dytiki-makedonia-dytiki-makedonia",
+   "name": "Dytiki Makedonia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gr-dytiki-makedonia-e6-alt",
+   "slug": "e6-alt",
+   "name": "E6 alt",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dytiki Makedonia",
+   "parentAreaId": "gr-dytiki-makedonia-dytiki-makedonia",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dytiki Makedonia, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "E4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TRack road MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Αυγή - Ίμερα",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

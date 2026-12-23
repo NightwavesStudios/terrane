@@ -1,0 +1,833 @@
+{
+ "regionId": "cz-ustecky",
+ "region": "Ústecký",
+ "country": "Czechia",
+ "generated": "2026-12-23",
+ "bbox": [
+  50.07742,
+  12.96063,
+  51.04001,
+  14.63459
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 138 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "cz-ustecky-ustecky",
+   "slug": "cz-ustecky-ustecky",
+   "name": "Ústecký",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "cz-ustecky-philosophenweg",
+   "slug": "philosophenweg",
+   "name": "Philosophenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ústecký",
+   "parentAreaId": "cz-ustecky-ustecky",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ústecký, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "cz-ustecky-traverz",
+   "slug": "traverz",
+   "name": "Traverz",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ústecký",
+   "parentAreaId": "cz-ustecky-ustecky",
+   "routes": [
+    "Stoneman Miriquidi CZ"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ústecký, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Akátová",
+   "parent": "Ústecký",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Böhmerstraße",
+   "parent": "Ústecký",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Torfstraße",
+   "parent": "Ústecký",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnhofstraße",
+   "parent": "Ústecký",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ethylen+Deer",
+   "parent": "Ústecký",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Flügel A",
+   "parent": "Ústecký",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Georgenfelder Hochmoor",
+   "parent": "Ústecký",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hadergrund",
+   "parent": "Ústecký",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hohweg",
+   "parent": "Ústecký",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "K Autobusu",
+   "parent": "Ústecký",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Kaštanka",
+   "parent": "Ústecký",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchweg",
+   "parent": "Ústecký",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kolonie Větruš",
+   "parent": "Ústecký",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Kostelní",
+   "parent": "Ústecký",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Kočárová cesta",
+   "parent": "Ústecký",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Moira",
+   "parent": "Ústecký",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Na Samotě",
+   "parent": "Ústecký",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Na Větruši",
+   "parent": "Ústecký",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ptáčkův most",
+   "parent": "Ústecký",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Růžová",
+   "parent": "Ústecký",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Schanzenweg",
+   "parent": "Ústecký",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Schneeberger Straße",
+   "parent": "Ústecký",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Solní stezka",
+   "parent": "Ústecký",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Strážní",
+   "parent": "Ústecký",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "U Pošty",
+   "parent": "Ústecký",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Wanderbrücke",
+   "parent": "Ústecký",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Zollstraße",
+   "parent": "Ústecký",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "slepá cesta",
+   "parent": "Ústecký",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Školní",
+   "parent": "Ústecký",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "A-Flügel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Annaberger Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Hohe Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Nixdorfer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Waldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Wölmsdorfer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Berg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Hammerwerk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Schäferräumicht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beilbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benedixweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bohlenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärenfangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bělská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DAD-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dam trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Demmlerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dlouhá cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dlouhá míle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dreiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Druhá vlna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drážďanská",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emeran Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eschenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ethylen trail (up)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FF-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falknovská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finsterwinkelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flájský plavební kanál",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flügel T",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Folgenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchsbachstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gelobtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glasergrundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hamr trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heidelbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hirschsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hluboký důl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hochmoorweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hradčanská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höllenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höllstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hřebenka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "K Obrázku",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalkstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaménka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirnitzschtalstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knüppelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kochs Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kostelní stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Koňák",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kriegsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Královomlýnská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kummerská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kälbersteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Königsteiner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kühnhaider Flügel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Labská stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langer Flügel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lesní cesta Staropnětlucká",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindhorn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mannsgrabenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Hühnerbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mokrý důl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muničák",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mílovka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münzelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NS Ptačí park Střimická výsypka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Na Tabulkách",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Na bahýnka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuer Bierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Novodomská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Hühnerbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Okružní cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ore trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ottweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ovocná stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panelová",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pascherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pavličky-Dubá",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petřínská stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Po hřebeni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Po terasách - břízky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pressnitzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Preßnitzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pěnkavčí silnička",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pěší relaxační zóna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radvanecké houpačky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rasenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raupenbergstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reitsteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Richterstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rokle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roter Hirschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sachsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salzstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzer-Fluss-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sedanweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shorty trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siebenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sporná cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stará doubická cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stará mikulášovická cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stezka GreenRunner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoupací",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stößerfelsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swamptrejl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taubenbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tesařova cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tolštejnská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tyršova stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Táborový důl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uhlířská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulička lásky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V údolí s rybníčky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vapenná cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vebr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindungsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vogelbeerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vysoká cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wettinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Za vodárnou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zenkerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zlodějská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zámecká cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "stará Pražská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Česká silnice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Železná cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

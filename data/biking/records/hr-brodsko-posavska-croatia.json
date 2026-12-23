@@ -1,0 +1,41 @@
+{
+ "regionId": "hr-brodsko-posavska-croatia",
+ "region": "Brodsko-Posavska (Croatia)",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  45.18556,
+  16.92592,
+  45.63029,
+  18.44397
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "9A4D",
+   "parent": "Brodsko-Posavska (Croatia)",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rimska park šuma",
+   "parent": "Brodsko-Posavska (Croatia)",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Stazama lipicanaca i kune - Raminac",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "regionId": "cz-karlovarsky",
+ "region": "Karlovarský",
+ "country": "Czechia",
+ "generated": "2026-12-23",
+ "bbox": [
+  49.89919,
+  12.07614,
+  50.44302,
+  13.28993
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 59 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "cz-karlovarsky-karlovarsky",
+   "slug": "cz-karlovarsky-karlovarsky",
+   "name": "Karlovarský",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "cz-karlovarsky-grenzweg",
+   "slug": "grenzweg",
+   "name": "Grenzweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karlovarský",
+   "parentAreaId": "cz-karlovarsky-karlovarsky",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Karlovarský, MTB scale 1, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "cz-karlovarsky-kranbachelweg",
+   "slug": "kranbachelweg",
+   "name": "Kranbächelweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karlovarský",
+   "parentAreaId": "cz-karlovarsky-karlovarsky",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Karlovarský, MTB scale 0, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "2016",
+   "parent": "Karlovarský",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am Berg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Azur",
+   "parent": "Karlovarský",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Boženy Němcové",
+   "parent": "Karlovarský",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Buková",
+   "parent": "Karlovarský",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Dürrenbachweg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Halbemeile",
+   "parent": "Karlovarský",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Henneberg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Höhenweg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Jánský vrch",
+   "parent": "Karlovarský",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kamerunweg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Klausentalweg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kolonnenweg",
+   "parent": "Karlovarský",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Nad Řekou",
+   "parent": "Karlovarský",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Příkrá",
+   "parent": "Karlovarský",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Schachtstraße",
+   "parent": "Karlovarský",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "U Rozhledny",
+   "parent": "Karlovarský",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ulička",
+   "parent": "Karlovarský",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Vrázova",
+   "parent": "Karlovarský",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "polní cesta",
+   "parent": "Karlovarský",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "2034",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2227",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Poststraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Pöhlaer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altpöhlaer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Balzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beer DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beethovenova stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blatenský přikop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blausäulenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boží trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Börnerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Císařská alej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Der rote Säureweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downhill trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Döhlerwaldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eisenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frühbusser Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GOEtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gürther Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hammerleithener Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hladovka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hraniční cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jordanweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jáchymovská spojka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klingerbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klitschenbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Komprese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kárka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ködersbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lehmergrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milovská silnice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nordhüttenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pašerácká stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Preißhausstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prinzenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rathsamer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saugasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlittenbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schloßweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzwasser-Quellweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sovova stezka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stará slatinská",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TCR: Fable Wood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traverz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuhnická cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "U koupaliště",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weg der Begegnung",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zrušená železniční trať Hranice v Čechách - Adorf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "alej Svobody",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "cesta Přátelství",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Špičácká cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Železná cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Železná opona - 1. pás",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
