@@ -3255,3 +3255,34 @@ Withheld entries this batch, split by reason: **duplicates 95, under 0.35 km 24,
 Totals after batch 131 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **116,954 published trails** (8,375 official, 108,579 map-only), **1,556 riding areas**, **152,799 withheld**, **4,037 sources**. Queue: **4,976 regions — 4,143 done, 0 failed, 833 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 833 regions left, so it is above 30 and needs no refill.
 
 The crawl finished at 13:39 UTC, after the 12:13 UTC idle hour opened (remote `main` was idle since 11:13 UTC). The commit was made at 13:41 UTC and pushed once at 13:42 UTC.
+
+## Batch 132: 35 more Turkey provinces and the first 10 Argentina provinces
+
+Remote `main` at the start was `239749c4` (this chat's own batch 131 push at 13:42 UTC), so the idle hour opens at 14:42 UTC.
+
+Batch work: the next 45 entries of the queue in order, from `tr-sivas` to `ar-san-juan-argentina`:
+- 35 Turkey provinces (Natural Earth 10m Admin 1): Sivas, Çorum, Amasya, Kütahya, Konya, Karaman, Niğde, Kayseri, Isparta, Manisa, Denizli, Burdur, Aksaray, Nevşehir, Yozgat, Kırşehir, Uşak, Erzincan, Tunceli, Afyonkarahisar, Kırıkkale, Kahramanmaraş, Muş, Erzurum, Malatya, Elazığ, Bitlis, Bingöl, Osmaniye, Adıyaman, Diyarbakır, Batman, Siirt, Bayburt and Gümüşhane. No Turkey region remains queued. The queue next continues at `ar-mendoza` (788 still queued).
+- First 10 Argentina provinces: Entre Ríos, Salta, Jujuy, Formosa, Misiones, Chaco, Corrientes, Catamarca, La Rioja and San Juan.
+- The parent `turkey` record (72 trails, 0 official) and the parent `argentina` record (133 trails, 0 official) were not changed, and nothing from them was republished.
+
+Official checks:
+- **Turkey (`tr`)** — the country check from batch 131 applies: no reusable official MTB route-line feed with a stated open licence. OGM/DKMP ecotourism pages give KML for a few areas without a stated open licence and there is no national MTB catalogue. The İstanbul and İzmir open-data bicycle GeoJSON show urban bicycle paths and recorded urban rides, not mountain-bike trails. The Ministry of Culture and Tourism, DKMP national parks, the Turkish Cycling Federation and data.gov.tr publish no open MTB route lines. Community GPX is not official; HDX layers are OSM roads only. OSM map-only candidates were kept unless the overlap filter matched a parent record.
+- **Argentina (`ar`)** — the parent record check `ar-apn-nahuel-huapi-mtb` found no reusable MTB route-line feed: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence, and the Administración de Parques Nacionales open-data catalogue has no route geometry. I checked these ten provinces again: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or APN pages (the APN cicloturismo page is text; park pages such as El Palmar give map viewers without licensed cycling-route files). Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces. Community GPX is not official; HDX layers are OSM roads only. OSM map-only candidates were kept unless the overlap filter matched a parent record.
+- No official import was made, so no map-only trail was withheld for an official source.
+
+The crawl started at 13:44 UTC and finished at 16:15 UTC, 45/45 with 0 failed in one run (no restart, no resume). It fetched the Turkey extract (658 MB) and the Argentina extract (440 MB), and deleted both at the end (1,098 MB deleted). Each province runs its own scan of the country extract, so the batch took about 2 hours 31 minutes. The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+The overlap filter withheld 114 candidates as duplicates: 95 matched the parent `argentina` record, 15 matched the parent `turkey` record, 1 matched `antalya-turkey`, and 3 matched `argentina` together with other existing records (name matches). Only trails new to the catalogue were published.
+
+Batch 132 adds **1 published trail (map-only), 1 riding area and 45 official-check sources** (one per region):
+- Catamarca: "Sendero" (0.64 km).
+- The other 35 Turkey provinces and 9 Argentina provinces had no new trail. No duplicate slug exists within any region.
+
+Withheld entries this batch, split by reason: **duplicates 114, under 0.35 km 63, other reasons 0** (177 in total):
+- Duplicates (114): 95 against the parent `argentina` record, 15 against the parent `turkey` record, 1 against `antalya-turkey`, and 3 that shared a name with `argentina` and other existing records.
+- Under 0.35 km (63): short OSM candidates cut at the length filter — Argentina: Catamarca 16, Entre Ríos 14, Salta 10, La Rioja 9, Jujuy 8, Misiones 1 and Corrientes 1 (59); Turkey: Konya 2, Nevşehir 1 and Uşak 1 (4).
+- Other (0): none.
+
+Totals after batch 132 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **116,955 published trails** (8,375 official, 108,580 map-only), **1,557 riding areas**, **152,976 withheld**, **4,082 sources**. Queue: **4,976 regions — 4,188 done, 0 failed, 788 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 788 regions left, so it is above 30 and needs no refill.
+
+The crawl finished at 16:15 UTC, after the 14:42 UTC idle hour opened (remote `main` was idle since 13:42 UTC). The commit was made at 16:17 UTC and pushed once at 16:18 UTC.

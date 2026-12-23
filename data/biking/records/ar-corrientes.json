@@ -1,0 +1,39 @@
+{
+ "regionId": "ar-corrientes",
+ "region": "Corrientes",
+ "country": "Argentina",
+ "generated": "2026-12-23",
+ "bbox": [
+  -30.74733,
+  -59.67279,
+  -27.25704,
+  -55.62304
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ex Ruta Nacional 127",
+   "parent": "Corrientes",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Acceso a Paso Cardozo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Che Roga",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

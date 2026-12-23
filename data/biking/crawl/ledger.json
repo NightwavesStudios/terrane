@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue.json",
@@ -8,242 +8,17 @@
  },
  "counts": {
   "regions": 4976,
-  "done": 4143,
+  "done": 4188,
   "failed": 0,
-  "queued": 833,
-  "trails": 118191,
+  "queued": 788,
+  "trails": 118192,
   "official": 8266,
-  "mapOnly": 109925,
-  "withheld": 150855,
-  "areas": 1541,
-  "empty": 3134
+  "mapOnly": 109926,
+  "withheld": 151032,
+  "areas": 1542,
+  "empty": 3178
  },
  "queued": [
-  {
-   "id": "tr-sivas",
-   "region": "Sivas",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-corum",
-   "region": "Çorum",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-amasya",
-   "region": "Amasya",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-kutahya",
-   "region": "Kütahya",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-konya",
-   "region": "Konya",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-karaman",
-   "region": "Karaman",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-nigde",
-   "region": "Nigde",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-kayseri",
-   "region": "Kayseri",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-isparta",
-   "region": "Isparta",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-manisa",
-   "region": "Manisa",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-denizli",
-   "region": "Denizli",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-burdur",
-   "region": "Burdur",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-aksaray",
-   "region": "Aksaray",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-nevsehir",
-   "region": "Nevsehir",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-yozgat",
-   "region": "Yozgat",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-kirsehir",
-   "region": "Kirsehir",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-usak",
-   "region": "Usak",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-erzincan",
-   "region": "Erzincan",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-tunceli",
-   "region": "Tunceli",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-afyonkarahisar",
-   "region": "Afyonkarahisar",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-kinkkale",
-   "region": "Kinkkale",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-k-maras",
-   "region": "K. Maras",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-mus",
-   "region": "Mus",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-erzurum",
-   "region": "Erzurum",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-malatya",
-   "region": "Malatya",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-elazig",
-   "region": "Elazig",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-bitlis",
-   "region": "Bitlis",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-bingol",
-   "region": "Bingöl",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-osmaniye",
-   "region": "Osmaniye",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-adiyaman",
-   "region": "Adiyaman",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-diyarbakir",
-   "region": "Diyarbakir",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-batman",
-   "region": "Batman",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-siirt",
-   "region": "Siirt",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-bayburt",
-   "region": "Bayburt",
-   "country": "Turkey"
-  },
-  {
-   "id": "tr-gumushane",
-   "region": "Gümüshane",
-   "country": "Turkey"
-  },
-  {
-   "id": "ar-entre-rios",
-   "region": "Entre Ríos",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-salta",
-   "region": "Salta",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-jujuy",
-   "region": "Jujuy",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-formosa",
-   "region": "Formosa",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-misiones-argentina",
-   "region": "Misiones (Argentina)",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-chaco",
-   "region": "Chaco",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-corrientes",
-   "region": "Corrientes",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-catamarca",
-   "region": "Catamarca",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-la-rioja-argentina",
-   "region": "La Rioja (Argentina)",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-san-juan-argentina",
-   "region": "San Juan (Argentina)",
-   "country": "Argentina"
-  },
   {
    "id": "ar-mendoza",
    "region": "Mendoza",
@@ -7335,6 +7110,246 @@
    "withheld": 421,
    "areas": 1,
    "note": "no open MTB route-line feed for Aquitaine: FFC VTT sites publish per-circuit GPX without a bulk feed or open licence, PIGMA's only downloadable VTT lines cover Charente outside Aquitaine and Gironde ESI is search-only, and departmental and EPCI GPX lack reuse terms; mapped trails stay map-only. Map fallback: 627 mapped trails stay map-only."
+  },
+  {
+   "id": "ar-catamarca",
+   "region": "Catamarca",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -30.14017,
+    -69.13406,
+    -25.16,
+    -64.88247
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 56,
+   "areas": 1,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-chaco",
+   "region": "Chaco",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -28.00268,
+    -63.39858,
+    -24.12065,
+    -58.35128
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-corrientes",
+   "region": "Corrientes",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -30.74733,
+    -59.67279,
+    -27.25704,
+    -55.62304
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-entre-rios",
+   "region": "Entre Ríos",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -34.04898,
+    -60.76923,
+    -30.15144,
+    -57.795
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 21,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-formosa",
+   "region": "Formosa",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -26.88581,
+    -62.34136,
+    -22.47226,
+    -57.55692
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-jujuy",
+   "region": "Jujuy",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -24.61395,
+    -67.25133,
+    -21.78694,
+    -64.15877
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 9,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-la-rioja-argentina",
+   "region": "La Rioja (Argentina)",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -31.93381,
+    -69.65404,
+    -27.73577,
+    -65.40189
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 38,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-misiones-argentina",
+   "region": "Misiones (Argentina)",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -28.14774,
+    -56.01906,
+    -25.49457,
+    -53.66155
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-salta",
+   "region": "Salta",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -26.38857,
+    -68.57857,
+    -21.99323,
+    -62.33438
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 11,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-san-juan-argentina",
+   "region": "San Juan (Argentina)",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -32.33658,
+    -70.59137,
+    -28.40099,
+    -66.73052
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 13,
+   "areas": 0,
+   "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
    "id": "aragon",
@@ -89315,6 +89330,54 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-adiyaman",
+   "region": "Adiyaman",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.41188,
+    37.42173,
+    38.22844,
+    39.25634
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-afyonkarahisar",
+   "region": "Afyonkarahisar",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.75935,
+    29.66406,
+    39.28194,
+    31.72357
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-agri",
    "region": "Agri",
    "country": "Turkey",
@@ -89327,6 +89390,54 @@
    ],
    "batch": "2026-12-22",
    "finished": "2026-12-22",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-aksaray",
+   "region": "Aksaray",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.93179,
+    33.26467,
+    39.00108,
+    34.48981
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-amasya",
+   "region": "Amasya",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    40.18863,
+    35.03149,
+    41.08692,
+    36.49382
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
    "access": "map-only",
    "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "source": null,
@@ -89507,6 +89618,54 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-batman",
+   "region": "Batman",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.51851,
+    41.03546,
+    38.55439,
+    41.81691
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-bayburt",
+   "region": "Bayburt",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    40.01482,
+    39.81145,
+    40.61181,
+    40.79982
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-bilecik",
    "region": "Bilecik",
    "country": "Turkey",
@@ -89531,6 +89690,54 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-bingol",
+   "region": "Bingöl",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.47799,
+    40.01506,
+    39.581,
+    41.27689
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-bitlis",
+   "region": "Bitlis",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.9442,
+    41.53124,
+    39.10407,
+    43.16122
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-bolu",
    "region": "Bolu",
    "country": "Turkey",
@@ -89550,6 +89757,30 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 3,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-burdur",
+   "region": "Burdur",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    36.91431,
+    29.39038,
+    37.84614,
+    30.93499
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
    "areas": 0,
    "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
@@ -89627,6 +89858,78 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-corum",
+   "region": "Çorum",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    39.90762,
+    33.96416,
+    41.31081,
+    35.45792
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-denizli",
+   "region": "Denizli",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    36.9116,
+    28.56284,
+    38.45016,
+    30.04088
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-diyarbakir",
+   "region": "Diyarbakir",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.3757,
+    39.11485,
+    38.73919,
+    41.42634
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-duzce",
    "region": "Düzce",
    "country": "Turkey",
@@ -89663,6 +89966,78 @@
    ],
    "batch": "2026-12-22",
    "finished": "2026-12-22",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-elazig",
+   "region": "Elazig",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.32603,
+    38.34891,
+    39.22944,
+    40.39157
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-erzincan",
+   "region": "Erzincan",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    39.02297,
+    38.34415,
+    40.0727,
+    40.68003
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-erzurum",
+   "region": "Erzurum",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    39.1688,
+    40.24223,
+    40.92492,
+    42.56374
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
    "access": "map-only",
    "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "source": null,
@@ -89747,6 +90122,30 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-gumushane",
+   "region": "Gümüshane",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    39.888,
+    38.83973,
+    40.78981,
+    39.86912
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-hakkari",
    "region": "Hakkari",
    "country": "Turkey",
@@ -89819,6 +90218,30 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-isparta",
+   "region": "Isparta",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.35139,
+    30.01525,
+    38.51519,
+    31.62074
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-istanbul",
    "region": "Istanbul",
    "country": "Turkey",
@@ -89867,6 +90290,30 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-k-maras",
+   "region": "K. Maras",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.23328,
+    36.22025,
+    38.62503,
+    37.78233
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-karabuk",
    "region": "Karabük",
    "country": "Turkey",
@@ -89879,6 +90326,30 @@
    ],
    "batch": "2026-12-22",
    "finished": "2026-12-22",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-karaman",
+   "region": "Karaman",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    36.43163,
+    32.45624,
+    37.64703,
+    34.14896
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
    "access": "map-only",
    "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "source": null,
@@ -89939,6 +90410,30 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-kayseri",
+   "region": "Kayseri",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.7505,
+    34.91501,
+    39.33445,
+    36.93628
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-kilis",
    "region": "Kilis",
    "country": "Turkey",
@@ -89951,6 +90446,30 @@
    ],
    "batch": "2026-12-22",
    "finished": "2026-12-22",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-kinkkale",
+   "region": "Kinkkale",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    39.26678,
+    33.27309,
+    40.33955,
+    34.10131
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
    "access": "map-only",
    "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "source": null,
@@ -89987,6 +90506,30 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-kirsehir",
+   "region": "Kirsehir",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.85313,
+    33.5245,
+    39.82574,
+    34.73714
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-kocaeli",
    "region": "Kocaeli",
    "country": "Turkey",
@@ -90006,6 +90549,102 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 3,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-konya",
+   "region": "Konya",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    36.67339,
+    31.25435,
+    39.2221,
+    34.51224
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-kutahya",
+   "region": "Kütahya",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.70686,
+    28.65782,
+    39.92348,
+    30.44179
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-malatya",
+   "region": "Malatya",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.82048,
+    37.22587,
+    39.15027,
+    39.14855
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-manisa",
+   "region": "Manisa",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.10382,
+    27.22845,
+    39.41134,
+    29.03629
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
    "areas": 0,
    "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
@@ -90083,6 +90722,78 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-mus",
+   "region": "Mus",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.5346,
+    41.16434,
+    39.49139,
+    42.64249
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-nevsehir",
+   "region": "Nevsehir",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.34841,
+    34.20621,
+    39.40444,
+    35.07541
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-nigde",
+   "region": "Nigde",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.35198,
+    34.15981,
+    38.40422,
+    35.25886
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-ordu",
    "region": "Ordu",
    "country": "Turkey",
@@ -90095,6 +90806,30 @@
    ],
    "batch": "2026-12-22",
    "finished": "2026-12-22",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-osmaniye",
+   "region": "Osmaniye",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    36.95557,
+    35.93958,
+    37.66951,
+    36.7212
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
    "access": "map-only",
    "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "source": null,
@@ -90203,6 +90938,30 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-siirt",
+   "region": "Siirt",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    37.62597,
+    41.41311,
+    38.22715,
+    43.02934
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-sinop",
    "region": "Sinop",
    "country": "Turkey",
@@ -90246,6 +91005,30 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-sivas",
+   "region": "Sivas",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.58808,
+    35.81986,
+    40.52355,
+    38.76159
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
    "areas": 0,
    "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
@@ -90323,6 +91106,54 @@
    "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
   },
   {
+   "id": "tr-tunceli",
+   "region": "Tunceli",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.76327,
+    38.71674,
+    39.58435,
+    40.55477
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-usak",
+   "region": "Usak",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    38.21216,
+    28.83848,
+    38.88509,
+    29.88875
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
    "id": "tr-van",
    "region": "Van",
    "country": "Turkey",
@@ -90359,6 +91190,30 @@
    ],
    "batch": "2026-12-22",
    "finished": "2026-12-22",
+   "access": "map-only",
+   "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
+   "sourceType": "The parent `turkey` record check `tr-ogm-ekoturizm-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: OGM/DKMP ecotourism pages offer per-area KML for a few facilities without a stated open licence or national catalogue; İBB and İzmir open-data GeoJSON cover urban bicycle paths and recorded urban rides, not MTB trails; tourism, national-park and federation pages publish text; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "tr-yozgat",
+   "region": "Yozgat",
+   "country": "Turkey",
+   "extract": "europe/turkey/turkey",
+   "bbox": [
+    39.0133,
+    34.05253,
+    40.23403,
+    36.21301
+   ],
+   "batch": "2026-12-23",
+   "finished": "2026-12-23",
    "access": "map-only",
    "accessScope": "Turkey was already checked for the parent country record `turkey` (source `tr-ogm-ekoturizm-mtb`) and was checked again for this batch: no reusable official MTB route-line feed with a stated open licence was found; OGM/DKMP ecotourism pages offer per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı dağ bisikleti areas) without a stated open licence and there is no national MTB route catalogue; İstanbul Metropolitan Municipality open data publishes the bicycle-path network GeoJSON and Bicification ride-route GeoJSON under the İBB open data licence and İzmir Metropolitan Municipality open data publishes the bicycle-path GeoJSON under CC BY 4.0, but these describe urban bicycle infrastructure and recorded urban rides, not mountain-bike trails; the Ministry of Culture and Tourism, DKMP national parks and the Turkish Cycling Federation publish no open MTB route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `turkey` record holds its 72 map-only trails and 0 official trails; OSM map-only candidates for this province stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "source": null,

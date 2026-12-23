@@ -1,0 +1,335 @@
+{
+ "regionId": "ar-catamarca",
+ "region": "Catamarca",
+ "country": "Argentina",
+ "generated": "2026-12-23",
+ "bbox": [
+  -30.14017,
+  -69.13406,
+  -25.16,
+  -64.88247
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 40 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ar-catamarca-catamarca",
+   "slug": "ar-catamarca-catamarca",
+   "name": "Catamarca",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ar-catamarca-sendero",
+   "slug": "sendero",
+   "name": "Sendero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Catamarca",
+   "parentAreaId": "ar-catamarca-catamarca",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Catamarca, MTB scale 4, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acceso al Anfiteatro",
+   "parent": "Catamarca",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Cabitos",
+   "parent": "Catamarca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Cuesta de La Bajada",
+   "parent": "Catamarca",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "La Rompe-Corazones",
+   "parent": "Catamarca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lado B",
+   "parent": "Catamarca",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Las Raices",
+   "parent": "Catamarca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "MTB La India",
+   "parent": "Catamarca",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "MTB Rally",
+   "parent": "Catamarca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "MTB las eses",
+   "parent": "Catamarca",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "MTB trepada en el club",
+   "parent": "Catamarca",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Plaza E - Senderos",
+   "parent": "Catamarca",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Senda al Via Crusis",
+   "parent": "Catamarca",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Subida Ping@",
+   "parent": "Catamarca",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Tarimas MTB RALLY",
+   "parent": "Catamarca",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "XC trepada negativa",
+   "parent": "Catamarca",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "bajada Panamericano",
+   "parent": "Catamarca",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "A Las Chúcaras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Mina del Oro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abejitas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Americana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Av Marisel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a La Silleta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Parque Nacional San Guillermo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Vilgo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Balcón de Pissis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino viejo al Rodeo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuito MTB XC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Alargue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Rodeo MTB Race Extreme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Escondida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ingreso a finca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Olimpica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Desafio Tafi 2500",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Las Letras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mineraloducto Bajo La Alumbrera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirador de Moreira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountainbike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountainbike XC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sagrada Familia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seda Filo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Fray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Rio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Cucurucho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de abajo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Policia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero La Roca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Puerta del Cielo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Tafí del Valle - La Ciénaga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero a Estacion 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero a la vuelta del dique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terraplen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tramo de antigua Cuesta de Miranda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trekking Camino viejo al Rodeo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tucson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "XC Monte Potrero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pista de la Esquina Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "regionId": "tr-konya",
+ "region": "Konya",
+ "country": "Turkey",
+ "generated": "2026-12-23",
+ "bbox": [
+  36.67339,
+  31.25435,
+  39.2221,
+  34.51224
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Naras Köprüsü",
+   "parent": "Konya",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tilkiler Mağarası Yolu",
+   "parent": "Konya",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Yaren Yolu",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
