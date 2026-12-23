@@ -1,0 +1,936 @@
+{
+ "regionId": "it-arezzo",
+ "region": "Arezzo",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  43.16026,
+  11.39751,
+  43.87914,
+  12.35763
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 146 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-arezzo-arezzo",
+   "slug": "it-arezzo-arezzo",
+   "name": "Arezzo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-arezzo-strada-colognola-migiana",
+   "slug": "strada-colognola-migiana",
+   "name": "Strada Colognola-Migiana",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Arezzo",
+   "parentAreaId": "it-arezzo-arezzo",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Arezzo, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-arezzo-via-di-villa-canina",
+   "slug": "via-di-villa-canina",
+   "name": "Via di Villa Canina",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Arezzo",
+   "parentAreaId": "it-arezzo-arezzo",
+   "routes": [
+    "Le Crete - Cammino Principale"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Arezzo, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "CT 4",
+   "parent": "Arezzo",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Cascina Vacchia",
+   "parent": "Arezzo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Case Sparse Diacceto Fornace",
+   "parent": "Arezzo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Caspri - Lama",
+   "parent": "Arezzo",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Ex Ferrovia Appennino Centrale",
+   "parent": "Arezzo",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Galleria Nr. 20 Ex Ferrovia Appennino Centrale",
+   "parent": "Arezzo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Loc. Cerreta",
+   "parent": "Arezzo",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Loc. Gragnone",
+   "parent": "Arezzo",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Lungarno delle Monache Vecchie",
+   "parent": "Arezzo",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "M.Domini",
+   "parent": "Arezzo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso EX Ferrovia Appennino Centrale",
+   "parent": "Arezzo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pian della Capanna",
+   "parent": "Arezzo",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Macereto",
+   "parent": "Arezzo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte del Torrione",
+   "parent": "Arezzo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte di Sasso",
+   "parent": "Arezzo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "R23 sentiero per il Castello di Sammezzano",
+   "parent": "Arezzo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sent. CAI 6A",
+   "parent": "Arezzo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero degli Elfi",
+   "parent": "Arezzo",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero della Morchiaia",
+   "parent": "Arezzo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero la cresta",
+   "parent": "Arezzo",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Single Track (stretto)",
+   "parent": "Arezzo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Comunale 2 di Vertine",
+   "parent": "Arezzo",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Comunale di Fonteluco",
+   "parent": "Arezzo",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Vicinale della Foennella",
+   "parent": "Arezzo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Vicinale di Arnano",
+   "parent": "Arezzo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Strada del Caia",
+   "parent": "Arezzo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Strada delle tombe etrusche",
+   "parent": "Arezzo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Strada vicinale di Castelfranco di Sopra",
+   "parent": "Arezzo",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Strada vicinale di Faeto",
+   "parent": "Arezzo",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "SwitchBack",
+   "parent": "Arezzo",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "T",
+   "parent": "Arezzo",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Vertigo",
+   "parent": "Arezzo",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Della Greppa",
+   "parent": "Arezzo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Domenico Modugno",
+   "parent": "Arezzo",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Fabbroni",
+   "parent": "Arezzo",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via Roma",
+   "parent": "Arezzo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via dell'Acqua Zolfina",
+   "parent": "Arezzo",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via della Ghirlanda",
+   "parent": "Arezzo",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Viadotto Rio Fiumicello",
+   "parent": "Arezzo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "casa rossa",
+   "parent": "Arezzo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "track Valescana",
+   "parent": "Arezzo",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "563",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antica Via Giulia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbischio-Ensoli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbischio-Montegrossi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbischio-Sereto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bricco Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CAI 210b",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CAI 531",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ca' del Cresta - Passo del Diavolo - Crinale 00",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cascina Vecchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerbaiolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile Strada Pratovecchio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Collegamento tra Matassino e Rio di Luco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DA VERIFICARE/TO BE VERIFYED",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freccia Gialla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Generale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Giogana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GuadoMala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "I Caldini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Il Sentiero di Zaretti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Il Viandante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Intagliata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Forra - Cammenata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lago di Vinci-Barbischio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Gobbe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loc. Caldesi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loc. Casalino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loc. Scille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loc. i Poggi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Cascina Vecchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Paterno - Botolacci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Podere La Montagna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Poggio di Loro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattonata di Montecorona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattonata di Montecorona e Percorso ciclopedonale del Tevere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Migliorini - Saltino (via dei carbonai)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montaio-Caia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "P17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso ciclopedonale del Tevere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso didattico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista della Burraia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poggio Garbello - Montelleri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poggio Mendico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poggio S. Lorenzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R25",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Recinto La Conca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SC25",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sent. La Pinetina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 4bis Belvedere - Romitorio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Bianca Bianchi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Cappuccini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Discesa per Via Luca Signorelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Pavia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Teccognano Alto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero alla Sequoia Gemella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero da Via del Leccetello a Fattoria Colle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei Contrabbandieri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei Guadi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei cavalli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Bongha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Contrabbandiere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Masso vòto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Miele",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Molinello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Torrione",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dell'Eroe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dell'Ospedale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero della Ghiacciaia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero della Macineria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero delle pecore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero di FonteMaggiore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero di Ranconi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero per il Castello di Sammezzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero scansa chiesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single track di Montecarlo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sterrati Santa Barbara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Comunale dell'Ambra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Passalmonte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Petriolo-Cerro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale della Bandita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale della Campana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale di Galico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale di Torre a Castello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale di castiglion Alberti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Ciliegioli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Falconcello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Tufone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dell'Aia Vecchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Gufara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Rondinella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Capannucce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Casacce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Cerrete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Belvedere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Camposodo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Monte Mischiante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Monteapertaccio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Pensieri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Vitignano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Zaretti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada pedonale per la Verna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taglio Creste Pannelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail del Tignoso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail dell'Istrice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turbina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante A.R.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante Poderina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Asqua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Borro delle Cave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fonte ripa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lama - Cancellino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Madonna del Rancio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Filippo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Setteponte levante 12/A - 12/N",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Stratino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vicinale da Grignano a Tassinaia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vicinale di Vico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via casale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Cappuccini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Molini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Casello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Metano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Sellina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Fornace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Cannete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Mura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Pozze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Roncole - Sentiero Panoramico di Casalecchio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Brolio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Caiano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Castelsecco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Galera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Terzinina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via pian del Papa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voc. Vaglie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dei greppi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "deviazione monte alla pescina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "la via dei legni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "mucciafora-valloni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "raccordo sent 33-37",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero del Cecchi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero del Notturni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "track La Nocetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "valloni -poggio tondo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

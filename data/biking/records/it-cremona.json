@@ -1,0 +1,546 @@
+{
+ "regionId": "it-cremona",
+ "region": "Cremona",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.91943,
+  9.4629,
+  45.51203,
+  10.56604
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 74 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-cremona-cremona",
+   "slug": "it-cremona-cremona",
+   "name": "Cremona",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-cremona-sentiero-del-tidone",
+   "slug": "sentiero-del-tidone",
+   "name": "Sentiero del Tidone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cremona",
+   "parentAreaId": "it-cremona-cremona",
+   "routes": [
+    "Sentiero del Tidone"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Cremona, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-cremona-via-della-francesca",
+   "slug": "via-della-francesca",
+   "name": "Via della Francesca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cremona",
+   "parentAreaId": "it-cremona-cremona",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Cremona, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cascina Bocche di Canal Marzano",
+   "parent": "Cremona",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclabile Salò-Lonato",
+   "parent": "Cremona",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Due ponti",
+   "parent": "Cremona",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Persico",
+   "parent": "Cremona",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Piazzetta Brembiolo",
+   "parent": "Cremona",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pista 11 - Ospedale - via Giuseppina",
+   "parent": "Cremona",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pista 9 Biciplan Cremona",
+   "parent": "Cremona",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Pista ciclabile",
+   "parent": "Cremona",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pista ciclo-pedonale del Naviglio Civico di Cremona",
+   "parent": "Cremona",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Comunale delle Scalvazzere",
+   "parent": "Cremona",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Strada consorziale Muzza",
+   "parent": "Cremona",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alessio Olivieri",
+   "parent": "Cremona",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Allende",
+   "parent": "Cremona",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Benedetto Croce",
+   "parent": "Cremona",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bertonica",
+   "parent": "Cremona",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cassinetta",
+   "parent": "Cremona",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via Eugenio Montale",
+   "parent": "Cremona",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Insurrezione Nazionale \"Aprile 1945\"",
+   "parent": "Cremona",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via Isola Caprera",
+   "parent": "Cremona",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mantua",
+   "parent": "Cremona",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via Roma",
+   "parent": "Cremona",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Riali",
+   "parent": "Cremona",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Nono",
+   "parent": "Cremona",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Viale Luigia Mazzini Folli",
+   "parent": "Cremona",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "ciclabile del Serio",
+   "parent": "Cremona",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Brembiolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cascina Magretta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cascina Ribolla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile Linda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile del Canale Vacchelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile delle Città Murate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclopedonale via Badia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclovia delle Città Murate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Puleselle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso ciclopedonale Bordolano - Quinzano d'Oglio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pistino 14",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del parco Airone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero delle Libellule",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Argine Maestro PO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Bianca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Comunale della Quaderna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vecchia per Fornovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Capannone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Persicana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale del Cimitero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale del Nespolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale delle Stradelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada colombarola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale del Boscone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada consortile del Mulino Bruciato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Camolini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Gerotti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Lamperti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Quacci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dell'antica costa del Lago Gerundo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Braglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada per la Cascina Formica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale San Giacomo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale dei Boschi di Cigole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale dei Carnevali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale del Chiosazzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale del Moso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale del motello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Borlina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Castellina Bossi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Fasola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Formica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Gina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Madonna del Bosco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale della Scovazza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale delle Caprere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale delle Castelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale delle Palere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale delle Valdraghe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale di Barbuzzera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valdemagna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alzaia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bardellina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cappuccini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Confine Solferino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cortesi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cuccagna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dovrero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Giacomo Zanella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marchese Stanga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mezzana Loria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mossene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pietro Nenni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ronchi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sbrisi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vecchia Santuario",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vulpariolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Garibaldini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Maglio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Ponte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Spade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "arginello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via Castiglione",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

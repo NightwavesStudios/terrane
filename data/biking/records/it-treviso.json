@@ -1,0 +1,1488 @@
+{
+ "regionId": "it-treviso",
+ "region": "Treviso",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  45.53303,
+  11.74154,
+  46.08221,
+  12.6728
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 187 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-treviso-treviso",
+   "slug": "it-treviso-treviso",
+   "name": "Treviso",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-treviso-sentiero-11-del-begher",
+   "slug": "sentiero-11-del-begher",
+   "name": "Sentiero 11 del Begher",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Treviso",
+   "parentAreaId": "it-treviso-treviso",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Treviso, MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-treviso-via-campagnola",
+   "slug": "via-campagnola",
+   "name": "Via Campagnola",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Treviso",
+   "parentAreaId": "it-treviso-treviso",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Treviso, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1033;TV1;E7",
+   "parent": "Treviso",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "1042",
+   "parent": "Treviso",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "1042a",
+   "parent": "Treviso",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "1044 Sentiero del Lago Morto",
+   "parent": "Treviso",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "1047a",
+   "parent": "Treviso",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "1050b",
+   "parent": "Treviso",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "51A",
+   "parent": "Treviso",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Argine Sinistra Tergola",
+   "parent": "Treviso",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclabile del Sile",
+   "parent": "Treviso",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclabile delle rose",
+   "parent": "Treviso",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Corte dei Roveri",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ex Presa XXI",
+   "parent": "Treviso",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "La Via dei Mulini",
+   "parent": "Treviso",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "La caltrista",
+   "parent": "Treviso",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mondaresca",
+   "parent": "Treviso",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mondaresca - Pecolon",
+   "parent": "Treviso",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ostiglia",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ostiglia - Treviso",
+   "parent": "Treviso",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Passeggiata Arturo Paoletti",
+   "parent": "Treviso",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Passerella sul Veses",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Piazzetta delle Acque",
+   "parent": "Treviso",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Picchio Morto",
+   "parent": "Treviso",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Cervara",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte del Volontariato",
+   "parent": "Treviso",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte dell'Arcobaleno",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte dell'Umanità",
+   "parent": "Treviso",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte della Vittoria",
+   "parent": "Treviso",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Riva dell'oca",
+   "parent": "Treviso",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Scurtoe de Le-Ej",
+   "parent": "Treviso",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Rock Drop N.18 - Running Back",
+   "parent": "Treviso",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Rock Drop N.5 - Enduro Nord",
+   "parent": "Treviso",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del Settolo Basso 1021a (corto)",
+   "parent": "Treviso",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del mago",
+   "parent": "Treviso",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero della Ru",
+   "parent": "Treviso",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero delle Grave",
+   "parent": "Treviso",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero delle chiese montane",
+   "parent": "Treviso",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Singletrack \"Medaglie d'Oro\"",
+   "parent": "Treviso",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Spasema Trail",
+   "parent": "Treviso",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Strada della Candaglia, Sentiero B",
+   "parent": "Treviso",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Strada della Madonetta",
+   "parent": "Treviso",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Strada delle Barchesse",
+   "parent": "Treviso",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Strada di Stecca",
+   "parent": "Treviso",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Strada lungo il Muson",
+   "parent": "Treviso",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Strada privata sbarrata",
+   "parent": "Treviso",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Traversa A. Tandura",
+   "parent": "Treviso",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Troi al Castel e S. Paolo",
+   "parent": "Treviso",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via Albarella",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Astego",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bernardi",
+   "parent": "Treviso",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bidoggia",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Borgo Olivi",
+   "parent": "Treviso",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Caduti di Nassiriya",
+   "parent": "Treviso",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cal del Pont",
+   "parent": "Treviso",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cal di Breda",
+   "parent": "Treviso",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Canai",
+   "parent": "Treviso",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Caterina Percoto",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Claudia Augusta",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Curtoledo",
+   "parent": "Treviso",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Don Luigi Ceccato",
+   "parent": "Treviso",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Firei",
+   "parent": "Treviso",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Fosse",
+   "parent": "Treviso",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Via Francesco Fabbri",
+   "parent": "Treviso",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via Galassia",
+   "parent": "Treviso",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giuseppe Mazzini",
+   "parent": "Treviso",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via Jappelli",
+   "parent": "Treviso",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lotto",
+   "parent": "Treviso",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lugo di Romagna",
+   "parent": "Treviso",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Luigi Camerini",
+   "parent": "Treviso",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via Maestri del Lavoro",
+   "parent": "Treviso",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Marinai d'Italia",
+   "parent": "Treviso",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Martiri delle Foibe",
+   "parent": "Treviso",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Molin Cappello",
+   "parent": "Treviso",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monsignor Gino Paro",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Montello Secondo Tronco",
+   "parent": "Treviso",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Moretto",
+   "parent": "Treviso",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mottinello Nuovo",
+   "parent": "Treviso",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Muson",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Piave",
+   "parent": "Treviso",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pietro Cosma",
+   "parent": "Treviso",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pravisiel",
+   "parent": "Treviso",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sant'Eurosia",
+   "parent": "Treviso",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via Santa Colomba",
+   "parent": "Treviso",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sant’Antonio",
+   "parent": "Treviso",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sennfeld",
+   "parent": "Treviso",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sile",
+   "parent": "Treviso",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Trieste",
+   "parent": "Treviso",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vigne Basse",
+   "parent": "Treviso",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via de le Debite",
+   "parent": "Treviso",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Gredi",
+   "parent": "Treviso",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei March",
+   "parent": "Treviso",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Pianari",
+   "parent": "Treviso",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Soranzo",
+   "parent": "Treviso",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Soster",
+   "parent": "Treviso",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Montebello",
+   "parent": "Treviso",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Mulino",
+   "parent": "Treviso",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Tulipifero",
+   "parent": "Treviso",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle Rù",
+   "parent": "Treviso",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle risorgive",
+   "parent": "Treviso",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via di Mezzo",
+   "parent": "Treviso",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via di Vizza",
+   "parent": "Treviso",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Viale Ludovico Giuseppe Manin",
+   "parent": "Treviso",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo G. Pesce",
+   "parent": "Treviso",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Rotonda",
+   "parent": "Treviso",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "cai 1072",
+   "parent": "Treviso",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "strada vicinale",
+   "parent": "Treviso",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "019 variante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "07",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1 - Due Rocche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1033 strada dei Cavai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "104 bis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1044 Sentiero del Lago Morto - V4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1047 - V3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1050",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2011",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "51",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "52",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "53",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "56 - Sent. Maser - Calmoreggio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "59 - Sent. Mostaccin - Villa di Maser",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "72 - sent. Curt - La Valle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "75 - Strada militare (1915-18) del Curt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "970",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anello Naturalistico del Grappa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anello di Vallorna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anello forestale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Argine del Carron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Argine della Livenza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Borgo Val",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Borgo Val - Sarmede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canale ENEL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Casteldardo-Niccia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cengia di Prada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile Castellana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile SS 47",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclo pedonabile del Carron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Collina delle Api - Costalunga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Costa Legnèr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Curiotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Divigna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorsale Colle S.Lucia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Giro dei Laghi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Caldela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Clementina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le crode",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Canal de Limana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Dietropiante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Pecol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Masaret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera Covolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera del Covolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PS1 Enduro Lentiai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parco Comunale Paese - anello superiore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso ciclabile Muson dei Sassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso della Memoria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso pedonale/ciclabile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Mario Rigoni Stern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porebbe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pra Magro - Rospes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raccordo Spesse - Voltetta Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rospes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salita Borgo Luca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 1 La Grava - Costa Legnèr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 10 Valdart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 1035 \"Antica via maestra Serravalle\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 1042 - Val Sian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 13 delle Creste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 20 del Toront",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 4 de le Erte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 5 de la Forestal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 6 del Toront",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 8 Costa del Sol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero 9 de la Costa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Case Piavone - Sant'Artemio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Helga Guadagnini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero La Madonnetta - Sant'Artemio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Mostaccin - San Giorgio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Palestra di roccia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Rock Drop N.13 - Highway To Hell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Rock Drop N.2 - Nurburgreen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero S. Rita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero SS. Gervasio e Protasio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero SS. Gervasio e Protasio - Giro del Romit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero San Giorgio - Asolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero degli Alpini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero degli Ezzelini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei morti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei ponticelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Trugno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero panoramico del Grappa e Cansiglio TV1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Casinach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Forestale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Ligont - Molino Vecchio - Cava Opolis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale delle Contesse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada ad uso agricolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada de le musse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Castelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Pianai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Confine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Taffarel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Candaglia, Sentiero A e B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Colonia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Frighe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Rive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada privata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stradone del Bosco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sui Sentieri degli Ezzelini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TV1 - E7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TV3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tagliafuoco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tana dei Tassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tragol de le Vache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail dei cavalli (alto)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trodo delle Acque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi Long-Snake-Rock Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi Trek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi Val de Foran",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi de Lasta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi de Lipoi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi dei Ciroc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi dei Mui",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi dei cavai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troi via Solvella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valle dell'Inferno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Antonio Gorini - presa VII",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bettin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bidoli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bosco Lughignano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cadolten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Caranzina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Carlo Gardan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Castellana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chiesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Col Ferer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Colombara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Costa Bavera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cusinati",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fontane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Giuseppe Albertini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Guglielmo Marconi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lancieri di Firenze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mangesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marcador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marchiori",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mas Comun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Maso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Medaglie d'Oro - presa XV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Molinetto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Molino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Moranda Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muson dei Sassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Naronchie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Noai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Passo Zenson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pradàl Alto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Prà di Meschio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rettilineo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rodai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Roma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Saccon di Lorenzaga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Salgarda Vecchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Salis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Samprogno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Liberale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Pellegrino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sottocroda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Storte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Toedalto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vicinale Tergolina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Mulini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Borgo Piccin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Carmine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Tredase",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dell'acqua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Valle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Fosse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Marzegane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Perdonanze -1050",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Col Stoc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viale Brigata Messina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viale MonteGrappa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viale XXII Corpo d'Armata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Volpere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ciclabile Ostiglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ciclovia via postumia levante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "percorso naturalistico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sent. M. Sulder - Curt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero Ca' Foncello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "strada minore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "tra i vigneti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "val de bot",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

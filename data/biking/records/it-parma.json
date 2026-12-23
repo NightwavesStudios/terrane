@@ -1,0 +1,858 @@
+{
+ "regionId": "it-parma",
+ "region": "Parma",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.34181,
+  9.43605,
+  45.04655,
+  10.50151
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 128 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-parma-parma",
+   "slug": "it-parma-parma",
+   "name": "Parma",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-parma-via-crucis",
+   "slug": "via-crucis",
+   "name": "Via Crucis",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Parma",
+   "parentAreaId": "it-parma-parma",
+   "routes": [
+    "Tartufo Bike (PCAL1)",
+    "Via Crucis"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Parma, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\"Fontanoppi\"",
+   "parent": "Parma",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "AVC",
+   "parent": "Parma",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Carraia privata",
+   "parent": "Parma",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Casa Nuova-Castello di Castrignano",
+   "parent": "Parma",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Cassio-Castello_di_Casola",
+   "parent": "Parma",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Castellaro",
+   "parent": "Parma",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Coniglio",
+   "parent": "Parma",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Costa del Grillo",
+   "parent": "Parma",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Finale Vigna",
+   "parent": "Parma",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Il Baccio (accesso basso)",
+   "parent": "Parma",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Località Paullo - Costaferrata",
+   "parent": "Parma",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Miravescovo",
+   "parent": "Parma",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Monte Cassio",
+   "parent": "Parma",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Mte.Pillerone",
+   "parent": "Parma",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Nuovo accesso Budello",
+   "parent": "Parma",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte della Golara",
+   "parent": "Parma",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero M.Zagno",
+   "parent": "Parma",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Mulino del Diavolo",
+   "parent": "Parma",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Petrarca",
+   "parent": "Parma",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Storico",
+   "parent": "Parma",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Bassina",
+   "parent": "Parma",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Cancelli-Lagdei",
+   "parent": "Parma",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Forestale dei Chiosi",
+   "parent": "Parma",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Strada San Benedetto",
+   "parent": "Parma",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Strada San Nicola",
+   "parent": "Parma",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Strada dei Mulini",
+   "parent": "Parma",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Strada del Cravalese",
+   "parent": "Parma",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Strada del Galletto",
+   "parent": "Parma",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Strada forestale",
+   "parent": "Parma",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Toboga",
+   "parent": "Parma",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Var S 672",
+   "parent": "Parma",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Var S671",
+   "parent": "Parma",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Boschi",
+   "parent": "Parma",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Casino",
+   "parent": "Parma",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ermete Conti",
+   "parent": "Parma",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Filippo Arcelli",
+   "parent": "Parma",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Fonda",
+   "parent": "Parma",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lama",
+   "parent": "Parma",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monchio",
+   "parent": "Parma",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tito Schipa",
+   "parent": "Parma",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Vignetoi Gattavera alto",
+   "parent": "Parma",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "attenzione sentiero esposto",
+   "parent": "Parma",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "via Mulino Nuovo",
+   "parent": "Parma",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "vigneto Gattavera basso",
+   "parent": "Parma",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "039",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "737A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "810 (ex 035)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acces S.AgostinoDH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acquedotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albareto-Passo dei Due Santi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Attenzione a sinistra strada franata (Sept.2010)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Attenzione strada franata (Sept.2010)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beduzzo Secret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Casa Nuova-Tabbiano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cassio-Cazzola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Castel San Giovanni - Borgonovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Castello-borgonovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Comunale per Ongareto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Lagòn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Peveri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Sant'Agostino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Sassaia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diavolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diretta Mariano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ex Strada Comunale Roncazuolo Bergazzi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fabbrica delle foglie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fraz.Pillerone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Free Ride Ozzy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freeride DH \"Montesalto\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gasiola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Interpoderale di Val Cornizza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Archisòla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Marialonga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voladora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Castetto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Forlazzi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Gua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Monchio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località il Casone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Madoi e vita di Sesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Molino Di Chiastre-Piovolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "P2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passo Silara - Roccaferrara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passo Sillara - Roccaferrara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percoso Vita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pillerone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piovolo-Ravarano Castello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raclette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio Rosello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salita al Pillerone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Samurai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scalucchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Campo Sportivo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Chichino-Pietra Nera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Costa Casale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Del Tidone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Mossale Superiore - Sesta Superiore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Orientale / Prinzerotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Pietra Nera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Vezzeno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei Lupi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soldato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Caccianasio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Cancelli- Lagoni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Case Biavardi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Chiusa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Comunale della Gasiola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Due Castagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Forestale Costa Banciola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Giarella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Le bratte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Lodrignano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Misano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Monte Caio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Monte Cassio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Monte Rosso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Passo della Colla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Pravera -Liveglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Valditacca-Passo della Colla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Prilli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Bottazzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Bottone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Bruzzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Costadello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Masdone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Cooperativa di Sesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delo Scarmino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada di Gabbiano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada per Piana dei Garmini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TAV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Var S672",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alzaia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Anime",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bianello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ca' Metraglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Casanuova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Castello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cerchio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ferlaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fossa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lenin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Madonna di Gavasseto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marzuola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Montale sopra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monti Vitali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mulino di Leguigno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Piero Gobetti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Predarezzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Reverbera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ronzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Salde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Rocco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sbrisi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tidone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valbucciana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valorba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Fossali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Pentoma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Macchie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "canale derivatore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "costa Belvedere Pallastrelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "da verificare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "noname=yes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pillerexpress",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pino vertigo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "riservetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sixtus lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "strada per Sant'Andrea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "tex willer",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
