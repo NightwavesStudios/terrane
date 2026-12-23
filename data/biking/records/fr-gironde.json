@@ -1,0 +1,740 @@
+{
+ "regionId": "fr-gironde",
+ "region": "Gironde",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.19796,
+  -1.26036,
+  45.57331,
+  0.32217
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 66 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-gironde-gironde",
+   "slug": "fr-gironde-gironde",
+   "name": "Gironde",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-gironde-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gironde",
+   "parentAreaId": "fr-gironde-gironde",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gironde, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-gironde-piste-vtt",
+   "slug": "piste-vtt",
+   "name": "Piste VTT",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gironde",
+   "parentAreaId": "fr-gironde-gironde",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gironde, MTB scale 1, 1.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Accès parking-relais tram F",
+   "parent": "Gironde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Buissonnière",
+   "parent": "Gironde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Codos",
+   "parent": "Gironde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Edgar Journade",
+   "parent": "Gironde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Montesquieu",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Roger Delugin",
+   "parent": "Gironde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Peyjouant",
+   "parent": "Gironde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Abeilles",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Golfs",
+   "parent": "Gironde",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Gravettes",
+   "parent": "Gironde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Chien",
+   "parent": "Gironde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Carrés de Cultures",
+   "parent": "Gironde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Bélair",
+   "parent": "Gironde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Laffue",
+   "parent": "Gironde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural 012",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin VTT",
+   "parent": "Gironde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Vert",
+   "parent": "Gironde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Barricot",
+   "parent": "Gironde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bimbo",
+   "parent": "Gironde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Crabot",
+   "parent": "Gironde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Kercado",
+   "parent": "Gironde",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lalouga",
+   "parent": "Gironde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Laulan",
+   "parent": "Gironde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Passerieu",
+   "parent": "Gironde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pichey",
+   "parent": "Gironde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Serbeau",
+   "parent": "Gironde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Vimaney",
+   "parent": "Gironde",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Agasse Bieille",
+   "parent": "Gironde",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la guérisseuse",
+   "parent": "Gironde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Champs des Tréteaux",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pêcheurs",
+   "parent": "Gironde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Boisselier",
+   "parent": "Gironde",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bourg",
+   "parent": "Gironde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Jurat",
+   "parent": "Gironde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulinat",
+   "parent": "Gironde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du louvetier",
+   "parent": "Gironde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin piétonnier de Barbicadge",
+   "parent": "Gironde",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Domaine de Serillan",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Camille Rongier",
+   "parent": "Gironde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle",
+   "parent": "Gironde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Piste A1",
+   "parent": "Gironde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Piste A2",
+   "parent": "Gironde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Piste A3",
+   "parent": "Gironde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Montmartroise",
+   "parent": "Gironde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Magonty",
+   "parent": "Gironde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Thérèse et Charles Boussat",
+   "parent": "Gironde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "ReVE 4",
+   "parent": "Gironde",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bellique",
+   "parent": "Gironde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Fongaban",
+   "parent": "Gironde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Frédéric Chopin",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Le Chemin Vert",
+   "parent": "Gironde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Michel de Montaigne",
+   "parent": "Gironde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Y Vienne",
+   "parent": "Gironde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Cotor",
+   "parent": "Gironde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Joualle",
+   "parent": "Gironde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fraisiers",
+   "parent": "Gironde",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Futaies",
+   "parent": "Gironde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Traversiers",
+   "parent": "Gironde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Camp Bas",
+   "parent": "Gironde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Résidence Peyronneau",
+   "parent": "Gironde",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "V 90 Antenne de Duellas",
+   "parent": "Gironde",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "allėe Alice Millat",
+   "parent": "Gironde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Accès au TC Dubourdieu Cestas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Annie Fratellini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Bourges Saint-Genis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Georges Clemenceau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Anguilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Pins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie ferrée Bordeaux > Eymet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CHEMIN PRIVÉ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fourneys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jean Redon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Leyssaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Léognan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Meycat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mont-Jouan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Paudelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Rode",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bardanne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bardasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bodarde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Caussade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ferme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Maison Rose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Boucheries",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Condamines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Eaux Basses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Maures",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Renardières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Camping",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cap Ariou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Déhès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de Biques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pontic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Rugby",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Souvenir Français",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du résinier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Pommiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DFCI",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse Clidat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Quais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luchey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PISTE servant pour les tracteurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parefeu DFCI Saint-Selve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passage des Tuileries",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable J - Lège - Grand Crohot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste DFCI",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste VTT (Bleu, Rouge)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste VTT (bleu)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Bourgailh",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Mayne Pauvre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste n°4 du Chemin de Rouillac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pistes Cyclables Lège - Claoueys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de l'Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Fiole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Ausone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Mauricet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Sources du Peugue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Parcours Sportif Saint-Vivien-de-Blaye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour du Domaine de Graveyron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Victor Pierre Hugentobler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie partagée Vélo Piéton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte Pierre Mancicidor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "palombière 1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

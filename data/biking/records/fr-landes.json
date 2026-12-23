@@ -1,0 +1,888 @@
+{
+ "regionId": "fr-landes",
+ "region": "Landes",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  43.48999,
+  -1.51399,
+  44.52977,
+  0.13549
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 98 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-landes-landes",
+   "slug": "fr-landes-landes",
+   "name": "Landes",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-landes-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Landes",
+   "parentAreaId": "fr-landes-landes",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Landes, MTB scale 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-landes-route-d-ous-pins",
+   "slug": "route-d-ous-pins",
+   "name": "Route d'Ous-Pins",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Landes",
+   "parentAreaId": "fr-landes-landes",
+   "routes": [
+    "Circuit de la forêt, la chapelle de Suzan, les sources guérisseuses et le chemin de halage de la Midouze"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Landes, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "51",
+   "parent": "Landes",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Accès Piétonier",
+   "parent": "Landes",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Saint-Aignant",
+   "parent": "Landes",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Ferme",
+   "parent": "Landes",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Fontaine Baqué",
+   "parent": "Landes",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Voile",
+   "parent": "Landes",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Allée vers le parc animalier",
+   "parent": "Landes",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Émile Benoist",
+   "parent": "Landes",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Henri Cabannes",
+   "parent": "Landes",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Jean Dupouy",
+   "parent": "Landes",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Michel Montaigne",
+   "parent": "Landes",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Balen",
+   "parent": "Landes",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Couturelles",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Pêcheurs",
+   "parent": "Landes",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue du Penon",
+   "parent": "Landes",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Cale de l'Abreuvoir",
+   "parent": "Landes",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Albert Darribeau",
+   "parent": "Landes",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Agès",
+   "parent": "Landes",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bimbo",
+   "parent": "Landes",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Husté",
+   "parent": "Landes",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lannes",
+   "parent": "Landes",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Laqueyre",
+   "parent": "Landes",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Mayouraou",
+   "parent": "Landes",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Petit Borde",
+   "parent": "Landes",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Tonne",
+   "parent": "Landes",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Église",
+   "parent": "Landes",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "parent": "Landes",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Houillade",
+   "parent": "Landes",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Téoulère",
+   "parent": "Landes",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l’Étang",
+   "parent": "Landes",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Abélias",
+   "parent": "Landes",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pins",
+   "parent": "Landes",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Mésanges",
+   "parent": "Landes",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Le Pont Napoléon",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Levée de Jouandin",
+   "parent": "Landes",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Vieilles Vignes",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Cyclable - Léon-Soustons",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Léon-Soustons",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Place Nungesser et Coli",
+   "parent": "Landes",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Place du Souvenir",
+   "parent": "Landes",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Noir",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Labesque",
+   "parent": "Landes",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Halle",
+   "parent": "Landes",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Barat",
+   "parent": "Landes",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Jacques Palmé",
+   "parent": "Landes",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière",
+   "parent": "Landes",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bellique",
+   "parent": "Landes",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bénédit",
+   "parent": "Landes",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Couraou",
+   "parent": "Landes",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Treuste",
+   "parent": "Landes",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Gaston Dupouy",
+   "parent": "Landes",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Gaston Phoebus",
+   "parent": "Landes",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Henri Matisse",
+   "parent": "Landes",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Louis Papy",
+   "parent": "Landes",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Jisquet",
+   "parent": "Landes",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Philip",
+   "parent": "Landes",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Auberge",
+   "parent": "Landes",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Courtille",
+   "parent": "Landes",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Square du Bosquet",
+   "parent": "Landes",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de Laspèces",
+   "parent": "Landes",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Romaine",
+   "parent": "Landes",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Voie verte Mont-de-Marsan - Saint-Sever",
+   "parent": "Landes",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "chemin de St Jacques",
+   "parent": "Landes",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "rue Maoucout",
+   "parent": "Landes",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Georges Clemenceau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne ligne de Dax à Azur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne ligne de Dax à Peyrehorade - Tramways de la Chalosse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Président John F. Kennedy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CAC 28",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cami de la Coste d'Argelos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cami dous Peyres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camin de Hé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Jean Bayle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Marin Cazeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Marlat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural d'Artigues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Bouché",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Candate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Castaing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Tinon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de l'Union",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural des Pins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural du Bourrassé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural du Pont Napoléon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bignot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Boussouayre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cassiet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Compostelle (Voie du Littoral) GR7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gaillères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gargolle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage de Champin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Hapchot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lacarrère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lahire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lamothe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Landran",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Las Places",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Laussada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lepaille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Martiac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Morlanne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pédamous",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Ribaout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sourrouille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de halage de la Midouze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Amade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine Saint-Jacques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Granne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pleyre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Terrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Barthes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Barthes du Saudan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pauvres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prairies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cap Ariou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Haou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Herrou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Passager",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Piat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plancq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de l'Aran",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Suisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Trou Bleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vignau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Yérot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue de Boulogne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halage des Calfats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Itinéraire BIS",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coulée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Trompeur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les 66",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Kiwis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Hay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de l'Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade du Courant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade du Lac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Espagne à Paris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Bezaudy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Chicoy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Languech",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Adour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Océan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Pachère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Barthes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Berges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Pourrut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Catohé-Bruix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Breton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'Adour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Midou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Alain Mimoun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Chalosse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Montbrun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Prince Impérial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie communale du Trou de Madame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie douce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie du Matecul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte de Bellocq à Salies-de-Béarn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "rue d'Amaniou",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

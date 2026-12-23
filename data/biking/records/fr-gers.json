@@ -1,0 +1,454 @@
+{
+ "regionId": "fr-gers",
+ "region": "Gers",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  43.31093,
+  -0.26791,
+  44.07281,
+  1.19233
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 44 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-gers-gers",
+   "slug": "fr-gers-gers",
+   "name": "Gers",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-gers-chemin-blanc",
+   "slug": "chemin-blanc",
+   "name": "Chemin Blanc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gers",
+   "parentAreaId": "fr-gers-gers",
+   "routes": [
+    "Circuit VTT n°11",
+    "Circuit VTT n°5"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Gers, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-gers-chemin-des-ecoliers",
+   "slug": "chemin-des-ecoliers",
+   "name": "Chemin des Écoliers",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gers",
+   "parentAreaId": "fr-gers-gers",
+   "routes": [
+    "Circuit VTT n°5"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Gers, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-gers-chemin-du-bois",
+   "slug": "chemin-du-bois",
+   "name": "Chemin du Bois",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gers",
+   "parentAreaId": "fr-gers-gers",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Gers, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Montmorency",
+   "parent": "Gers",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural.",
+   "parent": "Gers",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bernichas",
+   "parent": "Gers",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Labarthe",
+   "parent": "Gers",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lavit",
+   "parent": "Gers",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Mahourat",
+   "parent": "Gers",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Christeau",
+   "parent": "Gers",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Baronne",
+   "parent": "Gers",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "parent": "Gers",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Forge",
+   "parent": "Gers",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Peupliers",
+   "parent": "Gers",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Chalet",
+   "parent": "Gers",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Lac",
+   "parent": "Gers",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Soum du Bois",
+   "parent": "Gers",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Jardins",
+   "parent": "Gers",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Réservoir de Tajan",
+   "parent": "Gers",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "La Goudale",
+   "parent": "Gers",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ligne de Bon-Encontre à Vic-en-Bigorre",
+   "parent": "Gers",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pont d'Artigues",
+   "parent": "Gers",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Toulouse",
+   "parent": "Gers",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Essor",
+   "parent": "Gers",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Platanes",
+   "parent": "Gers",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Tour du Lac",
+   "parent": "Gers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de Marcaud",
+   "parent": "Gers",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne voie ferrée Agen - Vic en Bigorre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie ferrée Tarbes Agen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie ferrée Vic en Bigorre - Agen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cami de la Coste d'Argelos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Estret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'en Manaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bagatelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Camasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Crête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Hourcade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Laouet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Las Boupillères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Las Pissettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lascostes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Migou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Misère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mondi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Palazau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Perrey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pujo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Agréou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Aoueillé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ayguevives",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Espérès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carraou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carrère d'Orbe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Digue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de las Boulandes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Plapès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bourdilet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château d'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Coutché",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cussé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tupet de la Haille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de la Bure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coulée Verte de l'Ayguebelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse de la Biste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Portion PR12 Parcours des Trotteurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Claude Desbons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Michel Combe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Hounères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'Adour",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

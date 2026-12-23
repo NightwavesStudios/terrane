@@ -1,0 +1,708 @@
+{
+ "regionId": "fr-somme",
+ "region": "Somme",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  49.57501,
+  1.37307,
+  50.37568,
+  3.19307
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 64 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-somme-somme",
+   "slug": "fr-somme-somme",
+   "name": "Somme",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-somme-chemin-de-saint-quentin",
+   "slug": "chemin-de-saint-quentin",
+   "name": "Chemin de Saint-Quentin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Somme",
+   "parentAreaId": "fr-somme-somme",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Somme, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-somme-chemin-du-marais",
+   "slug": "chemin-du-marais",
+   "name": "Chemin du Marais",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Somme",
+   "parentAreaId": "fr-somme-somme",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Somme, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Abbé Max Bougon",
+   "parent": "Somme",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Église",
+   "parent": "Somme",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Acacias",
+   "parent": "Somme",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Soupirs",
+   "parent": "Somme",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Jeu de Paume",
+   "parent": "Somme",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Carnot",
+   "parent": "Somme",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard de l'Ouest",
+   "parent": "Somme",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin",
+   "parent": "Somme",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Saint-Éloy",
+   "parent": "Somme",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Vert",
+   "parent": "Somme",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Église",
+   "parent": "Somme",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Tour",
+   "parent": "Somme",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bergers",
+   "parent": "Somme",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Noyers",
+   "parent": "Somme",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Planesses",
+   "parent": "Somme",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Puissards",
+   "parent": "Somme",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Marais de Renancourt",
+   "parent": "Somme",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Prieuré",
+   "parent": "Somme",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural dit du Grand Mont",
+   "parent": "Somme",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Cour Suzanne",
+   "parent": "Somme",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de l'Ermitage",
+   "parent": "Somme",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Gare",
+   "parent": "Somme",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "La Ruelle aux Loups",
+   "parent": "Somme",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Le Pont À Cailloux",
+   "parent": "Somme",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Mail du Champ Pillard",
+   "parent": "Somme",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Parcours Santé",
+   "parent": "Somme",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Deux Rues",
+   "parent": "Somme",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Léon Lamotte",
+   "parent": "Somme",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle L’Hortillonne",
+   "parent": "Somme",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Samarobriva",
+   "parent": "Somme",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Petit Chemin de Saint-Fuscien",
+   "parent": "Somme",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Place du Pré",
+   "parent": "Somme",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de l'Amer Sud",
+   "parent": "Somme",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Hélène Lockert",
+   "parent": "Somme",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Bassée",
+   "parent": "Somme",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Grenouillère",
+   "parent": "Somme",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Bois du Foy",
+   "parent": "Somme",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Caffard",
+   "parent": "Somme",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Lieutenant Thompson",
+   "parent": "Somme",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Tour de Ville",
+   "parent": "Somme",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Bourgeon",
+   "parent": "Somme",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Chatouilloire",
+   "parent": "Somme",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Ladéra",
+   "parent": "Somme",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Saint-Antoine",
+   "parent": "Somme",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Saint-Vincent",
+   "parent": "Somme",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de l'Angle",
+   "parent": "Somme",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de l'Église",
+   "parent": "Somme",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Manivelle",
+   "parent": "Somme",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Blonds",
+   "parent": "Somme",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Bastion",
+   "parent": "Somme",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Château",
+   "parent": "Somme",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Cimetière",
+   "parent": "Somme",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Lard",
+   "parent": "Somme",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Marais Syoire",
+   "parent": "Somme",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Résidence les Maisons de la Plage",
+   "parent": "Somme",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Littoral",
+   "parent": "Somme",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Dien",
+   "parent": "Somme",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Bois Laurette",
+   "parent": "Somme",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l’Espéranto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Blangy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Guillaume Le Conquérant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Commandant Yves Masset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bord de Somme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chaussée Brunehaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chaussée du Cap Hornu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Cagny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin George Butterworth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Pierrot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Beaumont à la Neuville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Flavy le Martel à Campigny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Equancourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Blingues à Ault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Contre Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Derrière le Prieuré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage-Rive Gauche de la Somme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lignières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Martilly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Remembrement",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Tous Vents",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Trefcon a Tertry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Marine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Potière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crouens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Dix Septs Settiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Foulons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Morts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sablons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin dit de la Tour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Patis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val aux Lépreux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit Laie du Coquerel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Bois-de-Cise à Ault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coulée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EV 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Grande Allée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Traverse du Ponthieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Trait d'Union",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Alfred Manessier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raid Parmentier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Blanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Forest-Montiers à Canchy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Milieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Travers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Falaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Célestins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Monts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Canal de Transit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle de la Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Tour de Ville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Raid Parmentier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Photographe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière de la Mare Hannetin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière des Grands Hêtres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière des Vieux Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière du Gros Chêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tranchée des Enclaves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traverse du Ponthieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Véloroute Vallée de Somme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Véloroute de l'Airaine",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
