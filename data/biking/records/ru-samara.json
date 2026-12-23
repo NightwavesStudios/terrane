@@ -1,0 +1,109 @@
+{
+ "regionId": "ru-samara",
+ "region": "Samara",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  51.7594,
+  47.94512,
+  54.67635,
+  52.53853
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-samara-samara",
+   "slug": "ru-samara-samara",
+   "name": "Samara",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-samara-trail-abb3a3ab",
+   "slug": "trail-abb3a3ab",
+   "name": "Дёрт",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Samara",
+   "parentAreaId": "ru-samara-samara",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 2.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Samara, MTB scale 3, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ru-samara-8",
+   "slug": "8",
+   "name": "Спуск от канатки в 8-му дому",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Samara",
+   "parentAreaId": "ru-samara-samara",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Samara, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Подъездная дорога к пруду Любимый №1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

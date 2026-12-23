@@ -1,0 +1,131 @@
+{
+ "regionId": "ru-perm",
+ "region": "Perm'",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  56.09957,
+  51.77423,
+  61.68218,
+  59.47237
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-perm-perm",
+   "slug": "ru-perm-perm",
+   "name": "Perm'",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-perm-33",
+   "slug": "33",
+   "name": "33 горки",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Perm'",
+   "parentAreaId": "ru-perm-perm",
+   "routes": [
+    "33 горки"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Perm', difficulty not published, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ru-perm-trail-d4a23246",
+   "slug": "trail-d4a23246",
+   "name": "Лайм",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Perm'",
+   "parentAreaId": "ru-perm-perm",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "6"
+    ]
+   },
+   "lengthKm": 5.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Perm', MTB scale 0, 5.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "6 km",
+   "parent": "Perm'",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "4 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Лыжня пгт. Ува. Длина 6км",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

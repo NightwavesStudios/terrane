@@ -1,0 +1,149 @@
+{
+ "regionId": "ru-novgorod",
+ "region": "Novgorod",
+ "country": "Russia",
+ "trails": [
+  {
+   "id": "ru-novgorod-track-land-road",
+   "slug": "track-land-road",
+   "name": "track/land road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Novgorod",
+   "parentAreaId": "ru-novgorod-novgorod",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Novgorod, difficulty not published, 4.1 km.",
+   "accessSourceId": "osm",
+   "regionId": "ru-novgorod",
+   "region": "Novgorod",
+   "country": "Russia",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 33.0347,
+    "lat": 58.3016
+   },
+   "geometryFile": "ru-novgorod.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  },
+  {
+   "id": "ru-novgorod-trail-eabac860",
+   "slug": "trail-eabac860",
+   "name": "На боры",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Novgorod",
+   "parentAreaId": "ru-novgorod-novgorod",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Novgorod, MTB scale 2, 1.5 km.",
+   "accessSourceId": "osm",
+   "regionId": "ru-novgorod",
+   "region": "Novgorod",
+   "country": "Russia",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 33.41925,
+    "lat": 58.35875
+   },
+   "geometryFile": "ru-novgorod.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "ru-novgorod-novgorod",
+   "slug": "ru-novgorod-novgorod",
+   "name": "Novgorod",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "ru-novgorod",
+   "region": "Novgorod",
+   "country": "Russia"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "очень плохая дорога 1.5км",
+   "region": "Novgorod",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

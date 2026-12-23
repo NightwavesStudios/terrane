@@ -1,0 +1,77 @@
+{
+ "regionId": "ru-vologda",
+ "region": "Vologda",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  58.49023,
+  34.7299,
+  61.59443,
+  47.13669
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-vologda-vologda",
+   "slug": "ru-vologda-vologda",
+   "name": "Vologda",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-vologda-trail-f6748c9b",
+   "slug": "trail-f6748c9b",
+   "name": "аллея Сказок",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vologda",
+   "parentAreaId": "ru-vologda-vologda",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Vologda, difficulty not published, 2.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "очень плохая дорога 1.5км",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

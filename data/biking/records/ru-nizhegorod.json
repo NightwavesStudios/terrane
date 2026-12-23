@@ -1,0 +1,47 @@
+{
+ "regionId": "ru-nizhegorod",
+ "region": "Nizhegorod",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  54.47104,
+  41.78167,
+  58.08922,
+  47.76848
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "1-я линия",
+   "parent": "Nizhegorod",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Объезд лесовозок Карасьяр - Бурлацкое",
+   "parent": "lmn",
+   "lengthKm": 1.24,
+   "reason": "same name as Nizhegorod"
+  },
+  {
+   "name": "улица 8 Марта",
+   "parent": "Nizhegorod",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Зелёная улица",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

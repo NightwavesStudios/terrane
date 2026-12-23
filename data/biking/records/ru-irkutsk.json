@@ -1,0 +1,43 @@
+{
+ "regionId": "ru-irkutsk",
+ "region": "Irkutsk",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  51.13187,
+  95.65311,
+  64.29972,
+  119.13281
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Байкальская тропа 3",
+   "parent": "Irkutsk",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Байкальская тропа 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Байкальская тропа 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Первый мост",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

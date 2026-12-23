@@ -1,0 +1,109 @@
+{
+ "regionId": "ru-novgorod",
+ "region": "Novgorod",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  56.93063,
+  29.65341,
+  59.43214,
+  36.23741
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-novgorod-novgorod",
+   "slug": "ru-novgorod-novgorod",
+   "name": "Novgorod",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-novgorod-track-land-road",
+   "slug": "track-land-road",
+   "name": "track/land road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Novgorod",
+   "parentAreaId": "ru-novgorod-novgorod",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Novgorod, difficulty not published, 4.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ru-novgorod-trail-eabac860",
+   "slug": "trail-eabac860",
+   "name": "На боры",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Novgorod",
+   "parentAreaId": "ru-novgorod-novgorod",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Novgorod, MTB scale 2, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "очень плохая дорога 1.5км",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

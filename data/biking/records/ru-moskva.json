@@ -1,0 +1,100 @@
+{
+ "regionId": "ru-moskva",
+ "region": "Moskva",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  54.99082,
+  36.90434,
+  56.05964,
+  37.88855
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-moskva-moskva",
+   "slug": "ru-moskva-moskva",
+   "name": "Moskva",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-moskva-trail-11e5acaa",
+   "slug": "trail-11e5acaa",
+   "name": "Удав",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Moskva",
+   "parentAreaId": "ru-moskva-moskva",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "0+",
+     "1",
+     "1+",
+     "2",
+     "5"
+    ]
+   },
+   "lengthKm": 3.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Moskva, MTB scale 2, 3.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Istra ZVI Duhanino track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Азимут 44",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Коньковая трасса ДЮСШ№43 \"Аннинская пятерка\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Трасса СДЮШОР \"Буревестник-ЮМ\" (5 км)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

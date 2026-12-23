@@ -1,0 +1,80 @@
+{
+ "regionId": "ru-tatarstan",
+ "region": "Tatarstan",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  53.96916,
+  47.2419,
+  56.6761,
+  54.23093
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-tatarstan-tatarstan",
+   "slug": "ru-tatarstan-tatarstan",
+   "name": "Tatarstan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-tatarstan-trail-0d7a509d",
+   "slug": "trail-0d7a509d",
+   "name": "\u041a\u041a",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tatarstan",
+   "parentAreaId": "ru-tatarstan-tatarstan",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 6.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Tatarstan, MTB scale 1, 6.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}
