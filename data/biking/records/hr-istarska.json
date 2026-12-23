@@ -1,0 +1,550 @@
+{
+ "regionId": "hr-istarska",
+ "region": "Istarska",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.77241,
+  13.50147,
+  45.51423,
+  14.23468
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 42 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "hr-istarska-istarska",
+   "slug": "hr-istarska-istarska",
+   "name": "Istarska",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hr-istarska-mala-ucka-tunel",
+   "slug": "mala-ucka-tunel",
+   "name": "Mala Učka - Tunel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Istarska",
+   "parentAreaId": "hr-istarska-istarska",
+   "routes": [
+    "Učka bike 8"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Istarska, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hr-istarska-put-za-malu-ucku",
+   "slug": "put-za-malu-ucku",
+   "name": "Put za Malu Učku",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Istarska",
+   "parentAreaId": "hr-istarska-istarska",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Istarska, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hr-istarska-r-p-o",
+   "slug": "r-p-o",
+   "name": "R.P.O.",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Istarska",
+   "parentAreaId": "hr-istarska-istarska",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "1+",
+     "2",
+     "2+",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 3.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Istarska, MTB scale 2, 3.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brest",
+   "parent": "Istarska",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Brky Man MTB trail",
+   "parent": "Istarska",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Dirt Track",
+   "parent": "Istarska",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Drenjule",
+   "parent": "Istarska",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Flow King MTB trail",
+   "parent": "Istarska",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Gimnastička ulica",
+   "parent": "Istarska",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Grotte MTB Trail",
+   "parent": "Istarska",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Grožnjan",
+   "parent": "Istarska",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Hidden MTB Trail",
+   "parent": "Istarska",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "IN THE BUSH",
+   "parent": "Istarska",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Jump Line MTB Trail",
+   "parent": "Istarska",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Kosti i Koža",
+   "parent": "Istarska",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Kućiči",
+   "parent": "Istarska",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "LAZY BOY",
+   "parent": "Istarska",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Misfit line MTB trail",
+   "parent": "Istarska",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Montenetska ulica",
+   "parent": "Istarska",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Montiron",
+   "parent": "Istarska",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Njive",
+   "parent": "Istarska",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Obala 154. brigade Hrvatske vojske",
+   "parent": "Istarska",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "PRO Line MTB trail",
+   "parent": "Istarska",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pashareta",
+   "parent": "Istarska",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pješačka staza",
+   "parent": "Istarska",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Polari",
+   "parent": "Istarska",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Put za kanalić",
+   "parent": "Istarska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Radovica",
+   "parent": "Istarska",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rocky MTB Trail",
+   "parent": "Istarska",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rocky garden",
+   "parent": "Istarska",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Romanija",
+   "parent": "Istarska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tablić",
+   "parent": "Istarska",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Toreto",
+   "parent": "Istarska",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ulica Brig",
+   "parent": "Istarska",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Ulica Rapska Via Arbe",
+   "parent": "Istarska",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Velika Radovica",
+   "parent": "Istarska",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Vernalska",
+   "parent": "Istarska",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Vojak - Poklon",
+   "parent": "Istarska",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Wild Ride MTB Trail",
+   "parent": "Istarska",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Zufahrt zu Ranch Istra Star",
+   "parent": "Istarska",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Zufahrt zur Ranch Istra Star",
+   "parent": "Istarska",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "porec trail tunel pipeline",
+   "parent": "Istarska",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "uvala - funtana",
+   "parent": "Istarska",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "141 Sv. Stipan trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "202",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "213",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BACK TO HEAVEN",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Babewatch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bijela Uvala - Funtana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bumbiste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dvigrad-Lim stara cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ESPRESSO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Espresso MTB trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FAMILY BIKE TRAIL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuškulinka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HIGHLANDER",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalčini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karše",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LPP",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ladićevi krugi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lovranska Draga - Mala Učka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MARO ADVENTURE TRAIL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Markov brig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montixel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Naturalis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parenzana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poklon - Liganj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put za Učku",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runjacica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SCORPION",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Selo-Varoš",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shanshar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Srna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Standar 2 Sea MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza dinosaura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stope dinosaura 65.-145 mil. g.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sv. Jebem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulica Mirna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Velog Jože",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veprinačka cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Šetalište Franje Nefata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Škrile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Štrika - Ferata",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

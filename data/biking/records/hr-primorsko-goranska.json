@@ -1,0 +1,408 @@
+{
+ "regionId": "hr-primorsko-goranska",
+ "region": "Primorsko-Goranska",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.48224,
+  14.11622,
+  45.66781,
+  15.2344
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 49 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "hr-primorsko-goranska-primorsko-goranska",
+   "slug": "hr-primorsko-goranska-primorsko-goranska",
+   "name": "Primorsko-Goranska",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hr-primorsko-goranska-r-p-o",
+   "slug": "r-p-o",
+   "name": "R.P.O.",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Primorsko-Goranska",
+   "parentAreaId": "hr-primorsko-goranska-primorsko-goranska",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "1",
+     "1+",
+     "2",
+     "2+",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 5.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Primorsko-Goranska, MTB scale 2, 5.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hr-primorsko-goranska-veprinacka-cesta",
+   "slug": "veprinacka-cesta",
+   "name": "Veprinačka cesta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Primorsko-Goranska",
+   "parentAreaId": "hr-primorsko-goranska-primorsko-goranska",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 15.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Primorsko-Goranska, MTB scale 0, 15.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brest",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dom Zavižan - Buljevac",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Drenjule",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "IN THE BUSH",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kaciol",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "LAZY BOY",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Poučna staza Sveti Vid - Drvišica",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Pred Franun",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "R.P.O. & G.P.P.",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "R.P.O. / Šetnica \"Radeševo\"",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Stara Karolinska cesta",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tablić",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ulica Mavki",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ulica Placa sveta Petra",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Vojak - Poklon",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "f60",
+   "parent": "Primorsko-Goranska",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5a",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BACK TO HEAVEN",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Babewatch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Backyard trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ESPRESSO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Espresso MTB trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FAMILY BIKE TRAIL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fužine - Jelenje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HIGHLANDER",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LPP",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lisina - Žejane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lovranska Draga - Mala Učka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MARO ADVENTURE TRAIL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB & Hike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mala Učka - Tunel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Markov brig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Njivina - Drivenik",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obala Sveti Benedikta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "POJ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plato Mjeseca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poklon - Liganj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Premužićeva staza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put Medveja - Lovranska Draga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put za Malu Učku",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put za Učku",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R.P.O. / Šetnica \"Jasenovica\" (duža varijanta)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R.T.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radenci– Damelj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rajska cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red circle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SCORPION",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Standar 2 Sea MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza Rimljana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza degenije",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza za Sv. Madalena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza zviri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sv. Jebem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sv. Katarina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trebišća - Sučići",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunel - Tuliševica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turistička",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uvala Petrina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Visoče - Obrš",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zimski put na Zavižan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "peski",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "staza 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Šetalište Dražica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Živenjski Put",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

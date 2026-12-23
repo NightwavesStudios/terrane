@@ -1,0 +1,53 @@
+{
+ "regionId": "hr-dubrovacko-neretvanska",
+ "region": "Dubrovacko-Neretvanska",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  42.41633,
+  16.63168,
+  43.15685,
+  18.49782
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Stari Put",
+   "parent": "Dubrovacko-Neretvanska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Čempresada „Pod Gospu“",
+   "parent": "Dubrovacko-Neretvanska",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Dalmatinerbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Svicarski Put",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulica Hrvatskih domoljuba",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

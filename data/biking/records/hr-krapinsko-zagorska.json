@@ -1,0 +1,166 @@
+{
+ "regionId": "hr-krapinsko-zagorska",
+ "region": "Krapinsko-Zagorska",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  45.91105,
+  15.58988,
+  46.25931,
+  16.25589
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "hr-krapinsko-zagorska-krapinsko-zagorska",
+   "slug": "hr-krapinsko-zagorska-krapinsko-zagorska",
+   "name": "Krapinsko-Zagorska",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hr-krapinsko-zagorska-staza-1",
+   "slug": "staza-1",
+   "name": "Staza 1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Krapinsko-Zagorska",
+   "parentAreaId": "hr-krapinsko-zagorska-krapinsko-zagorska",
+   "routes": [
+    "Šimunska staza"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2;1",
+    "values": [
+     "2;1"
+    ]
+   },
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Krapinsko-Zagorska, MTB scale 2;1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "hr-krapinsko-zagorska-staza-41",
+   "slug": "staza-41",
+   "name": "Staza 41",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Krapinsko-Zagorska",
+   "parentAreaId": "hr-krapinsko-zagorska-krapinsko-zagorska",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Krapinsko-Zagorska, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "44",
+   "parent": "Krapinsko-Zagorska",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Staza do Dedeka i Babice",
+   "parent": "Krapinsko-Zagorska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "DH Ivanščica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kajbumščakov put",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marijanski hodočasnički put",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pl.put G.Jesenje - Pl.Dom Strahinjščica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planinarska staza 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podgora - Jelenske Pećine - Pl.dom Strahinjščica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Put Hornjak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza 25",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staza 43",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tonček",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Točkica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vučje jame",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

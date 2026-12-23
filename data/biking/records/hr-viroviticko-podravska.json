@@ -1,0 +1,51 @@
+{
+ "regionId": "hr-viroviticko-podravska",
+ "region": "Viroviticko-Podravska",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  45.4702,
+  17.13232,
+  45.98464,
+  18.08322
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "9A4D",
+   "parent": "Viroviticko-Podravska",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rimska park šuma",
+   "parent": "Viroviticko-Podravska",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "XC Saran",
+   "parent": "Viroviticko-Podravska",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Cremušina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "XS Saran",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

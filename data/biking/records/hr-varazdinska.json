@@ -1,0 +1,127 @@
+{
+ "regionId": "hr-varazdinska",
+ "region": "Varaždinska",
+ "country": "Croatia",
+ "generated": "2026-12-23",
+ "bbox": [
+  46.01259,
+  15.87932,
+  46.39471,
+  16.7743
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "hr-varazdinska-varazdinska",
+   "slug": "hr-varazdinska-varazdinska",
+   "name": "Varaždinska",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hr-varazdinska-podgora-jelenske-pecine-pl-dom-strahinjscica",
+   "slug": "podgora-jelenske-pecine-pl-dom-strahinjscica",
+   "name": "Podgora - Jelenske Pećine - Pl.dom Strahinjščica",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Varaždinska",
+   "parentAreaId": "hr-varazdinska-varazdinska",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Varaždinska, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brana Kučan Ludbreški",
+   "parent": "Varaždinska",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Mini dh staza",
+   "parent": "Varaždinska",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Staza do Dedeka i Babice",
+   "parent": "Varaždinska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ulica Vladimira Nazora",
+   "parent": "Varaždinska",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "DH Ivanščica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dravski kanal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kajbumščakov put",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marijanski hodočasnički put",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pl.put G.Jesenje - Pl.Dom Strahinjščica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "f",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
