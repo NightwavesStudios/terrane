@@ -1,0 +1,92 @@
+{
+ "regionId": "ru-rostov",
+ "region": "Rostov",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  45.94681,
+  38.18871,
+  50.22634,
+  44.33438
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-rostov-rostov",
+   "slug": "ru-rostov-rostov",
+   "name": "Rostov",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-rostov-trail-0a7c71e4",
+   "slug": "trail-0a7c71e4",
+   "name": "\u0421\u043f\u0443\u0441\u043a \u043a \u043f\u043b\u044f\u0436\u0443",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rostov",
+   "parentAreaId": "ru-rostov-rostov",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "3"
+    ]
+   },
+   "lengthKm": 3.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rostov, MTB scale 0, 3.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1-\u044f \u041f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0441\u0442\u0432\u0435\u043d\u043d\u0430\u044f \u0443\u043b\u0438\u0446\u0430",
+   "parent": "Rostov",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "19-\u044f \u0443\u043b\u0438\u0446\u0430",
+   "parent": "Rostov",
+   "lengthKm": 0.06,
+   "reason": "length"
+  }
+ ]
+}

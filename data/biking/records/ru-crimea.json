@@ -1,0 +1,63 @@
+{
+ "regionId": "ru-crimea",
+ "region": "Crimea",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.38105,
+  32.48162,
+  46.21811,
+  36.63836
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "130/134/137",
+   "parent": "Crimea",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "166",
+   "parent": "Crimea",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "18",
+   "parent": "Crimea",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "54",
+   "parent": "Crimea",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Узеньбашская тропа",
+   "parent": "lwn",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "190",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Байраклы",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

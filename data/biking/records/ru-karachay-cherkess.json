@@ -1,0 +1,114 @@
+{
+ "regionId": "ru-karachay-cherkess",
+ "region": "Karachay-Cherkess",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  43.18057,
+  40.68997,
+  44.49475,
+  42.68321
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-karachay-cherkess-karachay-cherkess",
+   "slug": "ru-karachay-cherkess-karachay-cherkess",
+   "name": "Karachay-Cherkess",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-karachay-cherkess-dh",
+   "slug": "dh",
+   "name": "DH",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karachay-Cherkess",
+   "parentAreaId": "ru-karachay-cherkess-karachay-cherkess",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 1.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Karachay-Cherkess, MTB scale 3, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ru-karachay-cherkess-trail-68f1cb74",
+   "slug": "trail-68f1cb74",
+   "name": "\u041b\u0438\u0444\u0442",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karachay-Cherkess",
+   "parentAreaId": "ru-karachay-cherkess-karachay-cherkess",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 6.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Karachay-Cherkess, MTB scale 2, 6.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

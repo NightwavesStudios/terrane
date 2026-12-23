@@ -1,0 +1,79 @@
+{
+ "regionId": "ru-sevastopol",
+ "region": "Sevastopol",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  44.39797,
+  33.3711,
+  44.85247,
+  33.85207
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-sevastopol-sevastopol",
+   "slug": "ru-sevastopol-sevastopol",
+   "name": "Sevastopol",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-sevastopol-manshteinivska-road",
+   "slug": "manshteinivska-road",
+   "name": "\u041c\u0430\u043d\u0448\u0442\u0435\u0439\u043d\u043e\u0432\u0441\u043a\u0430\u044f \u0434\u043e\u0440\u043e\u0433\u0430",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sevastopol",
+   "parentAreaId": "ru-sevastopol-sevastopol",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sevastopol, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "18",
+   "parent": "Sevastopol",
+   "lengthKm": 0.07,
+   "reason": "length"
+  }
+ ]
+}

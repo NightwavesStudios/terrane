@@ -1,0 +1,108 @@
+{
+ "regionId": "ru-kursk",
+ "region": "Kursk",
+ "country": "Russia",
+ "trails": [
+  {
+   "id": "ru-kursk-trail-c57afda4",
+   "slug": "trail-c57afda4",
+   "name": "На Ивановку",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kursk",
+   "parentAreaId": "ru-kursk-kursk",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 7.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kursk, MTB scale 2, 8.0 km.",
+   "accessSourceId": "osm",
+   "regionId": "ru-kursk",
+   "region": "Kursk",
+   "country": "Russia",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 38.07265,
+    "lat": 52.34586
+   },
+   "geometryFile": "ru-kursk.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "ru-kursk-kursk",
+   "slug": "ru-kursk-kursk",
+   "name": "Kursk",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "ru-kursk",
+   "region": "Kursk",
+   "country": "Russia"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Песковская/ПТУ 21",
+   "region": "Kursk",
+   "parentArea": "Kursk",
+   "lengthKm": 0.33,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "тропа 2",
+   "region": "Kursk",
+   "parentArea": "Kursk",
+   "lengthKm": 0.26,
+   "reasons": [
+    "length"
+   ]
+  }
+ ]
+}

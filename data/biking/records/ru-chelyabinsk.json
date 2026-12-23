@@ -1,0 +1,78 @@
+{
+ "regionId": "ru-chelyabinsk",
+ "region": "Chelyabinsk",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  51.99261,
+  57.13629,
+  56.37578,
+  63.34035
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-chelyabinsk-chelyabinsk",
+   "slug": "ru-chelyabinsk-chelyabinsk",
+   "name": "Chelyabinsk",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-chelyabinsk-trail-d3036da9",
+   "slug": "trail-d3036da9",
+   "name": "\u043f\u043e\u043b\u0435\u0432\u0430\u044f",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Chelyabinsk",
+   "parentAreaId": "ru-chelyabinsk-chelyabinsk",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 8.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Chelyabinsk, MTB scale 3, 8.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

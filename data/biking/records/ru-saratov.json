@@ -1,0 +1,103 @@
+{
+ "regionId": "ru-saratov",
+ "region": "Saratov",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  49.80967,
+  42.47961,
+  52.81011,
+  50.7945
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-saratov-saratov",
+   "slug": "ru-saratov-saratov",
+   "name": "Saratov",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-saratov-no1",
+   "slug": "no1",
+   "name": "\u041f\u043e\u0434\u044a\u0435\u0437\u0434\u043d\u0430\u044f \u0434\u043e\u0440\u043e\u0433\u0430 \u043a \u043f\u0440\u0443\u0434\u0443 \u041b\u044e\u0431\u0438\u043c\u044b\u0439 \u21161",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saratov",
+   "parentAreaId": "ru-saratov-saratov",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Saratov, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ru-saratov-trail-23b95ec0",
+   "slug": "trail-23b95ec0",
+   "name": "\u043f\u0441\u0438\u0445\u043e\u0442\u0440\u0435\u0439\u043b",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saratov",
+   "parentAreaId": "ru-saratov-saratov",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Saratov, MTB scale 1, 2.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

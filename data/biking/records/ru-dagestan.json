@@ -1,0 +1,89 @@
+{
+ "regionId": "ru-dagestan",
+ "region": "Dagestan",
+ "country": "Russia",
+ "generated": "2026-12-23",
+ "bbox": [
+  41.19268,
+  45.10498,
+  45.00051,
+  48.57895
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "ru-dagestan-dagestan",
+   "slug": "ru-dagestan-dagestan",
+   "name": "Dagestan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ru-dagestan-trail-26873843",
+   "slug": "trail-26873843",
+   "name": "Мост",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dagestan",
+   "parentAreaId": "ru-dagestan-dagestan",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dagestan, MTB scale 2, 2.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "улица Магомедова Исмаила тупик №1",
+   "parent": "Dagestan",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Маркированный маршрут Rutrail \"Источник Жизни\"",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
