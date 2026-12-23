@@ -1,0 +1,101 @@
+{
+ "regionId": "gb-solihull",
+ "region": "Solihull",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  52.33717,
+  -1.83535,
+  52.49747,
+  -1.61946
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-solihull-solihull",
+   "slug": "gb-solihull-solihull",
+   "name": "Solihull",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-solihull-conker-lane",
+   "slug": "conker-lane",
+   "name": "Conker Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Solihull",
+   "parentAreaId": "gb-solihull-solihull",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Solihull, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bell Walk",
+   "parent": "Solihull",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Hay Lane",
+   "parent": "Solihull",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hockley Heath Dirt Track",
+   "parent": "Solihull",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Parkside",
+   "parent": "Solihull",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Cole Valley Route",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

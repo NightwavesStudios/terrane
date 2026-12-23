@@ -1,0 +1,137 @@
+{
+ "regionId": "gb-derby",
+ "region": "Derby",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  52.84184,
+  -1.54602,
+  52.9378,
+  -1.39712
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-derby-derby",
+   "slug": "gb-derby-derby",
+   "name": "Derby",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-derby-moor-lane",
+   "slug": "moor-lane",
+   "name": "Moor Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Derby",
+   "parentAreaId": "gb-derby-derby",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Derby, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brigmor Walk",
+   "parent": "Derby",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Cloud Trail Greenway",
+   "parent": "Derby",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Compton Close",
+   "parent": "Derby",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Megaloughton Lane",
+   "parent": "Derby",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "No. 22",
+   "parent": "Derby",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Shalfleet Drive",
+   "parent": "Derby",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Watson's Bridge",
+   "parent": "Derby",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "York Bridge",
+   "parent": "Derby",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Derby Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elvaston Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lowes Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sinfin Moor Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

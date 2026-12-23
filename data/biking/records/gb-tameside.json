@@ -1,0 +1,255 @@
+{
+ "regionId": "gb-tameside",
+ "region": "Tameside",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.40921,
+  -2.22543,
+  53.50845,
+  -1.97781
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-tameside-tameside",
+   "slug": "gb-tameside-tameside",
+   "name": "Tameside",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-tameside-coach-road",
+   "slug": "coach-road",
+   "name": "Coach Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tameside",
+   "parentAreaId": "gb-tameside-tameside",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "2"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Tameside, MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-tameside-edge-lane",
+   "slug": "edge-lane",
+   "name": "Edge Lane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tameside",
+   "parentAreaId": "gb-tameside-tameside",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Tameside, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Back Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Boarfold Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Botany Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Byron Way",
+   "parent": "Tameside",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chillington Walk",
+   "parent": "Tameside",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Crowswood Drive",
+   "parent": "Tameside",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Dent Close",
+   "parent": "Tameside",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Gibraltar Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gird Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Granville Street",
+   "parent": "Tameside",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Grey Mare Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Grosvenor Street",
+   "parent": "Tameside",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ladybarn Road",
+   "parent": "Tameside",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Luke Fold",
+   "parent": "Tameside",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Peak Street",
+   "parent": "Tameside",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rayner Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sherwood Street",
+   "parent": "Tameside",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Stott's Lane",
+   "parent": "Tameside",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tamworth Green",
+   "parent": "Tameside",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Tamworth Street",
+   "parent": "Tameside",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Wilmslow Road",
+   "parent": "Tameside",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Beacom Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fallowfield Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorse Hall Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leylands Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollins Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turner Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

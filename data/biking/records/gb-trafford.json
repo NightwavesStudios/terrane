@@ -1,0 +1,134 @@
+{
+ "regionId": "gb-trafford",
+ "region": "Trafford",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.35995,
+  -2.46057,
+  53.45883,
+  -2.3031
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-trafford-trafford",
+   "slug": "gb-trafford-trafford",
+   "name": "Trafford",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-trafford-brookhays-road",
+   "slug": "brookhays-road",
+   "name": "Brookhays Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Trafford",
+   "parentAreaId": "gb-trafford-trafford",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Trafford, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-trafford-dunham-road",
+   "slug": "dunham-road",
+   "name": "Dunham Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Trafford",
+   "parentAreaId": "gb-trafford-trafford",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Trafford, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Barfoot Bridge",
+   "parent": "Trafford",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Daneshill Lane",
+   "parent": "Trafford",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sandy Lane",
+   "parent": "Trafford",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Woodcote Road",
+   "parent": "Trafford",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ashton Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Common Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Metrolink path",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

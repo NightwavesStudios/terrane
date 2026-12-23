@@ -1,0 +1,2148 @@
+{
+ "regionId": "it-padova",
+ "region": "Padova",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  45.09869,
+  11.40074,
+  45.6871,
+  12.20186
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 215 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-padova-padova",
+   "slug": "it-padova-padova",
+   "name": "Padova",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-padova-sui-sentieri-degli-ezzelini",
+   "slug": "sui-sentieri-degli-ezzelini",
+   "name": "Sui Sentieri degli Ezzelini",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Padova",
+   "parentAreaId": "it-padova-padova",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Padova, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-padova-via-san-rocco",
+   "slug": "via-san-rocco",
+   "name": "Via San Rocco",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Padova",
+   "parentAreaId": "it-padova-padova",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Padova, MTB scale 0, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-padova-via-serraglio",
+   "slug": "via-serraglio",
+   "name": "Via Serraglio",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Padova",
+   "parentAreaId": "it-padova-padova",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Padova, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-padova-sentiero-motta-del-diavolo",
+   "slug": "sentiero-motta-del-diavolo",
+   "name": "sentiero Motta del Diavolo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Padova",
+   "parentAreaId": "it-padova-padova",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Padova, IMBA 1, 1.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "-",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Alta Via dei Berici",
+   "parent": "Padova",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Argine Sinistra Tergola",
+   "parent": "Padova",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Calto Callegaro",
+   "parent": "Padova",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclabile Treviso - Ostiglia (ex ferrovia)",
+   "parent": "Padova",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclovia 3 \"ovest\" Centro - Pomari",
+   "parent": "Padova",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "La Via dei Mulini",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "La spada nella Roccia",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lungargine Angelo Donati",
+   "parent": "Padova",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Lungargine Sabbionari",
+   "parent": "Padova",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Lungargine San Lazzaro",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ostiglia - Treviso",
+   "parent": "Padova",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Passaggio L. Boaretto",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passaggio brigata di cavaliera Pozzuolo del Friuli",
+   "parent": "Padova",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Passeggiata Arturo Miolati",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passeggiata Bruno da Longobucco",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Passeggiata Certosa",
+   "parent": "Padova",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Passeggiata Mandria",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Passeggiata della Vecchia Canaletta",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerella",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passerella \"Marona\"",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Passerella Rosa Louise Parks",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso Natura",
+   "parent": "Padova",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso Tergola",
+   "parent": "Padova",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Piazza Anna Frank",
+   "parent": "Padova",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Piazzale di Porta Savonarola",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Piccola Liguria",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Ciclabile Noventa-Vicenza [Tratto Barbarano-Mossano]",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pista ciclo-pedonale di Via Gioacchino Rossini",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pista ciclo-pedonale di Via Tomaso Albinoni",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Benito Daga",
+   "parent": "Padova",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Cervara",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Luigi Gasparini",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte ciclopedonale Benito Daga",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte del Sostegno",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte dell'Arcobaleno",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte della Cagna",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte di Debba",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte di Riva",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte pedonale Benito Daga",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rave",
+   "parent": "Padova",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ripa Lunga",
+   "parent": "Padova",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Riviera del Naviglio",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Monte Venda - Castelnuovo",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Monteortone",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Piccolo Marte",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Vietnam",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero carrabile padre Egidio Ferracin",
+   "parent": "Padova",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del Monte Cinto",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "SingleTrack Fianco Valle S.Giorgio",
+   "parent": "Padova",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Spada nella roccia",
+   "parent": "Padova",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Fontana Piochiosa",
+   "parent": "Padova",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Strada campestre",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Strada degli Spinati",
+   "parent": "Padova",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Strada vicinale del Monte Crocetta",
+   "parent": "Padova",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Tezze sul Brenta",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Track Beatrice",
+   "parent": "Padova",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Troso Steoti",
+   "parent": "Padova",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Adelaide Ristori",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Adria",
+   "parent": "Padova",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Albarella",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alcide de Gasperi",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alessandro Vittoria",
+   "parent": "Padova",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alessandro Volta",
+   "parent": "Padova",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alfonso La Marmora",
+   "parent": "Padova",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Amolaro",
+   "parent": "Padova",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via Antonio Bonardi",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Argine Restara",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Argine d'Adige",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bartolomeo Colleoni",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Benedetto Marcello",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bombica",
+   "parent": "Padova",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bortolina",
+   "parent": "Padova",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bugano",
+   "parent": "Padova",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Burano",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Busa",
+   "parent": "Padova",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ca' Nogara",
+   "parent": "Padova",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Canaceo",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Caorle",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cappello",
+   "parent": "Padova",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via Caselle",
+   "parent": "Padova",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cavour",
+   "parent": "Padova",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Via Certosa",
+   "parent": "Padova",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cima Palon",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Via Comezzara",
+   "parent": "Padova",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cornoleda",
+   "parent": "Padova",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Costalunga Sotto",
+   "parent": "Padova",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Crearo",
+   "parent": "Padova",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via Croce",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Via Decorati al Valore Civile",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Don Sante Ferronato",
+   "parent": "Padova",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Filippo Lippi",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Fontana Maggiore",
+   "parent": "Padova",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Forestana",
+   "parent": "Padova",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Via G. Marchioro",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Gaffarello",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giacomo Nani",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giare",
+   "parent": "Padova",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giuseppe Lorenzoni",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giuseppe Oblach",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giuseppe Verdi",
+   "parent": "Padova",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Guido Marchioro",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Jacopo Crescini",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Jappelli",
+   "parent": "Padova",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lampertico",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lanza",
+   "parent": "Padova",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Luigi Camerini",
+   "parent": "Padova",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via Madonna Addolorata",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Via Maestri del Lavoro",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mandria",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Maria e Pietro Curie",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Marostica",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Maso",
+   "parent": "Padova",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Via Massina",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Molin Cappello",
+   "parent": "Padova",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monfalcone",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monte Cengio",
+   "parent": "Padova",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monte Cimone",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monte Fasolo",
+   "parent": "Padova",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Monte Zattolo",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Montello Secondo Tronco",
+   "parent": "Padova",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Morandi",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mottinello Nuovo",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Muro",
+   "parent": "Padova",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via Muson",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Narni",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Orlando Galante",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pajone",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via Paolo Lioy",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Peron",
+   "parent": "Padova",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pianzio",
+   "parent": "Padova",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pietro Bembo",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pietro Cosma",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pietro Maroncelli",
+   "parent": "Padova",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pietro Martire Vermigli",
+   "parent": "Padova",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pioveghetto",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Piovese",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Polveriera",
+   "parent": "Padova",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Via Primo Maggio",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Punta",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Rampa",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Rana Cà Mori",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Righi",
+   "parent": "Padova",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via Rosa Luxemburg",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sagredo",
+   "parent": "Padova",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via San Giacomo",
+   "parent": "Padova",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via San Giovanni Bosco",
+   "parent": "Padova",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via San Martino",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via San Michele Arcangelo",
+   "parent": "Padova",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Santa Colomba",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sassoni",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Savellon",
+   "parent": "Padova",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Scarantello",
+   "parent": "Padova",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Siracusa",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Solferino",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Spianzana",
+   "parent": "Padova",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tavole",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tergola",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Torre",
+   "parent": "Padova",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tre Ponti",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Valdobbiadene",
+   "parent": "Padova",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Valle del Podestà",
+   "parent": "Padova",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vallorona",
+   "parent": "Padova",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via Venda",
+   "parent": "Padova",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vigonovese",
+   "parent": "Padova",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vittoria Aganoor",
+   "parent": "Padova",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Via Zane",
+   "parent": "Padova",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via argine sinistro Idrovia",
+   "parent": "Padova",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Salesiani",
+   "parent": "Padova",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Salici",
+   "parent": "Padova",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Soranzo",
+   "parent": "Padova",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Portello",
+   "parent": "Padova",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Prà Carion",
+   "parent": "Padova",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via dell'Eremo",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via dell'Opificio",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via della Busa",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle risorgive",
+   "parent": "Padova",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Viale dei Giardini",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Vicinale Montanella",
+   "parent": "Padova",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Forno",
+   "parent": "Padova",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo G. Pesce",
+   "parent": "Padova",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Monte Bianco",
+   "parent": "Padova",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Primo Pasquatto",
+   "parent": "Padova",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Rotonda",
+   "parent": "Padova",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo San Pio X",
+   "parent": "Padova",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo delle Acacie",
+   "parent": "Padova",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Vs. Grotta del Brojon",
+   "parent": "Padova",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "sentiero 85",
+   "parent": "Padova",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "75",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alla Croce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Betanin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bosco D'oro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile Valsugana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile dei Colli Euganei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile via Morosana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "E 7 Ciclabile Noventa - Vicenza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "E 7 Pista Ciclabile Noventa - Vicenza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ex Cava Fontanafredda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ex strada vicinale Appia Monteroso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guizza - Cammina con noi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "H Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Interpoderale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Marice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Boschetto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Brusegana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Enea Codotto e Luigi Maronese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Gerolamo Rovetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Ponterotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine San Gregorio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Scaricatore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine Terranegra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine dei Barcari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine del Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lungargine del Piovego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parco Comunale Paese - anello superiore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeggiata Bianchini D’Alberigo Giulia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeggiata Cammino dei Giusti del Mondo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeggiata Lazzari Maria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeggiata Leone Romanin-Jacur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeggiata dei Selvatico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passerella sul fiume Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso Cavalli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso ciclabile Muson dei Sassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso ciclabile del Muson dei Sassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso ciclo-pedonale Boscarina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso golenale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso pedonale/ciclabile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pirio-Terre Bianche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Casarotto Renato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Noventa-Vicenza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Renato Casarotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Riviera Berica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Mario Rigoni Stern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ponte dell'Unità d'Italia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandrigo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scajara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Carpiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Carromatto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Cornoleda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Delle Canevete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Delle Piane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Mario Pellizzari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Monticelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Percorso Natura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Silvano Furlan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Villa Draghi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Zuccheriei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dee Teste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero degli Ezzelini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei Sengiari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Giubileo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Monte Ricco e del Monte Castello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero della Croce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero della Nova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero della Pace (rambo)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero della Tornassa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero delle Are",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero n°1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero n°4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sette guadi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Arginale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada False",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Ponte del Marchese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dee Cree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Masarini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Vegnae",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Cresolella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Mura di Valpantana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada militare Carletti - Valdilonte - Torreselle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terre Bianche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trodo dell'Orco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troso del Corno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Adige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Agora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Anesolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Basso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Destro Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Destro Volta del Merlo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Destro del Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Destro del Piovego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Sinistro Frassine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Sinistro del Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine Sinistro del Piovego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Argine sinistro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Asconio Pediano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bandi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bella Pai - sentiero 85",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bettin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Boscalbò",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bosco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Brecale alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Brenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Burchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ca' Erizzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Calti Pendice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Calto Boccale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Casa Velo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Castagarola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Castagnarola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Castellana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cava delle more",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cavin del Dò",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cicogna Pirio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Circuito Monterosso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cogolo Sinistro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Colombara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Commenda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Confini Monteortone Monterosso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Correzzola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Costa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crearon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cà Barbaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dea Santa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dolza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ferdinando Maria Mantovani",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Frattesina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Giarretta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Giovanni Boccaccio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Gorzone Destro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Gorzone Destro Inferiore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Granza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Guglielmo Oberdan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lago di Fimon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lanzi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lispida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Longa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Madonnetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Malusà",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Melia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mocenighe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monte Bandiera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monte Calbarina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monte Pasubio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Montenovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monti Comunali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monticelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mortisia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Moschine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muson dei Sassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Nonea Ovest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Palazzina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Palazzo del Principe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Paoloni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Passo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pastorie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pedevenda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pegorile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pelosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pergoletti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pietro Mascagni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Piombà",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pirio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pissotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ponticelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pozzoveggiani",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Regola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rettilineo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Robert Baden Powell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Roma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Salarola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Antonio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Bernardino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Santa Tecla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Selva Bassa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Selvapiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sermondi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Stangarda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Storte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Strenghe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tramontana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ugo Foscolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valdissera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ventotto Aprile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vetrego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Viasana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vicinale Tergolina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Zigaraga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Zuccheo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via degli Ulivi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Mulini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Savonarola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Carmine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Porto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Santo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Valle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Cave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Pastorie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via monte Scardon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vicolo Ponte delle Grazie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vietnam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "cammina con noi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ciclabile Ostiglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ciclovia via postumia levante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "della Forestale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "percorso naturalistico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "strada Contarina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via Trespole",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

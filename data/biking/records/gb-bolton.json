@@ -1,0 +1,161 @@
+{
+ "regionId": "gb-bolton",
+ "region": "Bolton",
+ "country": "United Kingdom",
+ "generated": "2026-12-22",
+ "bbox": [
+  53.53434,
+  -2.55891,
+  53.64412,
+  -2.33547
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-22"
+ },
+ "areas": [
+  {
+   "id": "gb-bolton-bolton",
+   "slug": "gb-bolton-bolton",
+   "name": "Bolton",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "gb-bolton-bentley-hall-road",
+   "slug": "bentley-hall-road",
+   "name": "Bentley Hall Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bolton",
+   "parentAreaId": "gb-bolton-bolton",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bolton, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-bolton-kirklees-trail",
+   "slug": "kirklees-trail",
+   "name": "Kirklees Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bolton",
+   "parentAreaId": "gb-bolton-bolton",
+   "routes": [
+    "6"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bolton, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "gb-bolton-outwood-trail",
+   "slug": "outwood-trail",
+   "name": "Outwood Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bolton",
+   "parentAreaId": "gb-bolton-bolton",
+   "routes": [
+    "6"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bolton, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bridge Street",
+   "parent": "Bolton",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Brownlow Road",
+   "parent": "Bolton",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Fold Road",
+   "parent": "Bolton",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Irwell Sculpture Trail",
+   "parent": "Bolton",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ox Hey Lane",
+   "parent": "Bolton",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Dobb Brow Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
