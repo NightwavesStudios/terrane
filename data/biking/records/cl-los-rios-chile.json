@@ -1,0 +1,53 @@
+{
+ "regionId": "cl-los-rios-chile",
+ "region": "Los Ríos (Chile)",
+ "country": "Chile",
+ "generated": "2026-12-23",
+ "bbox": [
+  -40.6756,
+  -73.74865,
+  -39.36426,
+  -71.61663
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino no apto para autos",
+   "parent": "Los Ríos (Chile)",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Los Notros (viejo)",
+   "parent": "Los Ríos (Chile)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Acceso Camping lago Queñi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Estero Mocho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trekking Fundo Llancahue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "a Playa Colun",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "regionId": "br-sao-paulo",
+ "region": "São Paulo",
+ "country": "Brazil",
+ "generated": "2026-12-23",
+ "bbox": [
+  -25.30732,
+  -53.16796,
+  -19.78076,
+  -44.162
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 119 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "br-sao-paulo-sao-paulo",
+   "slug": "br-sao-paulo-sao-paulo",
+   "name": "São Paulo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "br-sao-paulo-estrada-real",
+   "slug": "estrada-real",
+   "name": "Estrada Real",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "São Paulo",
+   "parentAreaId": "br-sao-paulo-sao-paulo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in São Paulo, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "br-sao-paulo-trilha-de-ligacao",
+   "slug": "trilha-de-ligacao",
+   "name": "Trilha de ligação",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "São Paulo",
+   "parentAreaId": "br-sao-paulo-sao-paulo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in São Paulo, IMBA 3, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acesso Alternativo Pilar Central",
+   "parent": "São Paulo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Acesso Escada Col",
+   "parent": "São Paulo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Acesso Rotatória-Cerrado",
+   "parent": "São Paulo",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Acesso Vias Face Norte",
+   "parent": "São Paulo",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Alameda Onze",
+   "parent": "São Paulo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida Dois",
+   "parent": "São Paulo",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida Rafael Medina",
+   "parent": "São Paulo",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Bambuzal",
+   "parent": "São Paulo",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Bela Casa Ilha Grande",
+   "parent": "São Paulo",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Brejo Sombrio",
+   "parent": "São Paulo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclovia Fábio Ferraz",
+   "parent": "São Paulo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Circuito do Abraão",
+   "parent": "São Paulo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Descida do Katraka",
+   "parent": "São Paulo",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Estrada Francisco Fillet",
+   "parent": "São Paulo",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Estrada do Areiado",
+   "parent": "São Paulo",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Estrada do Vergueiro",
+   "parent": "São Paulo",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ferrovia Rffsa Nob",
+   "parent": "São Paulo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Pinguela",
+   "parent": "São Paulo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Plataforma do trem",
+   "parent": "São Paulo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Pousada Kaphé",
+   "parent": "São Paulo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Antônio Claro",
+   "parent": "São Paulo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rua França",
+   "parent": "São Paulo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Helenira de Rezende",
+   "parent": "São Paulo",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Luiz Demetrio de Araújo",
+   "parent": "São Paulo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Nova Cidade",
+   "parent": "São Paulo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Wladimir",
+   "parent": "São Paulo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Águia Real",
+   "parent": "São Paulo",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa CAIC",
+   "parent": "São Paulo",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa Mauro",
+   "parent": "São Paulo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha Pescadores",
+   "parent": "São Paulo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha Praia Antiguinho",
+   "parent": "São Paulo",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha Praia Ponta Negra",
+   "parent": "São Paulo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha Smurfs",
+   "parent": "São Paulo",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha da Caclhoeira do Tobogã",
+   "parent": "São Paulo",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha da Corredeira da Barragem",
+   "parent": "São Paulo",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha de acesso a Cabeça de Leão",
+   "parent": "São Paulo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha de acesso a cume secundário do Cabeça de Leão",
+   "parent": "São Paulo",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha de acesso ao Cara de Gorila",
+   "parent": "São Paulo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Viela",
+   "parent": "São Paulo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Viela do Coleirinha",
+   "parent": "São Paulo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Vietnã",
+   "parent": "São Paulo",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Zig Zag Serelepe",
+   "parent": "São Paulo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Acesso BTC 452/014",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acesso Setor MG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acesso Trilha dos Jequitibás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acesso a Cachoeira Carmem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acesso à Estrada do Governo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Adelmi Moreira STB-444",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclovia Compartilhada no Exterior do Jardim Botânico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Escada de Pedra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Roça Feia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Divisa Samambaia IFSP",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downhill Itajubá",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Agrícola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Fazenda Itahye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Marcelo Delubio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Municipal Bairro do Saltinho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Municipal Dez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Servidão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Wilame Simões",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada da Fazenda Golfo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada da Limeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada da Vista Alegre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada de Barro das Torres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada de terra secundária",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada do Alto do Alambique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada do Maracaju",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada do sapateiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Face Norte Ana Chata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loteamento de chacaras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "M1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "M1 / M2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "M2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Macuco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ned Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Caminhada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista do Parque da Cidade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pistinha Mountain Bike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio Seco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rota dos Cavaleiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua João Baldi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saraiva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serelepe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serra do Pical",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T16",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T9",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha 6 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha 6km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Bromélia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Cachoeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Cajaíba - Martins de Sá",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Caracoles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Gravatá",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Martins de Sá - Ponta Negra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Pedra que Engole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Pico do Papagaio (T13)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Poço das Orquídeas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Praia Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Praia do Engenho - Praia Grande - Trilha não confiável",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Quebra Gelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Super Jet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Tapiti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha Zé Bonitinho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Banana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Bocaina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Cuca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Divisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Interligação",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Jorgina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Ligia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Piscina Cachadaço",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Raiz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Santanata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha da Unesp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de Caminhada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso a Pedra Assentada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso a Pedra Furada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso a Pedra Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso a Pedra do Bispo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso a Pedra do Papagaio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso ao Abrigo Água Branca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso ao Capim Amarelo via Casa de Pedra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso ao Gorila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso ao Maromba, Maromba Sul e Cabeça de Leão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso ao Pico do Cuscuzeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso ao Três Orelhas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de acesso as Agulhas Negras via Pontão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de ligação da crista da Leoa com Cara de Gorila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de ligação do Cabeça de Leão com a crista da Leoa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de ligação do Cara de Gorila com crista da Leoa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha de ligação do Maromba Sul com a crista da Leoa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Afonso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Ararapira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Chapéu do Bispo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Cocho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Divisor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Forte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Jacu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Limão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Lodo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Mirante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Serrote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Super Vulcão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Telegrafo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Vilão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha dos Brejos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha dos Jequitibás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha dos Torres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha para a Asa de Hermes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha para a Praia do Cachadaço",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha para o Poço do Marimbondo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vale do Pavão - Vale da Grama",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "atalho no caminho do marimbondo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

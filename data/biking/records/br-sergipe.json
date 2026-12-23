@@ -1,0 +1,65 @@
+{
+ "regionId": "br-sergipe",
+ "region": "Sergipe",
+ "country": "Brazil",
+ "generated": "2026-12-23",
+ "bbox": [
+  -11.56891,
+  -38.24484,
+  -9.52681,
+  -36.40807
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Estrada Fazenda Grande",
+   "parent": "Sergipe",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Riacho Piauí",
+   "parent": "Sergipe",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte sobre Riacho Piauí",
+   "parent": "Sergipe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Jane Bonfim",
+   "parent": "Sergipe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida Jacinta Passos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faixa do Pé da Serra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ladeira do Vicente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilha do Aloque",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "regionId": "br-amazonas-brazil",
+ "region": "Amazonas (Brazil)",
+ "country": "Brazil",
+ "generated": "2026-12-23",
+ "bbox": [
+  -9.83795,
+  -73.81234,
+  2.23589,
+  -56.31193
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ramal Betel",
+   "parent": "Amazonas (Brazil)",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Agrião",
+   "parent": "Amazonas (Brazil)",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Estrada UBM",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

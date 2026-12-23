@@ -1,0 +1,51 @@
+{
+ "regionId": "cl-maule",
+ "region": "Maule",
+ "country": "Chile",
+ "generated": "2026-12-23",
+ "bbox": [
+  -36.48547,
+  -72.80431,
+  -34.76087,
+  -70.35733
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino Refugio",
+   "parent": "Maule",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Atajo piedras blancas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Antena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downhill Curepto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Millalemu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Piedras blancas",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

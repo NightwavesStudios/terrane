@@ -1,0 +1,39 @@
+{
+ "regionId": "br-mato-grosso",
+ "region": "Mato Grosso",
+ "country": "Brazil",
+ "generated": "2026-12-23",
+ "bbox": [
+  -18.03161,
+  -61.6113,
+  -7.33914,
+  -50.23572
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Serena",
+   "parent": "Mato Grosso",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Carreador uisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Fazenda 3",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

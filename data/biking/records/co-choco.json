@@ -1,0 +1,41 @@
+{
+ "regionId": "co-choco",
+ "region": "Chocó",
+ "country": "Colombia",
+ "generated": "2026-12-23",
+ "bbox": [
+  3.99464,
+  -77.89584,
+  8.67841,
+  -76.04248
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Puente Colgante",
+   "parent": "Chocó",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Vía Vereda Zungo Cabecera",
+   "parent": "Chocó",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Manantiales a Neblandia",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

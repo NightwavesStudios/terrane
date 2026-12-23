@@ -1,0 +1,33 @@
+{
+ "regionId": "cl-atacama",
+ "region": "Atacama",
+ "country": "Chile",
+ "generated": "2026-12-23",
+ "bbox": [
+  -29.7479,
+  -71.52196,
+  -25.29119,
+  -68.3021
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino Palacio Incaico La Puerta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Ruta C-35 a Centro Metalurgico Viña del Cerro",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

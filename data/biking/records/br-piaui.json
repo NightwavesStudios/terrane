@@ -1,0 +1,63 @@
+{
+ "regionId": "br-piaui",
+ "region": "Piauí",
+ "country": "Brazil",
+ "generated": "2026-12-23",
+ "bbox": [
+  -10.89629,
+  -45.98143,
+  -2.74481,
+  -40.41329
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Rua 17",
+   "parent": "Piauí",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rua 21",
+   "parent": "Piauí",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do campo",
+   "parent": "Piauí",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa Meia Noite",
+   "parent": "Piauí",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Trilha 08",
+   "parent": "Piauí",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Atalho OFF ROAD Campo de Perizes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua 1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
