@@ -1,0 +1,151 @@
+{
+ "regionId": "it-sassari",
+ "region": "Sassari",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  40.30533,
+  8.1338,
+  41.12613,
+  9.28055
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 13 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-sassari-sassari",
+   "slug": "it-sassari-sassari",
+   "name": "Sassari",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-sassari-vecchia-ferrovia-monti-calangianus",
+   "slug": "vecchia-ferrovia-monti-calangianus",
+   "name": "Vecchia Ferrovia Monti-Calangianus",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sassari",
+   "parentAreaId": "it-sassari-sassari",
+   "routes": [
+    "SICAI Ciclo"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 8.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Sassari, difficulty not published, 8.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ippovia",
+   "parent": "Sassari",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Mulinu",
+   "parent": "Sassari",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Vicinale L'Eremittu",
+   "parent": "Sassari",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via Calassini",
+   "parent": "Sassari",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Badde Tolta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclovia della Sardegna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fonte Barca - Logulentu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Furru - Logulentu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prunizzedda _Fonte Barca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero costiero Nurra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Bolostiu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Monte Rasu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via La Talga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Pioppi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Querce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "discesa al 18%",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "logulentu achettas",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

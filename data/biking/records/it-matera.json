@@ -1,0 +1,125 @@
+{
+ "regionId": "it-matera",
+ "region": "Matera",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  40.05553,
+  15.9398,
+  40.83755,
+  16.86328
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-matera-matera",
+   "slug": "it-matera-matera",
+   "name": "Matera",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-matera-aqp-acquedotto-pugliese",
+   "slug": "aqp-acquedotto-pugliese",
+   "name": "AQP - Acquedotto Pugliese",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Matera",
+   "parentAreaId": "it-matera-matera",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 4.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Matera, MTB scale 0, 4.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Via Rovigo",
+   "parent": "Matera",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclabile parallela SC ext. Denora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parco Murgia Timone 001",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quote Selva San Vito - Strada Comunale 49",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SC Mantenera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sant'Andrea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Comunale Esterna Lamalunga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Comunale esterna Pantarosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Carraro di Grotta Caprara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tratturo del Re",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Caprina",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

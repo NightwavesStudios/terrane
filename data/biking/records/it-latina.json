@@ -1,0 +1,814 @@
+{
+ "regionId": "it-latina",
+ "region": "Latina",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  40.78587,
+  12.56002,
+  41.71272,
+  13.87258
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 125 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-latina-latina",
+   "slug": "it-latina-latina",
+   "name": "Latina",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-latina-strada-di-mezzo",
+   "slug": "strada-di-mezzo",
+   "name": "Strada di Mezzo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Latina",
+   "parentAreaId": "it-latina-latina",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Latina, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-latina-via-di-mezzo",
+   "slug": "via-di-mezzo",
+   "name": "Via di Mezzo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Latina",
+   "parentAreaId": "it-latina-latina",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Latina, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "3 Pozzi v",
+   "parent": "Latina",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Antica via Latina",
+   "parent": "Latina",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Appia Antica",
+   "parent": "Latina",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Baretto",
+   "parent": "Latina",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Casermette",
+   "parent": "Latina",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Collegamento",
+   "parent": "Latina",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Collegamento Bartolone - Cona",
+   "parent": "Latina",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "FBI uno",
+   "parent": "Latina",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Fondo Chiuso D",
+   "parent": "Latina",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Fontanone - Valle Vota",
+   "parent": "Latina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "II Traversa Sinistra Fontana Vecchia",
+   "parent": "Latina",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Santissima Cementata",
+   "parent": "Latina",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Bocca del Lupo",
+   "parent": "Latina",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero al braccio di molella",
+   "parent": "Latina",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero dei Ciclamini",
+   "parent": "Latina",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del Brecciaro",
+   "parent": "Latina",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Sterrato campo sportivo",
+   "parent": "Latina",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Via Afan de Rivera",
+   "parent": "Latina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Camillo Benso Conte di Cavour",
+   "parent": "Latina",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Colle Catilina",
+   "parent": "Latina",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Colle Rosso",
+   "parent": "Latina",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Foresta Esterna - Sentiero Fontana della Foresta",
+   "parent": "Latina",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ninfa",
+   "parent": "Latina",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via Piana",
+   "parent": "Latina",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via Rava di San Domenico",
+   "parent": "Latina",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Valle Imperiale",
+   "parent": "Latina",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Valle del Canneto",
+   "parent": "Latina",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via degli Angeli",
+   "parent": "Latina",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Guitti",
+   "parent": "Latina",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle Vetrine e Pedicante",
+   "parent": "Latina",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via di Perino",
+   "parent": "Latina",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "antignana",
+   "parent": "Latina",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "fota",
+   "parent": "Latina",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "tunnel sotto Via Scafa",
+   "parent": "Latina",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "variante Forcola",
+   "parent": "Latina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Acquedotto Monte D'oro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antica via Mutaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antica via del Porto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arrestino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bellasignora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bottini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calvario",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canale San Vito Superiore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Case Murate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Comuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contrada Colle del Poce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coste Vecchie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Decamerone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FBI - Robruce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FBI Quattro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FBI due",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Facciata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fbi tre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forcola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forme D'Aquino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Francigena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Francolane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Giro del Campo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Scalelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Longara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lucini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "M.te Lupone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mammolini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mammolini A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mancinella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mola della terra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera Fonnone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muriadora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picchio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piccolo Lusia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Vittime della Strada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista dei tassi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raccordo Terme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rapaci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SB1-bis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sbote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Campo di Segni - Campo di Montelanico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Fortino di Guardia Orlando (numero 8)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Fosso dello Zepparo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Gliu Murigl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Grottino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Lestra di Femmina Morta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Mastronardi-ponte Acquacampania",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Per Sant'Onofrio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Piscinozzi Tranquillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Ponte Garigliano-Ponte Mutaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Posillipo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero San Giovanni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero San Nestore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Sant'Anna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Santa Scolastica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Storico per Montecassino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero al pietrone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero da Valico di Monte Dragone Carbonaro a ruderi di San Vitale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei Giganti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dei ciclisti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Corvo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Grottino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Mandrone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dell'eucalipteto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero di Porto Cofaniello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero didattico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero lungo obliquo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero per Molella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero per la spiaggetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero rurale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silici",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Albaneta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Astura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Imperatore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Interrotta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Lungocanale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Pantano d'Inferno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Terza del Piglio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dei Bufali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada dello Sfilo di Giove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valle Gaetana - Monte Fammera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante Campo di Segni - Fosse di Cori",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante grottino senza uscita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante per Molella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vecchia Norma Cori dei Cavallari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Venghi Dotto'",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Appia Antica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Calamete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Calanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cavallo Bianco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Collemezzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Epitaffio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fettuccia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fratelli Rossi Bartolomeo e Giovanbattista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Galleria Mont'Orso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ietta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via La Serra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via La Voglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Macchione",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Madonna dei Monti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marinaranne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Paiolana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Santa Maria Goretti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Spadelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Torre Canneto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vallaurea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Velosca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Tagliato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via per Forcella di Fraile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "XC AQUINO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zona Archeologica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "cammino delle abbazie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ciclabile da Via Ausonia a Sentiero Mastronardi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "lungofiume rapido",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "s. Monte Camarda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "semprevisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero Belvedere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero della statua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero lungo lago",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via francigena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via panocchiaro",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

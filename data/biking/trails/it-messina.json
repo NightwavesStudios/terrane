@@ -1,0 +1,801 @@
+{
+ "regionId": "it-messina",
+ "region": "Messina",
+ "country": "Italy",
+ "trails": [
+  {
+   "id": "it-messina-sentiero-monte-nero",
+   "slug": "sentiero-monte-nero-it-messina",
+   "name": "Sentiero Monte Nero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Messina",
+   "parentAreaId": "it-messina-messina",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Messina, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm",
+   "regionId": "it-messina",
+   "region": "Messina",
+   "country": "Italy",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 15.02391,
+    "lat": 37.81515
+   },
+   "geometryFile": "it-messina.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "it-messina-messina",
+   "slug": "it-messina-messina",
+   "name": "Messina",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "it-messina",
+   "region": "Messina",
+   "country": "Italy"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "ABC-Crupi",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.35,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Cascate Cataolo",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Contrada Fondaco Prete",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.33,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Dorsale Peloritani",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.08,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentiero 701 Pista Altomontana",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.17,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentiero Grotta delle Femmine",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentiero Grotta di Corruccio",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.27,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentiero Musolino - Monte Campone",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentiero Vivaio Ziriò - Croce di Cumia",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.1,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Torrente",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Badessa",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Castello",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.14,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Enrico Toti",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Fabio Filzi",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.07,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Francesco Crispi",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Franceso Baracca",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.08,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Giuseppe Mazzini",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Nazional",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.32,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Via Salita Culia",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Ausonia",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Cairoli",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.05,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Cavour",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.06,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Galileo Galilei",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Gorizia",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.07,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Guglielmo Oberdan",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.06,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Guidonia",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.08,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Manzoni",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.15,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico San Cristoforo",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Torino",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.07,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Trento",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Vico Trieste",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.11,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "variante",
+   "region": "Messina",
+   "parentArea": "Messina",
+   "lengthKm": 0.1,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "716",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Direttissima per Monte Santa Maria",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Discesa per Santo Stefano Briga",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Dorsale - Tipoldo",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Dorsale - Tipoldo e Mili",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Dorsale dei Nebrodi",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Dorsale dei Peloritani",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Passeggiata storico fluviale",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Pista Altomontana Sentiero 701",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Scorciatoia Timparossa",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Candelara",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Castello",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Grotta del Gelo",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Grotta delle Palombe",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Le Gurne dell'Alcantara - Parco Fluviale",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Monte Corruccio",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Monte La Nave",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Monte Piluso",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Monte Pomiciaro",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Pizzo Impegna",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Attilio Conti",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Case La Nave",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Pirao",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Saletti",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Santa Maria",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Sciarelle del Cernaro",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Timparossa",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero Rifugio Trentasalme",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero dell'ABC",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Sentiero guidato Ziriò",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Strada Comunale Cuba",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Strada Provinciale 24/b Antillo-Fondachelli",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Strada Provinciale Agricola Cardone-Portella Vissi-Canigliari",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Strada Provinciale Agricola Pezzolo - Portella Grioli",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Stretto Rocche",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trainara",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Bordonaro - Pizzo Chiarino",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Cavallaro - Persicari",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Cumia - Croce di Cumia",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Fiumedinisi - Strada Militare",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Galafi - Monte Pizzicari",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Lupo - Pizzo Bottino",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera Mandanici - Piano Margi",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trazzera San Paolo",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Verso Monte Ciccia",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Via Contrada San Filippo",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "pista ciclo by etnabikeland",
+   "region": "Messina",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "regionId": "it-siracusa",
+ "region": "Siracusa",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  36.65493,
+  14.77697,
+  37.41184,
+  15.33237
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "ex Via Elorina",
+   "parent": "Siracusa",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Ferla Pedagaggi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Foce Simeto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero ciclopedonale Giarranauti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale Porrello-Ponte Bufali-Ponte Cipolla",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

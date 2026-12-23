@@ -3067,3 +3067,26 @@ Withheld entries this batch, split by reason: **duplicates 4,811, under 0.35 km 
 Totals after batch 124 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **111,028 published trails** (8,366 official, 102,662 map-only), **1,359 riding areas**, **111,949 withheld**, **3,721 sources**. Queue: **4,976 regions — 3,828 done, 0 failed, 1,148 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed.
 
 The crawl finished at 01:21 UTC, after the 00:29 UTC idle hour opened (remote `main` was idle since 23:29 UTC). The commit was pushed once at 01:25 UTC.
+
+## Batch 125: next 45 Italy admin-1 provinces
+
+Remote `main` at the start was `719a0159` (this chat's own batch 124 push at 01:25 UTC), so the idle hour opens at 02:25 UTC.
+
+Batch work: the next 45 entries of the queue in order, from `it-fermo` to `it-olbia-tempio`, all Italy admin-1 provinces (Natural Earth 10m Admin 1): Fermo, Ascoli Piceno, Teramo, Pescara, Chieti, Campobasso, Foggia, Barletta-Andria Trani, Bari (Italy), Brindisi, Lecce, Taranto, Matera, Cosenza, Crotene, Catanzaro, Reggio Calabria, Vibo Valentia, Potenza, Salerno, Napoli, Caserta, Latina, Roma, Viterbo, Grosseto, Livorno, Pisa, Lucca, Massa-Carrara, La Spezia, Genova, Savona, Trapani, Messina, Palermo, Agrigento, Caltanissetta, Ragusa, Siracusa, Catania, Carbonia-Iglesias, Sassari, Nuoro, Olbia-Tempio. The queue next continues at `it-oristrano` in Italy (1,103 still queued).
+
+Official check:
+- **Italy (`it`)** — same check as batch 124: official Italian route-line material (Provincia Autonoma di Bolzano Routes-MTB official MTB routes in the `nord-est` state record; MASE NaturaItalia park itineraries with PERCORSO MTB/GPX) is held in the parent Italy state records `nord-ovest`, `nord-est`, `centro`, `sud` and `isole` and is not republished for the province admin-1 regions. Regional geoportals publish hiking-trail or road-cycle layers inside the parent state areas, not a separate open MTB route-line feed for these provinces; CAI section GPX is community data under ODbL and is not a government source. No separate official route-line feed was found for these provinces; OSM map-only candidates were kept unless the overlap filter matched a parent record.
+
+The crawl started at 01:25 UTC and finished at 03:09 UTC, 45/45 with 0 failed in one run (no restart, no resume). The crawl fetched the 389 MB centro, 427 MB sud, 598 MB nord-ovest and 217 MB isole extracts and deleted them afterwards (1,632 MB deleted). The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+The Italy parent state records (`nord-ovest`, `nord-est`, `centro`, `sud`, `isole`) already hold most OSM trails of these provinces, so the overlap filter withheld 2,577 candidates as duplicates of those records (1,155 matched `centro`, 456 matched `nord-ovest`, 421 matched `sud`, 326 matched `isole`, 104 matched `finale-ligure-italy`, and others shared records). Only trails new to the catalogue were published.
+
+Batch 125 adds **38 published trails (all map-only), 23 riding areas and 45 official-check sources** (one per region). Published trails: Livorno 5, Pisa 4, Lucca 4, Savona 4, Latina 2, Genova 2, and 1 each in Pescara, Campobasso, Foggia, Bari (Italy), Brindisi, Taranto, Matera, Potenza, Caserta, Roma, Viterbo, Grosseto, La Spezia, Messina, Palermo, Ragusa and Sassari. No duplicate slug exists within any region.
+
+Withheld entries this batch, split by reason: **duplicates 2,577, under 0.35 km 955, other reasons 0** (3,532 in total):
+- Duplicates (2,577): OSM candidates that matched existing records at the same name and point — mostly the parent Italy state records `centro` (1,155), `nord-ovest` (456), `sud` (421) and `isole` (326), plus 104 `finale-ligure-italy`, 17 shared `centro` and `nord-ovest`, 12 shared `centro` and `nord-est`, 6 shared `centro` and `isole`, 4 shared `finale-ligure-italy` and `nord-ovest`, 3 shared `nord-ovest` and `sud`, and others from earlier records or an earlier region in this same batch (for example Savona 320, Roma 254, Genova 226, Pisa 156 and Grosseto 146 as reported by the overlap filter, mostly against the parent Italy records).
+- Under 0.35 km (955): short OSM candidates cut at the length filter, mostly in Savona (105), Lucca (104), Genova (80), Roma (73), Pisa (62), La Spezia (51), Livorno (49), Grosseto (38), Latina (35) and Lecce (32).
+
+Totals after batch 125 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **111,066 published trails** (8,366 official, 102,700 map-only), **1,382 riding areas**, **115,481 withheld**, **3,766 sources**. Queue: **4,976 regions — 3,873 done, 0 failed, 1,103 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed.
+
+The crawl finished at 03:09 UTC, after the 02:25 UTC idle hour opened (remote `main` was idle since 01:25 UTC). The commit was pushed once at 03:12 UTC.

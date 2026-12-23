@@ -1,0 +1,1362 @@
+{
+ "regionId": "it-lucca",
+ "region": "Lucca",
+ "country": "Italy",
+ "generated": "2026-12-23",
+ "bbox": [
+  43.75555,
+  10.1433,
+  44.28239,
+  10.73589
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 141 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "it-lucca-lucca",
+   "slug": "it-lucca-lucca",
+   "name": "Lucca",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "it-lucca-strada-comunale",
+   "slug": "strada-comunale",
+   "name": "Strada comunale",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lucca",
+   "parentAreaId": "it-lucca-lucca",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lucca, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-lucca-strada-dell-acquedotto",
+   "slug": "strada-dell-acquedotto",
+   "name": "Strada dell'acquedotto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lucca",
+   "parentAreaId": "it-lucca-lucca",
+   "routes": [
+    "Variante Sud Via Francigena"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lucca, MTB scale 0, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-lucca-via-del-poggio",
+   "slug": "via-del-poggio",
+   "name": "Via Del Poggio",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lucca",
+   "parentAreaId": "it-lucca-lucca",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lucca, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "it-lucca-via-tobler",
+   "slug": "via-tobler",
+   "name": "via Tobler",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lucca",
+   "parentAreaId": "it-lucca-lucca",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lucca, MTB scale 0, 1.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Arsina Fornacette",
+   "parent": "Lucca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Cammino di S. Bartolomeo",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Compignano - Maggiano",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Corte Rodeschi",
+   "parent": "Lucca",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Deviazione Villa Maria",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Discesa della Chiesa di Pedona",
+   "parent": "Lucca",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Erta di Uzzano",
+   "parent": "Lucca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Giro del diavolo",
+   "parent": "Lucca",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "I Boschetti",
+   "parent": "Lucca",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Il Pontaccio sulla Turrite Cava",
+   "parent": "Lucca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Le Calde",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Le Voltoline",
+   "parent": "Lucca",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Lizza del Tascio",
+   "parent": "Lucca",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Località Marciana",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Località Rio Folle",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Località al Monticello",
+   "parent": "Lucca",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Marginetta",
+   "parent": "Lucca",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Pelliccione",
+   "parent": "Lucca",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso Naturalistico",
+   "parent": "Lucca",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso ciclopedonale Karol Wojtyla",
+   "parent": "Lucca",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso della salute",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pineta di Levante",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Cicuri",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Vecchio",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte dei Molini",
+   "parent": "Lucca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte del Bercini",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte di Lamburi",
+   "parent": "Lucca",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte di Maciste",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "SAV",
+   "parent": "Lucca",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Scorciatoria via vecchia per Torre Alta",
+   "parent": "Lucca",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero della Castagna",
+   "parent": "Lucca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero per Cocciglia",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero per Palmata",
+   "parent": "Lucca",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Strada Meassino",
+   "parent": "Lucca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Strada dell'Acquedotto di Guamo",
+   "parent": "Lucca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Strada di Porcari",
+   "parent": "Lucca",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Strada di San Giusto di Compito",
+   "parent": "Lucca",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Strada vicinale del Cimone",
+   "parent": "Lucca",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Strada vicinale dello Spiaggione",
+   "parent": "Lucca",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Strada vicinale di Picchio",
+   "parent": "Lucca",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Tagliata di S.Cristina",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tennevegillo",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Variante di Mommio",
+   "parent": "Lucca",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Adolfo Saporetti",
+   "parent": "Lucca",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Barsotto",
+   "parent": "Lucca",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via Belvedere",
+   "parent": "Lucca",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cafaggio",
+   "parent": "Lucca",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via Candalla",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Case d'Andrea",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Cerreto",
+   "parent": "Lucca",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Fondicacce",
+   "parent": "Lucca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Giardini",
+   "parent": "Lucca",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Goito",
+   "parent": "Lucca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via Grotte",
+   "parent": "Lucca",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lupo Lupari",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mandria",
+   "parent": "Lucca",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Via Miglianello",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Nuova in Badia di Cantignano",
+   "parent": "Lucca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Porrina",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Primo Mazzolari",
+   "parent": "Lucca",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via San Ansano",
+   "parent": "Lucca",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via San Michele Arcangelo",
+   "parent": "Lucca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Scarpone",
+   "parent": "Lucca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Signorini",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sirti",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tori",
+   "parent": "Lucca",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via Trescolli",
+   "parent": "Lucca",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ulettori (Salita Ivano)",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via VIII Marzo",
+   "parent": "Lucca",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Virgilio Boschi",
+   "parent": "Lucca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vittorio Emanuele II",
+   "parent": "Lucca",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Bovi",
+   "parent": "Lucca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via dei Tassi",
+   "parent": "Lucca",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Canale",
+   "parent": "Lucca",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Cimitero III",
+   "parent": "Lucca",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Molendi",
+   "parent": "Lucca",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Praticello",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Rio",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Rio delle Due",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Segalare",
+   "parent": "Lucca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Servente",
+   "parent": "Lucca",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via del Vescovo",
+   "parent": "Lucca",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via dell'isola di Castelvecchio di Compito",
+   "parent": "Lucca",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via della Chiesa III",
+   "parent": "Lucca",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Via della Costa",
+   "parent": "Lucca",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via della Pianaccia",
+   "parent": "Lucca",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via della Quercia",
+   "parent": "Lucca",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via della fontanella",
+   "parent": "Lucca",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle Grazie",
+   "parent": "Lucca",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle Piane",
+   "parent": "Lucca",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle Pielle",
+   "parent": "Lucca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via delle Viole",
+   "parent": "Lucca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via di Fori Castello",
+   "parent": "Lucca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via di Mezzana",
+   "parent": "Lucca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via lago di porta",
+   "parent": "Lucca",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Viottolo Bettogli",
+   "parent": "Lucca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "cresta sud Piglione Sud",
+   "parent": "Lucca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "ponte della Penna",
+   "parent": "Lucca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "s. c. Vetrice",
+   "parent": "Lucca",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "sentiero dell'indiano",
+   "parent": "Lucca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "variante",
+   "parent": "Lucca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "variante fra 58 e 62",
+   "parent": "Lucca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "variante sentiero Tigliora",
+   "parent": "Lucca",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "via Pianaccio",
+   "parent": "Lucca",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Anello di fondo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antica Via dei Patatai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cementata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclabile Parco Fluviale Lucca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Costa Romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ex pista rossa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Il colle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Itinerario ciclopedonale Puccini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La via dell'acqua/SAV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Arancio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Piandagli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Località Stolfi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loglia - Via degli Ubaldi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirtillino (accesso al Super Natural)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera Santa Margherita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera di San Pellegrino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Padula",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pian del moro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pico 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Parco Fluviale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ciclabile Parco Fluviale Lucca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista blu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "S.A.V. Sentieri Alta Versilia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "S.C del Bargiglio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "S.V. della Maginetta di Lecchino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salita per Buchignano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sanatorio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Selva del Buffardello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentieri della Val di Lima",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero \"Giro del diavolo\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Brancoleria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero CAI 149",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero N.1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero dell'Alpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero di Brancoleria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero per Pamata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soraggio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Comunale per Piano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Presa Alta-Lama Lite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vicinale Del Malvolta Dei Roberti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada al Col Bacchionero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale da Cerreto a Agnanello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale da Medicina a Fibbialla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale del Saltello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale delle Calde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada comunale di Macchino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Padule",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada del Piaggione per la Croce di Brancoli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Pizzorna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada delle Polle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada interna di San Ginese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale che dalla Vergine delle Mura va a Fibbialla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale da Medicina a Fibbialla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale del Bosco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada vicinale del Molino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strade di Brancoleria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Natural (parte alta)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tenevegillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tracciato \"Via dell'Oleificio\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Variante fra 558 e562",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Colle del Moro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dell Arte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Europa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Falcioli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Floreto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Luigi Salvatori",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Panoramica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pastinovelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pieve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Polla del Morto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ulettori",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ulivi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vandelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vecchia di Lucca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via al Colle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via al Monte Elice nel Parco del Battiferro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via degli Ubaldi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via degli olivi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Bonci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Fruzza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Marinai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei morti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Balipedio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Campaccio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Lamberto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Lucente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Montale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Monte Ovest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Pasquilio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Pergolone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Roncile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via del Tempietto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dell'Acido",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dell'oleificio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Caggiola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Chiusa di Villa Oliva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Guidicciona Ovest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Lecciona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Sconfinata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Scorticata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della macchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Fonti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Piagge di Sesto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Segate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Sirti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle Viareggine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via delle sughere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Aquilata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Bracciolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Campo Romano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Carabella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Chiari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Croce a Veglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Massa e Nazzalla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Perdonica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di San Luca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di Vecoli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di cava Lizza del Tascio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via di cima a' monti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via per Mommio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viale Europa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viale Regina Elena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viale Regina Margherita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vietta dei Comparini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viottolo Cirimea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "gora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "la Rognosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "magno vecchio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero Tigliora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero dei carbonai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero per grottorotondo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "strada comunale di Basati",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "strada di Rontano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "strada vicinale dellAlbatone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "variante per Frascalino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via Fornaci di Cegio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via dei patriarchi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via del Volto Santo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via dell'acqua buona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "via dell'amore",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
