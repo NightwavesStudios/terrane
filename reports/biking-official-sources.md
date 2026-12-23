@@ -3286,3 +3286,46 @@ Withheld entries this batch, split by reason: **duplicates 114, under 0.35 km 63
 Totals after batch 132 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **116,955 published trails** (8,375 official, 108,580 map-only), **1,557 riding areas**, **152,976 withheld**, **4,082 sources**. Queue: **4,976 regions — 4,188 done, 0 failed, 788 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 788 regions left, so it is above 30 and needs no refill.
 
 The crawl finished at 16:15 UTC, after the 14:42 UTC idle hour opened (remote `main` was idle since 13:42 UTC). The commit was made at 16:17 UTC and pushed once at 16:18 UTC.
+
+
+## Batch 133: the next 45 entries — 14 Argentina provinces, 4 Australia regions, 9 Austria states, 11 Belgium provinces and 7 Brazil states
+
+Remote `main` at the start was `73150e1d` (this chat's own batch 132 push at 16:18 UTC), so the idle hour opens at 17:18 UTC.
+
+Batch work: the next 45 entries of the queue in order, from `ar-mendoza` to `br-parana`:
+- 14 Argentina provinces: Mendoza, Neuquén, Chubut, Río Negro, Santa Cruz, Tierra del Fuego, Buenos Aires, Ciudad de Buenos Aires, Santa Fe, Tucumán, Santiago del Estero, San Luis, La Pampa and Córdoba.
+- 4 Australia regions: New South Wales, Jervis Bay Territory, Macquarie Island and Lord Howe Island.
+- 9 Austria states: Niederösterreich, Oberösterreich, Burgenland, Vorarlberg, Tirol, Salzburg, Kärnten, Steiermark and Wien.
+- 11 Belgium provinces: West Flanders, Hainaut, Namur, Luxembourg (Belgium), Liege, East Flanders, Antwerp, Limburg (Belgium), Brussels, Flemish Brabant and Walloon Brabant.
+- 7 Brazil states: Rio Grande do Sul, Roraima, Pará (Brazil), Acre, Amapá, Mato Grosso do Sul and Paraná.
+The queue next continues at `br-santa-catarina-brazil` (743 still queued). The parent records `argentina` (133 trails, 0 official), `austria` (736 official Tirol TIRIS Radrouten trails), `belgium` (3,295 trails, 0 official) and `brazil` were not changed, and nothing from them was republished.
+
+Official checks:
+- **Austria (`at`)** — GIP.at OGD package C (`https://open.gip.gv.at/ogd/C_gip_reference_ogd.zip`, CC BY 4.0, attribution `Datenquelle: gip.gv.at (GIP.at OGD)`, layer `BIKE_ROUTE`) holds official MTB route lines. I imported the Mountainbike Strecke/Singletrail rows (reference_type_long or MTB bikeroute_type) as **official** for 8 states through the new source `at-gip-bikeroutes`: Niederösterreich 242, Oberösterreich 2, Burgenland 27, Vorarlberg 194, Salzburg 386, Kärnten 242, Steiermark 230 and Wien 27 = **1,350 official published routes**. Each `feature_name` group is one route; multi-part routes use `<name> — Abschnitt N`. Routes with state `gesperrt` (20) or `geplant` (1) were not published; 70 route parts under 0.35 km and 21 routes over the 60 km trail length cap were not published (the 60 km validator guard was not changed). All OpenStreetMap map-only trails of these 8 states were withheld with reason "OpenStreetMap map-only trail withheld because the region has an official source" (2,825).
+- **Austria (`at-tirol`)** — not imported: the parent `austria` record already holds 736 official Tirol TIRIS Radrouten trails, so Tirol was not republished. Its OSM map-only result stays map-only: 744 published trails after the overlap filter withheld 143 that matched parent records.
+- **Argentina (`ar`)** — no official open MTB route-line feed found for these 14 provinces. Buenos Aires City ciclovías GeoJSON is CC BY 2.5 AR but shows urban bike lanes, not mountain-bike trails. Community GPX is not official; OSM map-only candidates were kept unless the overlap filter matched a parent record.
+- **Australia (`au`)** — no qualifying official MTB route-line feed for New South Wales, Jervis Bay Territory, Macquarie Island or Lord Howe Island. City of Sydney cycling map (CC BY 4.0) and Eurobodalla KML are urban cycleways; NSW NPWS MTB pages are PDF/Trailforks; Booderee is a PDF map (bikes only on fire trails and formed roads); Macquarie Island is an uninhabited reserve; Lord Howe walking tracks are PDF only.
+- **Belgium (`be`)** — no official open MTB route-line feed for these 11 provinces. Flanders Toeristisch recreatief fietsnetwerk WFS (CC0) is a road/node network; Wallonia RAVeL/Véloroutes GeoPackage (CC BY 4.0) is road/greenway cycling; data.gov.be and geo.be have no MTB trail layer.
+- **Brazil (`br`)** — no official open MTB route-line feed for these 7 states. Paraná Pedala GPX has no stated licence and is rural road cicloturismo; RS Rota Romântica GPX has no licence and is a road route; IEDE/RS `Trilha_picada_linha` is 1970s base trails; ICMBio geospatial has no recreation trail layer; Ministério do Turismo is PDF only; CicloMapa is OSM-based. Community GPX is not official.
+
+The crawl started at 16:22 UTC. The first run was slow because each region scans the large country extracts (Austria 819 MB, Belgium 702 MB, Brazil sul 439 MB). The cloud runner restarted at 17:55 UTC with 33/45 regions done; I resumed the 12 missing regions (`--batch 12 --ids be-antwerp,be-limburg-belgium,be-brussels,be-flemish-brabant,be-walloon-brabant,br-rio-grande-do-sul,br-roraima,br-para-brazil,br-acre,br-amapa,br-mato-grosso-do-sul,br-parana`) at 17:56 UTC and the crawl finished at 18:18 UTC, 45/45 with 0 failed. It fetched and deleted Argentina (440 MB), New South Wales (274 MB), Tasmania (55 MB), Austria (819 MB), Belgium (702 MB), Brazil sul (439 MB), norte (162 MB) and centro-oeste (211 MB): 3,102 MB deleted. The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+Batch 133 adds **3,503 published trails (1,350 official, 2,153 map-only), 28 riding areas and 46 sources** (45 official-check sources, one per region, plus the GIP.at dataset source `at-gip-bikeroutes`):
+- New South Wales: 1,242 map-only trails, 2 areas.
+- Austria official GIP.at (1,350): Niederösterreich 242, Oberösterreich 2, Burgenland 27, Vorarlberg 194, Salzburg 386, Kärnten 242, Steiermark 230, Wien 27.
+- Tirol: 744 map-only trails, 2 areas (no official import; parent `austria` holds the official Tirol trails).
+- Jervis Bay Territory: 19 map-only trails.
+- Belgium map-only: East Flanders 24, Antwerp 22, Flemish Brabant 22, Hainaut 20, West Flanders 15, Limburg (Belgium) 11, Liege 10, Brussels 8, Walloon Brabant 7, Namur 3 (+2 areas), Luxembourg (Belgium) 3 (145 trails, 12 areas).
+- Neuquén 1, Córdoba 1 and Rio Grande do Sul 1 (map-only, one area each).
+- All other regions had no new trail. No duplicate slug exists within any region.
+
+The overlap filter withheld 6,184 candidates as duplicates (normalized name + first point rounded to 3 decimals): 5,351 matched the parent `belgium` record, 369 `act`, 115 the parent `argentina`, 62 `sydney-new-south-wales`, 51 the parent `austria`, 51 `limburg`, 49 `sul`, 39 `noord-brabant`, 37 `solden-austria`, 34 `gelderland`, 26 `nord-est`, 23 `switzerland`, 19 `leogang-austria`, 18 `baden-wuerttemberg`, 16 `nordrhein-westfalen`, and the rest matched other existing records. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 6,184, under 0.35 km 9,351, other reasons 2,869** (18,404 in total):
+- Duplicates (6,184): OSM candidates matching existing region records at the same name and point, as listed above.
+- Under 0.35 km (9,351): 9,281 short OSM candidates cut at the length filter (largest: Hainaut 781, Flemish Brabant, East Flanders, New South Wales, Wallonia and others) plus 70 GIP.at route parts under 0.35 km.
+- Other (2,869): 2,825 OpenStreetMap map-only trails withheld because the region has an official GIP.at source; 20 GIP.at routes with state `gesperrt`; 1 GIP.at route with state `geplant`; 21 GIP.at routes longer than the 60 km trail length cap; 1 "same name as Hainaut" and 1 "same name as Namur".
+
+Totals after batch 133 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **120,458 published trails** (9,725 official, 110,733 map-only), **1,585 riding areas**, **171,380 withheld**, **4,128 sources**. Queue: **4,976 regions — 4,233 done, 0 failed, 743 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 743 regions left, so it is above 30 and needs no refill.
+
+The crawl finished at 18:18 UTC, after the 17:18 UTC idle hour opened (remote `main` was idle since 16:18 UTC). The commit was made at 18:26 UTC and pushed once at 18:27 UTC.

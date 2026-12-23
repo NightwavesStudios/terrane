@@ -1,0 +1,43 @@
+{
+ "regionId": "ar-mendoza",
+ "region": "Mendoza",
+ "country": "Argentina",
+ "generated": "2026-12-23",
+ "bbox": [
+  -37.55703,
+  -70.57889,
+  -31.95567,
+  -66.50513
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "acceso pista de esqui",
+   "parent": "Mendoza",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Camino al cerro de la Virgen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta Nacional 153",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ex RP220",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

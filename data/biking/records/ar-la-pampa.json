@@ -1,0 +1,53 @@
+{
+ "regionId": "ar-la-pampa",
+ "region": "La Pampa",
+ "country": "Argentina",
+ "generated": "2026-12-23",
+ "bbox": [
+  -39.32576,
+  -68.29319,
+  -35.0005,
+  -63.38406
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Caminito",
+   "parent": "La Pampa",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "camino a casa Alonso",
+   "parent": "La Pampa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Circuito de la Salud \"Doctor René Favaloro\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero al monte Tortuga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de la Cruz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "recta antena",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

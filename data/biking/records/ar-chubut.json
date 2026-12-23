@@ -1,0 +1,57 @@
+{
+ "regionId": "ar-chubut",
+ "region": "Chubut",
+ "country": "Argentina",
+ "generated": "2026-12-23",
+ "bbox": [
+  -46.00003,
+  -72.14854,
+  -41.99904,
+  -63.57934
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino a Puerto Chucao",
+   "parent": "Chubut",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ex Ruta Nacional 3",
+   "parent": "Chubut",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Lezana",
+   "parent": "Chubut",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Pasarela Aº Esquel del Bº Badén 1",
+   "parent": "Chubut",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero a los Hitos por Gendarmería",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "regionId": "br-mato-grosso-do-sul",
+ "region": "Mato Grosso do Sul",
+ "country": "Brazil",
+ "generated": "2026-12-23",
+ "bbox": [
+  -24.05039,
+  -58.16267,
+  -17.18727,
+  -50.93709
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alameda Eneide",
+   "parent": "Mato Grosso do Sul",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Orla Morena",
+   "parent": "Mato Grosso do Sul",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Onofre Pereira de Matos",
+   "parent": "Mato Grosso do Sul",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Projetada 2",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
