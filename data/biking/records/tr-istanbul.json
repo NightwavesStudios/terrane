@@ -1,0 +1,53 @@
+{
+ "regionId": "tr-istanbul",
+ "region": "Istanbul",
+ "country": "Turkey",
+ "generated": "2026-12-23",
+ "bbox": [
+  40.87547,
+  28.14932,
+  41.54017,
+  29.88461
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Begonya Sokak",
+   "parent": "Istanbul",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Bozok Sokağı",
+   "parent": "Istanbul",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Esenler Oyun Sokağı 2",
+   "parent": "Istanbul",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Selvi Sokak",
+   "parent": "Istanbul",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kilimli Trekking Parkuru",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

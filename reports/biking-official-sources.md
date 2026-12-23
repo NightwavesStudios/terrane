@@ -3222,3 +3222,36 @@ Withheld entries this batch, split by reason: **duplicates 46, under 0.35 km 19,
 Totals after batch 130 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **116,952 published trails** (8,375 official, 108,577 map-only), **1,554 riding areas**, **152,680 withheld**, **3,992 sources**. Queue: **4,976 regions — 4,098 done, 0 failed, 878 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 878 regions left, so it is above 30 and needs no refill.
 
 The crawl finished at 11:10 UTC, after the 10:05 UTC idle hour opened (remote `main` was idle since 09:05 UTC). The commit was pushed once at 11:13 UTC.
+
+## Batch 131: next 45 Turkey provinces
+
+Remote `main` at the start was `f3c5e704` (this chat's own batch 130 push at 11:13 UTC), so the idle hour opens at 12:13 UTC.
+
+Batch work: the next 45 entries of the queue in order, from `tr-artvin` to `tr-tokat` — all Turkey provinces (Natural Earth 10m Admin 1): Artvin, Sirnak, Hakkari, Igdir, Agri, Van, Kirklareli, Edirne, Kars, Mardin, Sanliurfa, Kilis, Gaziantep, Hatay, Istanbul, Tekirdag, Canakkale, Rize, Trabzon, Giresun, Ordu, Samsun, Sinop, Kastamonu, Bartin, Zonguldak, Duzce, Sakarya, Kocaeli, Yalova, Bursa, Balikesir, Izmir, Aydin, Mugla, Antalya, Mersin, Adana, Bolu, Ankara, Bilecik, Eskisehir, Cankiri, Karabuk and Tokat. The queue next continues at `tr-sivas` in Turkey (833 still queued). The parent `turkey` country record was not changed (72 trails, 0 official) and nothing from it was republished.
+
+Official check:
+- **Turkey (`tr`)** — the country was already checked for the parent record `turkey` (source `tr-ogm-ekoturizm-mtb`), and I checked it again for this batch. No reusable official MTB route-line feed with a stated open licence was found:
+  - Orman Genel Müdürlüğü (OGM) / DKMP ecotourism route pages give per-area KML for a few facilities (for example Kalkım and Aksaray Hasandağı mountain-bike areas) but state no open licence, and there is no national MTB route catalogue.
+  - İstanbul Metropolitan Municipality open data (data.ibb.gov.tr) publishes a bicycle-path network GeoJSON and a Bicification ride-route GeoJSON under the İBB open data licence, and İzmir Metropolitan Municipality open data publishes a bicycle-path GeoJSON under CC BY 4.0. These describe urban bicycle paths and recorded urban rides, not mountain-bike trails.
+  - The Ministry of Culture and Tourism, DKMP national parks, the Turkish Cycling Federation and data.gov.tr publish no open MTB route lines.
+  - Community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only.
+  - OSM map-only candidates were kept unless the overlap filter matched a parent record.
+- No official import was made, so no map-only trail was withheld for an official source.
+
+The crawl started at 11:15 UTC and finished at 13:39 UTC, 45/45 with 0 failed in one run (no restart, no resume). It fetched the Turkey extract (658 MB) once and deleted it at the end (658 MB deleted). Each province runs its own scan of the 658 MB extract, so the batch took about 2 hours 25 minutes. The extract guard was not changed, nor was any other guard, gate or test. `.cache/biking/crawl` holds 4.3 MB.
+
+Batch 131 adds **2 published trails (both map-only), 2 riding areas and 45 official-check sources** (one per region):
+- Balikesir: "Yangın kulesi yolu" (1.48 km).
+- Antalya: "Yangın Kulesi Yolu" (4.41 km).
+- All other 43 provinces had no new trail. No duplicate slug exists within any region.
+
+The overlap filter withheld 95 candidates as duplicates: 94 matched the parent `turkey` record at the same name and point, and 1 matched the existing `antalya-turkey` record. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 95, under 0.35 km 24, other reasons 0** (119 in total):
+- Duplicates (95): all OSM candidates that matched the parent `turkey` record, except 1 that matched `antalya-turkey`.
+- Under 0.35 km (24): short OSM candidates cut at the length filter — İstanbul 4, Balıkesir 4, Antalya 4, Çanakkale 2, Trabzon 2, and 1 each in Kırklareli, Tekirdağ, Sinop, Bartın, Sakarya, Kocaeli, İzmir and Adana.
+- Other (0): none.
+
+Totals after batch 131 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **116,954 published trails** (8,375 official, 108,579 map-only), **1,556 riding areas**, **152,799 withheld**, **4,037 sources**. Queue: **4,976 regions — 4,143 done, 0 failed, 833 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 833 regions left, so it is above 30 and needs no refill.
+
+The crawl finished at 13:39 UTC, after the 12:13 UTC idle hour opened (remote `main` was idle since 11:13 UTC). The commit was made at 13:41 UTC and pushed once at 13:42 UTC.

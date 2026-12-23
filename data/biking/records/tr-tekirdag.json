@@ -1,0 +1,39 @@
+{
+ "regionId": "tr-tekirdag",
+ "region": "Tekirdag",
+ "country": "Turkey",
+ "generated": "2026-12-23",
+ "bbox": [
+  40.56102,
+  26.71633,
+  41.4922,
+  28.19304
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kısa iniş",
+   "parent": "Tekirdag",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Işık Sokak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarla Yolu",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
