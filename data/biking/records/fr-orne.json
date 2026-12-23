@@ -1,0 +1,714 @@
+{
+ "regionId": "fr-orne",
+ "region": "Orne",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  48.18083,
+  -0.86271,
+  48.9706,
+  0.97981
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 73 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-orne-orne",
+   "slug": "fr-orne-orne",
+   "name": "Orne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-orne-voie-verte",
+   "slug": "voie-verte",
+   "name": "Voie Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Orne",
+   "parentAreaId": "fr-orne-orne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Orne, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-orne-voie-verte-de-la-suisse-normande",
+   "slug": "voie-verte-de-la-suisse-normande",
+   "name": "Voie Verte de la Suisse Normande",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Orne",
+   "parentAreaId": "fr-orne-orne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 11.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Orne, difficulty not published, 11.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin Pierre Morencé",
+   "parent": "Orne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Pierre Étienne Samin",
+   "parent": "Orne",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Potel",
+   "parent": "Orne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Sourdeval à Tinchebray",
+   "parent": "Orne",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Église",
+   "parent": "Orne",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Butte",
+   "parent": "Orne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix Gautier",
+   "parent": "Orne",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Gerrière",
+   "parent": "Orne",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Giffardière",
+   "parent": "Orne",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Jeannière",
+   "parent": "Orne",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Moinnerie",
+   "parent": "Orne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Vallée Moignet",
+   "parent": "Orne",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l’Epinay",
+   "parent": "Orne",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bruyères Mauves",
+   "parent": "Orne",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Calanges",
+   "parent": "Orne",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Peupliers",
+   "parent": "Orne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Soucis",
+   "parent": "Orne",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Château",
+   "parent": "Orne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Château d'Eau",
+   "parent": "Orne",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clouet",
+   "parent": "Orne",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Costil de la Chapelle",
+   "parent": "Orne",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Bos",
+   "parent": "Orne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Jardinet",
+   "parent": "Orne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Piou",
+   "parent": "Orne",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont-Percé",
+   "parent": "Orne",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rigolet",
+   "parent": "Orne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Talard",
+   "parent": "Orne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Val Hélant",
+   "parent": "Orne",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Brûlerie",
+   "parent": "Orne",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Motellière",
+   "parent": "Orne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Monceaux",
+   "parent": "Orne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Champ Mallet",
+   "parent": "Orne",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Champ de Mambert",
+   "parent": "Orne",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Pont-Percé",
+   "parent": "Orne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse l'Abbé C J Bonvoust",
+   "parent": "Orne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "La Fosse au Lavoir",
+   "parent": "Orne",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "La Haute Fouillerie",
+   "parent": "Orne",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Le Chateauroux",
+   "parent": "Orne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Le Haut Jardin",
+   "parent": "Orne",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Le Roc au Chien",
+   "parent": "Orne",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière de la Gigonière",
+   "parent": "Orne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière des Aulneaux",
+   "parent": "Orne",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière du Buisson Fortin",
+   "parent": "Orne",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière du Vieux Moulin",
+   "parent": "Orne",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pavée",
+   "parent": "Orne",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Vieille Ville",
+   "parent": "Orne",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Noisetiers",
+   "parent": "Orne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Rédemptoristes",
+   "parent": "Orne",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Champ Beaumont",
+   "parent": "Orne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sommiere Forestière Nord de l'Ermitage",
+   "parent": "Orne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sommière du Rocher Broutin",
+   "parent": "Orne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Vaux de Vère",
+   "parent": "Orne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle de la Brasserie",
+   "parent": "Orne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "chemin rural",
+   "parent": "Orne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne ligne de Falaise à Berjou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Hermine David",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin au Soult",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin aux Boeufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Exmes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Boitron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bouillant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Campigny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Friloux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de La Croix au Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Surosne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bretonnière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Butte du Tertre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Duvallière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Foucaudière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grippe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Maison Forestière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Messe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Poterie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Domaines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Londes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Montreveaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Monts-Hiboux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Petites Maisons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Planches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Randonneurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Trois D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bas Manoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bedot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Marché de Survie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Milieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin de Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Saussaye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Bourdon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse de la Ferrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse des Cailloux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Verdoyante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Véloscénie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Véloscénie Voie 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Grouas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parcours Forestier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parcours Sportif",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Saint-Ortaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Saint-Victor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Valdieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de l'Étang de la Forge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Chapelle Moche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Motte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Moussaie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Vallée de Fontenai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Arcis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Loges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Treize Neiges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Trois Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Étangs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Buisson des Forges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Madame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Carrière au Sable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Vente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Augustin Fresnel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Lonray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Noyer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière de L'Ermitage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière de la Brisette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V40 - La Véloscénie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieux Chemin de Falaise à Exmes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Flers-Domfront",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Mayenne de Ambrières-les-Vallées à Domfront",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

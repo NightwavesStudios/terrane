@@ -1,0 +1,750 @@
+{
+ "regionId": "fr-aube",
+ "region": "Aube",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  47.92229,
+  3.38949,
+  48.71074,
+  4.86245
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 85 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-aube-aube",
+   "slug": "fr-aube-aube",
+   "name": "Aube",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-aube-chemin-de-contre-halage",
+   "slug": "chemin-de-contre-halage",
+   "name": "Chemin de Contre Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aube",
+   "parentAreaId": "fr-aube-aube",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Aube, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-aube-chemin-des-ormes",
+   "slug": "chemin-des-ormes",
+   "name": "Chemin des Ormes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aube",
+   "parentAreaId": "fr-aube-aube",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aube, MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin de Fougère",
+   "parent": "Aube",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Noguet a Champ d'Ormont",
+   "parent": "Aube",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Valfy à Champ d'Ormont",
+   "parent": "Aube",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Envers du Crieux",
+   "parent": "Aube",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Hospice",
+   "parent": "Aube",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'École",
+   "parent": "Aube",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Trouée",
+   "parent": "Aube",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Aires",
+   "parent": "Aube",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Barres",
+   "parent": "Aube",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fourches aux Rotures",
+   "parent": "Aube",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fourneaux",
+   "parent": "Aube",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Lavoirs",
+   "parent": "Aube",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Naouets",
+   "parent": "Aube",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Niquets",
+   "parent": "Aube",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bas de Dagonnet",
+   "parent": "Aube",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut de Nogent",
+   "parent": "Aube",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut de l'École",
+   "parent": "Aube",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin à Vent",
+   "parent": "Aube",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du haut de Dagonnet",
+   "parent": "Aube",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural",
+   "parent": "Aube",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural n°9 - dit di Bord de Seine",
+   "parent": "Aube",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Les friches",
+   "parent": "Aube",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Liaison Verte",
+   "parent": "Aube",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Mail Marcel Bidot",
+   "parent": "Aube",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Édmé Vivien",
+   "parent": "Aube",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Peton",
+   "parent": "Aube",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Place Jean Mace",
+   "parent": "Aube",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont des Amours",
+   "parent": "Aube",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de la Digue Perronet",
+   "parent": "Aube",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Quai des Comtes de Champagne",
+   "parent": "Aube",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Grémoine",
+   "parent": "Aube",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Mosle",
+   "parent": "Aube",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Maurice Ravel",
+   "parent": "Aube",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pilâtre de Rozier",
+   "parent": "Aube",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue d'Ouman",
+   "parent": "Aube",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Europe",
+   "parent": "Aube",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Digue de Fouchy",
+   "parent": "Aube",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fontenelles",
+   "parent": "Aube",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Moineaux",
+   "parent": "Aube",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Moulin",
+   "parent": "Aube",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Eugène Cotton",
+   "parent": "Aube",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Guillot",
+   "parent": "Aube",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Château",
+   "parent": "Aube",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelles des Oies",
+   "parent": "Aube",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la chapelle Ste BEline",
+   "parent": "Aube",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Single val chatain",
+   "parent": "Aube",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte William-Odin",
+   "parent": "Aube",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte du Canal de la Haute-Seine",
+   "parent": "Rue du Mail",
+   "lengthKm": 0.43,
+   "reason": "same name as Aube"
+  },
+  {
+   "name": "Vélo Voie des Lacs d''Orient",
+   "parent": "Aube",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "chemin du Noyé",
+   "parent": "Aube",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "hemin des ormes et près des prés cusins",
+   "parent": "Aube",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural de la Gloire Dieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural des Crais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural des Vieux Moulins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beauvoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bouxière sur Acre à Bar sur seine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Corroy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Courcelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Dodet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Frébourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gye sur Seine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Molesme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Morres a Chancenay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Nogent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Silvarouvres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Val de Laigne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Valfy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Valmousse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de bar sur seine à Bouxière sur Acre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Érable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bergère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Mordre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Voie du Vaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la cave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la loge aux loups",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de val billier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Baudes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Beulats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Boeufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crecots Guillots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crocs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gorgerons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pêcheurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des près",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bochot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Platet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Frambeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Gerard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Masson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val d'Ormont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val de Beauvoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val du Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du grand champ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du magnant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du val des crots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du val etarte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin latéral à la voie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Rivière à Landreville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit de Chatelnot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Val de Lain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural n°1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural n°5 dit des Clos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit des Cadoles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue de Foicy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dines Chiens Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Montants de la Loire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mail Guy Mollet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petit chemin de Panfol a ricey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Laferté",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Pierre Renoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Montchaud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Moutons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single CHatel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Heat Map Suunto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single charton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de l'Aérodrome Bondonnot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Val Effondré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Val Gerard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Val Lemier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single envers de Frillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val freu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vauldon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Cyclable du Lac d'Orient - Mesnil Saint-Père - Géraudot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de la Seine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte des Viennes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Canal de la Haute-Seine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Triffoire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte des délaissés de la rocade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vélo Voie des Lacs - Portion Lusigny - Mesnil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vélo Voie des Lacs d'Orient - Portion Lusigny - Mesnil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vélovoie des Lacs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin des ormes et près des prés cusins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin du Val Billier",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

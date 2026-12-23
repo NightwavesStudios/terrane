@@ -1,0 +1,747 @@
+{
+ "regionId": "fr-paris",
+ "region": "Paris",
+ "country": "France",
+ "generated": "2026-12-23",
+ "bbox": [
+  48.81583,
+  2.2268,
+  48.90122,
+  2.47342
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 45 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "fr-paris-paris",
+   "slug": "fr-paris-paris",
+   "name": "Paris",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-paris-allee-royale",
+   "slug": "allee-royale",
+   "name": "Allée Royale",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Paris",
+   "parentAreaId": "fr-paris-paris",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Paris, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-paris-quai-de-l-allier",
+   "slug": "quai-de-l-allier",
+   "name": "Quai de l'Allier",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Paris",
+   "parentAreaId": "fr-paris-paris",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Paris, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-paris-route-des-dames",
+   "slug": "route-des-dames",
+   "name": "Route des Dames",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Paris",
+   "parentAreaId": "fr-paris-paris",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Paris, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Albert Ouzoulias",
+   "parent": "Paris",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Georges Desrues",
+   "parent": "Paris",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Longchamp",
+   "parent": "Paris",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Espérance",
+   "parent": "Paris",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Dames",
+   "parent": "Paris",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue André Morizet",
+   "parent": "Paris",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Georges Pompidou",
+   "parent": "Paris",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Pablo Picasso",
+   "parent": "Paris",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Fontenay",
+   "parent": "Paris",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de la Porte Brunet",
+   "parent": "Paris",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Canadiens",
+   "parent": "Paris",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Henri Sellier",
+   "parent": "Paris",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard d'Algérie",
+   "parent": "Paris",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Carrefour de Beauté",
+   "parent": "Paris",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Carrefour de Longchamp",
+   "parent": "Paris",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Carrefour de Norvège",
+   "parent": "Paris",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Ceinture du Lac Inférieur",
+   "parent": "Paris",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de halage",
+   "parent": "Paris",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Seine à Bagatelle",
+   "parent": "Paris",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pépinières",
+   "parent": "Paris",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Vieux Chênes",
+   "parent": "Paris",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Colmet",
+   "parent": "Paris",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mail des Minimes",
+   "parent": "Paris",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Voltaire",
+   "parent": "Paris",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Claude Bernard",
+   "parent": "Paris",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Saint-Maurice",
+   "parent": "Paris",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Charentonneau",
+   "parent": "Paris",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Madeleine",
+   "parent": "Paris",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Mirabeau",
+   "parent": "Paris",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Suresnes",
+   "parent": "Paris",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Canal de l'Ourcq",
+   "parent": "Paris",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Porte Maillot",
+   "parent": "Paris",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Plantée",
+   "parent": "Paris",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de la Rose de Cherbourg",
+   "parent": "Paris",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Quai Kathrine Switzer",
+   "parent": "Paris",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de l'Aisne",
+   "parent": "Paris",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de l'Ourcq",
+   "parent": "Paris",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de la Bataille de Stalingrad",
+   "parent": "Paris",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de la Charente",
+   "parent": "Paris",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de la Gironde",
+   "parent": "Paris",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Quai du Lot",
+   "parent": "Paris",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point Victor Hugo",
+   "parent": "Paris",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point du Pont Mirabeau",
+   "parent": "Paris",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route Brûlée",
+   "parent": "Paris",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Mortemart",
+   "parent": "Paris",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Saint-Maurice",
+   "parent": "Paris",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Sèvres à Neuilly",
+   "parent": "Paris",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Route de l'Étoile",
+   "parent": "Paris",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Dame Blanche",
+   "parent": "Paris",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Longue Queue",
+   "parent": "Paris",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Plaine",
+   "parent": "Paris",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Porte Dauphine à la Porte des Sablons",
+   "parent": "Paris",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Porte Noire",
+   "parent": "Paris",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Porte des Sablons à la Porte Maillot",
+   "parent": "Paris",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Seine à la Butte Mortemart",
+   "parent": "Paris",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Terrasse",
+   "parent": "Paris",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Bosquets",
+   "parent": "Paris",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Lacs",
+   "parent": "Paris",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Lacs à Bagatelle",
+   "parent": "Paris",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Lacs à Madrid",
+   "parent": "Paris",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Lacs à Passy",
+   "parent": "Paris",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Pelouses Marigny",
+   "parent": "Paris",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Camp de Saint-Maur",
+   "parent": "Paris",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Champ de Manœuvre",
+   "parent": "Paris",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Claude Érignac",
+   "parent": "Paris",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Delphine Seyrig",
+   "parent": "Paris",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Ella Fitzgerald",
+   "parent": "Paris",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Charcot",
+   "parent": "Paris",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pierre de Montreuil",
+   "parent": "Paris",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sente Simone",
+   "parent": "Paris",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Louis Blanc",
+   "parent": "Paris",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Guillands",
+   "parent": "Paris",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Mazas",
+   "parent": "Paris",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Véloscénie (La Coulée Verte)",
+   "parent": "Paris",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Saint-Denis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Buttes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Lapins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Moulin des Corbeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aqueduc de la Vanne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Daumesnil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de Gravelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de l'Hippodrome",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de l'École de Joinville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue des Minimes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue des Tribunes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gravilliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Réservoirs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galerie de l'Ourcq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coulée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passerelle Industrielle d'Ivry-Charenton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Maurice-Boitel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Gallieni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Léon Blum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Saint-Bernard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de Dion Bouton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Aimable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Circulaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Lemoine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Ronde des Minimes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Sablonneuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Saint-Hubert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Saint-Louis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Suresnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Esplanade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Belle-Étoile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Cascade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Demi-Lune",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Faluère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Grande Cascade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Porte Jaune",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Pyramide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Barrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Merisiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Grand Maréchal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Grand Prieur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Lac de Saint-Mandé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Point du Jour à Bagatelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Maréchal Leclerc",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
