@@ -1,0 +1,79 @@
+{
+ "regionId": "jp-oita",
+ "region": "\u014cita",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  32.73163,
+  130.82626,
+  33.68301,
+  132.08411
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "jp-oita-oita",
+   "slug": "jp-oita-oita",
+   "name": "\u014cita",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "jp-oita-cycling-road",
+   "slug": "cycling-road",
+   "name": "\u30b5\u30a4\u30af\u30ea\u30f3\u30b0\u30ed\u30fc\u30c9 (Cycling Road)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "\u014cita",
+   "parentAreaId": "jp-oita-oita",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "\u8217\u88c5;\u7802\u5229\u9053",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in \u014cita, difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\u4e2d\u9053\u7b4b",
+   "parent": "\u014cita",
+   "lengthKm": 0.18,
+   "reason": "length"
+  }
+ ]
+}

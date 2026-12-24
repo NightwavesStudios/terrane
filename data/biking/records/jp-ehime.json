@@ -1,0 +1,41 @@
+{
+ "regionId": "jp-ehime",
+ "region": "Ehime",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  32.88931,
+  132.01054,
+  34.29532,
+  133.66888
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "松山1",
+   "parent": "Ehime",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "松山3",
+   "parent": "Ehime",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "吉木歩道橋",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

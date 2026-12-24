@@ -1,0 +1,85 @@
+{
+ "regionId": "jp-miyazaki",
+ "region": "Miyazaki",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  31.36766,
+  130.70012,
+  32.82304,
+  131.87232
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "jp-miyazaki-miyazaki",
+   "slug": "jp-miyazaki-miyazaki",
+   "name": "Miyazaki",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "jp-miyazaki-trail-2e04a7d4",
+   "slug": "trail-2e04a7d4",
+   "name": "\u30dd\u30c3\u30ab\u30fc\u30eb",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Miyazaki",
+   "parentAreaId": "jp-miyazaki-miyazaki",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0-",
+    "values": [
+     "0-"
+    ]
+   },
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Miyazaki, MTB scale 0-, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\u718a\u672c\u770c\u9053335\u53f7\u6e6f\u524d\u4eba\u5409\u81ea\u8ee2\u8eca\u9053\u7dda",
+   "parent": "Miyazaki",
+   "lengthKm": 0.1,
+   "reason": "length"
+  }
+ ]
+}

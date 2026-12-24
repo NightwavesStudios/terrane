@@ -1,0 +1,45 @@
+{
+ "regionId": "jp-kyoto",
+ "region": "Kyōto",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  34.69592,
+  134.86325,
+  35.77232,
+  136.03648
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "! Danger !",
+   "parent": "Kyōto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "御影石町１９号線",
+   "parent": "Kyōto",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "丹波広域基幹林道;丹波美山２号線",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "大橋",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

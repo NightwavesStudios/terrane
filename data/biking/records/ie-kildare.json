@@ -1,0 +1,61 @@
+{
+ "regionId": "ie-kildare",
+ "region": "Kildare",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  52.86266,
+  -7.14367,
+  53.4493,
+  -6.45632
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Grand Canal Corbally Harbour",
+   "parent": "Kildare",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Greenway Path - A",
+   "parent": "Kildare",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Royal Canal Way",
+   "parent": "Kildare",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Silleachain Lane",
+   "parent": "Kildare",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Fauna Forest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Canal Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallymount Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "regionId": "ie-fingal",
+ "region": "Fingal",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.35947,
+  -6.47146,
+  53.63447,
+  -6.05085
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "All Saints Avenue",
+   "parent": "Fingal",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Red Stables Avenue",
+   "parent": "Fingal",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Old Hill of Howth Tramline Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Royal Canal Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Royal Canal Way",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

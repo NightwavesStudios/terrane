@@ -1,0 +1,238 @@
+{
+ "regionId": "ie-meath",
+ "region": "Meath",
+ "country": "Ireland",
+ "trails": [
+  {
+   "id": "ie-meath-red",
+   "slug": "red-ie-meath",
+   "name": "Red",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meath",
+   "parentAreaId": "ie-meath-meath",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meath, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm",
+   "regionId": "ie-meath",
+   "region": "Meath",
+   "country": "Ireland",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": -7.27644,
+    "lat": 53.75949
+   },
+   "geometryFile": "ie-meath.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  },
+  {
+   "id": "ie-meath-royal-canal-way",
+   "slug": "royal-canal-way",
+   "name": "Royal Canal Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meath",
+   "parentAreaId": "ie-meath-meath",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Meath, MTB scale 2, 1.2 km.",
+   "accessSourceId": "osm",
+   "regionId": "ie-meath",
+   "region": "Meath",
+   "country": "Ireland",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": -6.40544,
+    "lat": 53.37977
+   },
+   "geometryFile": "ie-meath.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "ie-meath-meath",
+   "slug": "ie-meath-meath",
+   "name": "Meath",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "ie-meath",
+   "region": "Meath",
+   "country": "Ireland"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Red Blue",
+   "region": "Meath",
+   "parentArea": "Meath",
+   "lengthKm": 0.34,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Red Blue white",
+   "region": "Meath",
+   "parentArea": "Meath",
+   "lengthKm": 0.24,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Yellow Trail",
+   "region": "Meath",
+   "parentArea": "Meath",
+   "lengthKm": 0.2,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Bog Road",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Canal Towpath",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Girley Bog Eco Walk",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Killyconny Bog Walk Way",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "The Royal Canal Way",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "White",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "White Red",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "White Red Blue",
+   "region": "Meath",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

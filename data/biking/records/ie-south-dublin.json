@@ -1,0 +1,57 @@
+{
+ "regionId": "ie-south-dublin",
+ "region": "South Dublin",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.17681,
+  -6.52918,
+  53.37317,
+  -6.264
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": ".",
+   "parent": "South Dublin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Silleachain Lane",
+   "parent": "South Dublin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Dublin Mountains Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dublin Mountains Way - Hellfire & Massey spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Legends Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moat Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Royal Canal Way",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

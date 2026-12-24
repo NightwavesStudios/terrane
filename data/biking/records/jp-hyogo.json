@@ -1,0 +1,85 @@
+{
+ "regionId": "jp-hyogo",
+ "region": "Hy\u014dgo",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  34.19094,
+  134.2568,
+  35.6722,
+  135.44851
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "jp-hyogo-hyogo",
+   "slug": "jp-hyogo-hyogo",
+   "name": "Hy\u014dgo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "jp-hyogo-trail-95a59417",
+   "slug": "trail-95a59417",
+   "name": "\u5927\u6a4b",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hy\u014dgo",
+   "parentAreaId": "jp-hyogo-hyogo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 9.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hy\u014dgo, IMBA 1, 9.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\u5fa1\u5f71\u77f3\u753a\uff11\uff19\u53f7\u7dda",
+   "parent": "Hy\u014dgo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  }
+ ]
+}

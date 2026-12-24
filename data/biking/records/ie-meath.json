@@ -1,0 +1,154 @@
+{
+ "regionId": "ie-meath",
+ "region": "Meath",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.37566,
+  -7.33854,
+  53.9165,
+  -6.19799
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ie-meath-meath",
+   "slug": "ie-meath-meath",
+   "name": "Meath",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ie-meath-red",
+   "slug": "red",
+   "name": "Red",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meath",
+   "parentAreaId": "ie-meath-meath",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meath, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ie-meath-royal-canal-way",
+   "slug": "royal-canal-way",
+   "name": "Royal Canal Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meath",
+   "parentAreaId": "ie-meath-meath",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Meath, MTB scale 2, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Red Blue",
+   "parent": "Meath",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Red Blue white",
+   "parent": "Meath",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Trail",
+   "parent": "Meath",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bog Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Towpath",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Girley Bog Eco Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Killyconny Bog Walk Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Royal Canal Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Red",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Red Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

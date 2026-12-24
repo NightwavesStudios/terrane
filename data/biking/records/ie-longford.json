@@ -1,0 +1,51 @@
+{
+ "regionId": "ie-longford",
+ "region": "Longford",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.52428,
+  -8.03235,
+  53.93521,
+  -7.37244
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Center Parcs Lonford Footpath",
+   "parent": "Longford",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Edenmore Bog Walk",
+   "parent": "lwn",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Royal Canal Way",
+   "parent": "Longford",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ballinamuck Bog Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Center Parcs Longford Footpath",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
