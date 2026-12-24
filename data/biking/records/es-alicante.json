@@ -1,0 +1,970 @@
+{
+ "regionId": "es-alicante",
+ "region": "Alicante",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  37.84291,
+  -1.08445,
+  38.88276,
+  0.23455
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 2 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (1 added, 0 mapped trails upgraded official, 1 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 143 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-alicante-alicante",
+   "slug": "es-alicante-alicante",
+   "name": "Alicante",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-alicante-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-alicante",
+   "name": "Rutas IMBA para bicicleta — Alicante",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 1,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-alicante-vereda-real",
+   "slug": "vereda-real",
+   "name": "Vereda Real",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alicante",
+   "parentAreaId": "es-alicante-alicante",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Alicante, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-alicante-ruta-1-ayuntamiento-alcoy",
+   "slug": "ruta-1-ayuntamiento-alcoy",
+   "name": "Ruta 1 — Ayuntamiento Alcoy",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Alicante",
+   "parentAreaId": "es-alicante-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 30.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 1 — Ayuntamiento Alcoy, 30.4 km official IMBA mountain-bike route in Alicante.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0440-ruta-1.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Barranc de Brotons",
+   "parent": "Alicante",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Alacron",
+   "parent": "Alicante",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Calle San Quintín",
+   "parent": "Alicante",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Caminet de Peret",
+   "parent": "Alicante",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Fondo",
+   "parent": "Alicante",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Nou del Tossal Redó",
+   "parent": "Alicante",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Reial",
+   "parent": "Alicante",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Vell de Polop",
+   "parent": "Alicante",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Camí d'Alpatró",
+   "parent": "Alicante",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de Montfort",
+   "parent": "Alicante",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de l'Empedrat",
+   "parent": "Alicante",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Carroja",
+   "parent": "Alicante",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Cova de Sant Pasqual",
+   "parent": "Alicante",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Foia Brelí",
+   "parent": "Alicante",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de les Bassetes",
+   "parent": "Alicante",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de les Coves",
+   "parent": "Alicante",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de les Majones",
+   "parent": "Alicante",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de les Tarafes",
+   "parent": "Alicante",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Bovalar",
+   "parent": "Alicante",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Celler",
+   "parent": "Alicante",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Garroferal",
+   "parent": "Alicante",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Pouet",
+   "parent": "Alicante",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Racó de Gorgos",
+   "parent": "Alicante",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer L'Ermita",
+   "parent": "Alicante",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer de Luis Alberola Ferrándiz",
+   "parent": "Alicante",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer de Manuela Solís i Clarás",
+   "parent": "Alicante",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer la Basseta",
+   "parent": "Alicante",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Partida Pedreres Altes",
+   "parent": "Alicante",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Partida Salinetes Baixes",
+   "parent": "Alicante",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Partida del Guirnei",
+   "parent": "Alicante",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Paseo Marítimo de Playa Flamenca",
+   "parent": "Alicante",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de les Set Llunes",
+   "parent": "Alicante",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Pont del Vidre",
+   "parent": "Alicante",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Enginyners",
+   "parent": "Alicante",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Senda de Las Yeseras",
+   "parent": "Alicante",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Senda del Serrellat",
+   "parent": "Alicante",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sendavia",
+   "parent": "Alicante",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero del Río Tarafa",
+   "parent": "Alicante",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via Verde Agost - Maigmó",
+   "parent": "Alicante",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Verde del Serpis",
+   "parent": "Alicante",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Viaducte del Barxell",
+   "parent": "Alicante",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Vía Verde del Xixarra",
+   "parent": "Alicante",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "camí de les Saleres",
+   "parent": "Alicante",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "carrer Nou",
+   "parent": "Alicante",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "paseo de los Tulipanes",
+   "parent": "Alicante",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Cid",
+   "lengthKm": 1360.1,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Acceso canteras Sur Mola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antic camí de Dalt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antiga Vereda de Dolores a Alacant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de l'Almafrà",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Barrinada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Cova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Serra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Torreta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador del Saltet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barranco Bessó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Monóvar a Sax",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Yecla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cárdula",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Murada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Ventanas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Presos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Alto de Don Pedro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cocón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Prado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Rincón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Segador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell d'Alacant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell d'Alcalà",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell d'Alcoi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de Brotons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de Dolors",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de Finestrat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de Gallinera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí a Ponce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Agres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Alfàs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Elx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Bodega",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Cantorres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Capaimona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Castalla a Saix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Catí",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Cisneros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Mandem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Marnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Monforte a Sant Vicent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Moragues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Saltes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Tagarina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Xaló a Tàrbena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Altura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Ancòrnia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Assagador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Estació",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Estellador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Costera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Creu de Pedra Sant Joan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Foia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Font Negra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Font Roja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Fonteta del Patge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Galera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Granadella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Justa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Llacuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Lloma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Mare de Déu del Carme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Pinaeta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Purna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Replana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Retura i de la Font de Paet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Sella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de las Codollas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Murtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Passules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Solanes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Voltes del Ferriol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Barranc del Pouets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Castellet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Collao",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Corral de Diego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Margoig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Marxasso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Molí Barandano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Molí de Llíber",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Moralet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Morgoig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Murtal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Pla de l'Assagador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Riu Sec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Soldat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Cocons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Pous de la Vinya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Torrers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Xaparrals",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corredor verde del Río Segura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El surcol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Erundina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PAU 8 Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PAU 8 Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-CV 442",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-CV150 PR-CV18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-CV46",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-CV46-PR-CV49",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-V440",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida Caprala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida Casa Castalla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida El Ginebre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida Pedreres Baixes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida Pepiosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida Puca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida Rabossa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida el Cid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida el Esquinal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partida la Vaiol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeig de la Serra Grossa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilar Cycleway 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Forestal de l'Ombria de Benicadell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plano de Sax - Petrer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Río Seco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SL-CV 312",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Barranc de Sant Antoni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Enginyers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Galvany",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Hortes Velles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Barranco del Infierno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Cascant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Poeta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda dels Ingeniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sender del Pantà d'Elx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Republicano La Romana - El Fondó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero del Collado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialera Parque de Montaña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialera Ramblilla Colonia Ilicitana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialera de la Cueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialera del tío Ginés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tubería del Taibila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turmalet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda d'Oriola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda Agost - Maigmó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda d'Agost al Maigmó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda d'Alcoi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda del Xitxarra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde del Chicharra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía pecuaria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "canyada Reial de Belaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "subida al castillo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

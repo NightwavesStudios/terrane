@@ -1,0 +1,1100 @@
+{
+ "regionId": "es-malaga",
+ "region": "Málaga",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  36.29711,
+  -5.60784,
+  37.27755,
+  -3.76821
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 1 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (1 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 164 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-malaga-malaga",
+   "slug": "es-malaga-malaga",
+   "name": "Málaga",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-malaga-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-malaga",
+   "name": "Rutas IMBA para bicicleta — Málaga",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 1,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-malaga-camino-de-jayena-a-los-prados",
+   "slug": "camino-de-jayena-a-los-prados",
+   "name": "Camino de Jayena a los Prados",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Málaga",
+   "parentAreaId": "es-malaga-malaga",
+   "routes": [
+    "Transandalus"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Málaga, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-malaga-canada-real-de-jerez-o-del-pozo",
+   "slug": "canada-real-de-jerez-o-del-pozo",
+   "name": "Cañada Real de Jerez o del Pozo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Málaga",
+   "parentAreaId": "es-malaga-malaga",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Málaga, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-malaga-margen-izquierdo-del-pantano-de-iznajar-mancomunidad-de-la-subbetica",
+   "slug": "margen-izquierdo-del-pantano-de-iznajar-mancomunidad-de-la-subbetica",
+   "name": "Margen Izquierdo del Pantano de Iznájar — Mancomunidad de la Subbética",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Málaga",
+   "parentAreaId": "es-malaga-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 15.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Margen Izquierdo del Pantano de Iznájar — Mancomunidad de la Subbética, 15.1 km official IMBA mountain-bike route in Málaga.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0667-margen-izquierdo-del-pantano-de-iznajar.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Avenida del Mar",
+   "parent": "Málaga",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Buitreras",
+   "parent": "Málaga",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Camino Fuente Luna",
+   "parent": "Málaga",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Cuartel",
+   "parent": "Málaga",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Gallito",
+   "parent": "Málaga",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Hernán Cortés",
+   "parent": "Málaga",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Juan Zorra",
+   "parent": "Málaga",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Salvador Rueda",
+   "parent": "Málaga",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Cabrilla Dehesa - Almayate",
+   "parent": "Málaga",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Carabineros",
+   "parent": "Málaga",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Sancho Jaén",
+   "parent": "Málaga",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Vereda",
+   "parent": "Málaga",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Benaque",
+   "parent": "Málaga",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Huertas Nuevas",
+   "parent": "Málaga",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Montejaque a Arriate",
+   "parent": "Málaga",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Nicola",
+   "parent": "Málaga",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Raspa",
+   "parent": "Málaga",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Sierra de las Nieves",
+   "parent": "Málaga",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Cañada de los Marmoles",
+   "parent": "Málaga",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Cañada del Campo de Gibraltar",
+   "parent": "Málaga",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Desvio Mirador Palomar",
+   "parent": "Málaga",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Old Railway Bridge",
+   "parent": "Málaga",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pasaje Cartojal",
+   "parent": "Málaga",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Colgante",
+   "parent": "Málaga",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Romano de La Molina",
+   "parent": "Málaga",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Los Alemanes",
+   "parent": "Málaga",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ruta Verde",
+   "parent": "Málaga",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Senda del Guadalorce",
+   "parent": "Málaga",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Subida Pico Mendoza",
+   "parent": "Málaga",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel Dehesa Nueva",
+   "parent": "Málaga",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de Bastián",
+   "parent": "Málaga",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de Coripe",
+   "parent": "Málaga",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de Navalagrulla",
+   "parent": "Málaga",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de Zamarra",
+   "parent": "Málaga",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de la Chopera",
+   "parent": "Málaga",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de la Colada",
+   "parent": "Málaga",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de la Francesa",
+   "parent": "Málaga",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de la Higuerilla",
+   "parent": "Málaga",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de la Reyerta",
+   "parent": "Málaga",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de la alberquilla",
+   "parent": "Málaga",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Atajo",
+   "parent": "Málaga",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Castellar",
+   "parent": "Málaga",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Champiñon",
+   "parent": "Málaga",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Descanso",
+   "parent": "Málaga",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Mulo",
+   "parent": "Málaga",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Navazo",
+   "parent": "Málaga",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Testarudo",
+   "parent": "Málaga",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel del Yaja",
+   "parent": "Málaga",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Underpass",
+   "parent": "Málaga",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Alfarnate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Algamitas A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arroyo del Acebuchal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenida Las Paredillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenida María de Salamanca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aventur El Chorro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barranco de la Coladilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Algarrobo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Cañada de Real Tesoro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Las Margaritas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle del Río",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Don Federico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Elisabetz Burca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Estación de La Indiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Torre de la Romera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Vereda del Aguadero de los Hornillos y Venta del Vicario o Camino de Carbonajos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Marbella a Fuengirola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Gilenilla y el Tesoro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Montemayor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Salado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Salado-Cordel de Pruna a Olvera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Cienfuentes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Cuevas del Becerro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Encinas Reales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuente Ariza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Gibraltar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Chinchilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Vega Mena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Las Cobatillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Las Lomas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Los Montes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Los Pescadores",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Marmaravlaya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Montaña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Morón a Puerto Serrano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Nicola Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Parauta a Málaga (Via Pecuaira)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Parauta a Tolox",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Peralta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Pujerra a Estepona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Quejigales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ronda a Benahavís",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ronda a Cortes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ronda a Yunquera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ronda a Yunquera GR-243",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tolox",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tolox a Alozaina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Trejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Capilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casa del Hoyo del Bote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casilla Muela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cuerda de los Morros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Escuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Fuente Don Pedro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Fuente de la Zarza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Hedionda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Serrania de Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Sierra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Cuevas del Moro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Cuevezuelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Mesas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Monjas y la Vizcondesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Piedras del Río",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Almendrales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Molinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Pinos Reales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Puertos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerro de la Pastora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cortijo de Charco Lucero a Arriate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Molino SL-A 390",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pantano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puerto de la Muela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Quejigal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Tejar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del cuervo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canada de la Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril Murta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de Los Palomos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de Los Portales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de Majarredonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de la Mesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril del Chaparral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril del Dique - GR 243",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril del Dique - Pista Fuensanta, los sauces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril del Hornillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Morón a Olvera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Málaga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Pruna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Ronda a Osuna o Cañada Verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Sevilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Sevilla a Granda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Villamartín o de los Mármoles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real del Campo de Gibraltar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada real deJerez de la Frontera a Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colada de Marchena a Pruna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colada del Bosque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel Puerto del Quejijal a Puerto del Monte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Arahal o Barros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Cerro Gordo y Grazalema",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Coronil a Coripe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Morón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Olvera a El Gastor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Olvera a Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Puerto Serrano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de los Pueros a Montellano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel del Arroyo o Río Salado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corredor Verde Rio Guadaira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crestería Pico Mijas-Pto. Málaga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Saucejo-Villanueva de San Juan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estepa Lora de Estepa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foot Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gilena Martin de la Jara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lora-Gilena-Pedrera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Los Sauces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martin de la Jara-Los Corrales-El Saucejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mine Vega",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pasada del Pino La Acadia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Cerro Alalcran",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Fuensanta, los Sauces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pto. Málaga-Camino de la Sierra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puerto de Lentisco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puerto de los Pilones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta Amarilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta Verde / Amarilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta a Syalonga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta de Fray Leopoldo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SL10-PR-A162",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Litoral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Algodonales - Los Nacimientos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Algodonales a Los Nacemientos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Camino Viejo de Ronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Embalse Zahara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Las Arquillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero PR-A 504",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Pocopán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Salto del Caballo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de Casablanca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de las Libélulas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero del Conde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero del Río Guadiaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sierras de Tejeda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida a El Terril",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Túnel de Zaframagón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Túnel del Castillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Túnel del Esqueleto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Túnel del Faloir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V P Cañada Real de Ronda a Córdoba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V P de Arriate a Cañete la Real",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Algodonales a Olvera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Écija a Roda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda del Cerrillo de la Horca Playares y Fuente del Espino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de Ronda a Olvera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de la Sierra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de la Sierra-Cañada Real de Morón a Olvera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía de Gilena a Ostina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía pecuaria de Ípora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía verde Las Lagunas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "al pantano chico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino por el Rio Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "subida meliche",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "regionId": "kr-daegu",
+ "region": "Daegu",
+ "country": "South Korea",
+ "generated": "2026-12-24",
+ "bbox": [
+  35.76828,
+  128.47529,
+  36.00933,
+  128.7623
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "kr-daegu-daegu",
+   "slug": "kr-daegu-daegu",
+   "name": "Daegu",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "kr-daegu-trail-fab47f4d",
+   "slug": "trail-fab47f4d",
+   "name": "\uc790\ub77d\uae38",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Daegu",
+   "parentAreaId": "kr-daegu-daegu",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Daegu, difficulty not published, 3.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Jumptrack",
+   "parent": "Daegu",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "\uc778\ud7653\uae38",
+   "parent": "Daegu",
+   "lengthKm": 0.14,
+   "reason": "length"
+  }
+ ]
+}

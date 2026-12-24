@@ -1,0 +1,3678 @@
+{
+ "regionId": "es-huesca",
+ "region": "Huesca",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  41.35093,
+  -0.92469,
+  42.91873,
+  0.76955
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 36 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (36 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 498 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-huesca-huesca",
+   "slug": "es-huesca-huesca",
+   "name": "Huesca",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 5,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-huesca-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-huesca",
+   "name": "Rutas IMBA para bicicleta — Huesca",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 36,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-huesca-camino-antiguo-de-alfocea",
+   "slug": "camino-antiguo-de-alfocea",
+   "name": "Camino antiguo de Alfocea",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Huesca",
+   "parentAreaId": "es-huesca-huesca",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Huesca, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-huesca-camino-de-fuendetodos-valmadrid",
+   "slug": "camino-de-fuendetodos-valmadrid",
+   "name": "Camino de Fuendetodos-Valmadrid",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Huesca",
+   "parentAreaId": "es-huesca-huesca",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Huesca, difficulty not published, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-huesca-camino-nuevo-de-articabuena",
+   "slug": "camino-nuevo-de-articabuena",
+   "name": "Camino nuevo de Articabuena",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Huesca",
+   "parentAreaId": "es-huesca-huesca",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Huesca, MTB scale 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-huesca-cami-del-calvari",
+   "slug": "cami-del-calvari",
+   "name": "Camí del Calvari",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Huesca",
+   "parentAreaId": "es-huesca-huesca",
+   "routes": [
+    "La Ribagorza. BTT. Ruta 09. Senderos de Castigaleu"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Huesca, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-huesca-pr-z-117-biel-sto-domingo",
+   "slug": "pr-z-117-biel-sto-domingo",
+   "name": "PR-Z 117 Biel - Sto Domingo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Huesca",
+   "parentAreaId": "es-huesca-huesca",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Huesca, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-huesca-miradores-de-ainsa-y-morillo-por-cerro-coton-centro-mtb-zona-zero",
+   "slug": "miradores-de-ainsa-y-morillo-por-cerro-coton-centro-mtb-zona-zero",
+   "name": "Miradores de Ainsa y Morillo por cerro Cotón — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Miradores de Ainsa y Morillo por cerro Cotón — Centro MTB Zona Zero, 0.6 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0131-miradores-de-ainsa-y-morillo-por-cerro-coton.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-trilogia-de-san-vicente-centro-mtb-zona-zero",
+   "slug": "trilogia-de-san-vicente-centro-mtb-zona-zero",
+   "name": "Trilogia de San Vicente — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 6.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Trilogia de San Vicente — Centro MTB Zona Zero, 6.9 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0133-trilogia-de-san-vicente.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-bajo-penas-centro-mtb-zona-zero",
+   "slug": "bajo-penas-centro-mtb-zona-zero",
+   "name": "Bajo Peñas — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 25.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Bajo Peñas — Centro MTB Zona Zero, 25.2 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0134-bajo-penas.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-pais-de-lobos-centro-mtb-zona-zero",
+   "slug": "pais-de-lobos-centro-mtb-zona-zero",
+   "name": "Pais de Lobos — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Pais de Lobos — Centro MTB Zona Zero, 7.1 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0136-pais-de-lobos.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-el-camino-de-la-caparra-centro-mtb-zona-zero",
+   "slug": "el-camino-de-la-caparra-centro-mtb-zona-zero",
+   "name": "El Camino de la Caparra — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 10.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Camino de la Caparra — Centro MTB Zona Zero, 10.2 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0138-el-camino-de-la-caparra.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-bosque-de-banaston-centro-mtb-zona-zero",
+   "slug": "bosque-de-banaston-centro-mtb-zona-zero",
+   "name": "Bosque de Banastón — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 6.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Bosque de Banastón — Centro MTB Zona Zero, 6.7 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0140-bosque-de-banaston.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-el-esconjuradero-de-guaso-centro-mtb-zona-zero",
+   "slug": "el-esconjuradero-de-guaso-centro-mtb-zona-zero",
+   "name": "El Esconjuradero de Guaso — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 16.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Esconjuradero de Guaso — Centro MTB Zona Zero, 16.3 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0154-el-esconjuradero-de-guaso.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-pueyo-soto-y-las-badlands-centro-mtb-zona-zero",
+   "slug": "pueyo-soto-y-las-badlands-centro-mtb-zona-zero",
+   "name": "Pueyo Soto y las Badlands — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 17.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Pueyo Soto y las Badlands — Centro MTB Zona Zero, 17.4 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0158-pueyo-soto-y-las-badlands.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-la-sarra-espacio-mtb-pirineos-alto-gallego",
+   "slug": "la-sarra-espacio-mtb-pirineos-alto-gallego",
+   "name": "La Sarra — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Sarra — Espacio MTB Pirineos - Alto Gallego, 9.4 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0195-la-sarra.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-los-fondos-espacio-mtb-pirineos-alto-gallego",
+   "slug": "los-fondos-espacio-mtb-pirineos-alto-gallego",
+   "name": "Los Fondos — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 17.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Los Fondos — Espacio MTB Pirineos - Alto Gallego, 17.9 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0196-los-fondos.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-la-partacua-espacio-mtb-pirineos-alto-gallego",
+   "slug": "la-partacua-espacio-mtb-pirineos-alto-gallego",
+   "name": "La Partacua — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 25.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Partacua — Espacio MTB Pirineos - Alto Gallego, 25.8 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0197-la-partacua.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-yesero-espacio-mtb-pirineos-alto-gallego",
+   "slug": "yesero-espacio-mtb-pirineos-alto-gallego",
+   "name": "Yésero — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 22.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Yésero — Espacio MTB Pirineos - Alto Gallego, 22.9 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0201-yesero--.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-santa-elena-espacio-mtb-pirineos-alto-gallego",
+   "slug": "santa-elena-espacio-mtb-pirineos-alto-gallego",
+   "name": "Santa Elena — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 12.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Santa Elena — Espacio MTB Pirineos - Alto Gallego, 12.6 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0203-santa-elena.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-larrede-espacio-mtb-pirineos-alto-gallego",
+   "slug": "larrede-espacio-mtb-pirineos-alto-gallego",
+   "name": "Lárrede — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 28.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Lárrede — Espacio MTB Pirineos - Alto Gallego, 28.5 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0204-larrede.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-puente-las-pilas-espacio-mtb-pirineos-alto-gallego",
+   "slug": "puente-las-pilas-espacio-mtb-pirineos-alto-gallego",
+   "name": "Puente Las Pilas — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 13.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Puente Las Pilas — Espacio MTB Pirineos - Alto Gallego, 13.6 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0206-puente-las-pilas.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-yebra-espacio-mtb-pirineos-alto-gallego",
+   "slug": "yebra-espacio-mtb-pirineos-alto-gallego",
+   "name": "Yebra — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 28.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Yebra — Espacio MTB Pirineos - Alto Gallego, 28.1 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0207-yebra.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-isin-espacio-mtb-pirineos-alto-gallego",
+   "slug": "isin-espacio-mtb-pirineos-alto-gallego",
+   "name": "Isín — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Isín — Espacio MTB Pirineos - Alto Gallego, 11.6 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0209-isin.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-caldearenas-espacio-mtb-pirineos-alto-gallego",
+   "slug": "caldearenas-espacio-mtb-pirineos-alto-gallego",
+   "name": "Caldearenas — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 17.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Caldearenas — Espacio MTB Pirineos - Alto Gallego, 17.2 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0210-caldearenas.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-olivan-espacio-mtb-pirineos-alto-gallego",
+   "slug": "olivan-espacio-mtb-pirineos-alto-gallego",
+   "name": "Oliván — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 16.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Oliván — Espacio MTB Pirineos - Alto Gallego, 16.5 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0211-olivan.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-ibonciecho-espacio-mtb-pirineos-alto-gallego",
+   "slug": "ibonciecho-espacio-mtb-pirineos-alto-gallego",
+   "name": "Ibonciecho — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 20.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ibonciecho — Espacio MTB Pirineos - Alto Gallego, 20.2 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0212-ibonciecho.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-sallent-lanuza-espacio-mtb-pirineos-alto-gallego",
+   "slug": "sallent-lanuza-espacio-mtb-pirineos-alto-gallego",
+   "name": "Sallent-Lanuza — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 3.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Sallent-Lanuza — Espacio MTB Pirineos - Alto Gallego, 3.9 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0213-sallent-lanuza-.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-vuelta-a-las-oroses-espacio-mtb-pirineos-alto-gallego",
+   "slug": "vuelta-a-las-oroses-espacio-mtb-pirineos-alto-gallego",
+   "name": "Vuelta a Las Oroses — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 13.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Vuelta a Las Oroses — Espacio MTB Pirineos - Alto Gallego, 13.7 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0214-vuelta-a-las-oroses.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-las-magas-espacio-mtb-pirineos-alto-gallego",
+   "slug": "las-magas-espacio-mtb-pirineos-alto-gallego",
+   "name": "Las Magas — Espacio MTB Pirineos - Alto Gallego",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 12.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Las Magas — Espacio MTB Pirineos - Alto Gallego, 12.4 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0215-las-magas.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-pueyo-soto-y-las-badlands-variante-1-centro-mtb-zona-zero",
+   "slug": "pueyo-soto-y-las-badlands-variante-1-centro-mtb-zona-zero",
+   "name": "Pueyo Soto y las Badlands - Variante 1 — Centro MTB Zona Zero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Pueyo Soto y las Badlands - Variante 1 — Centro MTB Zona Zero, 11.7 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0223-pueyo-soto-y-las-badlands-variante-1.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-iniciacion-a-los-senderos-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "iniciacion-a-los-senderos-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Iniciación a los senderos — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 23.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Iniciación a los senderos — Centro MTB Jaca Bikeland Pirineos, 23.3 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0720-iniciacion-a-los-senderos.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-trail-de-la-sierra-de-jaca-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "trail-de-la-sierra-de-jaca-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Trail de la Sierra de Jaca — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 34.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Trail de la Sierra de Jaca — Centro MTB Jaca Bikeland Pirineos, 34.7 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0721-trail-de-la-sierra-de-jaca.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-jaca-trail-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "jaca-trail-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Jaca Trail — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 25.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Jaca Trail — Centro MTB Jaca Bikeland Pirineos, 25.3 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0722-jaca-trail.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-vuelta-al-mon-aieso-y-alero-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "vuelta-al-mon-aieso-y-alero-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Vuelta al Mon Aieso y Alero — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 24.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Vuelta al Mon Aieso y Alero — Centro MTB Jaca Bikeland Pirineos, 24.6 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0723-vuelta-al-mon-aieso-y-alero.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-el-aljibe-por-solaniello-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "el-aljibe-por-solaniello-centro-mtb-jaca-bikeland-pirineos",
+   "name": "El Aljibe por Solaniello — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 31.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Aljibe por Solaniello — Centro MTB Jaca Bikeland Pirineos, 31.5 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0724-el-aljibe-por-solaniello.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-valle-norte-v1-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "valle-norte-v1-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Valle Norte v1 — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 23.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Valle Norte v1 — Centro MTB Jaca Bikeland Pirineos, 23.6 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0725-valle-norte-v1.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-valle-norte-v2-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "valle-norte-v2-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Valle Norte v2 — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 29.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Valle Norte v2 — Centro MTB Jaca Bikeland Pirineos, 30.0 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0726-valle-norte-v2.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-la-lobera-de-oroel-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "la-lobera-de-oroel-centro-mtb-jaca-bikeland-pirineos",
+   "name": "La Lobera de Oroel — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 18.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Lobera de Oroel — Centro MTB Jaca Bikeland Pirineos, 18.1 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0727-la-lobera-de-oroel.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-la-raca-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "la-raca-centro-mtb-jaca-bikeland-pirineos",
+   "name": "La Raca — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 5.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Raca — Centro MTB Jaca Bikeland Pirineos, 5.3 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0728-la-raca.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-garcipollera-profunda-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "garcipollera-profunda-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Garcipollera profunda — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 22.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Garcipollera profunda — Centro MTB Jaca Bikeland Pirineos, 22.8 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0729-garcipollera-profunda.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-la-express-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "la-express-centro-mtb-jaca-bikeland-pirineos",
+   "name": "La Express — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 31.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Express — Centro MTB Jaca Bikeland Pirineos, 31.1 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0730-la-express.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-huesca-paseos-jaca-familiar-centro-mtb-jaca-bikeland-pirineos",
+   "slug": "paseos-jaca-familiar-centro-mtb-jaca-bikeland-pirineos",
+   "name": "Paseos Jaca - Familiar — Centro MTB Jaca Bikeland Pirineos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Huesca",
+   "parentAreaId": "es-huesca-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Paseos Jaca - Familiar — Centro MTB Jaca Bikeland Pirineos, 11.4 km official IMBA mountain-bike route in Huesca.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0731-paseos-jaca-familiar.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acceso El Bolo...",
+   "parent": "Huesca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Acceso Pista Cotefablo-Otal",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Andador Publio Cordón",
+   "parent": "Huesca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida José Atarés",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "BTT La Corona +",
+   "parent": "Huesca",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "BTT La joya +",
+   "parent": "Huesca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Barranco Azus Enduro",
+   "parent": "Huesca",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Bosque Encantado",
+   "parent": "Huesca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Cabañera Real del Aliagar",
+   "parent": "Huesca",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Calle las Eras",
+   "parent": "Huesca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Única",
+   "parent": "Huesca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Cam. de Santiago Aragonés",
+   "parent": "Huesca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Alto Güe",
+   "parent": "Huesca",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Fuente Ingenieros y Caseta la Cueva",
+   "parent": "Huesca",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Las Eras",
+   "parent": "Huesca",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Ribera Gállego",
+   "parent": "Huesca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Caseta del Vasco",
+   "parent": "Huesca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Diez campanas",
+   "parent": "Huesca",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Santa Elena",
+   "parent": "Huesca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Torres",
+   "parent": "Huesca",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Barluenga",
+   "parent": "Huesca",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Cabaldós",
+   "parent": "Huesca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Cancer a Torres del Obispo",
+   "parent": "Huesca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de El Saldo",
+   "parent": "Huesca",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Loarre a Bentué de Rasal",
+   "parent": "Huesca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Loporzano a Ayera",
+   "parent": "Huesca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Lupiñén",
+   "parent": "Huesca",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Matacanes",
+   "parent": "Huesca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Orós Alto",
+   "parent": "Huesca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Santiago",
+   "parent": "Huesca",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Santiago GR65.3.3",
+   "parent": "Huesca",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Sasa del Abadiado a Bandaliés",
+   "parent": "Huesca",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Usana",
+   "parent": "Huesca",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Glera",
+   "parent": "Huesca",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de las Aigüeras",
+   "parent": "Huesca",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de las Fontazas",
+   "parent": "Huesca",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Cementerio",
+   "parent": "Huesca",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Molino",
+   "parent": "Huesca",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Puente de Sabiñánigo",
+   "parent": "Huesca",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Camino las Eras Altas",
+   "parent": "Huesca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Pertusa",
+   "parent": "Huesca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Cno Torrecilla V. - El Verde",
+   "parent": "Huesca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Cno. Torrecilla - El Verde",
+   "parent": "Huesca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "DH Energías de Panticosa",
+   "parent": "Huesca",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Descenso de La Raca (Cno. Pte el Ruso)",
+   "parent": "Huesca",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "GR-18/Camino de Alins",
+   "parent": "Huesca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "GR-18/pista de la Carrodilla",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Las Eras",
+   "parent": "Huesca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "MinAirOn's",
+   "parent": "Huesca",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Moixardóns",
+   "parent": "Huesca",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "PR-HU 80 Parque Arratiecho - Casita de las Brujas - Parque Arratiecho",
+   "parent": "Huesca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Palanca del Aiguacari",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Partacua",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pasarela Botiguera",
+   "parent": "Huesca",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pasarela de San Juan",
+   "parent": "Huesca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pasarela del Voluntariado",
+   "parent": "Huesca",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Paseo de Juan Antonio Bolea Foradada",
+   "parent": "Huesca",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pinar",
+   "parent": "Huesca",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pista del Llenero",
+   "parent": "Huesca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Pont d'Aragó",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puen del Hospital",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puen del Molin o de la Fondería",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Laulot",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Viejo",
+   "parent": "Huesca",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Cregüeña",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Madera",
+   "parent": "Huesca",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de la Molina",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de las Faxas",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de los Baños",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de los Suspiros",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ruta Circo Monte Perdido",
+   "parent": "Huesca",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sabiñanigo a Fiscal",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Senda a Casita de las Brujas",
+   "parent": "Huesca",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Senda a Hoz de Jaca y Panticosa",
+   "parent": "Huesca",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Senda de Lárrede a Susín",
+   "parent": "Huesca",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero Selva Castiello",
+   "parent": "Huesca",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "VIPER",
+   "parent": "Huesca",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Valdeconsejo por Arriba",
+   "parent": "Huesca",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Vereda de Paso de Ganados",
+   "parent": "Huesca",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Verde Barbastro - Monzón",
+   "parent": "Huesca",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "flechas rojas",
+   "parent": "Huesca",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "margas 2",
+   "parent": "Huesca",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "senda",
+   "parent": "Huesca",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "senda perdida",
+   "parent": "Huesca",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "1ª Travesía",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2ª Travesía",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Baldellou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Mongai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abedules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acceso SantoCristo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albarosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Andador del Acueducto Nelson Mandela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arrafal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "As articas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Azanuy - San Esteban de Litera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT Camino Torres a Carrasca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT Coronales a Gabias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT Dubizarzalera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT JOYA DE LA CORONA",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT Yo he bajado integral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT-100% Ciclable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT-Collabo 505 a 100% ciclable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT-Cresta 100%",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT-Cresta Alcana a barranco Segarra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT-Cresta Collabo - Aixut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTT-La Nueveveintiuno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachiellas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banyeta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barranco de la Gazaperuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boalar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CR41 Camino de Zaragoza A Torrecilla de Valmadrid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cabañera Real de Huesca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cabañera de la Rebollosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cajicar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cajicar Ulle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Batanes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calzada Romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Al Bacun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Almozara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Ascara Abay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Atares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino BTT Fuente el Paco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Barranco del Montañes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Bergosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Besians",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Botiguera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Canal Marracos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Canalillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Caseta del Vasco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Caseta la Cueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Collada Oliveta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Del Corral de Conde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Del Vado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Estiviellas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Fuente Ingenieros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Guasillo-Canias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Huertas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Jaca a Guasa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Juseu-Purroy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Juseu-Purroy/GR-18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino La Botiguera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino La Cueva de Ara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Las Planas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Les Pllanes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Les Someres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Loma Orwell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Los Palacios",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Margudgued a Boltaña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Morcat a Las Bellostas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Natural del Embalse de Lanuza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Punta La Selva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Racanos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Real de Zaragoza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Rolespé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Sallent a La Sarra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Sallent de Gallego a La Sarra e Ibonciecho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Sallent de Gállego a La Sarra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino San Jaime",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino San Salvador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Santiago Atares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Sifón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Superior de Añisclo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Torre del Moro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Torrecilla Valmadrid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Torrelisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo Estadilla-Fonz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo a Yosa de Sobremonte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Lérida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Yebra - Santa Orosia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Zuera a La Cuenca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Asqués",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Baraguás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Benbarre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Bergua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Bolás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Buenavista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Buñero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Casbas de Jaca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Jaca-Abay-La Botiguera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Oliván",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a PCanals",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Pociello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Punta La selva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Sasa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Senegüé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Yosa de Garcipollera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Yésero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Ermita de San Miguel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la ermita San Jorge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Barranco de Arás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino aljibe Grosin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino collado de Borau - Castiello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aguas a Labata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aguilar a Mesón de Fuebla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Alerre a Lupiñén",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aniés a Bentué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aniés a Bolea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aniés a Loarre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aniés a Quinzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aniés a Rasal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arbués",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ardisa a Montmesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ayerbe a Sarsamarcuello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bandaliés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Basarán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Basarán. PR-HU 3 Senderos del Sobrepuerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Basibé a Castanesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bolea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bolea a Anzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bolea a Bentué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bolea a Plasencia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bolea a Quinzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Canfranc a Gabardito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Carrodilla a Ardós",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Castigaleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Cerésola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Cillas y Cortillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Contrasirga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Escuer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Estadilla a Fonz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Estadilla a Peralta de Calazanz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Farlete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fonz a La Almunia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Gabardito a Collado de la Magdalena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Garisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Graus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Huesca a Fornillos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Huesca a Lérida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ibieca a Angüés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ibieca a Labata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Isún de Basa a Osán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Jaca a Artaso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Ball o camino francés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Granja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Saplana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Lacort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Laluenga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Larrosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Lascasas a Monflorite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Lascuarre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Lierta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Liesa a Velillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Loarre a Rasal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Loarre a Sarsamarcuello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Loporzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Loporzano a Castilsabás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Los Pozancos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Lupiñén a Plasencia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Lupiñén a Torres Secas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Montgai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Morcat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Mulluengo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Murillo a Riglos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Orbil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Orús a Espín y Gillué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Patro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Peralta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Picauve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Puisabina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Quicena a Fornillos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Quinzano a Plasencia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Rafalés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ribera Fonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Riglos a Carcavilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Rodellar a Boltaña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Rosel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Salinas de Jaca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Sallent a Escarra por Pacino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Bartolomé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Caprasio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Hipólito a Las Bellostas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San José",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Juan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santa Cruz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santa Elena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santa Elena a Hoz de Jaca (por Tripilituara)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santa Orosia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santiago Aragonés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Secras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Susín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tabernas a Lascasas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Torla-Ordesa a Nerín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Torres a Ibieca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Turieto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Usana a Banastón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Used a Santa Cilia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Valdeconsejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Vallones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Viacamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Vitales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Almunia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casa de Val de Sánchez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casita Blanca a la Caseta de la Cueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Croqueta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cueva Colandrea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Ermita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Espata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Estación",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Fuente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Fuente Vieja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Hoya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Loma Palomera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Puebla a Capella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Reguera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Selva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Sierra de la Partacua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Val de Bagüés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Val de Gascon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Val de Tierra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Canales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Casas Altas del Castellar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Horcas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Barrancos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Cieguez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Fajolaos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Veinte Muretes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Acampo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Betato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Castillo de Anzano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Castillo de Becha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerro de Cotón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Chinebral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Chorro de Fornos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Corzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Mirador de Bielsa al Embalse de Pineta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Monte Alto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Prado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puyal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Rabosal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Refugio de Las Blancas a Gabardito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Rigau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Sarrau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino ermita San Andrés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino l'Algareta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino viejo de Murillo a Riglos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino viejo de Zaragoza a Ayerbe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camporells - Baldellou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Areny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Blancafort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Canelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Mont-rebei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Queixigar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Sant Llorenç",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Senet al Port de Gelada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Tolva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Torregrosa / Mont Abadia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Font del Ronyó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de las Paüls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Parceles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Arners",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí nou de Mont-rebei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Mayor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal de Marracos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera de Montmesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrodilla por Mentirosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caseta Aljibe Pinar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Las Cinco Villas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Loporzano a Albero Alto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Terrés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real del Valle de Tena o Huesca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerecera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerradón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerro de Partara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cno. sw la Sarda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coasta Doble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cortafuegos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cortafuegos-Pista-Camino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cruce camino Alcana a Clencha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cucuraza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Boalar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Ulle 0",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH boalar 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Danimal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descenso de La Raca(Pte Ruso)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Desvio a La Corona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Desvio a Ministerio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Desvío Labert - Pico Eresué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dragon Kahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Amorrador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Bolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Paco de Navasa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enlace Lo Serrano con divisoria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eresué - Collada Llobera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrimaldios",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frazacoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuenferre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuenferre 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuente Patia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR 11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR 11 Pista Vallibierna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR 23",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-18/camino de Aguinaliu a Juseu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-19",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-23/Camino a Alins de Estadilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-23/Camino de Calasanz a Alins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-45/camino de la Ferrigala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-99",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR16",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR16. Camino de Basarán. PR-HU 3 Senderos del Sobrepuerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR16. Senda Amarilla. PR-HU 3 Senderos del Sobrepuerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR16. Senda a Susín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR16. Senda de Lárrede a Susín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR16. Sendero de Oliván a Orós Bajo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galinero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guasillo-Canias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ibontieso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jabali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jabalinera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Cabanera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Casita del Abuelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Citroen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Penella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Petriza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Peña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La cabaña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Labaila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Planas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las calzadas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lo Jabali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loma Sta. Eulalia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lopez huici-Gabardito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maxi V1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maxi V2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mazaranuala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morro i aurella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Monde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O'Calve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU 119 Oto - Yosa - Linás de Broto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU 2 Orós Bajo - Collada Espierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU 35 Pista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU 51 Pista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU 79: Puente sobre el Sia - Monasterio San Pelay - Puente Nuevo sobre el Sia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU-124",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-HU-45",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pala Azul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paloto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parque Deportivo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Partara Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo Fluvial del Gállego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo de Mauricio Aznar Müller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo de Tierno Galván",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo de los Navateros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo del Botánico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo del Gran Canal José Antonio Samaranch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peña Zinglas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picharré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Canal Roya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Cotefablo-Otal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Cotefablo-Otal. PR-HU 117",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Fuente Selva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Griebal - Ainsa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Grosin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Hoz de Jaca a Ibon de Sabocos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Ibones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista La Varillaza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Labert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Panticosa a Lanuza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Vallibierna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Villanua-Castiello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a Albarún",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a Buñero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a Iguacel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a Larrosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a Punta La Selva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a San Felices",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista al Pico de La Leta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Buira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Cenarbe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Coll de Ladrones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Espigantosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de La Estiva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de La Fuente el Paco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de La Partacua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de La Raca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de La Trapa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Larrosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Lierde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Lisier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Panticos a Ibón de Sabocos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Panticosa a Lanuza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Picauvé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Sarroqueta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Viacamp a Montfalcó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Vilaller a Seu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Villanua a Gabardito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Carrodilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Chopera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Estación de Villanúa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de las Blancas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de los Rojos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Barranco del Puerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Frondón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Prat d'Estanya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R31 Dh Alto Gallego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Robellons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocafort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta de Jubierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sallent a Escarra por Pacino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "San Vincente to Muro de Bellos walking",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Amarilla. PR-HU 3 Senderos del Sobrepuerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Ara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Barranco de Azus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Bozuelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Casbas a Larrede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Cerro del Trampal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Escalerelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Espinablo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda La Trapa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Maroz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda San Benito de Orante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda San Roque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda a Casbas de Jaca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda a Lacuniacha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda a Punta del Cuchecho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda al Mallo Satue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda al Mondiciero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Biescas a Gavín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Caparruso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Espierba a Comodoto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Hoz de Jaca-Panticosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Morcat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Cova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Depuradora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Druida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Monte Sarasé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Oro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Pantano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Aratores a Castiello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero As Foyas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Canal Roya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Fuente Chaimona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero La Selva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Lacuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero R8 Arguisal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Ruta 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Scout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Torreón de Escuer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Villanua-Cenarbe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero bajada Albarun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero bajada de Bergosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero bajada mtb Selva Castiello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de Orbil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de la Acequia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de las Palizas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de las Paúles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sierra Negra desde Antenas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sierra Plana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Solaniello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida Pusibirón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida al Mont de Perrarúa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Superenduro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialera Cuarta Posición",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialera la peña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulle 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulle-Parador Oroel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Urbanización",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val de Casa Marco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vuelta al Tozal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "cafueso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino a Juseu de Ardós",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de Aguinaliu a Juseu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de Alins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de Estada a Aguinaliu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "corriol dels pinxos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "el polvorin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "los fondos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "petit Magas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "peña Medio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pista albarun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pista del verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "superflow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "superpueyo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "trincheras republicanas cru",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

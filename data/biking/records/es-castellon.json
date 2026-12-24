@@ -1,0 +1,1317 @@
+{
+ "regionId": "es-castellon",
+ "region": "Castellón",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  39.71544,
+  -0.83909,
+  40.77991,
+  0.52376
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 11 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (11 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 165 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-castellon-castellon",
+   "slug": "es-castellon-castellon",
+   "name": "Castellón",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-castellon-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-castellon",
+   "name": "Rutas IMBA para bicicleta — Castellón",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 11,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-castellon-camino-de-la-buyuela",
+   "slug": "camino-de-la-buyuela",
+   "name": "Camino de la Buyuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Castellón",
+   "parentAreaId": "es-castellon-castellon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Castellón, MTB scale 0, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-castellon-ruta-1-xarxa-btt-100k-traiguera",
+   "slug": "ruta-1-xarxa-btt-100k-traiguera",
+   "name": "Ruta 1 — Xarxa BTT 100k Traiguera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 10.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 1 — Xarxa BTT 100k Traiguera, 10.9 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0441-ruta-1.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-2-xarxa-btt-100k-traiguera",
+   "slug": "ruta-2-xarxa-btt-100k-traiguera",
+   "name": "Ruta 2 — Xarxa BTT 100k Traiguera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 2 — Xarxa BTT 100k Traiguera, 7.6 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0442-ruta-2.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-3-xarxa-btt-100k-traiguera",
+   "slug": "ruta-3-xarxa-btt-100k-traiguera",
+   "name": "Ruta 3 — Xarxa BTT 100k Traiguera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 31.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 3 — Xarxa BTT 100k Traiguera, 31.2 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0443-ruta-3.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-4-xarxa-btt-100k-traiguera",
+   "slug": "ruta-4-xarxa-btt-100k-traiguera",
+   "name": "Ruta 4 — Xarxa BTT 100k Traiguera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 12.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 4 — Xarxa BTT 100k Traiguera, 12.0 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0444-ruta-4.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-5-xarxa-btt-100k-traiguera",
+   "slug": "ruta-5-xarxa-btt-100k-traiguera",
+   "name": "Ruta 5 — Xarxa BTT 100k Traiguera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 32.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 5 — Xarxa BTT 100k Traiguera, 32.7 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0445-ruta-5.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-6-xarxa-btt-100k-traiguera",
+   "slug": "ruta-6-xarxa-btt-100k-traiguera",
+   "name": "Ruta 6 — Xarxa BTT 100k Traiguera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 16.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 6 — Xarxa BTT 100k Traiguera, 16.3 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0446-ruta-6.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-del-pou-de-saura-cabanes",
+   "slug": "ruta-del-pou-de-saura-cabanes",
+   "name": "Ruta del Pou de Saura — Cabanes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 16.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta del Pou de Saura — Cabanes, 16.8 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0447-ruta-del-pou-de-saura.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-dels-treballadors-cabanes",
+   "slug": "ruta-dels-treballadors-cabanes",
+   "name": "Ruta dels Treballadors — Cabanes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 21.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta dels Treballadors — Cabanes, 21.9 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0448-ruta-dels-treballadors.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-de-les-santes-cabanes",
+   "slug": "ruta-de-les-santes-cabanes",
+   "name": "Ruta de les Santes — Cabanes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 29.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta de les Santes — Cabanes, 29.5 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0449-ruta-de-les-santes.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-de-la-ferradura-cabanes",
+   "slug": "ruta-de-la-ferradura-cabanes",
+   "name": "Ruta de la Ferradura — Cabanes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 13.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta de la Ferradura — Cabanes, 13.7 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0450-ruta-de-la-ferradura.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-castellon-ruta-del-campello-cabanes",
+   "slug": "ruta-del-campello-cabanes",
+   "name": "Ruta del Campello — Cabanes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Castellón",
+   "parentAreaId": "es-castellon-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta del Campello — Cabanes, 11.4 km official IMBA mountain-bike route in Castellón.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0451-ruta-del-campello.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Avenida Mohíno",
+   "parent": "Castellón",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Avinguda Arcadi García Sanz",
+   "parent": "Castellón",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Avinguda Benicàssim",
+   "parent": "Castellón",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Avinguda del Ferrocarril",
+   "parent": "Castellón",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Avinguda del Rei En Jaume",
+   "parent": "Castellón",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Avinguda dels Germans Bou",
+   "parent": "Castellón",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Bodolz",
+   "parent": "Castellón",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Cueva Santa",
+   "parent": "Castellón",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Umbría GR-7",
+   "parent": "Castellón",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Collado",
+   "parent": "Castellón",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Forcall - Villores",
+   "parent": "Castellón",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Travessa Sella",
+   "parent": "Castellón",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Camí d'Alcudia a Suera",
+   "parent": "Castellón",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de Tales",
+   "parent": "Castellón",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de l'Argivello",
+   "parent": "Castellón",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de l'Atall",
+   "parent": "Castellón",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Vila",
+   "parent": "Castellón",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de les Costes",
+   "parent": "Castellón",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Mas de Vilalta",
+   "parent": "Castellón",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Camí del Tormo",
+   "parent": "Castellón",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Camí dels Quartals",
+   "parent": "Castellón",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Camí vell d'Alfondeguilla a Eslida",
+   "parent": "Castellón",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Camí vell d'Eslida a Alfondeguilla",
+   "parent": "Castellón",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer Canal",
+   "parent": "Castellón",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer Pintor Orient",
+   "parent": "Castellón",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer d'Alcalà de Xivert",
+   "parent": "Castellón",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer de Germà Colón",
+   "parent": "Castellón",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer de Miquel Peris i Segarra",
+   "parent": "Castellón",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer de la Gola",
+   "parent": "Castellón",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer de les Terrasses",
+   "parent": "Castellón",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer del Tormo",
+   "parent": "Castellón",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Castellón - Borriol",
+   "parent": "Castellón",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Paseo Fuente de \"Los Baños\"",
+   "parent": "Castellón",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Plaza de la Estación",
+   "parent": "Castellón",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Plaça de Teodor Izquierdo",
+   "parent": "Castellón",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Plaça de l'Estació",
+   "parent": "Castellón",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Plaça de l'Hort dels Corders",
+   "parent": "Castellón",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Pont dels Biscaïns",
+   "parent": "Castellón",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Puente El Toro",
+   "parent": "Castellón",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Senda del lago verde",
+   "parent": "Castellón",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Senda la cerro de Agumala",
+   "parent": "Castellón",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Viaducte d'Arguinas",
+   "parent": "Castellón",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "camí vell de l'Alcora a Onda",
+   "parent": "Castellón",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Alameda García - Mas de Moreres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador d'Adrià",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de Montalar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de Vilafranca a la Mata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Basseta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Gassula",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Roca Tallada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador del Carrascar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador del Collet de l'Infern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador del Taboll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador del Tossal Gros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assegador de la Creu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avinguda de Castelló",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avinguda de Ferrandis Salvador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avinguda de València",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avinguda de la Serra d'Espadà",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avinguda del Mar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "C1 Circular las Rozas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Corral de las Conejeras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Fuentes a Ayódar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Espadilla a Ayódar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Jordán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Montán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Maimona SL-CV 14, PR-VT 126, SL-CV 105, Camino del Cid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Mateba a Olba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Muela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Solanica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Umbría",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Clapisas de Almaroz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Conejeras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Caracol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Molinar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Mas de Barberá de Sant Cristófol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Reial del Castillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell d'Alcúdia a Vilamalur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de Sant Mateu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de Veo a Artana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí Vell de la Mar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Aiguaviva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Ares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Onda a Artana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Castell de Cabres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Coca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Coves Llongues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Culla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Fanzara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Miramar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Mirambell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Morella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Mosquera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Ribamar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Terra Campa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Veo a Artana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Villores",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Vora Riu de l'Horta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Aljub de Margalita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de l'Oret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Basseta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Beana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Canal d'en Pavia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Casa Nova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Caseta del Mellat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Coma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Creu de Felipe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Fou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Gallineta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Mar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Masada dels Flares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Roca Tallada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Serra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Sima",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Todolella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Torrassa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Serretes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Boixar a Fredes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Colom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Corral Blanc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Corral de Denteta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Forcall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas de Casanova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas de Peiró a la Mola d'Ares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas de Roca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas de l'Obaga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas del Senyor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Pebret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Pont Roig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Portell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Pou del Moro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Recuenco i Pinarejos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Comuns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí finca dels \"Merla\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí la Sima",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí vell de Chóvar a Aín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrer de Carles Salvador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrer del Clot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carreró de l'Eriçalet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carreró del Taboll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretereta de la Muerte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral del rollo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Entrador de Pitarch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-7, SL-CV 14, PR-VT 126, SL-CV 105, Camino del Cid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Idefix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mas de Moreres - Canteret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mas de Rey - Mas de la Mola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mas de Roc - Ermita de Sant Antoni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeig Marítim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeig del Castell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeig del Far",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Las Muelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Beseit a Fredes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Morella la Vella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Xodos a Sant Joan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de l'Ombria del Bassiot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Covta de Mala Nit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Foia del Bon Dia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Font Ferrera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Roca Tallada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de les Clapisses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de les Juncoses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Cabrer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Pla Servera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista dels Castellons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronda Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronda Oest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta Vuelta Garumba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta dels treballadors",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sant Antonio - Morella la Vella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Monzona - Olba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Portell de l'Infern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Roja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda d'Aigualit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Aguamala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Purri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Villargut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Vistahermosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Xacó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de l'Abocador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de l'Obús",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Llobera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Mola de Sant Antoni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Moratilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Pilara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de les Pedrissetes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Caracol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Castell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Racó del Nini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Terrero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del pi pinyoner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda dels Mallols",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda dels Pescadors",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda la Costera i les Llomes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sender de Garretes a la Catalana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessia de Cella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de San Joaquín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda Benicàssim - Orpesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde Ojos Negros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de Cedraman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de Santa Ana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino viejo de San Vicente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camí de Castro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camí de la Font Blanca a la Lloma Saltadora.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camí del Carrascal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "la Vieta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "senda del Codoval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "senda del Picaio",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "regionId": "es-orense",
+ "region": "Orense",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  41.80595,
+  -8.34229,
+  42.57845,
+  -6.73571
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 1 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (1 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 40 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-orense-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-orense",
+   "name": "Rutas IMBA para bicicleta — Orense",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 1,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-orense-camino-da-feira",
+   "slug": "camino-da-feira",
+   "name": "Camiño da Feira",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Orense",
+   "parentAreaId": "es-orense-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 20.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Camiño da Feira, 20.2 km official IMBA mountain-bike route in Orense.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0798-camino-da-feira.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "A Canada da Lamiña",
+   "parent": "Orense",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "A Ponte da Insua",
+   "parent": "Orense",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "A Ponte de Fontao",
+   "parent": "Orense",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "A Ponte do Pontón",
+   "parent": "Orense",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Antigo Camiño de Santiago",
+   "parent": "Orense",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Camiño da Arzá",
+   "parent": "Orense",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Camiño da Cachada",
+   "parent": "Orense",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Camiño de Atrás",
+   "parent": "Orense",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camiño de Barixelas",
+   "parent": "Orense",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Camiño do Lombo",
+   "parent": "Orense",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Camiño do Souto",
+   "parent": "Orense",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Canella da Ribeira",
+   "parent": "Orense",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "O Camiño da Lama da Grúa",
+   "parent": "Orense",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "O Camiño de San Cibrao",
+   "parent": "Orense",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "O Paso do Poulo Fernando",
+   "parent": "Orense",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "O Porto da Veiguiña",
+   "parent": "Orense",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte do Pontón",
+   "parent": "Orense",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte do Porto do Río",
+   "parent": "Orense",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "A Carreira Cega",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Verea Vella de Montealegre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño a Arnado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño da Ascensión",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño da Castiñeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño da Cova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño da Estalada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño das Cavadas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño das Ladeiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño das Porqueiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño de Soutelo aos Codesás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño do Coto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño do Mazairo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño dos Arrieiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño dos Poulós",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camiño á Hedreira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Canda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Cavaxe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Esculqueira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Ladeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Lagoa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Mezquita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Portela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Poula da Tella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Valiña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño da Veiguiña",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño das Tapadas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño de Tomás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño de Valcovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño do Atallo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño do Castelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño do Lombo da Forca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño do Parro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño do Seixo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Camiño dos Amorodos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O Porto do Pontón de Abaixo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo Fluvial do Miño",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petaros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trialeira de Maquiáns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Nova",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

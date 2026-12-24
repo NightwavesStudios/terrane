@@ -1,0 +1,107 @@
+{
+ "regionId": "kr-seoul",
+ "region": "Seoul",
+ "country": "South Korea",
+ "generated": "2026-12-24",
+ "bbox": [
+  37.42831,
+  126.79374,
+  37.68313,
+  127.19475
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "kr-seoul-seoul",
+   "slug": "kr-seoul-seoul",
+   "name": "Seoul",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "kr-seoul-sammak-ro",
+   "slug": "sammak-ro",
+   "name": "임도",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Seoul",
+   "parentAreaId": "kr-seoul-seoul",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Seoul, MTB scale 0, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "[서울둘레길] 4-1코스 망우.용마산코스",
+   "parent": "Seoul",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "[서울둘레길] 4-2코스 망우.용마산코스",
+   "parent": "Seoul",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "[서울둘레길] 5-2코스 아차산코스 2",
+   "parent": "Seoul",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "양곡1길",
+   "parent": "Seoul",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "[서울둘레길] 9코스  대모.구룡산코스",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
