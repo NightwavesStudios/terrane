@@ -1,0 +1,5875 @@
+{
+ "regionId": "ch-graubunden",
+ "region": "Graubünden",
+ "country": "Switzerland",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.17299,
+  8.65273,
+  47.0639,
+  10.46663
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 891 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ch-graubunden-graubunden",
+   "slug": "ch-graubunden-graubunden",
+   "name": "Graubünden",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 13,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-graubunden-burgweg",
+   "slug": "burgweg",
+   "name": "Burgweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Graubünden, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-bargweg",
+   "slug": "bargweg",
+   "name": "Bärgweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-dammweg",
+   "slug": "dammweg",
+   "name": "Dammweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [
+    "Leis"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-gratweg",
+   "slug": "gratweg",
+   "name": "Gratweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Graubünden, MTB scale 2, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-ischlagweg",
+   "slug": "ischlagweg",
+   "name": "Ischlagweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [
+    "Davoser Taltour",
+    "Pischa"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-matugerweg",
+   "slug": "matugerweg",
+   "name": "Matugerweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-plattenweg",
+   "slug": "plattenweg",
+   "name": "Plattenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Graubünden, MTB scale 3, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-polenweg",
+   "slug": "polenweg",
+   "name": "Polenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [
+    "Rhäzünser Rheinauen"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-rheindammweg",
+   "slug": "rheindammweg",
+   "name": "Rheindammweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [
+    "ex. Heidiland Bike Etappe 2"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-romerweg",
+   "slug": "romerweg",
+   "name": "Römerweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-schlosswaldweg",
+   "slug": "schlosswaldweg",
+   "name": "Schlosswaldweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-suworowstrasse",
+   "slug": "suworowstrasse",
+   "name": "Suworowstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [
+    "Fronalp Tour",
+    "Schwyzer Tour"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-graubunden-unteralpstrasse",
+   "slug": "unteralpstrasse",
+   "name": "Unteralpstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graubünden",
+   "parentAreaId": "ch-graubunden-graubunden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graubünden, MTB scale 0, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "2",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Al Sass Tumás",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Almeiliweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Alp Bondo Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Alp Lavoz",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Sertigerstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Tschennerbrücke",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Alteinweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Archas Sura",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Arvadi",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Bassa di Cardada",
+   "parent": "Graubünden",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Beni's Loop",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bi da stilla Maiasäss",
+   "parent": "Graubünden",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Black Mountain Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bleisweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Flow Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Jump Line",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Bremstallgasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bullisweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Büel",
+   "parent": "Graubünden",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Caischavedra",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Campitt",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Canalbrücke",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Cantonitt",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Caraa de Les",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Cardada-Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Cello Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chriesiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chrinasträsschen",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chrinnen",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chöglias",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chörbschhorntrail",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Cresta Plidera",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Crusch Salet",
+   "parent": "Graubünden",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Cularigna",
+   "parent": "Graubünden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Daint",
+   "parent": "Graubünden",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dalagn",
+   "parent": "Graubünden",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Davo Plattas",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dinvei",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Egelibodenstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Eggastutz",
+   "parent": "Graubünden",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Eggeltiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ella's Flow",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Elsaruot",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Erwin-Pöschel-Weg",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Erzbildweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Falladagasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Farsox",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Favgia",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Fläscherweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Flösserbrüggli",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Fontanixweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Loop",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Fritz Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Fusso",
+   "parent": "Graubünden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Föhrenwaldweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gadastättlistrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Gian's Jumps 1",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Gian's Jumps 2",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Gicrs",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Giessenseeweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gotschnagratweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Gravas",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gruobawaldweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gründjiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gsteinweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Guggernstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Guschasattelweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Güstizia",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hanfland",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hanfländerweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Heidipfad",
+   "parent": "Graubünden",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Hinterschlossweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Hinterspinaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Hitzenbodenstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hohwandweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hängebrücke Feldrüfi",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hängebrücke Thusis - Sils im Domleschg",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hängebrücke Val da Silgin",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ifängiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Iltisweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Industrieweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ischla Sura",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Isla Davos",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Islabordweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Jalmèr",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Jumpline",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Kabisgartenweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kieswerkweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Kunkelsstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "La Nois",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lareterstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Laritg",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lavoz ↦ Stätz",
+   "parent": "Graubünden",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Learning Lab Loop",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Leichte Maran Unterer Teil",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Lösliweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Malatz",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Marnei",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Matteliweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Meda - Fregeira",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Mittelbergstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Mungga Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Muntarütsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Murgseeweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Musella Uphill Challenge",
+   "parent": "Graubünden",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Musellaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Mülibodaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Neislas",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Niederentalstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ninos Gold-Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Obergarfiunweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ochsenberg",
+   "parent": "Graubünden",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Pachific Uphill",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Padadurisbrücke",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Panxwiesenweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pardis",
+   "parent": "Graubünden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Pardislabrücke",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Partoc",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pflanzgarten",
+   "parent": "Graubünden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Pfäfiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Pian San Giacomo",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Piana de Val",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Plang Grond",
+   "parent": "Graubünden",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Porta Romana",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Porta Romanaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Pra Da Punt",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Prau Cadenga",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Prau Veder",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Pricawalli",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Punt Muragl",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Punt da Gurlaina",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Purminigastrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rechenschürweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Red Rocks Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Red Steps Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Red Switchback Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Reuns",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rheindamm",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ried-Laret",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ringstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Riva d'Lej",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruchegg",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Runca Trail",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rusisweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "S-charl",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Saarfallweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sagastrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Saglias Lungias",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Salaaser Eckweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Saltinisstrass",
+   "parent": "Graubünden",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Salums",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Salätschisstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "San Plasch",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Saulzas",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Scharinis",
+   "parent": "Graubünden",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Schlappiner Jochweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Schlipfau-Leh-Strasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Schluocht",
+   "parent": "Graubünden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Schrabachstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Schwelliweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Schönbüelweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Scima al Mott",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Scärastrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Segnes",
+   "parent": "Graubünden",
+   "lengthKm": 1.64,
+   "reason": "same name as lcn"
+  },
+  {
+   "name": "Senda Alp Mora",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Alp da Buond Sur",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Casoa",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Munt da la Bês-cha",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Raschaglius Sura",
+   "parent": "lwn",
+   "lengthKm": 0.49,
+   "reason": "same name as Graubünden"
+  },
+  {
+   "name": "Senda Trafögl",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Senda da la Sela",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Senda dil Fluaz",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentee de Val",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Fontanelle",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del Lago d'Oro",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del contrabbando e della memoria",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero per Landarenca (Mulattiera storica)",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sertig Classic",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sivü",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sola",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Spinatscha",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Spissweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "St. Martin",
+   "parent": "Graubünden",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stafflisweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Steina",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sterna",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Strada delle Vigere",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Strittaberg",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sunnibodaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sur En",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Swiss Alpine K41",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Taleumas",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Tanafreidaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Tarmuz Bass",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Technik Pfad",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tgaglias",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tit",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Truoch sur Crasta",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Truvaschinaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Tschuggenweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Unterdorf",
+   "parent": "Graubünden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Schluochtweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Usser Bündiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Val Prüna",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Val d'Acletta",
+   "parent": "Graubünden",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Val da Cuoz",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Valeis-Alpweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Valeniweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Barnagn",
+   "parent": "Graubünden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Cre digl Lai",
+   "parent": "Graubünden",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Dustanatsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Fressen",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Las Tors",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Natons",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Riom",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Salaschigns",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Sanagn",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Sessom",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Veia Son Martegn",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Veja Cuelm da Latsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Veja Zinols",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Verlorenes Loch",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Vers Via Engiadina",
+   "parent": "Graubünden",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via Acletta Petschna",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alp Champatsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.64,
+   "reason": "same name as mtb"
+  },
+  {
+   "name": "Via Bagliel",
+   "parent": "Graubünden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bugnei",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Buretsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Calanca",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Calmut",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Campo Sportivo",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Canova",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via Caplutta",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via Chicherio",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Clavadi",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Convento",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Crap Sogn Gion",
+   "parent": "Graubünden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Criedi",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Faschabella",
+   "parent": "Graubünden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Foppa",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Funs-Dado",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Gaggiole",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via God Pignait",
+   "parent": "Graubünden",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Via Golena",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Iert",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lag la Cresta",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Larnags",
+   "parent": "Graubünden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lüdér",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mezdi",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mondate",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Morteratsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mulin",
+   "parent": "Graubünden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Navone",
+   "parent": "Graubünden",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pezzas",
+   "parent": "Graubünden",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pitgmun",
+   "parent": "Graubünden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Resgia",
+   "parent": "Graubünden",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ripari Tondi",
+   "parent": "Graubünden",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Rofna",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Roggia dei Mulini",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Run Lutz",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Via Salvons",
+   "parent": "Graubünden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sars",
+   "parent": "Graubünden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Via Schamuirs",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sontga Catrina",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sum Crap",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via Surin",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Via Sut Baselgias",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Suvretta",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tre Case",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tschéss",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Uaul Tschamu",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via Val Roseg",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vaulas",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vegliatscha",
+   "parent": "Graubünden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via ai Grotti",
+   "parent": "Graubünden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via alla Riva",
+   "parent": "Graubünden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via d'Alp Sura",
+   "parent": "Graubünden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via d'Alp Veglia",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Bos-cha",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Champatsch",
+   "parent": "Graubünden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Lü",
+   "parent": "mtb",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Veulden",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via dal Paradies",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via dal Zardin",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via dals Chöds",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Via denter Vals",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Via dil Reservoir",
+   "parent": "Graubünden",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via dils Puozs",
+   "parent": "Graubünden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Via veglia da S-charl",
+   "parent": "Graubünden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Vichava",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo dell'Asilo",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Vietta Plaun San Gian",
+   "parent": "Graubünden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Vietta da Staz",
+   "parent": "Graubünden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Vilderweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Vitaparcourstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Voa Crestas",
+   "parent": "Graubünden",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Voa Lido",
+   "parent": "Graubünden",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Voa Masons",
+   "parent": "Graubünden",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Voa Proschieri",
+   "parent": "Graubünden",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Voa Sartons",
+   "parent": "Graubünden",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Waagtalstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Waldalpaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Waldjiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Walistrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Weidweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Winkelstrasse",
+   "parent": "Graubünden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Wytiweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Zalüenjaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Zeigerweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Zinols Isla",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Zitateweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Zuzischanaweg",
+   "parent": "Graubünden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "alte Versamertobelbrücke",
+   "parent": "Graubünden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Überm Bach",
+   "parent": "Graubünden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "15",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "18 Morteratsch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2 Foppetas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "34 Val Schlattain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "8 Lej Alv Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abersch Husstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acla Sut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aclas Casparis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albula Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Chaschauna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Falätschastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Funtauna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Griatschouls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Muot Selvas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Nall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Nova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Stuls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Stätz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp da Segl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp- und Waldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp- und Waldwege Vilters",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpanovaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpe Piodella-Pizzo Setaggio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpe di Foppiana - Sassariente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "AlpenRide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alptriderstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahnhofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Ebenwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Flonderstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Urmeinerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Ebenwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Mittenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Schwyzerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Schyn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Schöneggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Vermölerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Weisstannerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Zügenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alti Sagaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alti Schwellenaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ans Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antennatrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arezen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arlas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aschèra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bandito I",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bandito II",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bandito III",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bartümeljochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bassa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bawangli-Tröligen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bedraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergwald Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Laaxer Stöckli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bettlerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bike Marathon Abschnitt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bikepark",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bildstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birkenhof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bleisaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobbahnstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bofel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bogenfangstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bolgen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bovarina Bike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brambi Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandegga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brüggatobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bualet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärentalerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bödeliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Büdemjiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Büelawisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Büelewaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Büschalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calörtsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cardada-Trail 397",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carmännaalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carschenna New",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carschenna Straight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Casannaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caschligna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cazet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centrala OEE/EKW - Ischla Dadoura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chasuot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chatschlag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Che d`Mot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimmispitz Flowtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimmispitz Singletrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chobelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chur Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chörbschhoraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chüealpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clavadatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clavadätschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Col d'Anzana supertrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Craistas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Ault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Masegn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Tgieschen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crest da Tiarms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crest la Siala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crest'Olta Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cresta Tganoina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cristainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cristolais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross-Country-Trainingsparcours",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cunweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dalfazzaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Danusastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dieschen seura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dischmaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorfstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downhill Strecke Haldi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downhill Strecke Haldi 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drusatschastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drussetschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duchliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Durset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dègro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dürrwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dürrwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elltal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erbalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erber Bärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erzgrubenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eschwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eselweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fadellaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fadärastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fajalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fanezfurggaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fanezweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fatanstobelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fatschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felsbergerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fergenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Filosofenpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flimjochtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flimsattelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foppa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foppas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frauetobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frumaschanpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fruntweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchsenwinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fullistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuorcla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuorcla - Plaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furcla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furggaalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fäldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fülianweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fürgglistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gablenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gadastatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gadastattstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gadastattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galtialp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamidaurwege",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garmil-Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geissbodaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geissgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gir d'Andrana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gisleralp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glattrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gliemgnas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "God Cumün",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldplanggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldseeweg - Sentiero del Lago d'Oro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golena fiume Ticino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golrosaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gotschnabodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grialetsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gronda Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gruobaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüebli-alter Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüenialpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüenibärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gspaastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gulfiastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guschaköpfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guschaturm Snake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gäissgrätlischnellweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gämpeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gängastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güeterastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güetli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haggeneggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haiaho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauderalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hautweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heidbodaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heidiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heinisch Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heuteilerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hienzigasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinder Bergalga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hintereggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohenrätien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg Alp Stätz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hörnli Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ingerliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inner Fondei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inneralpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischalptrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischla Dadaint - Ischla Dadoura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischla Dadoura - Sur En",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jakobshorn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Janeidasweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jochwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juchserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "June Hütte Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägeri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jätscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KIDS Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kartütschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuhweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kälberweideweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Känzeliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Choma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laaxer Stöckli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lagüzzon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Landarenca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lasaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laubazugweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laubenzugstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lauibodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lavoitobel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leidbachmederweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leidbodawäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leisalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lengwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lerchwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leuggelen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loretzhaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Längeneggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Läntaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Löntschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Löserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lürlibadweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Kosters-Davos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Madrisa-Saas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Madweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maiafelder Furgga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maiensässweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maloja Express MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marmotta Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martinsbrunnen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Masügg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Matteltistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Medergerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meierhof-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meierhoferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meta von Salis Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mistail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittel Schwarzwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelbünden-Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Prafiebweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte del Lago - Ceresc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti Golasecca - Alpe di Foppiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti Sponda Sinistra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti della Gana - Alpe di Sassello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti di Motti - Alpe di Foppiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mot Grond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Motta Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera San Bernardo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munt Baselgia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munt da Marti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murgseefurgglenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murgtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muttweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mädeltistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mädemsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mädlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mülibachfurggelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münstertal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nagens Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Naraus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nasstobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Never End Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nivagl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nova-Lavoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nufschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Kohlrieserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberdorf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Rüti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Almenserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Silberbärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberhusweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obersässweg Fursch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obertritt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ochsenalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ochsenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oggsenalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oggsenalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olympia Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pachific",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Padelsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palinkopf - Palinkopfbahn valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palorgna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pardealaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pardielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parmortweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parsennfurggaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parstogn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peilerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso Vita Bodio (partial)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pirigenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Monda-Aunèd-Bolla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piz-Scalottas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pizol Panorama Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plan da Crestas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planer Salaasstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plangs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planign",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plaun Cadatschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plong Vaschnaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pnez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podestatenalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polenweg Chur-Thusis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polenwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pradaschier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pradaschierer Alpwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prechtschwammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prechtstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prodavoser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prättigauer Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ragazerwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ransul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raschilerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raschvella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rauchstein Wanderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rene's long way / langer weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheindammstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riefastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinerhoraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinerhornstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rissweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riva dal Rom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rivabordweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock'n'Roll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronewaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rongellen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rufinäraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Run Liung",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runca Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runcalier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runcserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundwanderweg Cassons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runtgauls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruschein Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rämsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Röza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüfibündtli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütenaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütenenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütipromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saalaser Kopf Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sadreinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Safierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sagaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salaaser Wisaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salantinasstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salazerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salezermederweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salginaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sattelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scalettapassweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scalottas Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schafhaltastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schanännweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scharinisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scharmoin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schiferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schindelbodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlappinstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schluchtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmalzhüttlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmelzi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmuggler Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmuggler Trail (alternative)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schrabachtobelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzbüelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzseealp-Gotschnaboden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzseealpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwellenaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwii Trail Part 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwii Trail Part 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwäderlochstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seda - Fregeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seepromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seglias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Segnes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Selasch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Albanella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Alp Ota",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Alp dal Fain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Chamanna d'Es-cha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Coaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Cuolms da Nadels",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda God dals Plauns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Lai da Tuma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Liets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Maria Barkani",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Muntatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Pass dil Veptga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Pauli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Raschaglius Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Surovel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Sursilvana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Suvretta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Tegia Crap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Tschierva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Val Sartiv",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Val dal Fain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Cavorgia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Chöglias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Cler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Lischana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Munt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da l'Anda Nuota",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da la Fratta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da las Blais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda dal Lej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda dil Bostg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentee Lucc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Alto Blenio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Peróss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero basso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Tuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero per Landarenca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero pizzo di  Claro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentée par i Munt d'Arágn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentéi de Cresta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sertigerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sgaiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Signal-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silberbärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sisseala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skihaus Hochwang Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soarts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sogn Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommascona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spinerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sprecherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spundätschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spärra Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "St. Antönier Jochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "St. Luziweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staatswaldwege",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadleralpaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stafflisstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staflerbärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staflerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stammer Joch Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starlaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stavonas Prada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steigmederweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steipfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stillbergalp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockteilerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoggboda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vecchia del Sosto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada de Pignela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada de Quadéa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada de la Mezzénen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada de la Portela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strassberger Fürggli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strelaalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strelapassweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stägaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stöckwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stützalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suorns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sur En Suot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sur Savuogn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surpunt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surücha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swiss Alpine K78/K48",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sädelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tachli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taminserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Targönerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarlanastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarnutzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Technik-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terzieler Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teufi trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tgampi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The great white",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tomülweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Top Fops",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Totalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Paudo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triemelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trimmiserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Truoch sott Sass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tschennerwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tschischanaderstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tummiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twinliner Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uaul da Mulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Umfahrung 47 Fuorcla Schlattain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unter Ellstein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Alp-Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Prätschwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Valdavoserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untervermolstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Urdenalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Urdenfürggli Twister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Urdenseeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vaia da Domat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Bondasca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Casnagina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Fedoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Fenga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Mulingas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Siat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valatscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallainas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valserbärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valtüschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vandagna Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vea da Sett",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Alp digl Plaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Curtegns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Curtgign",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Fotgs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Furmaschanga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Larischs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Lungatigia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Motta Gronda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Munter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Naladas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Nivagl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Parseiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Plaz Beischen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Punt Pajer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Rudnal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Schischen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Tarvisch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Tga d'Meir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Tigignas Sot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Tussagn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia Ziteil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia d'Err",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia da Bagnusch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia da Curtginatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veia da Tgapeter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veja Plazbi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veja Preda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veja Sagliaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veja Urmena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veja digl Kesch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vellil-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindung: Valbella ↦ Stätz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Versals",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vertigo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Acla dil Crest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Champatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Dado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Dado Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Rondadura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Sogn Carli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Surlej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Sut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Tea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp d'Andiast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp da Munt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp da Ruschein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp da Schnaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Barbadur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Barga d'Ent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bargaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bassa di Dentro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bellaluna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Boden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bosch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bregan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Brulf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bual",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cafegns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Canischauna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Casarsa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Caschlatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cauogls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cavorgia Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cavorgia Sut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cazzettas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chadaunchels",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chant Zuort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chiglina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chilcheras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Clavadatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Clavadials",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Clavanövs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Coma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Con",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Conn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Corviglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Costainas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crap Masegn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crest la Crusch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crest la Siala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Culm Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Culms da Domat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cungieri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cuolm Dado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cuolm Val",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dalisch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Darpagaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Davos Casti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Dimlej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Engiadina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Falein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fanaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fantanuglias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Faschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fedoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Flin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Flütnas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Gandaiöla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Gendusas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Griosch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ignius",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ischla Sclamischot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Isla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Jufplaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Juhi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ladral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ladral Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lai Alv",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lavadignas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lej Alv",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lurez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Madinauls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Maighels",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mangur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mappo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marguns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Maroz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Migliè",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Milez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mises Pign",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mot da Lita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muglin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muletg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mulinatsch Sut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mundaditschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Munsaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Munt Terza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Munt da San Murezzan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muntatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muntschallas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Nigluz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Nocturn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Palü d'Alp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pantschrauna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pardatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pardiala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pardomat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pardé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pasterval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pitgogna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Piz Mundaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Piz Nair",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaids",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plan da Gisep",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Planatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Platta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun Menisch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun Pardatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun Uaul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun da Müs-chel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun da l'Aua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun dallas Cavorgias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plauns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plumarscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pnez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Prada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pradatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pradè",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Prau Grond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Prau Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Prau Videun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Priel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ransun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ravanasc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rein Anteriur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rensch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Romantica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rosas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ruinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ruinatscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rumasal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Run Cunel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Runc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Runé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via S. Leci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Saloms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Scangleras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sett",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Siel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sielva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sogn Gieri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sogn Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Speschia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Spinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Stablatschs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Stagias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sulagval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sur Crap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Surrom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Survitg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sutcrestas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tablà Nair",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Termun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tgom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tiarms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tietschen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tigeins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Trupchun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tschegn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tschentaneras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tscheppa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tuora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Turtengia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Uaul Flurin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Uaul Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Uaul Tschamut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Buglina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Bugnei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Frisal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Gierm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Val",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Vau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valentin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valomi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valtellina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Valtgeva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vanchera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vatgira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Veglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Veglia vers Scuol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Zinols",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via d'Alp Laret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via d'Alp Nova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via d'Uina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Charetsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Clünas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Clüs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Flöna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Funtanatscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Gonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Lavèr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Lidorna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Mot Morel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Munclü",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Munt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Munts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Murtera d'Ardez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Naluns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Pazos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Planets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Plavna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Polacs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Promils",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Prui",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Rachögna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Resena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Sesvenna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Sur En",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Tamangur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Taslaina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Tegia d'Val",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Vastur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Zuort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da l'Alp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da l'Ova Cotschna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da la Palüd Lungia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da las Aclas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da las Palüds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dal Crap Alv",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dal God Mez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dal Lej Zuppo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via la Rusna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viamalaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vietta Alp da Staz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vietta Champagnola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vietta Las Trais Fluors",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vietta d'Alp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vilderholzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vilderholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vitaparcours Mels - Sargans - Vilters",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voa Briula",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voa Fops",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voa Lieptgas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voa Pedra Grossa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voia da Martschineun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voia da Vasternos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vokuhila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorab",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorder Bergalga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorder Ochsenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WM Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wannerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weisshorn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Werribachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wertical San Romerio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Witibärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wuhrweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Würzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zandersweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zanutschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zeblasstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zeblastrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zervreilastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zufahrtsweg Serris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zugalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum See",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zügenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zügenwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zünstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "vecchia mulattiera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äbiwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Älpeltiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Älplisee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Älpliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

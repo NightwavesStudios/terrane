@@ -1,0 +1,183 @@
+{
+ "regionId": "se-vasternorrland",
+ "region": "Västernorrland",
+ "country": "Sweden",
+ "generated": "2026-12-24",
+ "bbox": [
+  62.14757,
+  14.82476,
+  64.01746,
+  19.31555
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "se-vasternorrland-vasternorrland",
+   "slug": "se-vasternorrland-vasternorrland",
+   "name": "Västernorrland",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "se-vasternorrland-elljussparet",
+   "slug": "elljussparet",
+   "name": "Elljusspåret",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Västernorrland",
+   "parentAreaId": "se-vasternorrland-vasternorrland",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Västernorrland, MTB scale 0, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Björnstigen",
+   "parent": "Västernorrland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hällforsbron",
+   "parent": "Västernorrland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Johannedalsvägen",
+   "parent": "Västernorrland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Kallaspåret - rullskidbana",
+   "parent": "Västernorrland",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Kallaspåret -Tillgänglighetsslingan",
+   "parent": "Västernorrland",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Lilla Bergssvängen",
+   "parent": "Västernorrland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lillstigen",
+   "parent": "Västernorrland",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Myrgatan",
+   "parent": "Västernorrland",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Raholmsvägen",
+   "parent": "Västernorrland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tögga möll",
+   "parent": "Västernorrland",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bjärme/Strömås",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gammelvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kronvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kronvägsleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mingenvägen m grenv",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rännöspåret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stora Bergssvängen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terminalvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "hågesta stigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ögglan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Önderbar",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

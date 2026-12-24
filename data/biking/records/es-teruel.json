@@ -1,0 +1,1142 @@
+{
+ "regionId": "es-teruel",
+ "region": "Teruel",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  39.85225,
+  -1.80826,
+  41.35435,
+  0.28973
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 4 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (4 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 185 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-teruel-teruel",
+   "slug": "es-teruel-teruel",
+   "name": "Teruel",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-teruel-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-teruel",
+   "name": "Rutas IMBA para bicicleta — Teruel",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 4,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-teruel-camino-viejo-de-caseres",
+   "slug": "camino-viejo-de-caseres",
+   "name": "Camino Viejo de Caseres",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teruel",
+   "parentAreaId": "es-teruel-teruel",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Teruel, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-teruel-camino-del-cid-gr-160",
+   "slug": "camino-del-cid-gr-160",
+   "name": "Camino del Cid - GR 160",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teruel",
+   "parentAreaId": "es-teruel-teruel",
+   "routes": [
+    "Camino del Cid (Senderista)"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teruel, MTB scale 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-teruel-pr-z-094a",
+   "slug": "pr-z-094a",
+   "name": "PR-Z 094a",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teruel",
+   "parentAreaId": "es-teruel-teruel",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teruel, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-teruel-alfambra-escorihuela-centro-mtb-alfambra",
+   "slug": "alfambra-escorihuela-centro-mtb-alfambra",
+   "name": "Alfambra - Escorihuela — Centro MTB Alfambra",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Teruel",
+   "parentAreaId": "es-teruel-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 34.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Alfambra - Escorihuela — Centro MTB Alfambra, 34.6 km official IMBA mountain-bike route in Teruel.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0225-alfambra-escorihuela.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-teruel-castelfrio-centro-mtb-alfambra",
+   "slug": "castelfrio-centro-mtb-alfambra",
+   "name": "Castelfrio — Centro MTB Alfambra",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Teruel",
+   "parentAreaId": "es-teruel-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 12.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Castelfrio — Centro MTB Alfambra, 12.4 km official IMBA mountain-bike route in Teruel.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0226-castelfrio.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-teruel-corbalan-centro-mtb-alfambra",
+   "slug": "corbalan-centro-mtb-alfambra",
+   "name": "Corbalan — Centro MTB Alfambra",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Teruel",
+   "parentAreaId": "es-teruel-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 18.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Corbalan — Centro MTB Alfambra, 18.5 km official IMBA mountain-bike route in Teruel.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0227-corbalan.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-teruel-cuevas-de-peralejos-centro-mtb-alfambra",
+   "slug": "cuevas-de-peralejos-centro-mtb-alfambra",
+   "name": "Cuevas de Peralejos — Centro MTB Alfambra",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Teruel",
+   "parentAreaId": "es-teruel-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 22.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Cuevas de Peralejos — Centro MTB Alfambra, 22.4 km official IMBA mountain-bike route in Teruel.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0228-cuevas-de-peralejos.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acceso Casa de las Aguas",
+   "parent": "Teruel",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Barranco Canal",
+   "parent": "Teruel",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Bike Park - Accesso",
+   "parent": "Teruel",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Cañada",
+   "parent": "Teruel",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Major Balsa",
+   "parent": "Teruel",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Albalate a Alcañiz",
+   "parent": "Teruel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Formenta",
+   "parent": "Teruel",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Las Planas",
+   "parent": "Teruel",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de los Pilones",
+   "parent": "Teruel",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Camino nacimiento del Río Pitarque",
+   "parent": "Teruel",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Camí Vell de Tortosa",
+   "parent": "Teruel",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de Sant Miquel",
+   "parent": "Teruel",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de l'Algars a l'Ulldemò",
+   "parent": "Teruel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Font Bona",
+   "parent": "Teruel",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Camí de la Font del Molí",
+   "parent": "Teruel",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Carrer Major",
+   "parent": "Teruel",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Enlace a Alcocer",
+   "parent": "Teruel",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Las Callejas",
+   "parent": "Teruel",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "TE-V-9101",
+   "parent": "Teruel",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Viaducte de l'Algars",
+   "parent": "Teruel",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Viaducto del Algás",
+   "parent": "Teruel",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "camino al frontón.",
+   "parent": "Teruel",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Accés via verda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Algecira - Villarluengo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Almonacid de la Cuba-Belchite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alto de las Buitreras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antiguo camino de Albalate a Calanda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador de la Roca Tallada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Assagador del Collet de l'Infern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Azuara-Almonacid de la Cuba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barranco Cardiel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barranco La Bartolina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "C1 Circular las Rozas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Alto del Puerto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Mas del Paso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Molino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Natural Vía Verde «Ruta del Carbón»",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Real de Puertominglavo a Mosqueruela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Villalba a Roclos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Peñagalera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Sima San Pedro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a presa de Valdoria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Barranco del Mortero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Carrascal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Torreon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Alcorisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Beceite a Cretas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Blesa a Moneva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Concud a San Blas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuendetodos-Valmadrid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuentes de Jiloca a Mara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuentes de Jiloca a Miedes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Gallocanta a Tornos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Herbés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Híjar a Urrea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Machueca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Maluenda a Mara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Mazaleón a Calaceite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Mazaleón a Valdealgorfa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Moneva al azud de Moneva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Motos a Orihuela del Tremedal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ojos Negros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Rimer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Fabián",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Sesga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tramacastiel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Urrea a Híjar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Villalba a Roclos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Vinaceite a Albalate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Viver a Mara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Zabarda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Dehesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Mateba a Olba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Dehesas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Suertes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Viñas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Ojos del Cabriel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Parejones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Serranos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Algars al Ulldemò",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Bolar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerrado del Inglés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cid GR160",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Hoyon de Motos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Mas del Pollo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Molino de La Herrería",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Parque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Salobral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Santuario",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Santuario Virgen de Gracia (la Fresneda)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí d'Arnes al Mas de Pau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dd'Herbers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Beseit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Beseit a Arnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Calaceit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Calaceit a Vall-de-roures",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Coves Llongues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Formenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Massalió",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Mirambell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Plans Serralls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Planserrats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Queretes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Tortosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Vall de Roures",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de Vilasans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Canal d'en Pavia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Canal i de la Vall Maria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Casa Blanca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Casa Blanca als Barrancs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Freixneda a la Vall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Mas de Llaurador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Pereta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Torre del Comte a Massalió",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Vall de Tormo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de la Valljunquera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Capçades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí de les Hortes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Calvari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas Nou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas de Berenguer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Mas de Pere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Parrissal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí del Roure Gros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camí dels Domenges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carra Anadón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carreró de l'Eriçalet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera de la Venta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de Camarena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Quinto a La Puebla de Híjar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral del rollo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cuesta del Migalo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Pedregoso Rafales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enlace Pozuelo carrascal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enlace a Calatayud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enviudador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrechos río Ebrón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ferrocarril Zaragoza-Utrillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR90.2  SL-Z 52",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Viga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Planas - Casas de Alconzal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Los Prados",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Línea Andorra-Escatrón (abandonada)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Masía El Morrón - Casas de Alconzal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mysterios",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR Fornoles - La Portellada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-TE 137 - Ruta de los Abrigos de los Pastores",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-TE 1: Bezas - Guadalaviar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-Z 044",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR-Z 053",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pantano Santolea - Las Planas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paso de Tramañas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Las Muelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Loma la Grana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Peña del Cervero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Tormo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a Pico Peñarroya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista a cantera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Beseit a Fredes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Carramolina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Covta de Mala Nit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Mina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la Roca Tallada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de la solana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de los Serranos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de los monegros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista forestal de La Silleta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista la portera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puebla de San Miguel-Camarena de la Sierra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Regachas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Barranco de la Sima",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Cueva Negra - Presa Valdoria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Las Cañas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Mirador de las Cabras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Monzona - Olba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Sediles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Terrer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Los Piñoles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Viver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de detrás de la Ermita de Santa Barbara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Rambla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de las Carcamas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de las Planas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de las Terrazas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de los Buitres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de los Troncos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Chorrador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Pozo de La Roqueta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Puma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheeran y Harry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida al bidón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TE-67",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tio Soguero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torre Guara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Túnel de Valdealgorfa / Túnel del Equinoccio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VE-TE-25",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de San Joaquín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verda de la Terra Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Verde del Val de Zafán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via verde Ojos Negros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino al Pino del Escobón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino al Pino del Escobón 2 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de la margen derecha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de la margen izquierda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "senda de Las Cabañuelas",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

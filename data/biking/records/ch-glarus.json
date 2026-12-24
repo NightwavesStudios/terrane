@@ -1,0 +1,747 @@
+{
+ "regionId": "ch-glarus",
+ "region": "Glarus",
+ "country": "Switzerland",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.8004,
+  8.87014,
+  47.17485,
+  9.24288
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 68 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ch-glarus-glarus",
+   "slug": "ch-glarus-glarus",
+   "name": "Glarus",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 11,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-glarus-chueweg",
+   "slug": "chueweg",
+   "name": "Chueweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Glarus, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-gruebstrasse",
+   "slug": "gruebstrasse",
+   "name": "Gruebstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [
+    "Flumserberg-Panoramabike"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Glarus, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-hohenweg",
+   "slug": "hohenweg",
+   "name": "Höhenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 2.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Glarus, MTB scale 1, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-leistbachstrasse",
+   "slug": "leistbachstrasse",
+   "name": "Leistbachstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Glarus, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-madweg",
+   "slug": "madweg",
+   "name": "Madweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Glarus, MTB scale 2, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-mulibachfurggelweg",
+   "slug": "mulibachfurggelweg",
+   "name": "Mülibachfurggelweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Glarus, MTB scale 2, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-seeweg",
+   "slug": "seeweg",
+   "name": "Seeweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Glarus, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-segnes",
+   "slug": "segnes",
+   "name": "Segnes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 1.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Glarus, MTB scale 0, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-strandweg",
+   "slug": "strandweg",
+   "name": "Strandweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Glarus, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-via-ladral",
+   "slug": "via-ladral",
+   "name": "Via Ladral",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Glarus, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-glarus-via-tscheppa",
+   "slug": "via-tscheppa",
+   "name": "Via Tscheppa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Glarus",
+   "parentAreaId": "ch-glarus-glarus",
+   "routes": [
+    "Graubünden Bike - Etappe 1 (Trun - Laax)"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Glarus, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alter Stafelweg",
+   "parent": "Glarus",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Baumgartenweg",
+   "parent": "Glarus",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Gerenstrasse",
+   "parent": "Glarus",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Historischer Treppenweg",
+   "parent": "Glarus",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchstrasse",
+   "parent": "Glarus",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Murgseeweg",
+   "parent": "Glarus",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Niederentalstrasse",
+   "parent": "Glarus",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Bächlistrasse",
+   "parent": "Glarus",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Obersässweg Fursch",
+   "parent": "Glarus",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Radweg",
+   "parent": "Glarus",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rotsand",
+   "parent": "Glarus",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sagenbrücke",
+   "parent": "Glarus",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Segnes Trail",
+   "parent": "lcn",
+   "lengthKm": 0.8,
+   "reason": "same name as Glarus"
+  },
+  {
+   "name": "Senda dil Fluaz",
+   "parent": "Glarus",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Spinnereisteg",
+   "parent": "Glarus",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stutzstrasse",
+   "parent": "Glarus",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Bitzi",
+   "parent": "Glarus",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Crap Sogn Gion",
+   "parent": "Glarus",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Spinas",
+   "parent": "Glarus",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Alpstrasse Unterchäseren",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bawaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Laaxer Stöckli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brittertannen-Altschen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chrämmenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Ault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Masegn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Tgieschen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crest da Tiarms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crest la Siala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Durset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fatschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flüehstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuorcla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuorcla - Plaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furgglen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gelbbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "General-Hotze-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hienenbodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laaxer Stöckli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laubeggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leuggelen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linthkanalstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Längeneggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Löntschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murgseefurgglenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murgtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mädlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nagens Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neubruchstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Never End Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quintnerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rene's long way / langer weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosengartenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runsenwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüesteliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendenen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönbüelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Pass dil Veptga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Sursilvana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Tegia Crap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Cavorgia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sogn Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sälsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uaul da Mulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unteralplistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Siat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Sut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp d'Andiast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp da Ruschein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp da Schnaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cafegns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crap Masegn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crest la Siala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ladral Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sogn Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sur Crap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorab",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderhöhistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Witöfelistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zigerfurgglenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

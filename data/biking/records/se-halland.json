@@ -1,0 +1,799 @@
+{
+ "regionId": "se-halland",
+ "region": "Halland",
+ "country": "Sweden",
+ "generated": "2026-12-24",
+ "bbox": [
+  56.33801,
+  11.90333,
+  57.61643,
+  13.69801
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 29 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "se-halland-halland",
+   "slug": "se-halland-halland",
+   "name": "Halland",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "se-halland-strandpromenaden",
+   "slug": "strandpromenaden",
+   "name": "Strandpromenaden",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Halland",
+   "parentAreaId": "se-halland-halland",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Halland, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "se-halland-supernova",
+   "slug": "supernova",
+   "name": "Supernova",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Halland",
+   "parentAreaId": "se-halland-halland",
+   "routes": [
+    "MTB Bjärsvedsrundan (blå märke)",
+    "Super Nova"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Halland, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alafors Kyrkväg",
+   "parent": "Halland",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Almen",
+   "parent": "Halland",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Anna Beatas väg",
+   "parent": "Halland",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Aschebergsgatan",
+   "parent": "Halland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Axel Olssons gata",
+   "parent": "Halland",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Backängen",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Berghagabacken",
+   "parent": "Halland",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Björkbacken",
+   "parent": "Halland",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Bredängen",
+   "parent": "Halland",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bäckstigen",
+   "parent": "Halland",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Båthusvägen",
+   "parent": "Halland",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Campingvägen",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Dahlqvists väg",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Dragvägen",
+   "parent": "Halland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ekvägen",
+   "parent": "Halland",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Engelbrektsgatan",
+   "parent": "Halland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Espåsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Fajansbron",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Falkenbergsgatan",
+   "parent": "Halland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Falkenerarevägen",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Fexasträdet",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Fridhemsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Furuslätten",
+   "parent": "Halland",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Färgarevägen",
+   "parent": "Halland",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Gamla Järnvägsbron",
+   "parent": "Halland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Gamla Tölövägen",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Gamla banvallen",
+   "parent": "Halland",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Gamletullsbron",
+   "parent": "Halland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Gröna gränd",
+   "parent": "Halland",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Grönevångs torg",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Göran Karlssons väg",
+   "parent": "Halland",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Götar Björns väg",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Holmenbron",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Holmens väg",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hovås Allé",
+   "parent": "Halland",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Humlegången",
+   "parent": "Halland",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Humlekärret",
+   "parent": "Halland",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hälsovägen",
+   "parent": "Halland",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Häststigen",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hålefinas väg",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hålgårdsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jettebergsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Johan Bernts väg",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jägarstigen",
+   "parent": "Halland",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Karl Johans väg",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Kias väg",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Kindbonds väg",
+   "parent": "Halland",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Klyfteråsen",
+   "parent": "Halland",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Kolastigen",
+   "parent": "Halland",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Konditorivägen",
+   "parent": "Halland",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Kvarnlyckan",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Laxövägen",
+   "parent": "Halland",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lilla finas väg",
+   "parent": "Halland",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Lindåshedens Skogsväg",
+   "parent": "Halland",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ljungstigen",
+   "parent": "Halland",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Lodjursvägen",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lovisas väg",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lundgrens gata",
+   "parent": "Halland",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Lurendalsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Lärkträdet",
+   "parent": "Halland",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Lövskogen",
+   "parent": "Halland",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Madängsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Maries väg",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Motellvägen",
+   "parent": "Halland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Mäster Nils väg",
+   "parent": "Halland",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Nisses väg",
+   "parent": "Halland",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Nyhagen",
+   "parent": "Halland",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Nylänningen",
+   "parent": "Halland",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Odalvägen",
+   "parent": "Halland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Portgatan",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pråmvägen",
+   "parent": "Halland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Richard Berghs väg",
+   "parent": "Halland",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rudolfs väg",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rönnen",
+   "parent": "Halland",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sjöfågelvägen",
+   "parent": "Halland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Skrädda Stavas väg",
+   "parent": "Halland",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Smultronvägen",
+   "parent": "Halland",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sportvägen",
+   "parent": "Halland",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Strandridarevägen",
+   "parent": "Halland",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sunnanvindsgatan",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sutarängsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Särö Danskavägen",
+   "parent": "Halland",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sätragränd",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sävsjövägen",
+   "parent": "Halland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Södra vägen",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Söndrums kyrkoväg",
+   "parent": "Halland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sösbacken",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tennisvägen",
+   "parent": "Halland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tranhamnsvägen",
+   "parent": "Halland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Transporten",
+   "parent": "Halland",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Trädgårdstigen",
+   "parent": "Halland",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "blå cykelspåret",
+   "parent": "Halland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "röd cykelspåret",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ängslyckan",
+   "parent": "Halland",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Ådalavägen",
+   "parent": "Halland",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Åkerbärsstigen",
+   "parent": "Halland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Åsbacken",
+   "parent": "Halland",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Albatrossen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bjäre Banvall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blueberry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bolmenbaneväg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brottkärrs Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crombanan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Granvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halmstad MTB Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hjalmar Mellanders stig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Högenvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hökafältet, Gröna slingan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klackens Långgränd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knektvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kraftvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laxpromenaden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lia MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindåsstråket",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magasinsgatan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Okände mannens stig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pelikanen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prins Bertils Stig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pyttebaneled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skareviksvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Säröbanan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ugglebergsstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ätranbaneled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ågatan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Östra Kyrkvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

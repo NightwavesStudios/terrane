@@ -1,0 +1,1202 @@
+{
+ "regionId": "ch-ticino",
+ "region": "Ticino",
+ "country": "Switzerland",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.82072,
+  8.38464,
+  46.63235,
+  9.16379
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 145 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ch-ticino-ticino",
+   "slug": "ch-ticino-ticino",
+   "name": "Ticino",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-ticino-mariahilfweg",
+   "slug": "mariahilfweg",
+   "name": "Mariahilfweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ticino",
+   "parentAreaId": "ch-ticino-ticino",
+   "routes": [
+    "Alpine Bike - Etappe 9"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ticino, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-ticino-vecchia-mulattiera",
+   "slug": "vecchia-mulattiera",
+   "name": "vecchia mulattiera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ticino",
+   "parentAreaId": "ch-ticino-ticino",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ticino, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1000 scalini/Sentiero del silenzio",
+   "parent": "Ticino",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "2",
+   "parent": "Ticino",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Al Sass Tumás",
+   "parent": "Ticino",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Furkastrasse",
+   "parent": "Ticino",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ar San Giorg",
+   "parent": "Ticino",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ara Bonífica",
+   "parent": "Ticino",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ara Gána",
+   "parent": "Ticino",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bassa di Cardada",
+   "parent": "Ticino",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Campitt",
+   "parent": "Ticino",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Canalbrücke",
+   "parent": "Ticino",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Cantonitt",
+   "parent": "Ticino",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Caraa de Les",
+   "parent": "Ticino",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Cardada-Trail",
+   "parent": "Ticino",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Foppa-Nord-Trail",
+   "parent": "Ticino",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Golfrundweg",
+   "parent": "Ticino",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lucertole",
+   "parent": "Ticino",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "MFS",
+   "parent": "Ticino",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Monte Generoso",
+   "parent": "Ticino",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Old Bridge",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Parkplatz Munt la Reita",
+   "parent": "Ticino",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Path to Monte Bisbino",
+   "parent": "Ticino",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Piana de Val",
+   "parent": "Ticino",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Lentano",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte di Spada",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Regòzza",
+   "parent": "Ticino",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Scalinata della Torretta",
+   "parent": "Ticino",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Scima al Mott",
+   "parent": "Ticino",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentee de Val",
+   "parent": "Ticino",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Al Lauro",
+   "parent": "Ticino",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Fontanelle",
+   "parent": "Ticino",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Molina",
+   "parent": "Ticino",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Motto Borre",
+   "parent": "Ticino",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero al Ragno",
+   "parent": "Ticino",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero alle Coste",
+   "parent": "Ticino",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero per Landarenca (Mulattiera storica)",
+   "parent": "Ticino",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero per Sala Capriasca",
+   "parent": "Ticino",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero per il Dosso Pallanza",
+   "parent": "Ticino",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sentè dell'Albur",
+   "parent": "Ticino",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Senté de San Martín",
+   "parent": "Ticino",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Strada delle Vigere",
+   "parent": "Ticino",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Stráda da Lótt",
+   "parent": "Ticino",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ul Sentée ai Sass",
+   "parent": "Ticino",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Unterführung",
+   "parent": "Ticino",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ur Pián Mürétt",
+   "parent": "Ticino",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Vaglio di Sopra",
+   "parent": "Ticino",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Vaglio di Sotto",
+   "parent": "Ticino",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Aeroporto",
+   "parent": "Ticino",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Antonio Galli",
+   "parent": "Ticino",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Via Campo Sportivo",
+   "parent": "Ticino",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via Chicherio",
+   "parent": "Ticino",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Convento",
+   "parent": "Ticino",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ernesto Otto Bally",
+   "parent": "Ticino",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via Gaggiole",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Golena",
+   "parent": "Ticino",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mondate",
+   "parent": "Ticino",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Moscia",
+   "parent": "Ticino",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Navone",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Penate",
+   "parent": "Ticino",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pineta",
+   "parent": "Ticino",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Puzzaráca",
+   "parent": "Ticino",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ribolzi",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ripari Tondi",
+   "parent": "Ticino",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Roggia dei Mulini",
+   "parent": "Ticino",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tre Case",
+   "parent": "Ticino",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Uciòo",
+   "parent": "Ticino",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vecchio Tram",
+   "parent": "Ticino",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Zocca",
+   "parent": "Ticino",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via ai Grotti",
+   "parent": "Ticino",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via ai Monti",
+   "parent": "Ticino",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via al Fiume",
+   "parent": "Ticino",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via al Nusée",
+   "parent": "Ticino",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Via al Pozzo",
+   "parent": "Ticino",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via alla Riva",
+   "parent": "Ticino",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Via alla Valle",
+   "parent": "Ticino",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Via alle Gerre",
+   "parent": "Ticino",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via per Piazzola",
+   "parent": "Ticino",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Nuovo",
+   "parent": "Ticino",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo dell'Asilo",
+   "parent": "Ticino",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Vigere",
+   "parent": "Ticino",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Zotta",
+   "parent": "Ticino",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "ara Rèssega",
+   "parent": "Ticino",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "breganzona muzzano",
+   "parent": "Ticino",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "congiunzione Stinché-Condra",
+   "parent": "Ticino",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "in Ciaparía",
+   "parent": "Ticino",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "percorso delle trincee",
+   "parent": "Ticino",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "scalini",
+   "parent": "Ticino",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "1000 scalini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Fié",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Revüira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ai Costásc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ai Pastür",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Al Bunèll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpe di Foppiana - Sassariente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arogno - Sighignola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arosio-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTP #1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTP #2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTP #3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTP #4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTP #6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barco dei Montoni - Croset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bassa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bovarina Bike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canavée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cardada-Trail 397",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cardana-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrareccia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colle Sant'Ambrogio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Croce dell'Uomo - Tre Croci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crocione - Ginestra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Davrosio-Soré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Discesa Mosgatina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dègro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fruntweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gadastattstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golena fiume Ticino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In Grom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Landarenca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Läntaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Trail, S1-S2 stellweise S3 ausgesetzt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB easy trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB path airborne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB trail viper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meride-Casolo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miguelon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti Golasecca - Alpe di Foppiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti della Gana - Alpe di Sassello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti di Motti - Alpe di Foppiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Motto delle Formiche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera Campo Solare - Duello - Pievenello - Piazzola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera San Bernardo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulettiera per l'Alpe Trevino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nuova Strada Anas 424 ex Strada Statale 659 di Valle Antigorio e Val Formazza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "OberwaldFurkapass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PS1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passerotto Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso Vita Bodio (partial)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Periplo sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piazzola -> sentiero confinale basso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Monda-Aunèd-Bolla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pistino DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ra Stráda di Merígg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossa-Faell-Cantun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundweg Andermatt-Rohr-Mur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "S. Agata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "San Bernàrt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentee Lucc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentee da Torell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Alto Blenio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Consone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Giovo - Sommafiume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Meraggia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Monte Bré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Olgia-Ponte Ribellasca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Peróss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Piscicoltura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Prabello - Bonello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Salmina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Terra Vecchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Vedeggio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero al Pizzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero basso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Tuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Viulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del castagno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero delle Meraviglie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero di Sergio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero per Landarenca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero pizzo di  Claro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentèe da l'Albur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senté de Cassína",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senté de Valésgia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentée da San Zen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentée par i Munt d'Arágn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommascona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vecchia del Sosto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Pobbia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada militare Casasco - Alpe di Cerano - Pian Perla - Colma di Prabello - Sasso Gordona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stráda da Rovrásc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stráda da Tesseré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stráda de Cadrígna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamaro_Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The black end of Miguelon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torricella-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Paudo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traversa della Pepa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tätschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unteralpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ursener Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Rondadura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bassa di Dentro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Campagna di Valle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cassinelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crest la Crusch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Industrie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lentano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Maighels",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mappo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mondascia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Monte Generoso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pardiala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Punción",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rodero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Giorgio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Giovanni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Scerésa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sottopenz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vatgira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Veccia Cantonale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Zona Protetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via al Ciòs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via al Maglio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via al Mulino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via alla Madonna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via dei Monti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Valeggia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vigna DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "XC Croson-Davrosio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "XC Murecc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zervreilastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ai Mürècc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "in Crampa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "mulattiera Sagno - I Crusètt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "mulattiera alpe Caviano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "salita Stinché",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero alto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentiero confinale basso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "verso Condra",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

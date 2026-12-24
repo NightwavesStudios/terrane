@@ -1,0 +1,1162 @@
+{
+ "regionId": "se-jonkoping",
+ "region": "Jönköping",
+ "country": "Sweden",
+ "generated": "2026-12-24",
+ "bbox": [
+  56.88849,
+  13.08988,
+  58.22438,
+  15.66698
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 62 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "se-jonkoping-jonkoping",
+   "slug": "se-jonkoping-jonkoping",
+   "name": "Jönköping",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "se-jonkoping-banvallen",
+   "slug": "banvallen",
+   "name": "Banvallen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jönköping",
+   "parentAreaId": "se-jonkoping-jonkoping",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jönköping, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "se-jonkoping-raven",
+   "slug": "raven",
+   "name": "Räven",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jönköping",
+   "parentAreaId": "se-jonkoping-jonkoping",
+   "routes": [
+    "Nyarpsbacken - Räven"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "sand",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jönköping, MTB scale 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "se-jonkoping-snoken",
+   "slug": "snoken",
+   "name": "Snoken",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jönköping",
+   "parentAreaId": "se-jonkoping-jonkoping",
+   "routes": [
+    "Nyarpsbacken - Hjorten",
+    "Nyarpsbacken - Snoken"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "sand",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jönköping, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "A S Sunesons väg",
+   "parent": "Jönköping",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Adele Wetterlinds stig",
+   "parent": "Jönköping",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Aspelundsdreven",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Aspgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "BB2",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bankgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Beachrundan",
+   "parent": "Jönköping",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bergs vägar",
+   "parent": "Jönköping",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bergsstigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Björkdungen",
+   "parent": "Jönköping",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Björkvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Blåsippebacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Boagatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Brunnsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dalgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Drop-zone",
+   "parent": "Jönköping",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Einar Ralfs gångväg",
+   "parent": "Jönköping",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ekbackavägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ekmans gränd",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ellen Keys stig",
+   "parent": "Jönköping",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Elljusspåret",
+   "parent": "Jönköping",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Emilia Brommes stig",
+   "parent": "Jönköping",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Expovägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Fabriksgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Flygares gränd",
+   "parent": "Jönköping",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fornängsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Framgången",
+   "parent": "Jönköping",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Gamla Ydrebron",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Garvis Carlssons väg",
+   "parent": "Jönköping",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Granhultsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Granskogen",
+   "parent": "Jönköping",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Grävlingstigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Gröndalsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Gärdesgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Haghultsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Hallbyleden",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hanna Ouchterlonys stig",
+   "parent": "Jönköping",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hemgårdsstigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Hillerskogsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hjorten",
+   "parent": "Jönköping",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Holmenbron",
+   "parent": "Jönköping",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hunnerydsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Häststigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Idrottsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Infanterigatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Jordbron",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Junegatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Jägarstigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Kanonbacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Karlegatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Kata Dahlströms stig",
+   "parent": "Jönköping",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "King's landing",
+   "parent": "Jönköping",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "King's landing B-spår",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kobackastigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Konserthusgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Krönleinstigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kyrkvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Källstigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kårabovägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Köpmansgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Landsbro motionsspår 2,5 km röd",
+   "parent": "Jönköping",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Libanonvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lillsjöraden",
+   "parent": "Jönköping",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Masken",
+   "parent": "Jönköping",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Mellanvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Mopedbana Torsbo",
+   "parent": "Jönköping",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mopedbanan Götafors",
+   "parent": "Jönköping",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Mullsjö MTB Bana",
+   "parent": "Jönköping",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Mäster Espings väg",
+   "parent": "Jönköping",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Nedre Kammabacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Nisses väg",
+   "parent": "Jönköping",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Norregårdsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Oskarsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Parkgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Petter Ryttnings väg",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pilgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Prince landing",
+   "parent": "Jönköping",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Prästgårdsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ravinen 2.5 Del 1",
+   "parent": "Jönköping",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Repslagaregatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rollercoaster",
+   "parent": "Jönköping",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rotbacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rudolf Thunanders gångväg",
+   "parent": "Jönköping",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rådhusgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Salvestigen",
+   "parent": "Jönköping",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sanatorievägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sandbäckar'n",
+   "parent": "Jönköping",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Skarpåsdreven",
+   "parent": "Jönköping",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Skogsåsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Smultronvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Spökskogen",
+   "parent": "Jönköping",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Stenbergs väg",
+   "parent": "Jönköping",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Stenkistan",
+   "parent": "Jönköping",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Stensholmsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Stenåsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Storgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Stövelbacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Södra gränsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "The snake",
+   "parent": "Jönköping",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Tidaholmsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Togölsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Tolvabron",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Transporten",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Trappvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Trasvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Trollskogen",
+   "parent": "Jönköping",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trädgårdsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tändsticksgränd",
+   "parent": "Jönköping",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ulla Stenbergs stig",
+   "parent": "Jönköping",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Vantarp",
+   "parent": "Jönköping",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Verkstadsgatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Vesslan",
+   "parent": "Jönköping",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Victory hill",
+   "parent": "Jönköping",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Vråen centrum",
+   "parent": "Jönköping",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Värnamovägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Västerlånggatan",
+   "parent": "Jönköping",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Västra gränsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Växjövägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "blåsipperavinen",
+   "parent": "Jönköping",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "bravidabacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "drakryggen",
+   "parent": "Jönköping",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "draksvansen",
+   "parent": "Jönköping",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "hopplinje (lätt)",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "hopplinje (svår)",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "novo mesto",
+   "parent": "Jönköping",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Älvkvarnsvägen",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Åkes dröm (XCO tävlingsbana)",
+   "parent": "Jönköping",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Österdalsgränd",
+   "parent": "Jönköping",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Övre Kammabacken",
+   "parent": "Jönköping",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "5 km elljusspår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albatrossen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banvallsleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buskgårdsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crombanan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crossbaneslingan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammsåsen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Damshagen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elljusspår 2.2 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fisher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fornborgen-Lärkstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamla Riksvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gatvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gransbovägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grävlingen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gölen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holmsjökull kyrkväg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hästabetsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Högelidsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hökesån Vandringsled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jankebovägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Järven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karlavägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kraftvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kvarnstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Landsbro motionsspår 10 km grön",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Landsbro motionsspår 5 km gul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lergeredsstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lärkstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Bäckalyckan Ravinen Del 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Bäckalyckan Ravinen del 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Manntorpsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mosebackevägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muffin hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mullvaden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munksjökajen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ny skogsbilvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olsbo MTB Slingan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pelikanen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Penevägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilgrimsstig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Påveråsleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocksjöpromenaden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumlaborgsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandserydsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sjöbovägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skogsbilvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skogsmaskinslingan Svart/Gul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stomsjövägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Supernova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sågdammsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tekniken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tolja Skärvete Skogsbilväg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trendurobåjs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vantarpsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vattentornet XC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vattentornet elljusspår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vattentornets elljusspår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vipparpsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vitalagatan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Åkes dröm",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

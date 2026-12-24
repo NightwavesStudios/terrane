@@ -1,0 +1,2820 @@
+{
+ "regionId": "es-las-palmas",
+ "region": "Las Palmas",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  27.73436,
+  -15.82177,
+  29.28946,
+  -13.41779
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 13 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (12 added, 0 mapped trails upgraded official, 1 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-las-palmas-las-palmas",
+   "slug": "es-las-palmas-las-palmas",
+   "name": "Las Palmas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 77,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-las-palmas-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-las-palmas",
+   "name": "Rutas IMBA para bicicleta — Las Palmas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 12,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-las-palmas-avenida-conde-robayna",
+   "slug": "avenida-conde-robayna",
+   "name": "Avenida Conde Robayna",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 1"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-avenida-los-cocederos",
+   "slug": "avenida-los-cocederos",
+   "name": "Avenida Los Cocederos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 1"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 2.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Las Palmas, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-avenida-los-tarajales",
+   "slug": "avenida-los-tarajales",
+   "name": "Avenida Los Tarajales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-avenida-punta-fariones",
+   "slug": "avenida-punta-fariones",
+   "name": "Avenida Punta Fariones",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-adonis",
+   "slug": "calle-adonis",
+   "name": "Calle Adonis",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 1"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-el-rincon",
+   "slug": "calle-el-rincon",
+   "name": "Calle El Rincón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 3"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-gamona",
+   "slug": "calle-gamona",
+   "name": "Calle Gamona",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 1, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-guincho",
+   "slug": "calle-guincho",
+   "name": "Calle Guincho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 3"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-la-costa",
+   "slug": "calle-la-costa",
+   "name": "Calle La Costa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 4"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-la-orilla",
+   "slug": "calle-la-orilla",
+   "name": "Calle La Orilla",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 4.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-la-solana",
+   "slug": "calle-la-solana",
+   "name": "Calle La Solana",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "2"
+    ]
+   },
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-las-vegas",
+   "slug": "calle-las-vegas",
+   "name": "Calle Las Vegas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-osa-mayor",
+   "slug": "calle-osa-mayor",
+   "name": "Calle Osa Mayor",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 1"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-san-miguel",
+   "slug": "calle-san-miguel",
+   "name": "Calle San Miguel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-de-los-altos",
+   "slug": "calle-de-los-altos",
+   "name": "Calle de los Altos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-calle-los-sabandenos",
+   "slug": "calle-los-sabandenos",
+   "name": "Calle los Sabandeños",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-barranco-hondo-de-arriba",
+   "slug": "camino-barranco-hondo-de-arriba",
+   "name": "Camino Barranco Hondo de Arriba",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-el-cabezo",
+   "slug": "camino-el-cabezo",
+   "name": "Camino El Cabezo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-el-picacho",
+   "slug": "camino-el-picacho",
+   "name": "Camino El Picacho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 4"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-el-sobaco",
+   "slug": "camino-el-sobaco",
+   "name": "Camino El Sobaco",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "PR-LZ MB03",
+    "PR-LZ MB04"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-gaida",
+   "slug": "camino-gaida",
+   "name": "Camino Gaida",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "PR-LZ MB05"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-las-quemadas",
+   "slug": "camino-las-quemadas",
+   "name": "Camino Las Quemadas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-natural-de-orzola-a-playa-blanca",
+   "slug": "camino-natural-de-orzola-a-playa-blanca",
+   "name": "Camino Natural de Orzola a Playa Blanca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 2"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-risco-famara",
+   "slug": "camino-risco-famara",
+   "name": "Camino Risco Famara",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "2",
+     "3",
+     "5"
+    ]
+   },
+   "lengthKm": 9.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 5, 9.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-rural-a-la-cumbre",
+   "slug": "camino-rural-a-la-cumbre",
+   "name": "Camino Rural A La Cumbre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-salvago",
+   "slug": "camino-salvago",
+   "name": "Camino Salvago",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-a-san-fernando",
+   "slug": "camino-a-san-fernando",
+   "name": "Camino a San Fernando",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-a-la-playa-de-las-malvas",
+   "slug": "camino-a-la-playa-de-las-malvas",
+   "name": "Camino a la Playa de las Malvas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 4"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 5.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 1, 5.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-de-guatifay",
+   "slug": "camino-de-guatifay",
+   "name": "Camino de Guatifay",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 3"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-de-molino",
+   "slug": "camino-de-molino",
+   "name": "Camino de Molino",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-de-la-laurisilva",
+   "slug": "camino-de-la-laurisilva",
+   "name": "Camino de la Laurisilva",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-de-la-plata",
+   "slug": "camino-de-la-plata",
+   "name": "Camino de la plata",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-de-los-romeros",
+   "slug": "camino-de-los-romeros",
+   "name": "Camino de los Romeros",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 4.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 3, 4.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-del-charco",
+   "slug": "camino-del-charco",
+   "name": "Camino del Charco",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-del-islote",
+   "slug": "camino-del-islote",
+   "name": "Camino del Islote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-camino-natural-de-fuerteventura",
+   "slug": "camino-natural-de-fuerteventura",
+   "name": "Camino natural de Fuerteventura",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 1, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-canal-de-las-ninas",
+   "slug": "canal-de-las-ninas",
+   "name": "Canal de las Ninas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 0, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-carretera-playa-blanca",
+   "slug": "carretera-playa-blanca",
+   "name": "Carretera Playa Blanca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-clifftop-trail",
+   "slug": "clifftop-trail",
+   "name": "Clifftop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 1.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 4, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-cuesta-de-tio-alfonso",
+   "slug": "cuesta-de-tio-alfonso",
+   "name": "Cuesta de Tio Alfonso",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-el-matorral",
+   "slug": "el-matorral",
+   "name": "El Matorral",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-el-pinar",
+   "slug": "el-pinar",
+   "name": "El Pinar",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-florida",
+   "slug": "florida",
+   "name": "Florida",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "PR-LZ MB06"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-la-calderilla",
+   "slug": "la-calderilla",
+   "name": "La Calderilla",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-la-geria",
+   "slug": "la-geria",
+   "name": "La Geria",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "PR-LZ MB02"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-los-alfaques",
+   "slug": "los-alfaques",
+   "name": "Los Alfaques",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-lugar-diseminado-las-laderas",
+   "slug": "lugar-diseminado-las-laderas",
+   "name": "Lugar Diseminado Las Laderas",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 3"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 4.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-lugar-hoya-del-gamonal",
+   "slug": "lugar-hoya-del-gamonal",
+   "name": "Lugar Hoya del Gamonal",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-lugar-la-bodeguilla",
+   "slug": "lugar-la-bodeguilla",
+   "name": "Lugar La Bodeguilla",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-lugar-la-laguneta",
+   "slug": "lugar-la-laguneta",
+   "name": "Lugar La Laguneta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-lugar-pueblo-de-los-ancones",
+   "slug": "lugar-pueblo-de-los-ancones",
+   "name": "Lugar Pueblo de Los Ancones",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 1"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-lugar-tenesar",
+   "slug": "lugar-tenesar",
+   "name": "Lugar Tenesar",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "Ruta 9 Tramo 4"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, MTB scale 0, 2.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-malecita",
+   "slug": "malecita",
+   "name": "Malecita",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-narrow-path-from-top-of-barranco-tauro-up-to-montana-tauro-from-east-side",
+   "slug": "narrow-path-from-top-of-barranco-tauro-up-to-montana-tauro-from-east-side",
+   "name": "Narrow path from top of Barranco Tauro up to Montana Tauro from East side",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-pr-gc-45",
+   "slug": "pr-gc-45",
+   "name": "PR GC 45",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 8.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 8.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-pr-gc-46",
+   "slug": "pr-gc-46",
+   "name": "PR GC 46",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 3.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 3, 3.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-pr-lz-mb03-mb04",
+   "slug": "pr-lz-mb03-mb04",
+   "name": "PR-LZ MB03, MB04",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [
+    "PR-LZ MB03",
+    "PR-LZ MB04"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-paseo-maritimo",
+   "slug": "paseo-maritimo",
+   "name": "Paseo Maritimo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-path-towards-aula-de-la-naturaleza",
+   "slug": "path-towards-aula-de-la-naturaleza",
+   "name": "Path towards Aula de la Naturaleza",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-ruta-de-termesana",
+   "slug": "ruta-de-termesana",
+   "name": "Ruta de Termesana",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-ruta-del-litoral",
+   "slug": "ruta-del-litoral",
+   "name": "Ruta del Litoral",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 10.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 4, 10.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s-37",
+   "slug": "s-37",
+   "name": "S 37",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s-42",
+   "slug": "s-42",
+   "name": "S-42",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s-82",
+   "slug": "s-82",
+   "name": "S-82",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s-82-pr-cg-80",
+   "slug": "s-82-pr-cg-80",
+   "name": "S-82, PR CG 80",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s-85",
+   "slug": "s-85",
+   "name": "S-85",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s59",
+   "slug": "s59",
+   "name": "S59",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 7.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 7.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s8",
+   "slug": "s8",
+   "name": "S8",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-s90",
+   "slug": "s90",
+   "name": "S90",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-sl-2",
+   "slug": "sl-2",
+   "name": "SL 2",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-sl-93",
+   "slug": "sl-93",
+   "name": "SL-93",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-sendero-angela-moreno",
+   "slug": "sendero-angela-moreno",
+   "name": "Sendero Angela Moreno",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-sendero-apolonio",
+   "slug": "sendero-apolonio",
+   "name": "Sendero Apolonio",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-sendero-guinate",
+   "slug": "sendero-guinate",
+   "name": "Sendero Guinate",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "2",
+     "4"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 4, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-sendero-monica",
+   "slug": "sendero-monica",
+   "name": "Sendero Mónica",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-verbindungsweg",
+   "slug": "verbindungsweg",
+   "name": "Verbindungsweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Las Palmas, IMBA 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-west-coast-path",
+   "slug": "west-coast-path",
+   "name": "West Coast Path",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Las Palmas",
+   "parentAreaId": "es-las-palmas-las-palmas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 5.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "sand",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Las Palmas, MTB scale 1, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-las-palmas-stratus-rubicon-la-geria-rutas-enogastronomicas-en-lanzarote",
+   "slug": "stratus-rubicon-la-geria-rutas-enogastronomicas-en-lanzarote",
+   "name": "Stratus - Rubicón / La Geria — Rutas Enogastronomicas en Lanzarote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Stratus - Rubicón / La Geria — Rutas Enogastronomicas en Lanzarote, 1.7 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0650-stratus-rubicon---la-geria.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-rubicon-la-geria-guardilama-uga-rutas-enogastronomicas-en-lanzarote",
+   "slug": "rubicon-la-geria-guardilama-uga-rutas-enogastronomicas-en-lanzarote",
+   "name": "Rubicón / La Geria - Guardilama - Uga — Rutas Enogastronomicas en Lanzarote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 5.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Rubicón / La Geria - Guardilama - Uga — Rutas Enogastronomicas en Lanzarote, 5.5 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0651-rubicon---la-geria-guardilama-uga.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-bermejo-testeina-rutas-enogastronomicas-en-lanzarote",
+   "slug": "bermejo-testeina-rutas-enogastronomicas-en-lanzarote",
+   "name": "Bermejo - Testeina — Rutas Enogastronomicas en Lanzarote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Bermejo - Testeina — Rutas Enogastronomicas en Lanzarote, 9.9 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0652-bermejo-testeina.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-bermejo-manchablanca-rutas-enogastronomicas-en-lanzarote",
+   "slug": "bermejo-manchablanca-rutas-enogastronomicas-en-lanzarote",
+   "name": "Bermejo - Manchablanca — Rutas Enogastronomicas en Lanzarote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Bermejo - Manchablanca — Rutas Enogastronomicas en Lanzarote, 9.6 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0653-bermejo-manchablanca.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-rubicon-mtna-guardilama-stratus-rutas-enogastronomicas-en-lanzarote",
+   "slug": "rubicon-mtna-guardilama-stratus-rutas-enogastronomicas-en-lanzarote",
+   "name": "Rubicón - Mtña. Guardilama - Stratus — Rutas Enogastronomicas en Lanzarote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Rubicón - Mtña. Guardilama - Stratus — Rutas Enogastronomicas en Lanzarote, 8.0 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0654-rubicon-mtna-guardilama-stratus.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-bermejo-el-grifo-rutas-enogastronomicas-en-lanzarote",
+   "slug": "bermejo-el-grifo-rutas-enogastronomicas-en-lanzarote",
+   "name": "Bermejo - El Grifo — Rutas Enogastronomicas en Lanzarote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Bermejo - El Grifo — Rutas Enogastronomicas en Lanzarote, 2.8 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0656-bermejo-el-grifo.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-etapa-1-arrecife-arrieta-lanzarote-a-pedales",
+   "slug": "etapa-1-arrecife-arrieta-lanzarote-a-pedales",
+   "name": "Etapa 1 - Arrecife - Arrieta — Lanzarote a Pedales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 38.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Etapa 1 - Arrecife - Arrieta — Lanzarote a Pedales, 38.2 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0689-etapa-1-arrecife-arrieta.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-etapa-2-arrieta-ye-lanzarote-a-pedales",
+   "slug": "etapa-2-arrieta-ye-lanzarote-a-pedales",
+   "name": "Etapa 2 - Arrieta - Ye — Lanzarote a Pedales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 20.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Etapa 2 - Arrieta - Ye — Lanzarote a Pedales, 20.6 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0690-etapa-2-arrieta-ye.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-etapa-3-ye-caleta-de-famara-lanzarote-a-pedales",
+   "slug": "etapa-3-ye-caleta-de-famara-lanzarote-a-pedales",
+   "name": "Etapa 3 - Ye - Caleta de Famara — Lanzarote a Pedales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 42.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Etapa 3 - Ye - Caleta de Famara — Lanzarote a Pedales, 42.2 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0691-etapa-3-ye-caleta-de-famara.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-etapa-4-caleta-de-famara-yaiza-lanzarote-a-pedales",
+   "slug": "etapa-4-caleta-de-famara-yaiza-lanzarote-a-pedales",
+   "name": "Etapa 4 - Caleta de Famara - Yaiza — Lanzarote a Pedales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 43.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Etapa 4 - Caleta de Famara - Yaiza — Lanzarote a Pedales, 43.2 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0692-etapa-4-caleta-de-famara-yaiza.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-etapa-5-yaiza-playa-quemada-lanzarote-a-pedales",
+   "slug": "etapa-5-yaiza-playa-quemada-lanzarote-a-pedales",
+   "name": "Etapa 5 - Yaiza - Playa Quemada — Lanzarote a Pedales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 48.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Etapa 5 - Yaiza - Playa Quemada — Lanzarote a Pedales, 48.7 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0693-etapa-5-yaiza-playa-quemada.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-las-palmas-etapa-6-playa-quemada-arrecife-lanzarote-a-pedales",
+   "slug": "etapa-6-playa-quemada-arrecife-lanzarote-a-pedales",
+   "name": "Etapa 6 - Playa Quemada - Arrecife — Lanzarote a Pedales",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Las Palmas",
+   "parentAreaId": "es-las-palmas-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 21.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Etapa 6 - Playa Quemada - Arrecife — Lanzarote a Pedales, 21.8 km official IMBA mountain-bike route in Las Palmas.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0694-etapa-6-playa-quemada-arrecife.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Avenida El Marinero",
+   "parent": "Las Palmas",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida Magallanes",
+   "parent": "Las Palmas",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida Tomás Grau Gurrea",
+   "parent": "Las Palmas",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Cayetana Manrique",
+   "parent": "Las Palmas",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Chinchorro",
+   "parent": "Las Palmas",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Cuesta de Los Estanques",
+   "parent": "Las Palmas",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Calle La Montaneta",
+   "parent": "Las Palmas",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Mar de Fondo",
+   "parent": "Las Palmas",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Reboso",
+   "parent": "Las Palmas",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Tahoyo",
+   "parent": "Las Palmas",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Camino",
+   "parent": "Las Palmas",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Las Olas",
+   "parent": "Las Palmas",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Lugar El Solís",
+   "parent": "Las Palmas",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "PR-LZ MB04",
+   "parent": "Las Palmas",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "S-20, S-37, S-51",
+   "parent": "Las Palmas",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "S-42, S-43",
+   "parent": "Las Palmas",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "S70",
+   "parent": "Las Palmas",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "SL - Tagoror del Gallego",
+   "parent": "Las Palmas",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "SL-42",
+   "parent": "Las Palmas",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero Guinate (S16)",
+   "parent": "Las Palmas",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero Quico el Caminante",
+   "parent": "Las Palmas",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lanzarote a Pedales",
+   "lengthKm": 214.71,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  }
+ ]
+}

@@ -1,0 +1,1982 @@
+{
+ "regionId": "es-avila",
+ "region": "Ávila",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  40.08882,
+  -5.72773,
+  41.16079,
+  -4.16129
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 30 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (30 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 134 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-avila-avila",
+   "slug": "es-avila-avila",
+   "name": "Ávila",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 10,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-avila-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-avila",
+   "name": "Rutas IMBA para bicicleta — Ávila",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 30,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-avila-calzada-romana",
+   "slug": "calzada-romana",
+   "name": "Calzada Romana",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [
+    "A vueltas con Gredos-MTB"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paving_stones",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ávila, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-camino-de-penalba",
+   "slug": "camino-de-penalba",
+   "name": "Camino de Peñalba",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [
+    "Ruta del Sureste"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ávila, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-camino-de-la-mata",
+   "slug": "camino-de-la-mata",
+   "name": "Camino de la Mata",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ávila, MTB scale 0, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-camino-del-chorrillo",
+   "slug": "camino-del-chorrillo",
+   "name": "Camino del Chorrillo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ávila, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-canada-real-leonesa",
+   "slug": "canada-real-leonesa",
+   "name": "Cañada Real Leonesa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "3"
+    ]
+   },
+   "lengthKm": 2.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ávila, MTB scale 0, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-canada-real-leonesa-oriental",
+   "slug": "canada-real-leonesa-oriental",
+   "name": "Cañada Real Leonesa Oriental",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "lengthKm": 3.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ávila, MTB scale 1, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-canada-real-soriana-occidental",
+   "slug": "canada-real-soriana-occidental",
+   "name": "Cañada Real Soriana Occidental",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [
+    "Ruta del Sureste"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 6.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ávila, MTB scale 0, 6.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-canada-real-de-la-plata",
+   "slug": "canada-real-de-la-plata",
+   "name": "Cañada Real de la Plata",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ávila, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-cuesta-de-la-villa",
+   "slug": "cuesta-de-la-villa",
+   "name": "Cuesta de la Villa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [
+    "Cañada Real (Mombeltrán)"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ávila, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-gr-10",
+   "slug": "gr-10",
+   "name": "GR 10",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ávila",
+   "parentAreaId": "es-avila-avila",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "lengthKm": 2.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ávila, MTB scale 3, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-avila-el-raso-candeleda-a-vueltas-con-gredos",
+   "slug": "el-raso-candeleda-a-vueltas-con-gredos",
+   "name": "El Raso - Candeleda — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 24.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Raso - Candeleda — A vueltas con Gredos, 24.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0272-el-raso-candeleda.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-candeleda-poyales-a-vueltas-con-gredos",
+   "slug": "candeleda-poyales-a-vueltas-con-gredos",
+   "name": "Candeleda - Poyales — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Candeleda - Poyales — A vueltas con Gredos, 7.9 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0273-candeleda-poyales.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-poyales-arenas-de-san-pedro-a-vueltas-con-gredos",
+   "slug": "poyales-arenas-de-san-pedro-a-vueltas-con-gredos",
+   "name": "Poyales - Arenas de San Pedro — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 13.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Poyales - Arenas de San Pedro — A vueltas con Gredos, 13.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0274-poyales-arenas-de-san-pedro.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-arenas-de-san-pedro-guisando-a-vueltas-con-gredos",
+   "slug": "arenas-de-san-pedro-guisando-a-vueltas-con-gredos",
+   "name": "Arenas de San Pedro - Guisando — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Arenas de San Pedro - Guisando — A vueltas con Gredos, 4.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0275-arenas-de-san-pedro-guisando.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-guisando-el-hornillo-a-vueltas-con-gredos",
+   "slug": "guisando-el-hornillo-a-vueltas-con-gredos",
+   "name": "Guisando - El Hornillo — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Guisando - El Hornillo — A vueltas con Gredos, 9.6 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0276-guisando-el-hornillo.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-el-hornillo-el-arenal-a-vueltas-con-gredos",
+   "slug": "el-hornillo-el-arenal-a-vueltas-con-gredos",
+   "name": "El Hornillo - El Arenal — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 6.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Hornillo - El Arenal — A vueltas con Gredos, 6.1 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0277-el-hornillo-el-arenal.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-el-arenal-monasterio-de-san-pedro-a-vueltas-con-gredos",
+   "slug": "el-arenal-monasterio-de-san-pedro-a-vueltas-con-gredos",
+   "name": "El Arenal - Monasterio de San Pedro — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Arenal - Monasterio de San Pedro — A vueltas con Gredos, 9.8 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0278-el-arenal-monasterio-de-san-pedro.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-monasterio-de-san-pedro-la-parra-mombeltran-a-vueltas-con-gredos",
+   "slug": "monasterio-de-san-pedro-la-parra-mombeltran-a-vueltas-con-gredos",
+   "name": "Monasterio de San Pedro - La Parra - Mombeltran — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Monasterio de San Pedro - La Parra - Mombeltran — A vueltas con Gredos, 11.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0279-monasterio-de-san-pedro-la-parra-mombeltran.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-mombeltran-san-esteban-del-valle-a-vueltas-con-gredos",
+   "slug": "mombeltran-san-esteban-del-valle-a-vueltas-con-gredos",
+   "name": "Mombeltran - San Esteban del Valle — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Mombeltran - San Esteban del Valle — A vueltas con Gredos, 4.9 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0280-mombeltran-san-esteban-del-valle.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-san-esteban-del-valle-villarejo-a-vueltas-con-gredos",
+   "slug": "san-esteban-del-valle-villarejo-a-vueltas-con-gredos",
+   "name": "San Esteban del Valle - Villarejo — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "San Esteban del Valle - Villarejo — A vueltas con Gredos, 2.5 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0281-san-esteban-del-valle-villarejo.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-villarejo-cuevas-del-valle-a-vueltas-con-gredos",
+   "slug": "villarejo-cuevas-del-valle-a-vueltas-con-gredos",
+   "name": "Villarejo - Cuevas del Valle — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 2.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Villarejo - Cuevas del Valle — A vueltas con Gredos, 2.5 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0282-villarejo-cuevas-del-valle.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-cuevas-del-valle-puerto-del-pico-a-vueltas-con-gredos",
+   "slug": "cuevas-del-valle-puerto-del-pico-a-vueltas-con-gredos",
+   "name": "Cuevas del Valle - Puerto del Pico — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 10.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Cuevas del Valle - Puerto del Pico — A vueltas con Gredos, 10.3 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0283-cuevas-del-valle-puerto-del-pico.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-puerto-del-pico-san-martin-del-pimpollar-a-vueltas-con-gredos",
+   "slug": "puerto-del-pico-san-martin-del-pimpollar-a-vueltas-con-gredos",
+   "name": "Puerto del Pico - San Martín del Pimpollar — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Puerto del Pico - San Martín del Pimpollar — A vueltas con Gredos, 10.0 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0284-puerto-del-pico-san-martin-del-pimpollar.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-san-martin-del-pimpollar-navarredonda-a-vueltas-con-gredos",
+   "slug": "san-martin-del-pimpollar-navarredonda-a-vueltas-con-gredos",
+   "name": "San Martín del Pimpollar - Navarredonda — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "San Martín del Pimpollar - Navarredonda — A vueltas con Gredos, 9.9 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0285-san-martin-del-pimpollar-navarredonda.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-navarredonda-hoyos-del-espino-a-vueltas-con-gredos",
+   "slug": "navarredonda-hoyos-del-espino-a-vueltas-con-gredos",
+   "name": "Navarredonda - Hoyos del Espino — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 5.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Navarredonda - Hoyos del Espino — A vueltas con Gredos, 5.7 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0286-navarredonda-hoyos-del-espino.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-hoyos-del-espino-navacepeda-de-tormes-a-vueltas-con-gredos",
+   "slug": "hoyos-del-espino-navacepeda-de-tormes-a-vueltas-con-gredos",
+   "name": "Hoyos del Espino - Navacepeda de Tormes — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Hoyos del Espino - Navacepeda de Tormes — A vueltas con Gredos, 7.0 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0287-hoyos-del-espino-navacepeda-de-tormes.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-navacepeda-de-tormes-navalperal-de-tormes-a-vueltas-con-gredos",
+   "slug": "navacepeda-de-tormes-navalperal-de-tormes-a-vueltas-con-gredos",
+   "name": "Navacepeda de Tormes - Navalperal de Tormes — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 8.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Navacepeda de Tormes - Navalperal de Tormes — A vueltas con Gredos, 8.5 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0288-navacepeda-de-tormes-navalperal-de-tormes.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-navalperal-de-tormes-aliseda-de-tormes-a-vueltas-con-gredos",
+   "slug": "navalperal-de-tormes-aliseda-de-tormes-a-vueltas-con-gredos",
+   "name": "Navalperal de Tormes - Aliseda de Tormes — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Navalperal de Tormes - Aliseda de Tormes — A vueltas con Gredos, 9.3 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0289-navalperal-de-tormes-aliseda-de-tormes.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-navasequilla-aliseda-a-vueltas-con-gredos",
+   "slug": "navasequilla-aliseda-a-vueltas-con-gredos",
+   "name": "Navasequilla - Aliseda — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 10.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Navasequilla - Aliseda — A vueltas con Gredos, 10.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0290-navasequilla-aliseda.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-aliseda-bohoyo-a-vueltas-con-gredos",
+   "slug": "aliseda-bohoyo-a-vueltas-con-gredos",
+   "name": "Aliseda - Bohoyo — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 5.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Aliseda - Bohoyo — A vueltas con Gredos, 5.2 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0291-aliseda-bohoyo.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-bohoyo-navalonguilla-a-vueltas-con-gredos",
+   "slug": "bohoyo-navalonguilla-a-vueltas-con-gredos",
+   "name": "Bohoyo - Navalonguilla — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Bohoyo - Navalonguilla — A vueltas con Gredos, 11.5 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0292-bohoyo-navalonguilla.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-navalonguilla-la-nava-a-vueltas-con-gredos",
+   "slug": "navalonguilla-la-nava-a-vueltas-con-gredos",
+   "name": "Navalonguilla - La Nava — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Navalonguilla - La Nava — A vueltas con Gredos, 7.1 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0293-navalonguilla-la-nava.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-la-nava-puerto-castilla-a-vueltas-con-gredos",
+   "slug": "la-nava-puerto-castilla-a-vueltas-con-gredos",
+   "name": "La Nava - Puerto Castilla — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 15.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Nava - Puerto Castilla — A vueltas con Gredos, 15.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0294-la-nava-puerto-castilla.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-puerto-castilla-solana-de-avila-a-vueltas-con-gredos",
+   "slug": "puerto-castilla-solana-de-avila-a-vueltas-con-gredos",
+   "name": "Puerto Castilla - Solana de Ávila — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Puerto Castilla - Solana de Ávila — A vueltas con Gredos, 4.5 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0295-puerto-castilla-solana-de-avila.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-solana-de-avila-la-carrera-a-vueltas-con-gredos",
+   "slug": "solana-de-avila-la-carrera-a-vueltas-con-gredos",
+   "name": "Solana de Ávila - La Carrera — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 12.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Solana de Ávila - La Carrera — A vueltas con Gredos, 12.7 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0296-solana-de-avila-la-carrera.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-la-carrera-barco-de-avila-a-vueltas-con-gredos",
+   "slug": "la-carrera-barco-de-avila-a-vueltas-con-gredos",
+   "name": "La Carrera - Barco de Ávila — A vueltas con Gredos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Carrera - Barco de Ávila — A vueltas con Gredos, 4.4 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0297-la-carrera-barco-de-avila.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-el-tiemblo-casa-del-parque-bosques-magicos",
+   "slug": "el-tiemblo-casa-del-parque-bosques-magicos",
+   "name": "El Tiemblo - Casa del Parque — Bosques mágicos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Tiemblo - Casa del Parque — Bosques mágicos, 9.1 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0298-el-tiemblo-casa-del-parque.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-casa-del-parque-navaluenga-bosques-magicos",
+   "slug": "casa-del-parque-navaluenga-bosques-magicos",
+   "name": "Casa del Parque - Navaluenga — Bosques mágicos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 17.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Casa del Parque - Navaluenga — Bosques mágicos, 17.0 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0300-casa-del-parque-navaluenga.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-navaluenga-san-juan-de-nava-el-barraco-bosques-magicos",
+   "slug": "navaluenga-san-juan-de-nava-el-barraco-bosques-magicos",
+   "name": "Navaluenga - San Juan de Nava - El Barraco — Bosques mágicos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 15.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Navaluenga - San Juan de Nava - El Barraco — Bosques mágicos, 15.9 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0301-navaluenga-san-juan-de-nava-el-barraco.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-avila-el-barraco-el-tiemblo-bosques-magicos",
+   "slug": "el-barraco-el-tiemblo-bosques-magicos",
+   "name": "El Barraco - El Tiemblo — Bosques mágicos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ávila",
+   "parentAreaId": "es-avila-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 25.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Barraco - El Tiemblo — Bosques mágicos, 25.3 km official IMBA mountain-bike route in Ávila.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0303-el-barraco-el-tiemblo.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Atajo Vía Verde del Eresma",
+   "parent": "Ávila",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Abasto",
+   "parent": "Ávila",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Castillo",
+   "parent": "Ávila",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Duque de Roca",
+   "parent": "Ávila",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Esperillas",
+   "parent": "Ávila",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Iglesia",
+   "parent": "Ávila",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Peñaranda",
+   "parent": "Ávila",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Trébol",
+   "parent": "Ávila",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Villoslada",
+   "parent": "Ávila",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Calle de la Cantera",
+   "parent": "Ávila",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Calle de los Robles",
+   "parent": "Ávila",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Calle del Sol",
+   "parent": "Ávila",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Carmen Aldealama",
+   "parent": "Ávila",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Lavaderos",
+   "parent": "Ávila",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Navazuelos",
+   "parent": "Ávila",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Cabañas",
+   "parent": "Ávila",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Doñinos",
+   "parent": "Ávila",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de El Fresno",
+   "parent": "Ávila",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Fuente Bermeja",
+   "parent": "Ávila",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Peñagorda",
+   "parent": "Ávila",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Ronda",
+   "parent": "Ávila",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de las Cerquillas",
+   "parent": "Ávila",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de los Huertos",
+   "parent": "Ávila",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Castro Celta",
+   "parent": "Ávila",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Depósito",
+   "parent": "Ávila",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Lavadero",
+   "parent": "Ávila",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Prado Viejo",
+   "parent": "Ávila",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Cordel de Abades",
+   "parent": "Ávila",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Cordel de Medina",
+   "parent": "Ávila",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "El Arroyo",
+   "parent": "Ávila",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Finca Viñato",
+   "parent": "Ávila",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "La Puente del Puerto",
+   "parent": "Ávila",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Paseo Convención de Schengen",
+   "parent": "Ávila",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Mosquea (Romano)",
+   "parent": "Ávila",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Nuevo",
+   "parent": "Ávila",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Chilla",
+   "parent": "Ávila",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de El Tiemblo",
+   "parent": "Ávila",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Hierro",
+   "parent": "Ávila",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Santa Justa",
+   "parent": "Ávila",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Valsordo",
+   "parent": "Ávila",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de la Yedra",
+   "parent": "Ávila",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de los Taberneros",
+   "parent": "Ávila",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente del Pozo de las Paredes",
+   "parent": "Ávila",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Vereda de Sta Quiteria al Boquerón",
+   "parent": "Ávila",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Barrio San Vicente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Fuente El Moro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calleja del Valle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calzada del Puerto del Pico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Coladeros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Estrecho de la Aldehuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Fuentemuño",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Linar del Moral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Mariones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Navagalindo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Palomares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Posadas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Real",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Sanchigomez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Teso de la Feria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Sotillo a La Adrada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Campo de Fútbol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aldeanueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aldeaseca de Alba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arcediano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arriba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Canto Herrero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Casillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de El Espinar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de El Oso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fresnillo a Macotera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuentes a la Nava",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Gomecello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Gotarrendura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Guijasalbas a Valdeprados",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Inestal - Ruta Teresiana Norte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Joyas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ledrada a Nava de Béjar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Macotera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Macotera a Mancera de Abajo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Mozárbez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Nava a la Cabeza de Béjar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Nava de Béjar a Medinilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Navalpilón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Negrilla de Palencia a Pedrosillo el Ralo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Rincones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Antonio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tordillos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Valgordo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Valverde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Villacastín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Boza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Calzada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cepeda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cruz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Dehesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Ermita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Fuente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Fuente Nueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Junquera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Laguna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Lucía",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Nava a Fuentes de Béjar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Cuestas (Subida de los Hermanitos)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Jaras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Mirandillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Navacuelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Aceñeros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Higuerales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Molinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los trampales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Arroyo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Calvo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Caramito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerruco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Chorretero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cirujano Gallego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cristo de Cabrera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Gansino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Horcajo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Ingeniero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Kilómetro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Lancharón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Mojón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Monte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Monte la Renta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pajarón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Palancar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pelón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pozo Viejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puerto de Candeleda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Quintanar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Teso Lamberca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Tiemblo a Cebreros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del río",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino las Callejas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino prados del Hoyo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canaleja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Madroño",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Leonesa Occidental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Leonesa Ocidental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real del Puerto del Pico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de La Aldehuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Miranda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Salamanca a Medina del Campo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Salamanca a Toro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de la Mujer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colada de Valladolid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Merinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Toro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de la Campanilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de las Alambres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel del Barco de Ávila al Puerrto del Pico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH 2000",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuente Romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR180",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR293",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Isla del Soto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Cepedas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Cerquillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Majadillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista al Puerto del Pico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Gamoral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista nueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta Teresiana Norte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta de la Salud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de las Cinco Villas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de Valdesancho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero del Arroyo del Tobar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero los Cuartos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida a Cueva Valiente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Santa Quiteria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de la Talanquera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde Valle del Eresma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde del Eresma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía de la Plata - Camino de Santiago",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía verde entre Carbajosa de la Sagrada y Alba de Tormes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía verde entre Carbajosa de la Sagrada y Alba de Tormes (antiguo FF.CC Salamanca - Plasencia)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "collado de la sillita",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

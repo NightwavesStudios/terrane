@@ -1,0 +1,812 @@
+{
+ "regionId": "ch-geneve",
+ "region": "Genève",
+ "country": "Switzerland",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.13047,
+  5.95481,
+  46.33177,
+  6.2812
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 84 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ch-geneve-geneve",
+   "slug": "ch-geneve-geneve",
+   "name": "Genève",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-geneve-chemin-de-fargout",
+   "slug": "chemin-de-fargout",
+   "name": "Chemin de Fargout",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Genève",
+   "parentAreaId": "ch-geneve-geneve",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Genève, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-geneve-chemin-des-marais",
+   "slug": "chemin-des-marais",
+   "name": "Chemin des Marais",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Genève",
+   "parentAreaId": "ch-geneve-geneve",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Genève, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Avenue de la Forêt",
+   "parent": "Genève",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "BMX course",
+   "parent": "Genève",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Ladame",
+   "parent": "Genève",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rive Nord",
+   "parent": "Genève",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Boisruail",
+   "parent": "Genève",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Brive",
+   "parent": "Genève",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Champ-Dollon",
+   "parent": "Genève",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Corby",
+   "parent": "Genève",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lagnon",
+   "parent": "Genève",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lathoy",
+   "parent": "Genève",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Mapraz",
+   "parent": "Genève",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Quédan",
+   "parent": "Genève",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Arbalétier",
+   "parent": "Genève",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Baïonette",
+   "parent": "Genève",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Couve",
+   "parent": "Genève",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix",
+   "parent": "Genève",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Grand Vigne",
+   "parent": "Genève",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Moëtte",
+   "parent": "Genève",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Peutasse",
+   "parent": "Genève",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Praisse",
+   "parent": "Genève",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Radio",
+   "parent": "Genève",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Amoureux",
+   "parent": "Genève",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Anciens-Bois",
+   "parent": "Genève",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bisons",
+   "parent": "Genève",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Brandons",
+   "parent": "Genève",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Crottes",
+   "parent": "Genève",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Geais",
+   "parent": "Genève",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Harnaz",
+   "parent": "Genève",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Montagnais",
+   "parent": "Genève",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Murailles",
+   "parent": "Genève",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Ouaches",
+   "parent": "Genève",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Patenailles",
+   "parent": "Genève",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Piolières",
+   "parent": "Genève",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Remparts",
+   "parent": "Genève",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bief-à-Dance",
+   "parent": "Genève",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Blé-qui-Lève",
+   "parent": "Genève",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois-des-Pins",
+   "parent": "Genève",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Canal",
+   "parent": "Genève",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Communal",
+   "parent": "Genève",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cornet",
+   "parent": "Genève",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Creuson",
+   "parent": "Genève",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Granger",
+   "parent": "Genève",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Loup",
+   "parent": "Genève",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont des Golettes",
+   "parent": "Genève",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pré Berghem",
+   "parent": "Genève",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Verdiouz",
+   "parent": "Genève",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural du Moulin à Marnaz",
+   "parent": "Genève",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "La Vy du Chien",
+   "parent": "Genève",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des Chardons-à-Tête-Ronde",
+   "parent": "Genève",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Bugnon",
+   "parent": "Genève",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Bouringe",
+   "parent": "Genève",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Jonction",
+   "parent": "Genève",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de Saint-Mathieu",
+   "parent": "Genève",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de l'Aire",
+   "parent": "Genève",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Route d'Ornex",
+   "parent": "Genève",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bourdigny",
+   "parent": "Genève",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Route de La-Louvière",
+   "parent": "Genève",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Marnex",
+   "parent": "Genève",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Vieille-Bâtie",
+   "parent": "Genève",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Auguste Piccard",
+   "parent": "Genève",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Guglielmo Marconi",
+   "parent": "Genève",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Robert-Adrien-Stierlin",
+   "parent": "Genève",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Ecrevisses",
+   "parent": "Genève",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Noyers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Charles Burger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Charles-Baudouin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Fabri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Entre Deux Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Hermance à Langin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Blémant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bonne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Borbaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bottéret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bozard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chirilinge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Châtonnay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Croix-de-Plomb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Malpertuis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marchepied",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Merdisel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mollaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Plein-Vent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sionnet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sur-le-Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Verbant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Verdy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ancien-Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bagasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Brenaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carpendelière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Checande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Dame-Blanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Donchère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fenière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Praz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Prêla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Tuilière-Foëx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vironde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bandes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bois-d'Avault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Breux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bullets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Champs-de-la-Grange",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Charmilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chatonnay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cibles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Curés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Côtes de Landecy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Dardelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Douves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Effeuilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Epetex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Evouettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fonds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mirottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Montagnys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mouilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Muscadelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Oulaines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Plots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sables",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tattes Gayes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Teppes-du-Biolay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tiolires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes-Blanches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bas des Côtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois des Mouilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Chambet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château-des-Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Curial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Garde-Vigne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Messelier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Bugnon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Fabry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont-de-Grilly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vanoeuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vignoble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Marnaz à Crêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Vy-Creuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Pergola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade des Rêveries",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Bossy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Marcagnou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Vers-Vaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Allues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Saint-Georges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zurich Parcoursvita",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

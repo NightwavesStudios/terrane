@@ -1,0 +1,427 @@
+{
+ "regionId": "se-vastmanland",
+ "region": "Västmanland",
+ "country": "Sweden",
+ "generated": "2026-12-24",
+ "bbox": [
+  59.20621,
+  15.45475,
+  60.30958,
+  17.39406
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 40 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "se-vastmanland-vastmanland",
+   "slug": "se-vastmanland-vastmanland",
+   "name": "Västmanland",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "se-vastmanland-bjornstigen",
+   "slug": "bjornstigen",
+   "name": "Björnstigen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Västmanland",
+   "parentAreaId": "se-vastmanland-vastmanland",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Västmanland, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "se-vastmanland-gastrikeleden",
+   "slug": "gastrikeleden",
+   "name": "Gästrikeleden",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Västmanland",
+   "parentAreaId": "se-vastmanland-vastmanland",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Västmanland, MTB scale 2, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bjurhovda motionsspår",
+   "parent": "Västmanland",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ekbygatan",
+   "parent": "Västmanland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Engelbrektsvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Finntorpsvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Genvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Grytvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Gröna Gången",
+   "parent": "Västmanland",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Holmtorpssticket",
+   "parent": "Västmanland",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Håltjärnsvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Kraftledningsgatan",
+   "parent": "Västmanland",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kärrgetsvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mosshällarna-66an",
+   "parent": "Västmanland",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Motorbanevägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Nedfart Nr.2 till Odelbostigen",
+   "parent": "Västmanland",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Odelbostigen Nedfart Nr.1",
+   "parent": "Västmanland",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Odelbostigen Nedfart Nr.2",
+   "parent": "Västmanland",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Prästgatan",
+   "parent": "Västmanland",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Reflex Anslutning",
+   "parent": "Västmanland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenbergstigen",
+   "parent": "Västmanland",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rösbacken",
+   "parent": "Västmanland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Svåra spåret",
+   "parent": "Västmanland",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Timmermossvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Trädgårdsgatan",
+   "parent": "Västmanland",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Upplandsleden",
+   "parent": "Västmanland",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "VS1",
+   "parent": "Västmanland",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Östergårdsvägen",
+   "parent": "Västmanland",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "BRR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badelunda fornstig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barkarängsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baståsen mot jaktkojan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Björnryggen 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruksleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bryggeriet Åsen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Disas väg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grusgropsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hedåkers elljusspår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Igenvuxna stigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Korsbottenvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kummeln",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kummeln till tippvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kungsörsleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lätta spåret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB -spår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB 4,9 km",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTP -spår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mickes spår",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittenspåret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mosshällarna-Bruksleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norra Södermanlands järnväg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Odelbostigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paintballvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradise lost",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradiset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reflexbanan 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reflexbanan 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosendalsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rävberget",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rävnäs Grus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skommar-Pelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snytenvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strå Flowtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toftmossvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunneln-Mosshällarna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vanbergs Klack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vilstastigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Övre Laxsjön (Korsbottenvägen)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

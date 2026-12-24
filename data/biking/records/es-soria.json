@@ -1,0 +1,864 @@
+{
+ "regionId": "es-soria",
+ "region": "Soria",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  41.0638,
+  -3.54296,
+  42.14221,
+  -1.78554
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 11 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (11 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 64 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-soria-soria",
+   "slug": "es-soria-soria",
+   "name": "Soria",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-soria-viasverdes-ffe",
+   "slug": "es-soria-viasverdes-ffe",
+   "name": "viasverdes-ffe",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-soria-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-soria",
+   "name": "Rutas IMBA para bicicleta — Soria",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 11,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-soria-camino-de-la-vid",
+   "slug": "camino-de-la-vid",
+   "name": "Camino de La Vid",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Soria",
+   "parentAreaId": "es-soria-soria",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Soria, MTB scale 1, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-soria-camino-de-las-fuentes",
+   "slug": "camino-de-las-fuentes",
+   "name": "Camino de las Fuentes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Soria",
+   "parentAreaId": "es-soria-soria",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Soria, MTB scale 0, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-soria-canada-real-soriana-occidental",
+   "slug": "canada-real-soriana-occidental",
+   "name": "Cañada Real Soriana Occidental",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Soria",
+   "parentAreaId": "es-soria-soria",
+   "routes": [
+    "Ruta del Sureste"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 5.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Soria, MTB scale 0, 5.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-soria-via-verde-de-la-sierra-de-la-demanda",
+   "slug": "via-verde-de-la-sierra-de-la-demanda",
+   "name": "Vía Verde de la Sierra de la Demanda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "viasverdes-ffe",
+   "parentAreaId": "es-soria-viasverdes-ffe",
+   "routes": [
+    "Ruta del Sureste",
+    "Vía Verde de la Sierra de la Demanda BTT"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 5.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in viasverdes-ffe, difficulty not published, 5.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-soria-monte-valonsadero-itinerario-1-rutas-mtb-monte-valonsadero",
+   "slug": "monte-valonsadero-itinerario-1-rutas-mtb-monte-valonsadero",
+   "name": "Monte Valonsadero - Itinerario 1 — Rutas MTB Monte Valonsadero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 39.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Monte Valonsadero - Itinerario 1 — Rutas MTB Monte Valonsadero, 39.4 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0416-monte-valonsadero-itinerario-1.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-monte-valonsadero-itinerario-2-rutas-mtb-monte-valonsadero",
+   "slug": "monte-valonsadero-itinerario-2-rutas-mtb-monte-valonsadero",
+   "name": "Monte Valonsadero - Itinerario 2 — Rutas MTB Monte Valonsadero",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 23.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Monte Valonsadero - Itinerario 2 — Rutas MTB Monte Valonsadero, 23.1 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0417-monte-valonsadero-itinerario-2.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-ruta-2-espacio-mtb-pinares",
+   "slug": "ruta-2-espacio-mtb-pinares",
+   "name": "Ruta 2 — Espacio MTB Pinares",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 8.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 2 — Espacio MTB Pinares, 8.4 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0418-ruta-2.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-ruta-6-espacio-mtb-pinares",
+   "slug": "ruta-6-espacio-mtb-pinares",
+   "name": "Ruta 6 — Espacio MTB Pinares",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 14.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 6 — Espacio MTB Pinares, 14.4 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0419-ruta-6.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-ruta-13-espacio-mtb-pinares",
+   "slug": "ruta-13-espacio-mtb-pinares",
+   "name": "Ruta 13 — Espacio MTB Pinares",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 13 — Espacio MTB Pinares, 4.5 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0421-ruta-13.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-utrilla-aguaviva-centro-mtb-arcos-de-jalon",
+   "slug": "utrilla-aguaviva-centro-mtb-arcos-de-jalon",
+   "name": "Utrilla - Aguaviva — Centro MTB Arcos de Jalón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 27.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Utrilla - Aguaviva — Centro MTB Arcos de Jalón, 27.3 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0422-utrilla-aguaviva.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-montes-blancos-centro-mtb-arcos-de-jalon",
+   "slug": "montes-blancos-centro-mtb-arcos-de-jalon",
+   "name": "Montes Blancos — Centro MTB Arcos de Jalón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 26.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Montes Blancos — Centro MTB Arcos de Jalón, 26.0 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0423-montes-blancos.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-somaen-velilla-centro-mtb-arcos-de-jalon",
+   "slug": "somaen-velilla-centro-mtb-arcos-de-jalon",
+   "name": "Somaen - Velilla — Centro MTB Arcos de Jalón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 34.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Somaen - Velilla — Centro MTB Arcos de Jalón, 34.2 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0424-somaen-velilla.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-sagides-chaorna-centro-mtb-arcos-de-jalon",
+   "slug": "sagides-chaorna-centro-mtb-arcos-de-jalon",
+   "name": "Sagides - Chaorna — Centro MTB Arcos de Jalón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 28.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Sagides - Chaorna — Centro MTB Arcos de Jalón, 28.6 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0425-sagides-chaorna.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-judes-chaorna-centro-mtb-arcos-de-jalon",
+   "slug": "judes-chaorna-centro-mtb-arcos-de-jalon",
+   "name": "Judes - Chaorna — Centro MTB Arcos de Jalón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 28.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Judes - Chaorna — Centro MTB Arcos de Jalón, 28.4 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0426-judes-chaorna.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-soria-enlace-r2-y-r3-centro-mtb-arcos-de-jalon",
+   "slug": "enlace-r2-y-r3-centro-mtb-arcos-de-jalon",
+   "name": "Enlace R2 y R3 — Centro MTB Arcos de Jalón",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Soria",
+   "parentAreaId": "es-soria-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 5.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Enlace R2 y R3 — Centro MTB Arcos de Jalón, 5.2 km official IMBA mountain-bike route in Soria.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0427-enlace-r2-y-r3.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Calle Belimbre",
+   "parent": "Soria",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Carretera",
+   "parent": "Soria",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Calle de las Bodegas",
+   "parent": "Soria",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Calle del Este",
+   "parent": "Soria",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Calle el Cerro",
+   "parent": "Soria",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Quemado",
+   "parent": "Soria",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camino los Corrales",
+   "parent": "Soria",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Camino viejo de Peñalba de la Sierra",
+   "parent": "Soria",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Carretera vieja",
+   "parent": "Soria",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Presa de Buitrago",
+   "parent": "Soria",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Arriba",
+   "parent": "Soria",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de la Arenilla",
+   "parent": "Soria",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de los Arrieros",
+   "parent": "Soria",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente del canto",
+   "parent": "Soria",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "San Cristóbal Sup - Sendero Btt",
+   "parent": "Soria",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Travesía Padre Serrano",
+   "parent": "Soria",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle de Daniel García Moral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Añavieja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Berzosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Cuesta el Veinte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino De Pataroldan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Dehesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Eruelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Largo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Natural del Agua Soriano Camino Antonino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Aragón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Yecla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Molino de la Ferreria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Río Lobos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aldealengua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Almazán a Viana de Duero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arriba al Molino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Atauta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Blacos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Carracencejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Centenera de Andaluz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuentes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Morciguilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Matute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Muro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Esteban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tinadas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tozalmoro a Arancón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Valdomingo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Valespina a Almaril",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Canaleja (Camino del Cid)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Lana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Lara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Lámpara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Presa de Buitrago",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Virgen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Lomas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Matas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Matillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Tainas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Blancos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Valles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cid - BTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cid - GR 160",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Manrubio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino la Yegua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera Vieja Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera de Hinojosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera de Las Casas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera de la Mina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Soriana Oriental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Tudela a Soria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de la Estación",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerro De La Cueva - bbt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerro De La Cueva - btt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cº Antigua vía Ferrocarril minero Ólvega-Castejón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Viñas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pontón-Piscina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Armejún",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de las Llanas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde del Moncayo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino Las Suertes (nuevo trazado parcelaria)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino Los Cotorrillos (nuevo trazado parcelaria)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino de Carralamata",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

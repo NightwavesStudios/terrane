@@ -1,0 +1,334 @@
+{
+ "regionId": "se-norrbotten",
+ "region": "Norrbotten",
+ "country": "Sweden",
+ "generated": "2026-12-24",
+ "bbox": [
+  65.06767,
+  15.42627,
+  69.03636,
+  24.16341
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 29 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "se-norrbotten-norrbotten",
+   "slug": "se-norrbotten-norrbotten",
+   "name": "Norrbotten",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "se-norrbotten-elljusspar",
+   "slug": "elljusspar",
+   "name": "Elljusspår",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Norrbotten",
+   "parentAreaId": "se-norrbotten-norrbotten",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Norrbotten, MTB scale 1, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "se-norrbotten-nasaleden",
+   "slug": "nasaleden",
+   "name": "Nasaleden",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Norrbotten",
+   "parentAreaId": "se-norrbotten-norrbotten",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 7.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Norrbotten, MTB scale 2, 7.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bodviksvägen",
+   "parent": "Norrbotten",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Borraregatan",
+   "parent": "Norrbotten",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Brändbäcksvägen",
+   "parent": "Norrbotten",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Bävervägen",
+   "parent": "Norrbotten",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Fabriksgatan",
+   "parent": "Norrbotten",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Gamla Bilbron",
+   "parent": "Norrbotten",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Kolarinsaaren kulttuuripolku",
+   "parent": "Norrbotten",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kraiten",
+   "parent": "Norrbotten",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Lappeasuandobron",
+   "parent": "Norrbotten",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Linaälvsgrensvägen",
+   "parent": "Norrbotten",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Målsbackenvägen 1o2",
+   "parent": "Norrbotten",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Nordkalottleden",
+   "parent": "Norrbotten",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rattikvägen",
+   "parent": "Norrbotten",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Seskarö Trails - Yellow Route",
+   "parent": "Norrbotten",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Steinholtzgatan",
+   "parent": "Norrbotten",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Vojmån Kidsflow",
+   "parent": "Norrbotten",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Vänortsgatan",
+   "parent": "Norrbotten",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ängsvägen",
+   "parent": "Norrbotten",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bastu Flowtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodbergsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bremuddstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brändhedenvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fjällbranten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Förrådsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamla Vittangivägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hertsöstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägarspåret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klöverbergsgruvan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kyrkogårdsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Källmyrvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakatjärnsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lappviksvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Myrvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nationalälvleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nornan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norriskogens Kulturled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Näsuddenvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rianvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saarukantie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sanduddsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skanstorpsvägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soldalssvängen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stig till Inrefäbodarna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sällastigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vuolpovägen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Världscupspåret",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "regionId": "es-toledo-spain",
+ "region": "Toledo (Spain)",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  39.25967,
+  -5.39101,
+  40.30948,
+  -2.90824
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 1 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (1 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 100 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-toledo-spain-toledo-spain",
+   "slug": "es-toledo-spain-toledo-spain",
+   "name": "Toledo (Spain)",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-toledo-spain-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-toledo-spain",
+   "name": "Rutas IMBA para bicicleta — Toledo (Spain)",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 1,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-toledo-spain-canada-real-galiana",
+   "slug": "canada-real-galiana",
+   "name": "Cañada Real Galiana",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toledo (Spain)",
+   "parentAreaId": "es-toledo-spain-toledo-spain",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 6.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Toledo (Spain), difficulty not published, 6.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-toledo-spain-rinconada-al-puente-ruidero-ruta-mtb-la-rinconada",
+   "slug": "rinconada-al-puente-ruidero-ruta-mtb-la-rinconada",
+   "name": "Rinconada al Puente Ruidero — Ruta MTB La Rinconada",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Toledo (Spain)",
+   "parentAreaId": "es-toledo-spain-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 9.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Rinconada al Puente Ruidero — Ruta MTB La Rinconada, 9.4 km official IMBA mountain-bike route in Toledo (Spain).",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0698-rinconada-al-puente-ruidero.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Antiguo camino a Toledo",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Arisgotas",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Calle de Madrid",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a Toledo",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Camino al auditorio",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Consuegra a Puerto Lápice",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Layos a Burguillos",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Orgaz",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Villafranca",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Gineta",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Vereda",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Viejo del Río Alberche",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Puente agrícola de Rielves",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Santa Catalina",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente romano de Villaverde",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rodeo del Castillo",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Vado del guadarrama",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Vereda Pinote Blanco",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Vereda de Cevera",
+   "parent": "Toledo (Spain)",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Atajo del Camino de las Nieves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Arroyo de Casalgordo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Bajo de Villafranca a Camuñas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Cerro Aguado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Las Torres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Mira al Río",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Molinero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Natural del Tajo - GR 113",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Pozorrubio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Puertecilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Real de Guadalupe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Real de Sevilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Toledo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Virgen de Criptana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Almonacid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Almonacid a Villamuelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ancos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arcicóllar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Buenasbodas a Alcaudete de La Jara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Burguillos a Almonacid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Burguillos a Nambroca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Durán",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Escalona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Herencia a Quintanar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Las Lagunas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Madridejos a Villafranca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Matalaosa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Matidalgo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Navallozos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Navas de Estena a S. PAblo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Piedraescrita a Los Alares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Pozuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Gregorio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santiago del Sureste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Sevilleja o de Guadalupe por los Montes de Toledo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Sonseca a Orgaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Talavera de la Reina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tembleque a Villacañas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Toledo a Tembleque - Vereda de la Mancha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tomelloso a Arenales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tomelloso a Campo de Criptana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Villacañas a Villa de Don Fadrique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Villafranca de los Caballeros a El Romeral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casa de Casero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casa de Sopas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cruz Verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Garganta de la Lanchas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Hocecilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Huerta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Mancha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Rivera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Venta Blanca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Morras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Pinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Pozos de Navaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Siete Molinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Yébenes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Castillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerro Gallego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Común",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cristo de la Oliva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Goyuelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Guali y La presa de Los Reales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Gualí",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Juncarejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Molino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pelícano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Portachuelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Portijuelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Rey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del cocero de Saavedra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino las Parras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril Bici (ciclo-turista) Andrés Oliva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril del Silo Blanco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Madroño",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Leonesa Oriental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Riojana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Segoviana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Segoviana; Cañada Real de Extremadura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de Extremadura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real de las Merinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real del Puerto del Pico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Las Merinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CañanCañada Real Segoviana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Merinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de la Carrera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de la Senda Galiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de las Merinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral Rúbio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "M30",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paraje Charcón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista de Valcavero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Viriato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Viriato GR63",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de los frailes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Madroño",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda del Fraile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de la Jara",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

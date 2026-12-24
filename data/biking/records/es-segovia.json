@@ -1,0 +1,1423 @@
+{
+ "regionId": "es-segovia",
+ "region": "Segovia",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  40.63337,
+  -4.71385,
+  41.58325,
+  -3.19879
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 15 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (11 added, 0 mapped trails upgraded official, 4 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 141 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-segovia-segovia",
+   "slug": "es-segovia-segovia",
+   "name": "Segovia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 5,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-segovia-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-segovia",
+   "name": "Rutas IMBA para bicicleta — Segovia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 11,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-segovia-camino-de-los-molinos",
+   "slug": "camino-de-los-molinos",
+   "name": "Camino de los Molinos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Segovia",
+   "parentAreaId": "es-segovia-segovia",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Segovia, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-segovia-camino-del-cid",
+   "slug": "camino-del-cid",
+   "name": "Camino del Cid",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Segovia",
+   "parentAreaId": "es-segovia-segovia",
+   "routes": [
+    "Camino del Cid (Senderista)",
+    "GR 160 - Camino del Cid BTT"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 8.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Segovia, MTB scale 0, 8.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-segovia-camino-del-valle",
+   "slug": "camino-del-valle",
+   "name": "Camino del Valle",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Segovia",
+   "parentAreaId": "es-segovia-segovia",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Segovia, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-segovia-canaleja",
+   "slug": "canaleja",
+   "name": "Canaleja",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Segovia",
+   "parentAreaId": "es-segovia-segovia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Segovia, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-segovia-gr-10",
+   "slug": "gr-10",
+   "name": "GR 10",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Segovia",
+   "parentAreaId": "es-segovia-segovia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "5"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Segovia, MTB scale 5, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-segovia-ruta-1-carabias-centro-mtb-la-serrezuela",
+   "slug": "ruta-1-carabias-centro-mtb-la-serrezuela",
+   "name": "Ruta 1 - Carabias — Centro MTB La Serrezuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 57.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 1 - Carabias — Centro MTB La Serrezuela, 57.7 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0408-ruta-1-carabias.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-2-valdevarnes-centro-mtb-la-serrezuela",
+   "slug": "ruta-2-valdevarnes-centro-mtb-la-serrezuela",
+   "name": "Ruta 2 - Valdevarnés — Centro MTB La Serrezuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 38.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 2 - Valdevarnés — Centro MTB La Serrezuela, 38.3 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0409-ruta-2-valdevarnes.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-4-honrrubia-centro-mtb-la-serrezuela",
+   "slug": "ruta-4-honrrubia-centro-mtb-la-serrezuela",
+   "name": "Ruta 4 - Honrrubia — Centro MTB La Serrezuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 15.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 4 - Honrrubia — Centro MTB La Serrezuela, 15.5 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0411-ruta-4-honrrubia.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-5-valdevacas-centro-mtb-la-serrezuela",
+   "slug": "ruta-5-valdevacas-centro-mtb-la-serrezuela",
+   "name": "Ruta 5 - Valdevacas — Centro MTB La Serrezuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 25.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 5 - Valdevacas — Centro MTB La Serrezuela, 25.4 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0412-ruta-5-valdevacas.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-7-maderuelo-centro-mtb-la-serrezuela",
+   "slug": "ruta-7-maderuelo-centro-mtb-la-serrezuela",
+   "name": "Ruta 7 - Maderuelo — Centro MTB La Serrezuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 4.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 7 - Maderuelo — Centro MTB La Serrezuela, 4.2 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0414-ruta-7-maderuelo.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-variante-ruta-2-centro-mtb-la-serrezuela",
+   "slug": "variante-ruta-2-centro-mtb-la-serrezuela",
+   "name": "Variante - Ruta 2 — Centro MTB La Serrezuela",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 1.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Variante - Ruta 2 — Centro MTB La Serrezuela, 1.8 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0415-variante-ruta-2.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-3-centro-mtb-los-molinos",
+   "slug": "ruta-3-centro-mtb-los-molinos",
+   "name": "Ruta 3 — Centro MTB Los Molinos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 17.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta 3 — Centro MTB Los Molinos, 17.3 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0500-ruta-3.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-del-rio-caslilla-rutas-mtb-mancomunidad-de-municipios-de-la-sierra",
+   "slug": "ruta-del-rio-caslilla-rutas-mtb-mancomunidad-de-municipios-de-la-sierra",
+   "name": "Ruta del río Caslilla — Rutas MTB Mancomunidad de municipios de La Sierra",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 7.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta del río Caslilla — Rutas MTB Mancomunidad de municipios de La Sierra, 7.2 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0630-ruta-del-rio-caslilla.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-ruta-del-rio-duraton-rutas-mtb-mancomunidad-de-municipios-de-la-sierra",
+   "slug": "ruta-del-rio-duraton-rutas-mtb-mancomunidad-de-municipios-de-la-sierra",
+   "name": "Ruta del río Duratón — Rutas MTB Mancomunidad de municipios de La Sierra",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 53.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Ruta del río Duratón — Rutas MTB Mancomunidad de municipios de La Sierra, 53.1 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0631-ruta-del-rio-duraton.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-pozos-artesianos-ruta-mtb-navas-de-oro",
+   "slug": "pozos-artesianos-ruta-mtb-navas-de-oro",
+   "name": "Pozos Artesianos — Ruta MTB Navas de Oro",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 42.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Pozos Artesianos — Ruta MTB Navas de Oro, 42.7 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0633-pozos-artesianos.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-segovia-la-bardera-ruta-cicloturista-la-bardera",
+   "slug": "la-bardera-ruta-cicloturista-la-bardera",
+   "name": "La Bardera — Ruta Cicloturista La Bardera",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Segovia",
+   "parentAreaId": "es-segovia-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 20.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "La Bardera — Ruta Cicloturista La Bardera, 20.9 km official IMBA mountain-bike route in Segovia.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0771-la-bardera.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acceso a la Precañada",
+   "parent": "Segovia",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Arroyuelo",
+   "parent": "Segovia",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Atajo Vía Verde del Eresma",
+   "parent": "Segovia",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Atajo de Bernardino",
+   "parent": "Segovia",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Dehesa",
+   "parent": "Segovia",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Esperillas",
+   "parent": "Segovia",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Iglesia",
+   "parent": "Segovia",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Luis Felipe Peñalosa",
+   "parent": "Segovia",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Nueva",
+   "parent": "Segovia",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Villoslada",
+   "parent": "Segovia",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Callejon Bodegas",
+   "parent": "Segovia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Calzada romana de la Fuenfría",
+   "parent": "Segovia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Aceiteros",
+   "parent": "Segovia",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Corpus",
+   "parent": "Segovia",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Torrecaballeros",
+   "parent": "Segovia",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Camino al Rancho de Don Rafael Breñosa",
+   "parent": "Segovia",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Balsaín",
+   "parent": "Segovia",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Cabanillas",
+   "parent": "Segovia",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Hoyuelo",
+   "parent": "Segovia",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Lumbralejos",
+   "parent": "Segovia",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de San Cristóbal a Espirdo",
+   "parent": "Segovia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Santa María",
+   "parent": "Segovia",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Tizneros",
+   "parent": "Segovia",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Garnacha",
+   "parent": "Segovia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Viña",
+   "parent": "Segovia",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de los Tres Chorros",
+   "parent": "Segovia",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Camino del Depósito",
+   "parent": "Segovia",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Camino presa Pontón Alto",
+   "parent": "Segovia",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Camino viejo de Peñalba de la Sierra",
+   "parent": "Segovia",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Carretera Vieja Carretera de San Ildefonso a Peñafiel",
+   "parent": "Segovia",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Carretera antigua",
+   "parent": "Segovia",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Carretera de El Chorro",
+   "parent": "Segovia",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Carretera vieja",
+   "parent": "Segovia",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Carril del Gallo",
+   "parent": "Segovia",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Cañada Real de las Merinas",
+   "parent": "Segovia",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Cañada de Carrera Blanca",
+   "parent": "Segovia",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Cordel de Abades",
+   "parent": "Segovia",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Cordel de Navaelrincón",
+   "parent": "Segovia",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Medieval Puente de Alta",
+   "parent": "Segovia",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "PR-M34",
+   "parent": "Segovia",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pasarela del río Viejo",
+   "parent": "Segovia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Negro",
+   "parent": "Segovia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente Romano",
+   "parent": "Segovia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de 1867",
+   "parent": "Segovia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de El Pasadero",
+   "parent": "Segovia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Hierro",
+   "parent": "Segovia",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Puente de Navalacarreta",
+   "parent": "Segovia",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sector 9 la Estación",
+   "parent": "Segovia",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Senda de Hoyo",
+   "parent": "Segovia",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Senda del Acueducto",
+   "parent": "Segovia",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Subida de las Chumberas",
+   "parent": "Segovia",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Travesía de la Iglesia",
+   "parent": "Segovia",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de Perogordo",
+   "parent": "Segovia",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Vereda de Sta Quiteria al Boquerón",
+   "parent": "Segovia",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ruta ADESGAM",
+   "lengthKm": 113.3,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Ruta del río San Juan — Rutas MTB Mancomunidad de municipios de La Sierra",
+   "lengthKm": 63.84,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Coca - Segovia — Ruta MTB. Segovia - El Henar",
+   "lengthKm": 120.34,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Segovia - Coca — Ruta MTB. Segovia - El Henar",
+   "lengthKm": 119.14,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Arroyo de Peña Lobanto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenida Parrilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrio San Vicente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Arroyo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Carrascal a Castrojimeno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Carrasierra (ladera de San Pedro)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Castrojimeno Valle Tabladillo por Sta Maria y San Juan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino El Tomillar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino ElBecerro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Forestal de Dos Hermanas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Forestal de la Pedrona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Llanocorral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Real de Segovia a Turégano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Sta Lucía",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo de Segovia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Viejo del Paular",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Cabezagatos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Captación",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Casa de Vacas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Molino de la Ferreria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino al Rancho de Maderuelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aldealengua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arcones a Buitrago",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Arriba al Molino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Cabañas a Losana de Pirón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Calleja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Canto Herrero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Carratorca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Carrerablanca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de El Espinar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Fuente Juana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Guijasalbas a Valdeprados",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de La Cabezuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Megeces a Cogeces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Mesilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Navalonguilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Palominos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Peñalara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Peñarrubias a Adrada de Pirón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Peñarrubias de Pirón a Otones de Benjumea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Rosuero a Riofrío de Riaza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Antonio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Esteban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Ildefonso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de San Ildefonso a Rascafría",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Segovia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tinadas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Torreiglesias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Torreiglesias a Adrada de Pirón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Torreiglesias a Peñarrubias de Pirón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Valdomingo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Villacastín",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de a Solana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cepeda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Coronilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Higuera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Redonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Solana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Sotela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Tejera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Tubería",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la ermita de la encina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Hondillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Hoyas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de las Navacuelas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Arrieros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Cambroneros y a Rascafría",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Lomitos PR 30",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Ojos del Río",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Valles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los trampales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Agua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Bodoncillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Calvario",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerruco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Chorro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Embalse del Vado de las Cabras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Gansino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Ingeniero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Materiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Otero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pelón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Pozo del Ahogado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puente Negro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Salido",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Soto de Santiaguito a Covatillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Tamarizo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino forestal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino llamado carretera vieja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera antigua de Cuelgamuros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carretera de la República",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Leonesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Leonesa Oriental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Soriana Occidental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Veladíez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de la Estación",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada del Puente de las Merinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colada de Viciahonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colada de los Cuartelillos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Collado Tirobarra - Fuente de la Reina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de Santillana y Calzada romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel de la Campanilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cuesta Empedrada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH 2000",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-10.1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GR-88",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Horizontal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Horizontal de Navafría",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loberos - LaHoyada (nuevo trazado parcelaria)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PR32",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Casa de la Pesca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista del Cerro de Matabueyes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista esquí de fondo Navafría",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista forestal de la Calle Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista forestal de la Fuente de los Neveros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rodera de los Aires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Río Cambrones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Tirobarra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Whistler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de Majalronco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de los Cospes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de los Pescadores",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Río de la Acebeda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de los Reales Sitios",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida a Cueva Valiente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Boquete Bajo de Majalgrillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Navalternero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Santa Quiteria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de Valbuena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de la Talanquera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de la Tejera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda de las Peñas Lisas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda del Infante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereda del Pinganillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde Valle del Eresma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde del Eresma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde del Valle del Eresma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino Alto del Lomo (nuevo trazado parcelaria)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino Las Suertes (nuevo trazado parcelaria)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino Los Cotorrillos (nuevo trazado parcelaria)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "nuevo camino ElBecerro",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

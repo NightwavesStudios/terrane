@@ -1,0 +1,546 @@
+{
+ "regionId": "es-ciudad-real",
+ "region": "Ciudad Real",
+ "country": "Spain",
+ "generated": "2026-12-24",
+ "bbox": [
+  38.34887,
+  -5.03659,
+  39.57677,
+  -2.64384
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 2 IMBA Espana routes from CNIG/IGN Rutas IMBA para bicicleta (2 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 88 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "es-ciudad-real-ciudad-real",
+   "slug": "es-ciudad-real-ciudad-real",
+   "name": "Ciudad Real",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "es-ciudad-real-cnig-imba-btt",
+   "slug": "rutas-imba-para-bicicleta-ciudad-real",
+   "name": "Rutas IMBA para bicicleta — Ciudad Real",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana route as a mountain-bike (BTT/MTB) route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "trails": 2,
+   "source": {
+    "name": "CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0)",
+    "url": "https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta (RutasIMBA 2022-2025, CC BY 4.0) — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "trails": [
+  {
+   "id": "es-ciudad-real-camino-de-villaescusa",
+   "slug": "camino-de-villaescusa",
+   "name": "Camino de Villaescusa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ciudad Real",
+   "parentAreaId": "es-ciudad-real-ciudad-real",
+   "routes": [
+    "Tresjuncos-Atalaya-Osa-Villaescusa-Belmonte-Osa-Tresjuncos"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Ciudad Real, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "es-ciudad-real-el-siglo-de-oro-rutas-mtb-campo-de-montiel",
+   "slug": "el-siglo-de-oro-rutas-mtb-campo-de-montiel",
+   "name": "El Siglo de Oro — Rutas MTB Campo de Montiel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ciudad Real",
+   "parentAreaId": "es-ciudad-real-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 27.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "El Siglo de Oro — Rutas MTB Campo de Montiel, 27.8 km official IMBA mountain-bike route in Ciudad Real.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0696-el-siglo-de-oro.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  },
+  {
+   "id": "es-ciudad-real-tras-los-pasos-del-quijote-rutas-mtb-campo-de-montiel",
+   "slug": "tras-los-pasos-del-quijote-rutas-mtb-campo-de-montiel",
+   "name": "Tras los pasos del Quijote — Rutas MTB Campo de Montiel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rutas IMBA para bicicleta — Ciudad Real",
+   "parentAreaId": "es-ciudad-real-cnig-imba-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 19.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "CNIG/IGN Rutas IMBA para bicicleta publishes this IMBA Espana mountain-bike route under CC BY 4.0.",
+   "accessNote": "Official IMBA Espana mountain-bike route published by CNIG/IGN. Follow signs and land access rules.",
+   "summary": "Tras los pasos del Quijote — Rutas MTB Campo de Montiel, 19.8 km official IMBA mountain-bike route in Ciudad Real.",
+   "accessSourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceId": "es-cnig-ign-rutas-imba-bicicleta",
+   "sourceLine": "Source: CNIG/IGN — Rutas IMBA para bicicleta — https://centrodedescargas.cnig.es/CentroDescargas/rutas-imba-bicicleta (retrieved 2026-12-24); file IMBA0697-tras-los-pasos-del-quijote.kml.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. RutasIMBA 2022-2025 CC-BY 4.0 IMBA / CNIG-IGN."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Camino San Isidro",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Camino al Cementerio",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Camino al auditorio",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Consuegra a Puerto Lápice",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Hontanaya",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de Villafranca",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de la Gineta",
+   "parent": "Ciudad Real",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Aldea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CAMINO NATURAL GUADIANA GR 114",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Aguilillas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Bajo de Villafranca a Camuñas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Cerro Pastoso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Membrilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Solana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a la Virgen de Criptana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Albalá",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Aldea del Rey a Almagro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Almedenejos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Bocapucheros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ceramica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Ciruela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Herencia a Quintanar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Infantes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Las Lagunas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Madridejos a Villafranca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Miguelturra a Malagón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Molemocho a Puente Navarro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Navas de Estena a S. PAblo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Piedraescrita a Los Alares",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santa Cruz de Mudela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Santa María",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tomelloso a Arenales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Tomelloso a Campo de Criptana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de Villahermosa a la Ossa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de arriba el río",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casa de Casero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Casa de Sopas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Cuesta Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Dehesa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Estacion de Peñalajo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Hocecilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Puente Nueva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la Torre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de la chopera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Baños del Peral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Caballeros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Grillos del Rey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Molinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Pozos de Navaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Siete Molinos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Yébenes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los puentes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cerro Gallego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cortijo del Zorro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cuarto de la Venta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Cura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Guali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Guali y La presa de Los Reales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Margen Izquierdo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Molino Zurdo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Muladar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puerto de los Camarones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Puerto del Rey (antigua Vía Romana)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del cocero de Saavedra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carril de la Culebra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Conquense o de los Chorros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Segoviana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Segoviana; Cañada Real de Extremadura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada Real Soriana Oriental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Añavete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Cuidad Real o de la Plata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cañada de Tresventas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CañanCañada Real Segoviana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel del Pozo de la Serna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordel_alcoba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cuesta la Magra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navas de la Losa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista forestal mimbrera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruta Virgen de la Encarnación",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Ikea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Moi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Posadilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la Serrezuela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de la electrica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de los gatos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda de los lazos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Cortijo del Soldado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del LLano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del Rasero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del bidón",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda del chuminillo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de Poblete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de Segura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vía Verde de la Jara",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
