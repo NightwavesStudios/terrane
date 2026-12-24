@@ -1,0 +1,151 @@
+{
+ "regionId": "si-kranjska-gora",
+ "region": "Kranjska Gora",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.38123,
+  13.68585,
+  46.51975,
+  14.01492
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-kranjska-gora-kranjska-gora",
+   "slug": "si-kranjska-gora-kranjska-gora",
+   "name": "Kranjska Gora",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-kranjska-gora-jepca-trail",
+   "slug": "jepca-trail",
+   "name": "Jepca Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kranjska Gora",
+   "parentAreaId": "si-kranjska-gora-kranjska-gora",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kranjska Gora, MTB scale 3, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Airline MTB Trail",
+   "parent": "Kranjska Gora",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclovia Alpe Adria",
+   "parent": "Kranjska Gora",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "DH North Shore MTB Trail",
+   "parent": "Kranjska Gora",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Nad Skubrom MTB Trail",
+   "parent": "Kranjska Gora",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sand Box",
+   "parent": "Kranjska Gora",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Stara Višarska Romarska (Jakobova) Pot",
+   "parent": "Kranjska Gora",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "1994 Connector trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Funky Jazz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Intermediate Line MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kinder Surprise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kolesarska pot Alpe Adria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Berms MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morning Wood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Shore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Robe Twist",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

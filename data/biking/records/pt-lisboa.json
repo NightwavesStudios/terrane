@@ -1,0 +1,1514 @@
+{
+ "regionId": "pt-lisboa",
+ "region": "Lisboa",
+ "country": "Portugal",
+ "generated": "2026-12-24",
+ "bbox": [
+  38.67032,
+  -9.49747,
+  39.31703,
+  -8.78858
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 177 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "pt-lisboa-lisboa",
+   "slug": "pt-lisboa-lisboa",
+   "name": "Lisboa",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pt-lisboa-rua-dos-moinhos",
+   "slug": "rua-dos-moinhos",
+   "name": "Rua dos Moinhos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lisboa",
+   "parentAreaId": "pt-lisboa-lisboa",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lisboa, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pt-lisboa-trilho-da-meia-encosta",
+   "slug": "trilho-da-meia-encosta",
+   "name": "Trilho da Meia Encosta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lisboa",
+   "parentAreaId": "pt-lisboa-lisboa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lisboa, MTB scale 3, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acesso do Forte",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Avenida Isidora Assunção Antunes Costa",
+   "parent": "Lisboa",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Azinhaga da Sapateira",
+   "parent": "Lisboa",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Cais das Pombas",
+   "parent": "Lisboa",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Abaladiça",
+   "parent": "Lisboa",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Casa Nova",
+   "parent": "Lisboa",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Giralda",
+   "parent": "Lisboa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Jagoza",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Mina",
+   "parent": "Lisboa",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Quinta dos Urumais",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho de Boição",
+   "parent": "Lisboa",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclovia da Calçada de Carriche",
+   "parent": "Lisboa",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclovia da Calçada de Carriche (Acesso à Ponte Ciclo-Pedonal)",
+   "parent": "Lisboa",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ciclovia-Alegro Montijo",
+   "parent": "Lisboa",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Cogumelos 0",
+   "parent": "Lisboa",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Cogumelos 1 - Esq",
+   "parent": "Lisboa",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "DH Cai de Costas",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Dimas -1",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Dimas 0",
+   "parent": "Lisboa",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dimas 1 DH",
+   "parent": "Lisboa",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Dimas 2",
+   "parent": "Lisboa",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Escondido",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Estrada do Pé do Monte",
+   "parent": "Lisboa",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Kamikaze",
+   "parent": "Lisboa",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Kamikaze 1 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Kamikaze 2 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Kamikaze 3 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kamikaze 4 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Kamikaze 5 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Largo das Lapas",
+   "parent": "Lisboa",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Malveira Stage 3+4",
+   "parent": "Lisboa",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Malveira World Cup Stage 2",
+   "parent": "Lisboa",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Maminhas 1 down",
+   "parent": "Lisboa",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Maminhas 2",
+   "parent": "Lisboa",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Mini Trilho das Pedras Altas",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Passeio de Neptuno",
+   "parent": "Lisboa",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Cima-MSDB",
+   "parent": "Lisboa",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Colmeias",
+   "parent": "Lisboa",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Ilha Amarela",
+   "parent": "Lisboa",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Monte Verde",
+   "parent": "Lisboa",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Mário das Ovelhas",
+   "parent": "Lisboa",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pista N11",
+   "parent": "Lisboa",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Pista N15",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Pista N29-MSDB",
+   "parent": "Lisboa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Obstáculos-MSDB",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pista PRAS-Calhau N",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Pista PRAS-Calhau S",
+   "parent": "Lisboa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Parque Infantil",
+   "parent": "Lisboa",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Pupilos-MSDB",
+   "parent": "Lisboa",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Pista Ribeira Alta",
+   "parent": "Lisboa",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pista da Encosta da Luneta",
+   "parent": "Lisboa",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pista da Encosta dos Montes Claros",
+   "parent": "Lisboa",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pista da Pedreira da Serafina",
+   "parent": "Lisboa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pista da Pimenteira",
+   "parent": "Lisboa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Pista das 6 Pedreiras",
+   "parent": "Lisboa",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Pista do Campismo",
+   "parent": "Lisboa",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Pista do Esquilo",
+   "parent": "Lisboa",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Pista dos Oregãos",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Praceta Doutor Arnaldo Sampaio",
+   "parent": "Lisboa",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "River Gap",
+   "parent": "Lisboa",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Antiga",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Lar e Centro de Dia",
+   "parent": "Lisboa",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Escola Primária",
+   "parent": "Lisboa",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Fonte de Santo Amaro",
+   "parent": "Lisboa",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Funcheira",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Lagariça",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Vinha",
+   "parent": "Lisboa",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Carrascal",
+   "parent": "Lisboa",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Casal da Mata",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Choupal",
+   "parent": "Lisboa",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Pinhal Santo",
+   "parent": "Lisboa",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Poço",
+   "parent": "Lisboa",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Limoeiros",
+   "parent": "Lisboa",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Urumais",
+   "parent": "Lisboa",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Single Fonte dos Frades",
+   "parent": "Lisboa",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Single dos Moinhos",
+   "parent": "Lisboa",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Taça do Mundo 1",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Taça do Mundo 2",
+   "parent": "Lisboa",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa da Pena",
+   "parent": "Lisboa",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Alto das Godes",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Esquerda-Esquerda",
+   "parent": "Lisboa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Fonte da Bruxa",
+   "parent": "Lisboa",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Lagarta do Pinheiro (cont)",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Tubo no Chão",
+   "parent": "Lisboa",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Vale Cornaga",
+   "parent": "Lisboa",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho a Ilha",
+   "parent": "Lisboa",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Azenha do Palaio",
+   "parent": "Lisboa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Chaminé Vulcânica",
+   "parent": "Lisboa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Colmeia",
+   "parent": "Lisboa",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Pedreira Pequena",
+   "parent": "Lisboa",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Rede",
+   "parent": "Lisboa",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Regadeira",
+   "parent": "Lisboa",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Ribeira",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Rigueira",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Torre",
+   "parent": "Lisboa",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho das Amoras",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho das Colmeias",
+   "parent": "Lisboa",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho das Mil e Uma Pedras",
+   "parent": "Lisboa",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Coxo",
+   "parent": "Lisboa",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Forte a Oeste BTT - Parte 1",
+   "parent": "Lisboa",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Mocho",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Penhasco",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Rato Mourisco",
+   "parent": "Lisboa",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Tanque",
+   "parent": "Lisboa",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Tufo",
+   "parent": "Lisboa",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho dos Ó-Clips",
+   "parent": "Lisboa",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Trilhos da Luneta",
+   "parent": "Lisboa",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Trilhos do Moinho",
+   "parent": "Lisboa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Turfas",
+   "parent": "Lisboa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Vale da Vinha",
+   "parent": "Lisboa",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Volta do Tejo",
+   "parent": "Lisboa",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "World Cup",
+   "parent": "Lisboa",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Wubbzy 1 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wubbzy 2 (DH)",
+   "parent": "Lisboa",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wubbzy 3",
+   "parent": "Lisboa",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Wubbzy 4",
+   "parent": "Lisboa",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho Antigo do Rio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho Pedonal Ribeirinho Alhandra–Vila Franca de Xira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho da Missa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho da Ribeira do Boição",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho das Pontes - Dimas 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho das Vacas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho de Fátima",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Arneiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Castelo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Penedo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Tanque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Vale da Ribeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Vale dos Anjos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho dos Carreiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuito BTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cogumelos 2 - 17 Paus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cão Danado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descida dos Druidas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Desvio ao DDT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eco-Caminho do Sizandro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Militar de Ribas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Militar do Casal de Vila Quente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Monte do Touro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada do Monteiro Mor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada dos Estanques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estradão do Moinho dos Valérios",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fonte do Padre Coxo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Formigueiro Esq-Esq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Home",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kamikaze 6 (DH)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lapiás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monge Esq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passeio Marítimo Caxias - Cruz Quebrada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedra Branca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percurso Ribeirinho de Loures",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista 24 Janeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista BTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Bela Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Casal do Cano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Cruz das Oliveiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Encosta das Lunetas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Encosta de Monsanto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Keil do Amaral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Marquês de Fronteira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Miguel das Águas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista N4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Nova da Encosta da Serra / Pista da A5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Parque de Merendas do Alvito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Prado Calhau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Rua Fria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Traseira Chumbo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Vila Guiné",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista da Bela Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista da Calceteira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista da Encosta do Forte de Monsanto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista da Mina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista da Água",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista das Ruivas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista do Aqueduto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista do Muro da Tapada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista do Outeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista do Panorâmico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista do Penedo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rota do Atlântico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rota do Coelho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Casal do Forte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Entre-Cerrado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Marquês da Subserra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Padre Adriano",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Vale Lobos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Amoreira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Eira Velha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Pinheira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Quinta da Arrifana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua de Entre-Muros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Figueiredo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Fojo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Praial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Azeiteiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Campos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Cosmos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Simões",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single das Pinhas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single do Chofral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Anakonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Trilho Moinho de Manique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "São Romão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torgas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho 3 Cabeças Norte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho 7 Saltos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho A-do-Baço",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Adeformoso XC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Alta Tensão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Casa Velha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Casal do Paio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho EntrePostes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Gandamalha - BTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Moinho Manique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Norte/Sul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Pedra Negra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Penedos do Viso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Santa Ana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Sobe Sobe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Super-Carrossel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Super-Halloween",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Val Do Feno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Amazónia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Azenha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Azenha do Mindoalho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Bela Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Belavista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Casa do Guarda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Coragem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da ETAR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Ermida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Falésia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Fonte dos Trigueirões",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Murteira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Nascente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Pedra Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Pedra Branca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Sanita - BTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Sede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Vacaria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Vacaria 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Amoreiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Cabras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Canas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Lapas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Lavadeiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Maravilhas do Sobral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Neves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Perdizes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Pontes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dda Banheira do Javali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do 1º Forte de Calhandriz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do 2º Forte de Calhandriz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Abelhudo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Avô",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Baloiço",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Boeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Campo de Tiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Carrossel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Carrão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Diabo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Diabo II",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Forte do Oeste BTT - Parte 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Gerês",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Javali",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Lago",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Manelico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Medronho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Mestre André",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Miratejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Moinho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Morto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Padre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Pego do Diabo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Porras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Sacarrabos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Senhor Heitor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Tejo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Álvaro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Barreiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Cedros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Degraus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Hippies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Junqueiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Mortos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Passarinhos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Pinheiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilhos do Mar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viúva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Volta da Lagoa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "trilho da raposa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

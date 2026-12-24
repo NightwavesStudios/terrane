@@ -1,0 +1,750 @@
+{
+ "regionId": "pt-aveiro",
+ "region": "Aveiro",
+ "country": "Portugal",
+ "generated": "2026-12-24",
+ "bbox": [
+  40.28565,
+  -8.7879,
+  41.08338,
+  -8.08707
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 7 BTT/Cycling'Portugal routes from Turismo de Portugal Outras Rotas Cycling (7 added, 0 mapped trails upgraded official, 0 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 41 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "pt-aveiro-aveiro",
+   "slug": "pt-aveiro-aveiro",
+   "name": "Aveiro",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "pt-aveiro-turismo-portugal-btt",
+   "slug": "turismo-de-portugal-btt-routes-aveiro",
+   "name": "Turismo de Portugal BTT routes — Aveiro",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling lists these routes as part of the BTT/Cycling'Portugal centre network under CC BY 4.0.",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "trails": 7,
+   "source": {
+    "name": "Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0)",
+    "url": "https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  }
+ ],
+ "trails": [
+  {
+   "id": "pt-aveiro-rua-da-ribeira",
+   "slug": "rua-da-ribeira",
+   "name": "Rua da Ribeira",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aveiro",
+   "parentAreaId": "pt-aveiro-aveiro",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aveiro, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pt-aveiro-travessa-da-rua-da-tocha-tocha",
+   "slug": "travessa-da-rua-da-tocha-tocha",
+   "name": "Travessa da Rua da Tocha, Tocha",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aveiro",
+   "parentAreaId": "pt-aveiro-aveiro",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aveiro, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-1-verde",
+   "slug": "centro-de-btt-vouzela-percurso-1-verde",
+   "name": "Centro de BTT Vouzela - Percurso 1 - Verde",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 1 - Verde, 11.6 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-1-verde.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-2-verde",
+   "slug": "centro-de-btt-vouzela-percurso-2-verde",
+   "name": "Centro de BTT Vouzela - Percurso 2 - Verde",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 12.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 2 - Verde, 12.4 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-2-verde.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-3-azul",
+   "slug": "centro-de-btt-vouzela-percurso-3-azul",
+   "name": "Centro de BTT Vouzela - Percurso 3 - Azul",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 16.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 3 - Azul, 16.9 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-3-azul.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-4-vermelho",
+   "slug": "centro-de-btt-vouzela-percurso-4-vermelho",
+   "name": "Centro de BTT Vouzela - Percurso 4 - Vermelho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 42.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 4 - Vermelho, 43.0 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-4-vermelho.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-5-preto",
+   "slug": "centro-de-btt-vouzela-percurso-5-preto",
+   "name": "Centro de BTT Vouzela - Percurso 5 - Preto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 51.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 5 - Preto, 51.9 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-5-preto.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-6-preto",
+   "slug": "centro-de-btt-vouzela-percurso-6-preto",
+   "name": "Centro de BTT Vouzela - Percurso 6 - Preto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 51.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 6 - Preto, 52.0 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-6-preto.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-aveiro-centro-de-btt-vouzela-percurso-7-preto",
+   "slug": "centro-de-btt-vouzela-percurso-7-preto",
+   "name": "Centro de BTT Vouzela - Percurso 7 - Preto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Aveiro",
+   "parentAreaId": "pt-aveiro-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 38.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Vouzela - Percurso 7 - Preto, 38.6 km official BTT route in Aveiro.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-vouzela-percurso-7-preto.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Beco dos Moinhos",
+   "parent": "Aveiro",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Saibreira",
+   "parent": "Aveiro",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Serra da Raiva",
+   "parent": "Aveiro",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho do Vau",
+   "parent": "Aveiro",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Caminhp das Covetas",
+   "parent": "Aveiro",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Largo de Varzea",
+   "parent": "Aveiro",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Himalaia",
+   "parent": "Aveiro",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Pedonal Mataduços/Paço",
+   "parent": "Aveiro",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Pedonal Sobre o Esteiro de São Pedro",
+   "parent": "Aveiro",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Romana do Marnel",
+   "parent": "Aveiro",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte Velha do Marnel",
+   "parent": "Aveiro",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte da Quinta",
+   "parent": "Aveiro",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte da Ribeira",
+   "parent": "Aveiro",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte da Varela",
+   "parent": "Aveiro",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte dos Três Arcos",
+   "parent": "Aveiro",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ponte pedonal",
+   "parent": "Aveiro",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "PortouroruotroP de EstradaadartsE",
+   "parent": "Aveiro",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rampa Senhora da Saúde",
+   "parent": "Aveiro",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rua 25",
+   "parent": "Aveiro",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Alto do Troviscal",
+   "parent": "Aveiro",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Mártires da Liberdade",
+   "parent": "Aveiro",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Carvalha",
+   "parent": "Aveiro",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Cavada",
+   "parent": "Aveiro",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Fonte de Casal Velide",
+   "parent": "Aveiro",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Fonte do Carvalho",
+   "parent": "Aveiro",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Menadaia",
+   "parent": "Aveiro",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Pedreira",
+   "parent": "Aveiro",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rua de Guivães de Baixo",
+   "parent": "Aveiro",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Açude",
+   "parent": "Aveiro",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Caminho da Quinta",
+   "parent": "Aveiro",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Giestal",
+   "parent": "Aveiro",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Descobrimentos",
+   "parent": "Aveiro",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Figos",
+   "parent": "Aveiro",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Verdiais",
+   "parent": "Aveiro",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa da Rua da Vista",
+   "parent": "Aveiro",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa das Lapas",
+   "parent": "Aveiro",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa do Fontão",
+   "parent": "Aveiro",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa do Gojo",
+   "parent": "Aveiro",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa do Padrão",
+   "parent": "Aveiro",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa do Rio",
+   "parent": "Aveiro",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa do Sobreiro",
+   "parent": "Aveiro",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel da Portela (Ecopista do Vouga)",
+   "parent": "Aveiro",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel de Póvoa da Ussa (Ecopista do Vouga)",
+   "parent": "Aveiro",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel do Ródão (Ecopista do Vouga)",
+   "parent": "Aveiro",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Túnel dos Outeirais (Ecopista do Vouga)",
+   "parent": "Aveiro",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Vereda dos Abadinhos",
+   "parent": "Aveiro",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Gandara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho da Gojanda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho das Póvoas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho de Estôse a Pigeiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Alquebre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Forno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Monte de Mó",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Pinhão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Raposo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Rio Verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho dos Corgos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho dos Moinhos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CicloRia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ecopista do Vouga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ecovia litoral de Espinho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Florestal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passadiços de Aveiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picada do Galgatron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Caminho do Jarro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Fonte Velha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Ponte de Melo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Vale do Arda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Castanheira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Estrada Velha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Fecha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Relva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua de Ovar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua de São Roque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Benevente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Campo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Linhar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Ribeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Rio da Serra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Olivais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sneaky's single track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa Trás-do-Vale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa da Pitança",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa da Saibreira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa do Rio da Serra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ecológica Ciclável",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

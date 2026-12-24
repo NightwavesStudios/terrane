@@ -1,0 +1,370 @@
+{
+ "regionId": "pt-coimbra",
+ "region": "Coimbra",
+ "country": "Portugal",
+ "generated": "2026-12-24",
+ "bbox": [
+  39.92123,
+  -8.90844,
+  40.52296,
+  -7.73557
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 35 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "pt-coimbra-coimbra",
+   "slug": "pt-coimbra-coimbra",
+   "name": "Coimbra",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pt-coimbra-estradao-da-besta",
+   "slug": "estradao-da-besta",
+   "name": "Estradão da Besta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Coimbra",
+   "parentAreaId": "pt-coimbra-coimbra",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "tout-venant",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Coimbra, difficulty not published, 5.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pt-coimbra-trilho",
+   "slug": "trilho",
+   "name": "trilho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Coimbra",
+   "parentAreaId": "pt-coimbra-coimbra",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Coimbra, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acesso à estação",
+   "parent": "Coimbra",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Calçada da Igreja",
+   "parent": "Coimbra",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho das Ovelheiras",
+   "parent": "Coimbra",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Carvalhal Cimeiro",
+   "parent": "Coimbra",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Descida escorregadia",
+   "parent": "Coimbra",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Escravote",
+   "parent": "Coimbra",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Grand Canyon",
+   "parent": "Coimbra",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Lagoa da Vela, Canto do Eucaliptal",
+   "parent": "Coimbra",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Pista de Down Hill de Montemor-o-Velho",
+   "parent": "Coimbra",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "PortouroruotroP de EstradaadartsE",
+   "parent": "Coimbra",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Casal Monteiro",
+   "parent": "Coimbra",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Carvalha",
+   "parent": "Coimbra",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Café",
+   "parent": "Coimbra",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Gramatal",
+   "parent": "Coimbra",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "ST3",
+   "parent": "Coimbra",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "ST5",
+   "parent": "Coimbra",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho dos Quintais",
+   "parent": "Coimbra",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho pedestre",
+   "parent": "Coimbra",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "subida da Bica D'Água",
+   "parent": "Coimbra",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "subida para campo de tiro",
+   "parent": "Coimbra",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "trilho do gato",
+   "parent": "Coimbra",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Camiho do Parque 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho da Nossa Senhora da Ribeira de Parada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho da estrada velha da Póvoa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH2Final Jumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EN3 - Preta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EN4 - Vermelha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EN4 EN5 - Vermelhas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EN5 - Vermelha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mauritânia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Resmungão",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rota das Salinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Senhor da Ponte da Cal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua das Cubas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua de Ovar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Benevente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Campo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Amiais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Olivais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ST Murtal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Track Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Bandeira-Murtinheira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa Senhor da Ponte da Cal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa da Rua da Tocha, Tocha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho São Geraldo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Vale do Eco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Maternidade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho descida 3 Antena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Vale Perdido",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Gaios",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Gatos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Moinhos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuttifrutti Bike track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "pinha gatoes",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

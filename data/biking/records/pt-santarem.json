@@ -1,0 +1,1266 @@
+{
+ "regionId": "pt-santarem",
+ "region": "Santarém",
+ "country": "Portugal",
+ "generated": "2026-12-24",
+ "bbox": [
+  38.73386,
+  -9.00286,
+  39.83731,
+  -7.80471
+ ],
+ "method": "OpenStreetMap ways grouped by name. Official harvest: 19 BTT/Cycling'Portugal routes from Turismo de Portugal Outras Rotas Cycling (15 added, 0 mapped trails upgraded official, 4 withheld by the 0.35–60 km limits); OpenStreetMap map fallback keeps all other mapped trails. Overlap filter: 105 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "pt-santarem-santarem",
+   "slug": "pt-santarem-santarem",
+   "name": "Santarém",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "pt-santarem-turismo-portugal-btt",
+   "slug": "turismo-de-portugal-btt-routes-santarem",
+   "name": "Turismo de Portugal BTT routes — Santarém",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling lists these routes as part of the BTT/Cycling'Portugal centre network under CC BY 4.0.",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "trails": 15,
+   "source": {
+    "name": "Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0)",
+    "url": "https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling",
+    "tier": 3,
+    "licence": "CC-BY-4.0",
+    "retrieved": "2026-12-24"
+   },
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24).",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  }
+ ],
+ "trails": [
+  {
+   "id": "pt-santarem-ramal-de-mora",
+   "slug": "ramal-de-mora",
+   "name": "Ramal de Mora",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Santarém",
+   "parentAreaId": "pt-santarem-santarem",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Santarém, difficulty not published, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pt-santarem-trilho-da-pedreira",
+   "slug": "trilho-da-pedreira",
+   "name": "Trilho da Pedreira",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Santarém",
+   "parentAreaId": "pt-santarem-santarem",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "stone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Santarém, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pt-santarem-percurso-01-arripiado-verde-centro-cycling-portugal-do-arripiado",
+   "slug": "percurso-01-arripiado-verde-centro-cycling-portugal-do-arripiado",
+   "name": "Percurso 01 Arripiado - Verde (Centro Cycling'Portugal do Arripiado)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 11.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Percurso 01 Arripiado - Verde (Centro Cycling'Portugal do Arripiado), 11.5 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/rede-de-percursos-de-cycling-alentejo-e-ribatejo/centro-cyclingportugal-do-arripiado.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-percurso-02-arripiado-azul-centro-cycling-portugal-do-arripiado",
+   "slug": "percurso-02-arripiado-azul-centro-cycling-portugal-do-arripiado",
+   "name": "Percurso 02 Arripiado - Azul (Centro Cycling'Portugal do Arripiado)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 22.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Percurso 02 Arripiado - Azul (Centro Cycling'Portugal do Arripiado), 22.3 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/rede-de-percursos-de-cycling-alentejo-e-ribatejo/centro-cyclingportugal-do-arripiado-0.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-percurso-03-arripiado-vermelho-centro-cycling-portugal-do-arripiado",
+   "slug": "percurso-03-arripiado-vermelho-centro-cycling-portugal-do-arripiado",
+   "name": "Percurso 03 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 27.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Percurso 03 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado), 27.1 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/rede-de-percursos-de-cycling-alentejo-e-ribatejo/centro-cyclingportugal-do-arripiado-1.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-percurso-04-arripiado-vermelho-centro-cycling-portugal-do-arripiado",
+   "slug": "percurso-04-arripiado-vermelho-centro-cycling-portugal-do-arripiado",
+   "name": "Percurso 04 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 21.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Percurso 04 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado), 21.9 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/rede-de-percursos-de-cycling-alentejo-e-ribatejo/centro-cyclingportugal-do-arripiado-2.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-percurso-05-arripiado-vermelho-centro-cycling-portugal-do-arripiado",
+   "slug": "percurso-05-arripiado-vermelho-centro-cycling-portugal-do-arripiado",
+   "name": "Percurso 05 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 45.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Percurso 05 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado), 45.7 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/rede-de-percursos-de-cycling-alentejo-e-ribatejo/centro-cyclingportugal-do-arripiado-3.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-percurso-de-ligacao-arripiado-erra-centro-cycling-portugal-do-arripiado",
+   "slug": "percurso-de-ligacao-arripiado-erra-centro-cycling-portugal-do-arripiado",
+   "name": "Percurso de Ligação Arripiado Erra (Centro Cycling'Portugal do Arripiado)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 29.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Percurso de Ligação Arripiado Erra (Centro Cycling'Portugal do Arripiado), 29.9 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/rede-de-percursos-de-cycling-alentejo-e-ribatejo/centro-cyclingportugal-do-arripiado-6.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-batalha-percurso-2-azul",
+   "slug": "centro-de-btt-batalha-percurso-2-azul",
+   "name": "Centro de BTT Batalha - Percurso 2 - Azul",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 25.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Batalha - Percurso 2 - Azul, 25.5 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-batalha-percurso-2-azul.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-batalha-percurso-3-vermelho",
+   "slug": "centro-de-btt-batalha-percurso-3-vermelho",
+   "name": "Centro de BTT Batalha - Percurso 3 - Vermelho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 37.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Batalha - Percurso 3 - Vermelho, 37.8 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-batalha-percurso-3-vermelho.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-batalha-percurso-5-vermelho",
+   "slug": "centro-de-btt-batalha-percurso-5-vermelho",
+   "name": "Centro de BTT Batalha - Percurso 5 - Vermelho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 27.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Batalha - Percurso 5 - Vermelho, 27.2 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-batalha-percurso-5-vermelho.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-batalha-percurso-6-preto",
+   "slug": "centro-de-btt-batalha-percurso-6-preto",
+   "name": "Centro de BTT Batalha - Percurso 6 - Preto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 53.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Batalha - Percurso 6 - Preto, 53.8 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-batalha-percurso-6-preto.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-batalha-percurso-7-vermelho",
+   "slug": "centro-de-btt-batalha-percurso-7-vermelho",
+   "name": "Centro de BTT Batalha - Percurso 7 - Vermelho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 19.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Batalha - Percurso 7 - Vermelho, 19.4 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-batalha-percurso-7-vermelho.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-alcanena-percurso-21-verde",
+   "slug": "centro-de-btt-alcanena-percurso-21-verde",
+   "name": "Centro de BTT Alcanena - Percurso 21 - Verde",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 6.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Alcanena - Percurso 21 - Verde, 7.0 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-alcanena-percurso-21-verde.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-alcanena-percurso-22-azul",
+   "slug": "centro-de-btt-alcanena-percurso-22-azul",
+   "name": "Centro de BTT Alcanena - Percurso 22 - Azul",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 17.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Alcanena - Percurso 22 - Azul, 17.4 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-alcanena-percurso-22-azul.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-alcanena-percurso-23-vermelho",
+   "slug": "centro-de-btt-alcanena-percurso-23-vermelho",
+   "name": "Centro de BTT Alcanena - Percurso 23 - Vermelho",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 42.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Alcanena - Percurso 23 - Vermelho, 42.4 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-alcanena-percurso-23-vermelho.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  },
+  {
+   "id": "pt-santarem-centro-de-btt-alcanena-percurso-24-preto",
+   "slug": "centro-de-btt-alcanena-percurso-24-preto",
+   "name": "Centro de BTT Alcanena - Percurso 24 - Preto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turismo de Portugal BTT routes — Santarém",
+   "parentAreaId": "pt-santarem-turismo-portugal-btt",
+   "routes": [],
+   "trailType": "mountain-bike",
+   "lengthKm": 45.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "official",
+   "status": "open",
+   "statusBasis": "Turismo de Portugal Outras Rotas Cycling marks this route in the Cycling'Portugal/BTT centre network (Cycling = Sim).",
+   "accessNote": "Official BTT/Cycling'Portugal route from Turismo de Portugal. Follow signs, centre rules and land access rules.",
+   "summary": "Centro de BTT Alcanena - Percurso 24 - Preto, 45.9 km official BTT route in Santarém.",
+   "accessSourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceId": "pt-turismo-portugal-outras-rotas-cycling",
+   "sourceLine": "Source: Turismo de Portugal — Outras Rotas Cycling (CC BY 4.0) — https://dadosabertos.turismodeportugal.pt/datasets/turismoportugal::outras-rotas-cycling (retrieved 2026-12-24); route page https://www.portuguesetrails.com/pt-pt/routes/centros-de-btt/centro-de-btt-alcanena-percurso-24-preto.",
+   "licenceLine": "Licence: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/. Turismo de Portugal."
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aceiro P",
+   "parent": "Santarém",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Cabeço Santa Catarina",
+   "parent": "Santarém",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Calçada de Santiago",
+   "parent": "Santarém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho da Fonte Nova",
+   "parent": "Santarém",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho do Campo",
+   "parent": "Santarém",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Caminho do Vale da Corça",
+   "parent": "Santarém",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Carreiro do Vale da Lagoa",
+   "parent": "Santarém",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Gasodoto",
+   "parent": "Santarém",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rockgarden das Abelhas #Prado",
+   "parent": "Santarém",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Albino Jorge",
+   "parent": "Santarém",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Canto da Cumeira",
+   "parent": "Santarém",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Dona Maria",
+   "parent": "Santarém",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rua Vale Juíz",
+   "parent": "Santarém",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Esperança",
+   "parent": "Santarém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Fonte das Caldas",
+   "parent": "Santarém",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rua da Mata",
+   "parent": "Santarém",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rua de Acesso ao Heliporto",
+   "parent": "Santarém",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Coxo do Barreira",
+   "parent": "Santarém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Loureiro",
+   "parent": "Santarém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Outeiro da Cabeça Gorda",
+   "parent": "Santarém",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Rio Velho",
+   "parent": "Santarém",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rua do Vale Coelho",
+   "parent": "Santarém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Bajancos",
+   "parent": "Santarém",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rua dos Meziões",
+   "parent": "Santarém",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sigletrack",
+   "parent": "Santarém",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Singletrack dos Cágados",
+   "parent": "Santarém",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Singletrack dos cágados - 2",
+   "parent": "Santarém",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Travessa das Presas",
+   "parent": "Santarém",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Trigosas II",
+   "parent": "Santarém",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Arco da Memória",
+   "parent": "Santarém",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Centro do Móvel",
+   "parent": "Santarém",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Ciganos/Estação",
+   "parent": "Santarém",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Porta de Santiago",
+   "parent": "Santarém",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Resistência Rodinhas",
+   "parent": "Santarém",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho Rodinhas 1",
+   "parent": "Santarém",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho São Domingos",
+   "parent": "Santarém",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Canavieira",
+   "parent": "Santarém",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho da Pedra ao Meio",
+   "parent": "Santarém",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho das Abelhas",
+   "parent": "Santarém",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho de'l Cabra",
+   "parent": "Santarém",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Gasoduto",
+   "parent": "Santarém",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Hotel",
+   "parent": "Santarém",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Talefe",
+   "parent": "Santarém",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Tomás",
+   "parent": "Santarém",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Vale Escuro",
+   "parent": "Santarém",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho do Vale das Porcas",
+   "parent": "Santarém",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho dos Malucos",
+   "parent": "Santarém",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho dos Moinhos",
+   "parent": "Santarém",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Trilho dos Muros Partidos",
+   "parent": "Santarém",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Percurso 06 Arripiado - Preto (Centro Cycling'Portugal do Arripiado)",
+   "lengthKm": 107.47,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Percurso 07 Arripiado - Vermelho (Centro Cycling'Portugal do Arripiado)",
+   "lengthKm": 69.22,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Centro de BTT Batalha - Percurso 4 - Preto",
+   "lengthKm": 91.34,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Centro de BTT Alcanena - Percurso 25 - Preto",
+   "lengthKm": 84.53,
+   "reason": "official route longer than 60 km maximum for one trail record"
+  },
+  {
+   "name": "Aceiro L",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aceiro N",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baloiço do Pinéu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cabeço João Alberto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho \"Ilha do Náutico\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho Agrícola do Campo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho das Vacas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Castelo de Cera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caminho do Ribeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrascal até à Fonte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclovia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corno-Alpedriz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descida do Galinheiro 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downhill Bezerra Figueiredo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada Rural C10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada da Conduta da EPAL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada da Serra dos Candeeiros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada do Sobrado",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estrada dos Vales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fonte do Padre Coxo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligação Besteiros-Figueirinhas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PEC3 Enduro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua 5 de Outubro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Casal e Fazendas do Rita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Costa Barrenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Porto da Lama",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Trás da Chousa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua Vale Lobos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Cooperativa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Corga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Figueira Brava",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Fonte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Guarda da Sapinha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Mina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua da Sonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua das Tojeiras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Barroco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Concelho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Landreu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Lavradio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do Pinheiro Manso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua do cabaço",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Brinhós",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Depósitos da Água",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rua dos Moinhos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Track DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subida Picoto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Topo Picoto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travessa do Facaia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho 16 de Março",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Cabeço Gordo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Corta-Pneus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Danger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Ferrarias Brotas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Foros Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Poço das Covas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Rodinhas 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Rota do Pneu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Senhora do Monte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho Vale do Espinho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Azelha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Barragem Parcial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Boca da Mina de São Pedro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Calvaria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Fisga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Fonte Santa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Lixeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Marinha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Meia Encosta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Murzeleira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Portela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Portela Nova",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Resistência",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Ribeira do Mogo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Saúde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da Varela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho da meia encosta oeste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho das Penas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Alto da Picareira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Bate Mal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Cabeço Gordo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Camões #2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Camões #3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Cruzeiro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Depósito de Água (Piscinas)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Deskaska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Moinho DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Monte Novo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Pastor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Pocinho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Politécnico",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Ribeiro Vale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Rio Seco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Saúl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Saúl-Tralhusada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Vale Garcia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Vale Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Vale Santo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Velho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho do Vertente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trilho dos Postes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zona Ribeirinha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "trilho La Cabra",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
