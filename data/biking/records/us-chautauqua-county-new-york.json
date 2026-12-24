@@ -1,0 +1,51 @@
+{
+ "regionId": "us-chautauqua-county-new-york",
+ "region": "Chautauqua County, New York",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  41.99955,
+  -79.76301,
+  42.69334,
+  -79.05928
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Connector Trail",
+   "parent": "Chautauqua County, New York",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Brumagin Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fred J. Cusimano Westside Overland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Portage Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whalen Forest Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

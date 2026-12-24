@@ -1,0 +1,151 @@
+{
+ "regionId": "us-cayuga-county-new-york",
+ "region": "Cayuga County, New York",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  42.6186,
+  -76.75435,
+  43.71228,
+  -76.26558
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "us-cayuga-county-new-york-cayuga-county-new-york",
+   "slug": "us-cayuga-county-new-york-cayuga-county-new-york",
+   "name": "Cayuga County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-cayuga-county-new-york-erie-canalway-trail",
+   "slug": "erie-canalway-trail",
+   "name": "Erie Canalway Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cayuga County, New York",
+   "parentAreaId": "us-cayuga-county-new-york-cayuga-county-new-york",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cayuga County, New York, difficulty not published, 6.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Back",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Couch Hill Stone Stairs",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Homestead Trail",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Mishamokwa Springs",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Six North",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Six Rocks",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Stone Bridge Trail",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Towpath",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Towpath Road",
+   "parent": "Cayuga County, New York",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "440 Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auburn-Syracuse Trolley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flintstone Wheel Wash (Turtle Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Turtle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey Island",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

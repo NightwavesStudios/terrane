@@ -1,0 +1,169 @@
+{
+ "regionId": "us-erie-county-pennsylvania",
+ "region": "Erie County, Pennsylvania",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  41.84933,
+  -80.52023,
+  42.53771,
+  -79.61003
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "us-erie-county-pennsylvania-erie-county-pennsylvania",
+   "slug": "us-erie-county-pennsylvania-erie-county-pennsylvania",
+   "name": "Erie County, Pennsylvania",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-erie-county-pennsylvania-meadow-loop-trail",
+   "slug": "meadow-loop-trail",
+   "name": "Meadow Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Erie County, Pennsylvania",
+   "parentAreaId": "us-erie-county-pennsylvania-erie-county-pennsylvania",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Erie County, Pennsylvania, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Asbury Park Trail",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Big Maple Run",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Big Maple Shortcut",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bluff Trail",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "CC Finish",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "CC Hill",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Creek Access",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Creek Trail",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Trail",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lookout Trail",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Wetland Loop",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wildflower Connector",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Wildflower Loop",
+   "parent": "Erie County, Pennsylvania",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Buttermilk Falls Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

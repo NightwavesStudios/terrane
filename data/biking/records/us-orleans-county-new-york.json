@@ -1,0 +1,79 @@
+{
+ "regionId": "us-orleans-county-new-york",
+ "region": "Orleans County, New York",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  43.12861,
+  -78.46648,
+  43.63098,
+  -77.9956
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "us-orleans-county-new-york-orleans-county-new-york",
+   "slug": "us-orleans-county-new-york-orleans-county-new-york",
+   "name": "Orleans County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-orleans-county-new-york-erie-canalway-trail",
+   "slug": "erie-canalway-trail",
+   "name": "Erie Canalway Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Orleans County, New York",
+   "parentAreaId": "us-orleans-county-new-york-orleans-county-new-york",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 11.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Orleans County, New York, difficulty not published, 11.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ringneck Marsh Trail",
+   "parent": "Orleans County, New York",
+   "lengthKm": 0.24,
+   "reason": "length"
+  }
+ ]
+}

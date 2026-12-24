@@ -1,0 +1,1154 @@
+{
+ "regionId": "us-orleans-county-vermont",
+ "region": "Orleans County, Vermont",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  44.54238,
+  -72.57772,
+  45.01178,
+  -71.8742
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 171 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "us-orleans-county-vermont-kingdom-trails",
+   "slug": "us-orleans-county-vermont-kingdom-trails",
+   "name": "Kingdom Trails",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-orleans-county-vermont-orleans-county-vermont",
+   "slug": "us-orleans-county-vermont-orleans-county-vermont",
+   "name": "Orleans County, Vermont",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-orleans-county-vermont-beaver-pond",
+   "slug": "beaver-pond",
+   "name": "Beaver Pond",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Orleans County, Vermont",
+   "parentAreaId": "us-orleans-county-vermont-orleans-county-vermont",
+   "routes": [
+    "MTB Jay Community"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Orleans County, Vermont, IMBA 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-orleans-county-vermont-besaw",
+   "slug": "besaw",
+   "name": "Besaw",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kingdom Trails",
+   "parentAreaId": "us-orleans-county-vermont-kingdom-trails",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kingdom Trails, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-orleans-county-vermont-town-highway-25",
+   "slug": "town-highway-25",
+   "name": "Town Highway 25",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Orleans County, Vermont",
+   "parentAreaId": "us-orleans-county-vermont-orleans-county-vermont",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Orleans County, Vermont, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Access Trail",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bullseye",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Carcajou",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Cemetery Road",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Climbing Trail to Farmjunk and Skydive",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Coffee Shop Connector",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Cupcake",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Danny's Drop",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Dead Moose Abuse",
+   "parent": "Burke Mountain Resort",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Dirt Serpent",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dog Trail",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "East Branch",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.73,
+   "reason": "same name as Orleans County, Vermont"
+  },
+  {
+   "name": "Easy Does it",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Easy Out",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Frog",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Gap Jump",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gate's Way",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Heaven's Bench",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Herb's",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Interpretive Trail",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "JCT",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "JCT",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kevin's Klimb",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Kibble",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Leap Frog",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lil' Goob",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Local Traffic Only",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Look Out Below",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Loop",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Loopette de Swamp",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Lower River Run",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Millie's Way",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Moose Walk",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Parrs Yard",
+   "parent": "Burke Mountain Resort",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pines",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pines Extension",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "RIP Tamarack",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "River Run",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.99,
+   "reason": "same name as Kingdom Trails"
+  },
+  {
+   "name": "River Walk",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sauna connector",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Sean's Showdown",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Seventh Even",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Shoots & Ladders",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Spaceman",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Swamp Extension",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ten Tonne Truck",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "To Kitchel",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Town Highway 17",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Violet's Outback",
+   "parent": "Kingdom Trails",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Young Road",
+   "parent": "Orleans County, Vermont",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Alchemist",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Another Round",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BFR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Back",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beat Bog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beltway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bemis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Boss Man",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bill Magill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blacksmith",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bog Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Border",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bottom Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brand-X",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brown's Sap Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burklyn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burnham Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butter Tubs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buzell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CCC Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campfire Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camptown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Candy Bar Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Church Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloud Drop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coronary",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coronary Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cow Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Culvert Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Culvert Cut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dashney Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead Moose Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dental Work",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Disappearances",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drawbridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Branch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Branch South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emma's Sanctuary",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enchanted Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farmjunk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fence Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Free Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gateway to Gate's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Good 'n You",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grin & Bear It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haul Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hawk Eye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heaven's 11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heaven's Bench",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herb's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hog Back",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inner Peace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "J-Bar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jaw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jester",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirby Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kitchel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knightslayer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knob",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larry's Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Last Call",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Launchpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Less Lumber",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindsay Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Nation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lou Lou's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Bayley Hazen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Cloud Drop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magill Field",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magill Fields",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Masten Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maxilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Wood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merlin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Minglewood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moo Moo Farm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Deuce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Gone Wild",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Road Runout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murphy's Field",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NewT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Pasture",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northern Borders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nose Dive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Web's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ollie's Folly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outerbound",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ozias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Park Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parking to Larry's Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parr's Yard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pastore Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pastore Point Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peanut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pete's Dragon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pete's Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piggy Back",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poundcake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pudding Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pump Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raise to Little Howe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgehill Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocket Woman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roly Grail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt 'n Pepa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sarah's Sweet Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sauna Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Screwdriver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seeds of Dissent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shambala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shonter Shuffle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidewinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skydive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sneaky Pete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Chicken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Square-a-bit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stonewall Jackson Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoney Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stormin' Norman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stubborn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Maple Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarhouse Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swan Dive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Wiggle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "To Farmjunk and Skydive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Town Highway 8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trillium",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Up and Over",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Bayley Hazen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper J-Bar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uptown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VAST",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VYCCenic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Violet's Outback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ware's Davis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Webs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Bench",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Branch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White School",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widow Maker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilder Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiley Coyote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winnie's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodward's Wheelie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "X-mas tree Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zombie Kuchka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

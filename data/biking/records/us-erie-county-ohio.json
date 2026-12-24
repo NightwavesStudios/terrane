@@ -1,0 +1,85 @@
+{
+ "regionId": "us-erie-county-ohio",
+ "region": "Erie County, Ohio",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  41.28355,
+  -82.94316,
+  41.70897,
+  -82.34222
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "us-erie-county-ohio-erie-county-ohio",
+   "slug": "us-erie-county-ohio-erie-county-ohio",
+   "name": "Erie County, Ohio",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-erie-county-ohio-lake-shore-electric-trail",
+   "slug": "lake-shore-electric-trail",
+   "name": "Lake Shore Electric Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Erie County, Ohio",
+   "parentAreaId": "us-erie-county-ohio-erie-county-ohio",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Erie County, Ohio, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Deerlook Lane",
+   "parent": "Erie County, Ohio",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Sandusky Bay Pathway bridge",
+   "parent": "Erie County, Ohio",
+   "lengthKm": 0.04,
+   "reason": "length"
+  }
+ ]
+}
