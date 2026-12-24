@@ -1,0 +1,213 @@
+{
+ "regionId": "si-kranj",
+ "region": "Kranj",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.16034,
+  14.16651,
+  46.35164,
+  14.41724
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-kranj-kranj",
+   "slug": "si-kranj-kranj",
+   "name": "Kranj",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 5,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-kranj-bike-trail",
+   "slug": "bike-trail",
+   "name": "Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kranj",
+   "parentAreaId": "si-kranj-kranj",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kranj, MTB scale 3, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-kranj-mtb-poligon-borovnicke",
+   "slug": "mtb-poligon-borovnicke",
+   "name": "MTB poligon Borovničke",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kranj",
+   "parentAreaId": "si-kranj-kranj",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kranj, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-kranj-mud-way",
+   "slug": "mud-way",
+   "name": "Mud-Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kranj",
+   "parentAreaId": "si-kranj-kranj",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "mud",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kranj, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-kranj-po-stari-cesti-na-podblico",
+   "slug": "po-stari-cesti-na-podblico",
+   "name": "Po stari cesti na Podblico",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kranj",
+   "parentAreaId": "si-kranj-kranj",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kranj, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-kranj-pot-okrog-brda",
+   "slug": "pot-okrog-brda",
+   "name": "Pot okrog Brda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kranj",
+   "parentAreaId": "si-kranj-kranj",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kranj, difficulty not published, 4.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bleiweisova cesta",
+   "parent": "Kranj",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Fuxova brv",
+   "parent": "Kranj",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Potočnikova ulica",
+   "parent": "Kranj",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Vistler nuevo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "regionId": "si-skofja-loka",
+ "region": "Škofja Loka",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.08814,
+  14.16196,
+  46.24297,
+  14.39383
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Brv Rakovnik–Senica",
+   "parent": "Škofja Loka",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Dašnica",
+   "parent": "Škofja Loka",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Potočnikova ulica",
+   "parent": "Škofja Loka",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB poligon Borovničke",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "regionId": "si-pesnica",
+ "region": "Pesnica",
+ "country": "Slovenia",
+ "trails": [
+  {
+   "id": "si-pesnica-piramida",
+   "slug": "piramida-si-pesnica",
+   "name": "Piramida",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pesnica",
+   "parentAreaId": "si-pesnica-pesnica",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pesnica, MTB scale 1, 1.0 km.",
+   "accessSourceId": "osm",
+   "regionId": "si-pesnica",
+   "region": "Pesnica",
+   "country": "Slovenia",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 15.6489,
+    "lat": 46.57769
+   },
+   "geometryFile": "si-pesnica.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "si-pesnica-pesnica",
+   "slug": "si-pesnica-pesnica",
+   "name": "Pesnica",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "si-pesnica",
+   "region": "Pesnica",
+   "country": "Slovenia"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Trije ribniki",
+   "region": "Pesnica",
+   "parentArea": "Pesnica",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  }
+ ]
+}

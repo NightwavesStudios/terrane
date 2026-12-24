@@ -1,0 +1,35 @@
+{
+ "regionId": "si-ruse-slovenia",
+ "region": "Ruše (Slovenia)",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.47771,
+  15.40819,
+  46.56212,
+  15.56378
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Šarhova pot",
+   "parent": "Ruše (Slovenia)",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Lobnica",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

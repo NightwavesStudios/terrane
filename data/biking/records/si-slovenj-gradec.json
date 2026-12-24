@@ -1,0 +1,94 @@
+{
+ "regionId": "si-slovenj-gradec",
+ "region": "Slovenj Gradec",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.422,
+  14.95633,
+  46.57003,
+  15.19575
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-slovenj-gradec-slovenj-gradec",
+   "slug": "si-slovenj-gradec-slovenj-gradec",
+   "name": "Slovenj Gradec",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-slovenj-gradec-legen",
+   "slug": "legen",
+   "name": "Legen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Slovenj Gradec",
+   "parentAreaId": "si-slovenj-gradec-slovenj-gradec",
+   "routes": [
+    "1A",
+    "Kope"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Slovenj Gradec, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Javornik",
+   "parent": "Slovenj Gradec",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ob Suhi",
+   "parent": "Slovenj Gradec",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "\u0160trekna",
+   "parent": "Slovenj Gradec",
+   "lengthKm": 0.03,
+   "reason": "length"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "regionId": "si-bohinj",
+ "region": "Bohinj",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.23,
+  13.72736,
+  46.38218,
+  14.18015
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-bohinj-bohinj",
+   "slug": "si-bohinj-bohinj",
+   "name": "Bohinj",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-bohinj-izletniska-ulica",
+   "slug": "izletniska-ulica",
+   "name": "Izletniška ulica",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bohinj",
+   "parentAreaId": "si-bohinj-bohinj",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bohinj, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-bohinj-sorica-flow-line",
+   "slug": "sorica-flow-line",
+   "name": "Sorica Flow line",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bohinj",
+   "parentAreaId": "si-bohinj-bohinj",
+   "routes": [
+    "Sorica Flow line"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bohinj, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-bohinj-sobceva-cesta",
+   "slug": "sobceva-cesta",
+   "name": "Šobčeva cesta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bohinj",
+   "parentAreaId": "si-bohinj-bohinj",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bohinj, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-bohinj-zwau-trail",
+   "slug": "zwau-trail",
+   "name": "Žwau Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bohinj",
+   "parentAreaId": "si-bohinj-bohinj",
+   "routes": [
+    "Žwau Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bohinj, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Pot v Danico",
+   "parent": "Bohinj",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Za Pecovco",
+   "parent": "Bohinj",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Dom na Komni - Bogatinsko sedlo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Označena pot Vrh bače, Črna prst",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Savica - Dom na Komni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tolminske ravne - Planina Razor (mulatjera)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Za Lepočami - Bogatinsko sedlo (mulatjera)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
