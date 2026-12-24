@@ -1,0 +1,83 @@
+{
+ "regionId": "si-nazarje",
+ "region": "Nazarje",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.24054,
+  14.85483,
+  46.3258,
+  14.97059
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-nazarje-nazarje",
+   "slug": "si-nazarje-nazarje",
+   "name": "Nazarje",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-nazarje-rtn",
+   "slug": "rtn",
+   "name": "RTN",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nazarje",
+   "parentAreaId": "si-nazarje-nazarje",
+   "routes": [
+    "L370"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nazarje, difficulty not published, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Po nasipu reke Drete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Žlabor - Kokarje",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

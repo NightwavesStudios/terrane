@@ -1,0 +1,129 @@
+{
+ "regionId": "si-dobrova-polhov-gradec",
+ "region": "Dobrova-Polhov Gradec",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.01401,
+  14.18681,
+  46.10649,
+  14.4408
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-dobrova-polhov-gradec-dobrova-polhov-gradec",
+   "slug": "si-dobrova-polhov-gradec-dobrova-polhov-gradec",
+   "name": "Dobrova-Polhov Gradec",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-dobrova-polhov-gradec-gric-tosko-celo-preval",
+   "slug": "gric-tosko-celo-preval",
+   "name": "Grič-Toško Čelo-preval",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dobrova-Polhov Gradec",
+   "parentAreaId": "si-dobrova-polhov-gradec-dobrova-polhov-gradec",
+   "routes": [
+    "STKP Ljubljana - Mihelčičev dom na Govejku"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dobrova-Polhov Gradec, difficulty not published, 3.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Belo",
+   "parent": "Dobrova-Polhov Gradec",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Golo Brdo",
+   "parent": "Dobrova-Polhov Gradec",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ljubljanska cesta",
+   "parent": "Dobrova-Polhov Gradec",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Mačje pokopališče MTB Trail",
+   "parent": "Dobrova-Polhov Gradec",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Primorska",
+   "parent": "Dobrova-Polhov Gradec",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Cirkus Jumpline MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cirkus MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Matal MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pero MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tržaška cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vrhniška cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

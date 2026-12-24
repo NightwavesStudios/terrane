@@ -1,0 +1,112 @@
+{
+ "regionId": "si-litija",
+ "region": "Litija",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.96443,
+  14.71236,
+  46.13698,
+  15.11611
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-litija-litija",
+   "slug": "si-litija-litija",
+   "name": "Litija",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-litija-misolovka-mtb-trail",
+   "slug": "misolovka-mtb-trail",
+   "name": "Mišolovka MTB Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Litija",
+   "parentAreaId": "si-litija-litija",
+   "routes": [
+    "Mišolovka"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Litija, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-litija-muholovka-mtb-trail",
+   "slug": "muholovka-mtb-trail",
+   "name": "Muholovka MTB Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Litija",
+   "parentAreaId": "si-litija-litija",
+   "routes": [
+    "Muholovka"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Litija, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Čez Matco",
+   "parent": "Litija",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Dedn-doo MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

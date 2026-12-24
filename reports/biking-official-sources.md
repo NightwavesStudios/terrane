@@ -3787,3 +3787,53 @@ Withheld entries this batch, split by reason: **duplicates 31, under 0.35 km 35,
 Totals after batch 145 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **123,842 published trails** (9,851 official, 113,991 map-only), **1,778 riding areas**, **197,330 withheld**, **4,669 sources**, **286,734.8 km**. Queue: **4,976 regions — 4,773 done, 0 failed, 203 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 203 regions left, so it is above 30 and needs no refill.
 
 The crawl finished at 14:16 UTC and all three gates passed at 14:17 UTC, before the 14:34 UTC idle hour opened (remote `main` was idle since 13:34 UTC). The commit was held and made at 14:34 UTC, and pushed once at 14:34 UTC.
+## Batch 146: the next 45 entries — 45 Slovenia municipalities
+
+Remote `main` at the start was `177151c3` (this chat's own batch 145 push at 14:34 UTC), so the idle hour opens at 15:34 UTC.
+
+Batch work: the next 45 entries of the queue in order, from `si-murska-sobota` to `si-cerkno` — the Slovenia municipalities Murska Sobota, Sveti Andraž v Slovenskih Goricah, Brezovica, Dobrova-Polhov Gradec, Gorenja Vas-Poljane, Logatec, Trnovska Vas, Destrnik, Rače-Fram, Starše, Vransko, Velenje, Polzela, Šmartno ob Paki, Mozirje, Vitanje, Vojnik, Zreče, Mislinja, Zasavska (Zagorje ob Savi), Litija, Gornji Grad, Cerknica, Velike Lašče, Borovnica, Postojna, Pivka, Dobrna, Celje, Nazarje, Domžale, Ivančna Gorica, Ljubljana, Šmartno in Litiji, Ig, Dol pri Ljubljani, Prebold, Moravče, Dobrepolje, Radeče, Štore, Slovenske Konjice, Žiri, Oplotnica and Cerkno. The queue next continues at `si-bled` (158 still queued). Existing records were not changed; nothing from them was republished, including the `slovenia` parent record and the existing records for other Slovenian municipalities and regions.
+
+Official check (`si`):
+- **Slovenia** — no reusable official open-licensed MTB route-line feed was found for these 45 municipalities. OPSI/podatki.gov.si has 21 cycling datasets, 15 open; in these municipalities they are Ljubljana's `Urejene kolesarske poti v Mestni občini Ljubljana` (ZIP), Brezovica's `Urejene kolesarske poti v občini Brezovica` (ZIP), Logatec's `Urejene kolesarske poti v občini Logatec` (SHP), Domžale's `Kolesarske poti v Občini Domžale` (SHP, made for the municipal cycle-path map) and Dobrova-Polhov Gradec's `Kolesarske poti v občini Dobrova-Polhov Gradec` (HTML PISO viewer link only), none with a licence stated in the catalogue, and all are registries of maintained street cycle paths or cycle-path map data with condition, type, surface, width and length attributes, not named MTB trails. No `turnokolesarska` MTB dataset exists on OPSI for any of these municipalities. The PZS maPZS trail register has an official `Turnokolesarska pot` MTB category and per-track GPX/KML download including the Slovenska turnokolesarska pot (STKP), and STKP publishes 43 stage GPX files, but no open licence or documented bulk API is stated. Slovenia Outdoor / slovenia.info uses Outdooractive and its terms forbid reuse beyond personal non-commercial use. GURS eProstor/geoportal.gov.si and INSPIRE WFS cover cadastre, spatial units, addresses, public infrastructure and RoadLink with no recreation/MTB route layer. DRSI's state cycling connection register (DKP) is a statutory road-cycling network, not an MTB trail feed. Regional and municipal tourism portals publish GPX or JPG maps without a stated open licence. Community GPX sites and Trailforks are not official; OSM map-only candidates stay map-only. No duplicate slugs.
+
+Before the crawl, each queued region's extract path was checked against its box: all 45 regions use `europe/slovenia/slovenia`, and every region box intersects that extract polygon; no extract path needed a fix in this batch.
+
+The crawl started at 14:35 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart. It finished 45/45 with 0 failed at 15:15 UTC and deleted the 316 MB Slovenia extract (cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 146 adds **139 published trails (all map-only), 24 riding areas and 45 sources** (one official-check source per region), across 24 regions:
+- Murska Sobota 1: `Industrijska ulica` 0.76 km (1 area).
+- Brezovica 4: `Cesta dveh cesarjev` 1.47 km, `Tržaška cesta` 0.45 km, `Čez Strmec` 1.38 km, `Črna vas` 2.82 km (1 area).
+- Dobrova-Polhov Gradec 1: `Grič-Toško Čelo-preval` 3.24 km (1 area).
+- Gorenja Vas-Poljane 1: `STKP Koča na Blegošu - Koča na Petrovem Brdu` 2.89 km (1 area).
+- Vransko 1: `RTN` 0.84 km (1 area).
+- Velenje 6: `Brikcij MTB Trail` 0.62 km, `Cerkvica MTB Trail` 0.54 km, `Palčkov gozd MTB Trail` 0.83 km, `Turn MTB Trail` 0.56 km, `Vodnikova ulica` 0.41 km, `Volk ovca MTB Trail` 0.71 km (1 area).
+- Mozirje 3: `Po nasipu reke Drete` 1.22 km, `Vrtačnik - Kecej` 0.77 km, `Žlabor - Kokarje` 1.19 km (1 area).
+- Mislinja 1: `Tolsti vrh pri Mislinji` 2.08 km (1 area).
+- Zasavska 7: `Elica MTB Trail` 0.72 km, `Garaža MTB Trail` 0.82 km, `Hacksaw Ridge MTB Trail` 0.73 km, `Javor MTB Trail` 0.61 km, `Jelovica MTB Trail` 0.42 km, `Jumanji MTB Trail` 1.05 km, `Poseka MTB Trail` 0.57 km (1 area).
+- Litija 2: `Mišolovka MTB Trail` 0.52 km, `Muholovka MTB Trail` 0.5 km (1 area).
+- Cerknica 5: `Buldožer MTB Trail` 1.33 km, `Cerkniško Jezero` 0.47 km, `Leskovica MTB Trail` 1.26 km, `Podlomska cesta` 1.63 km, `Slivnica downhill` 1.41 km (1 area).
+- Velike Lašče 3: `Granjevca - Zapotok` 0.65 km, `Planinska markirana pot` 0.37 km, `Planinska pot` 0.36 km (1 area).
+- Borovnica 1: `Bobr MTB Trail` 0.9 km (1 area).
+- Postojna 2: `Podlomska cesta` 6.14 km, `Suhi vrh - Nanos` 1.12 km (1 area).
+- Pivka 1: `Petelinje` 0.37 km (1 area).
+- Celje 4: `Huda Osa MTB Trail` 0.5 km, `Tretje Oko MTB Trail` 0.39 km, `Vesoljc MTB Trail` 0.51 km, `Za Savinjo` 0.46 km (1 area).
+- Nazarje 1: `RTN` 2.45 km (1 area).
+- Domžale 1: `Peš in kolesarska pot ob Kamniški bistrici` 1.33 km (1 area).
+- Ivančna Gorica 2: `Dedn-doo MTB Trail` 1.57 km, `Studenec` 0.72 km (1 area).
+- Ljubljana 72: `Aškerčeva cesta` 0.44 km, `Banana MTB Trail` 0.45 km, `Barjanska cesta` 1.87 km, `Božičeva ulica` 0.36 km, `Bratislavska cesta` 0.55 km, `Cesta 27. aprila` 0.71 km, `Daleja MTB Trail` 1.15 km, `Dolenjska cesta` 0.87 km, `Drenikova ulica` 0.47 km, `Duletova` 0.62 km, `Dunajska cesta` 1.81 km, `Galjevica` 0.37 km, `Grablovičeva ulica` 0.38 km, `Industrijska cesta` 0.56 km, `Ižanska cesta` 2.13 km, `Jamova cesta` 1.26 km, `Jesenkova pot` 0.7 km, `JožeVinko MTB Trail` 1.01 km, `Kajuhova ulica` 0.99 km, `Kavadarska cesta` 0.43 km, `Korotanska ulica` 0.38 km, `Kranjčeva ulica` 0.5 km, `Leskoškova cesta` 0.95 km, `Letališka cesta` 2.65 km, `Linhartova cesta` 0.72 km, `Litijska cesta` 0.95 km, `Litostrojska cesta` 0.62 km, `Masarykova cesta` 0.58 km, `Nebeška MTB trail` 1.11 km, `Ob dolenjski železnici` 0.52 km, `Palček Smuk` 1.01 km, `Pedal its a boar` 0.5 km, `Pod Kamno gorico` 0.46 km, `Podutiška cesta` 0.52 km, `Poljanska cesta` 0.71 km, `Pot Rdečega križa` 1.19 km, `Pot Roberta Blinca` 1.07 km, `Pot na Rakovo Jelšo` 0.75 km, `Pot spominov in tovarištva` 1.34 km, `Pot za Brdom` 0.45 km, `Prešernova cesta` 0.82 km, `Rakuševa ulica` 0.45 km, `Ravno Brdo` 0.64 km, `Resljeva cesta` 0.43 km, `Roška cesta` 0.72 km, `Samova ulica` 0.57 km, `Savska cesta` 0.4 km, `Sidro MTB uphill trail` 0.56 km, `Slovenska cesta` 0.4 km, `Streliška ulica` 0.43 km, `Tivolska cesta` 0.36 km, `ToboDan MTB Trail` 0.95 km, `Topniška ulica` 0.57 km, `Trg Osvobodilne fronte` 0.45 km, `Trije bratje MTB Trail` 0.9 km, `Tržaška cesta` 2.05 km, `Ulica Alme Sodnik` 1.31 km, `Verovškova ulica` 1.29 km, `Vijugaste Vijuge MTB Trail` 0.71 km, `Vilharjeva cesta` 1.07 km, `Vodnikova cesta` 0.88 km, `Vojkova cesta` 0.74 km, `Zadobrovška cesta` 1.28 km, `Zaloška cesta` 3.38 km, `Zasavska cesta` 1.06 km, `Zmajeva MTB Trail` 0.66 km, `Šlandrova ulica` 1.31 km, `Šmartinska cesta` 2.03 km, `Švedska ulica` 0.68 km, `Žabarska MTB Trail` 0.68 km, `Železna cesta` 0.45 km, `Županova MTB trail` 0.74 km (1 area).
+- Ig 9: `Golo - Klada` 1 km, `Kurirska pot` 0.54 km, `MTB trail` 0.58 km, `Na Matajčev hrib` 0.93 km, `Visoko` 2.13 km, `Zapotok - Visoko` 1.1 km, `kolovoz` 1.66 km, `Škrilje` 0.38 km, `Želimlje - Kurešček` 2.31 km (1 area).
+- Prebold 3: `MTB Trail DH Marija Reka 1` 0.35 km, `MTB Trail DH Marija Reka 2` 0.41 km, `MTB Trail DH Podmeja 1` 0.6 km (1 area).
+- Dobrepolje 2: `Bukovec pri Poljanah` 0.58 km, `Finkovo` 0.37 km (1 area).
+- Slovenske Konjice 6: `2. maj` 0.49 km, `Konjska smrt` 0.44 km, `Ogri` 0.7 km, `Ozkotirna železniška proga Poljčane - Slovenjske Konjice - Zreče` 1.37 km, `Spine` 0.71 km, `Zgemba MTB Trail` 0.52 km (1 area).
+- The other 21 regions had no new trail. No duplicate slug exists within any region.
+
+The overlap filter withheld 59 candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing region record or a trail already kept in another region of this batch). Per region: si-ljubljana 13, si-velike-lasce 9, si-cerkno 7, si-brezovica 6, si-dobrova-polhov-gradec 6, si-cerknica 3, si-borovnica 3, si-celje 3, si-nazarje 2, si-ig 2, and 1 each in si-gorenja-vas-poljane, si-race-fram, si-mislinja, si-litija and si-domzale. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 59, under 0.35 km 201, other reasons 0** (260 in total):
+- Duplicates (59): as listed above.
+- Under 0.35 km (201): si-ljubljana 147, si-ig 7, si-murska-sobota 6, si-brezovica 5, si-dobrova-polhov-gradec 5, si-celje 5, si-velenje 4, si-velike-lasce 4, si-race-fram 3, si-postojna 3, si-vojnik 2, si-cerknica 2, si-borovnica 2, and 1 each in si-gorenja-vas-poljane, si-logatec, si-litija, si-domzale, si-dobrepolje and si-cerkno.
+- Other (0): none.
+
+Totals after batch 146 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **123,981 published trails** (9,851 official, 114,130 map-only), **1,802 riding areas**, **197,590 withheld**, **4,714 sources**, **286,867.8 km**. Queue: **4,976 regions — 4,818 done, 0 failed, 158 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 158 regions left, so it is above 30 and needs no refill.
+
+The crawl finished at 15:15 UTC and all three gates passed at 15:17 UTC, before the 15:34 UTC idle hour opened (remote `main` was idle since 14:34 UTC). The commit was held and made at 15:34 UTC, and pushed once at 15:34 UTC.

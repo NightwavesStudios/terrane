@@ -1,0 +1,99 @@
+{
+ "regionId": "si-ivancna-gorica",
+ "region": "Ivancna Gorica",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.79602,
+  14.71484,
+  46.00854,
+  14.92729
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-ivancna-gorica-ivancna-gorica",
+   "slug": "si-ivancna-gorica-ivancna-gorica",
+   "name": "Ivancna Gorica",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-ivancna-gorica-dedn-doo-mtb-trail",
+   "slug": "dedn-doo-mtb-trail",
+   "name": "Dedn-doo MTB Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ivancna Gorica",
+   "parentAreaId": "si-ivancna-gorica-ivancna-gorica",
+   "routes": [
+    "Dedn-doo"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ivancna Gorica, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-ivancna-gorica-studenec",
+   "slug": "studenec",
+   "name": "Studenec",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ivancna Gorica",
+   "parentAreaId": "si-ivancna-gorica-ivancna-gorica",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Ivancna Gorica, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

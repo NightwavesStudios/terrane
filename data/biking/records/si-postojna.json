@@ -1,0 +1,116 @@
+{
+ "regionId": "si-postojna",
+ "region": "Postojna",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.70362,
+  14.03721,
+  45.8755,
+  14.32319
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-postojna-postojna",
+   "slug": "si-postojna-postojna",
+   "name": "Postojna",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-postojna-podlomska-cesta",
+   "slug": "podlomska-cesta",
+   "name": "Podlomska cesta",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Postojna",
+   "parentAreaId": "si-postojna-postojna",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 6.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Postojna, difficulty not published, 6.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-postojna-suhi-vrh-nanos",
+   "slug": "suhi-vrh-nanos",
+   "name": "Suhi vrh - Nanos",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Postojna",
+   "parentAreaId": "si-postojna-postojna",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Postojna, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Borojevi\u010deva pot",
+   "parent": "Postojna",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pot na Poljane",
+   "parent": "Postojna",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "\u0160intarjeva pot",
+   "parent": "Postojna",
+   "lengthKm": 0.14,
+   "reason": "length"
+  }
+ ]
+}

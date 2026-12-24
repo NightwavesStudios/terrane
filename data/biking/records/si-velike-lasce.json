@@ -1,0 +1,201 @@
+{
+ "regionId": "si-velike-lasce",
+ "region": "Velike Lašče",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.79007,
+  14.49015,
+  45.90888,
+  14.68771
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-velike-lasce-velike-lasce",
+   "slug": "si-velike-lasce-velike-lasce",
+   "name": "Velike Lašče",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-velike-lasce-granjevca-zapotok",
+   "slug": "granjevca-zapotok",
+   "name": "Granjevca - Zapotok",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Velike Lašče",
+   "parentAreaId": "si-velike-lasce-velike-lasce",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Velike Lašče, MTB scale 4, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-velike-lasce-planinska-markirana-pot",
+   "slug": "planinska-markirana-pot",
+   "name": "Planinska markirana pot",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Velike Lašče",
+   "parentAreaId": "si-velike-lasce-velike-lasce",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Velike Lašče, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-velike-lasce-planinska-pot",
+   "slug": "planinska-pot",
+   "name": "Planinska pot",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Velike Lašče",
+   "parentAreaId": "si-velike-lasce-velike-lasce",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Velike Lašče, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Markirana pot",
+   "parent": "Velike Lašče",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Markirana pot na Kurešček",
+   "parent": "Velike Lašče",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Mimo spomenika žrtvam NOB",
+   "parent": "Velike Lašče",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Velike Poljane",
+   "parent": "Velike Lašče",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Bukovec pri Poljanah",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finkovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kolovoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurirska pot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Na Matajčev hrib",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Visoko",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zapotok - Visoko",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Želimlje - Kurešček",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
