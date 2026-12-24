@@ -1,0 +1,120 @@
+{
+ "regionId": "in-west-bengal",
+ "region": "West Bengal",
+ "country": "India",
+ "generated": "2026-12-23",
+ "bbox": [
+  21.52359,
+  85.82239,
+  27.24916,
+  89.8885
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [
+  {
+   "id": "in-west-bengal-west-bengal",
+   "slug": "in-west-bengal-west-bengal",
+   "name": "West Bengal",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "in-west-bengal-bahargunge-serkhanchack-road",
+   "slug": "bahargunge-serkhanchack-road",
+   "name": "Bahargunge-Serkhanchack Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "West Bengal",
+   "parentAreaId": "in-west-bengal-west-bengal",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in West Bengal, difficulty not published, 3.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "in-west-bengal-pashupati-road",
+   "slug": "pashupati-road",
+   "name": "Pashupati Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "West Bengal",
+   "parentAreaId": "in-west-bengal-west-bengal",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in West Bengal, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "SIV MANDIR STREAT",
+   "parent": "West Bengal",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Gorkhey to Bhareng Trek route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gouri River Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapgari Binpur Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murapara to Dishinda Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

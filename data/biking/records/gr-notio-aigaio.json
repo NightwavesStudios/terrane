@@ -1,0 +1,39 @@
+{
+ "regionId": "gr-notio-aigaio",
+ "region": "Notio Aigaio",
+ "country": "Greece",
+ "generated": "2026-12-23",
+ "bbox": [
+  35.34935,
+  24.27516,
+  38.00023,
+  28.23976
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Nightingalewalks R3, Samos, Greece",
+   "parent": "Notio Aigaio",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "George Zarari's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milos - Kuestenwanderung",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

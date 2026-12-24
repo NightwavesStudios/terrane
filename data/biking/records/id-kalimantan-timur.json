@@ -1,0 +1,53 @@
+{
+ "regionId": "id-kalimantan-timur",
+ "region": "Kalimantan Timur",
+ "country": "Indonesia",
+ "generated": "2026-12-23",
+ "bbox": [
+  -2.36298,
+  113.77639,
+  4.39679,
+  119.01173
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gang Mangga 2",
+   "parent": "Kalimantan Timur",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Tani Plasma",
+   "parent": "Kalimantan Timur",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Sawit Plasma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jalan Sidomuncul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jalan Wisata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rubang",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

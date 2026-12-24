@@ -1,0 +1,51 @@
+{
+ "regionId": "in-delhi",
+ "region": "Delhi",
+ "country": "India",
+ "generated": "2026-12-23",
+ "bbox": [
+  28.43261,
+  76.83369,
+  28.88209,
+  77.33753
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Mehrauli Archeological Park Path",
+   "parent": "Delhi",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Path to Khirki Masjid",
+   "parent": "Delhi",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Way to Khirki Masjid",
+   "parent": "Delhi",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lal Bahadur Shastri Marg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vikas Marg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

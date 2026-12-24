@@ -1,0 +1,47 @@
+{
+ "regionId": "in-uttar-pradesh",
+ "region": "Uttar Pradesh",
+ "country": "India",
+ "generated": "2026-12-23",
+ "bbox": [
+  23.91105,
+  77.05817,
+  30.40202,
+  84.61244
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-23"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Reeva road",
+   "parent": "Uttar Pradesh",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "B Block Park Jogging & Walking Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Payyan Imkhola Ghatabagar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zoo Road Nainital",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "道路",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
