@@ -1,0 +1,49 @@
+{
+ "regionId": "nz-gisborne-district",
+ "region": "Gisborne District",
+ "country": "New Zealand",
+ "generated": "2026-12-24",
+ "bbox": [
+  -38.96071,
+  177.17278,
+  -37.55138,
+  178.56617
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Dunes Trail",
+   "parent": "Gisborne District",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Pakowhai ki Otutaopuku Bridge",
+   "parent": "Gisborne District",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Otara Stopbank Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pakihi Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waioweka Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

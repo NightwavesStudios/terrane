@@ -1,0 +1,374 @@
+{
+ "regionId": "no-telemark",
+ "region": "Telemark",
+ "country": "Norway",
+ "generated": "2026-12-24",
+ "bbox": [
+  58.78483,
+  7.09205,
+  60.19752,
+  9.88403
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 47 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "no-telemark-telemark",
+   "slug": "no-telemark-telemark",
+   "name": "Telemark",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "no-telemark-kyststien",
+   "slug": "kyststien",
+   "name": "Kyststien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Telemark",
+   "parentAreaId": "no-telemark-telemark",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 1.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Telemark, MTB scale 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "no-telemark-snarveien",
+   "slug": "snarveien",
+   "name": "Snarveien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Telemark",
+   "parentAreaId": "no-telemark-telemark",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Telemark, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Dassløket",
+   "parent": "Telemark",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Espelitjønn - Rui",
+   "parent": "Telemark",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Grunnåi bru",
+   "parent": "Telemark",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kvitbergveien",
+   "parent": "Telemark",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lardalstigen - view Point",
+   "parent": "Telemark",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Lårdalstigen - view Point Giants",
+   "parent": "Telemark",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Nygardsvei",
+   "parent": "Telemark",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ramstadvegen",
+   "parent": "Telemark",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sandveien",
+   "parent": "Telemark",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Stretaliganga",
+   "parent": "Telemark",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Stuåsbakken",
+   "parent": "Telemark",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sveavegen",
+   "parent": "Telemark",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Barlindalsrunden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barlinddalsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergmannsstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Damkjerrveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eidsborg - Ravnjuv",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elgstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eriksløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fauleplassganga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felehovet sør",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fellevegen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Folkestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frierstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Kirkevei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Korsvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gangdalveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grosvoldganga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halvfaret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haugsjåsund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heigeitilløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hestkronutvegen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hyttebakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kabbestulveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kampenhaugganga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kløvstadløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knutenstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Livegen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lårdalstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Naturstigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nålmakerganga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ollebakkene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Over skauen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Popperudstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ryes veg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sachsen 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skutevikastien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stertebakkeganga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stollveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Store Nordmannsslepa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Svartåsdalen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tangentjern østre sti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telefonløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tveitvegen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ureddløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uvdalsvegen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veslehåvet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "to Haukeliseter fjellstue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ålmannvegen",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

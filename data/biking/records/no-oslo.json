@@ -1,0 +1,1439 @@
+{
+ "regionId": "no-oslo",
+ "region": "Oslo",
+ "country": "Norway",
+ "generated": "2026-12-24",
+ "bbox": [
+  59.8024,
+  10.34911,
+  60.15473,
+  10.93471
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 184 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "no-oslo-oslo",
+   "slug": "no-oslo-oslo",
+   "name": "Oslo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "no-oslo-bygata",
+   "slug": "bygata",
+   "name": "Bygata",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Oslo",
+   "parentAreaId": "no-oslo-oslo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2",
+     "6"
+    ]
+   },
+   "lengthKm": 3.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Oslo, MTB scale 1, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "no-oslo-kyststien",
+   "slug": "kyststien",
+   "name": "Kyststien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Oslo",
+   "parentAreaId": "no-oslo-oslo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Oslo, MTB scale 1, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "no-oslo-sauermasan-express",
+   "slug": "sauermasan-express",
+   "name": "Sauermåsan express",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Oslo",
+   "parentAreaId": "no-oslo-oslo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Oslo, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "\"Gruveveien\"",
+   "parent": "Oslo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "10 000kr Bakken (opp)",
+   "parent": "Oslo",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "10kr Bakken",
+   "parent": "Oslo",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "50kr Myra",
+   "parent": "Oslo",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Alvheimveien",
+   "parent": "Oslo",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bakke bro",
+   "parent": "Oslo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bare Morro",
+   "parent": "Oslo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Bekkedalen",
+   "parent": "Oslo",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Berminator",
+   "parent": "Oslo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Betongbrua",
+   "parent": "Oslo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bispeveien",
+   "parent": "Oslo",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Brannfjellveien",
+   "parent": "Oslo",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bratt Glede",
+   "parent": "Oslo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Busoppkastet",
+   "parent": "Oslo",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Byveien",
+   "parent": "Oslo",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Dalheimveien",
+   "parent": "Oslo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dalsåsen ut høyspenten",
+   "parent": "Oslo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Dragonstien",
+   "parent": "Oslo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Dritarkleiva",
+   "parent": "Oslo",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Dønskistien",
+   "parent": "Oslo",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Eyvid Lyches vei",
+   "parent": "Oslo",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Fisker Syversens vei",
+   "parent": "Oslo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Fjellstadbakken",
+   "parent": "Oslo",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Fortere enn svint",
+   "parent": "Oslo",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Fossumveien",
+   "parent": "Oslo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Frognerseterveien",
+   "parent": "Oslo",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Frölichs vei",
+   "parent": "Oslo",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Fugleliveien",
+   "parent": "Oslo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Furumoen",
+   "parent": "Oslo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Fyrstikkbakken",
+   "parent": "Oslo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Game of Loams",
+   "parent": "Oslo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Gamle Løvliveien",
+   "parent": "Oslo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Gamle Strømsvei",
+   "parent": "Oslo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Grinidammen",
+   "parent": "Oslo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Grønland",
+   "parent": "Oslo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Heftyebakken",
+   "parent": "Oslo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hoffsjef Løvenskiolds vei",
+   "parent": "Oslo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hundremeterskogen",
+   "parent": "Oslo",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Husebygrenda",
+   "parent": "Oslo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Jernverksveien",
+   "parent": "Oslo",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kalkstien",
+   "parent": "Oslo",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kallandveien",
+   "parent": "Oslo",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Karl Staaffs vei",
+   "parent": "Oslo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Karl XIIs vei",
+   "parent": "Oslo",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Kjerkeveien",
+   "parent": "Oslo",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Kjerratstien",
+   "parent": "Oslo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Kollstien",
+   "parent": "Oslo",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Korketrekkeren",
+   "parent": "Oslo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Korsveien",
+   "parent": "Oslo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Kosteskaftbrua",
+   "parent": "Oslo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Kulturstien",
+   "parent": "Oslo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Lambertseter lysløype",
+   "parent": "Oslo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Langbakken",
+   "parent": "Oslo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Leirskallhellinga",
+   "parent": "Oslo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lillehammerkneika",
+   "parent": "Oslo",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Lundveien",
+   "parent": "Oslo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Masselia",
+   "parent": "Oslo",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Merrapina",
+   "parent": "Oslo",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Midtre tverrsti",
+   "parent": "Oslo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Munkebekken",
+   "parent": "Oslo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Nedre Kwai",
+   "parent": "Oslo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Nedre tverrsti",
+   "parent": "Oslo",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Nordlisvingen",
+   "parent": "Oslo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Nye Nordslepa",
+   "parent": "Oslo",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Raschs vei",
+   "parent": "Oslo",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Red Pill",
+   "parent": "Oslo",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rigmor Luihns vei",
+   "parent": "Oslo",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rundtjernveien",
+   "parent": "Oslo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Skjærsjødammen",
+   "parent": "Oslo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Skomakerstien",
+   "parent": "Oslo",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Skomakerstien ned til Sagtomta",
+   "parent": "Oslo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Skrekkblandet Fryd",
+   "parent": "Oslo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Skøyen allé",
+   "parent": "Oslo",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Snarvei til bussen",
+   "parent": "Oslo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Solfjellstuveien",
+   "parent": "Oslo",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Staverbakken",
+   "parent": "Oslo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Steintrappa 1",
+   "parent": "Oslo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Steintrappa 2",
+   "parent": "Oslo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Storåsveien",
+   "parent": "Oslo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sundveien",
+   "parent": "Oslo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Syvern",
+   "parent": "Oslo",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Tigerbakken",
+   "parent": "Oslo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tilbringer'n",
+   "parent": "Oslo",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Tk's sleipe røtter",
+   "parent": "Oslo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Trygve Nilsens vei",
+   "parent": "Oslo",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Valborgs vei",
+   "parent": "Oslo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Veggen",
+   "parent": "Oslo",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Vertshusbrua",
+   "parent": "Oslo",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Åsterudstien",
+   "parent": "Oslo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Øvre Bru",
+   "parent": "Oslo",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Øvre Kwai",
+   "parent": "Oslo",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Øvre Prinsdals vei",
+   "parent": "Oslo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Øvre tverrsti",
+   "parent": "Oslo",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "ATV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agnostikerleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Akebakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alnastien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Angstkleiva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ankerveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antons vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arnestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badstubonnveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baronveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergerstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bjørn Magnussons vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bjørnegårdsvingen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bjørnestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bjørumdalen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blåbær Enduro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Borgenbakkene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bratt glede fra Haugskollen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brubakkveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunkollen via ferrata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bråtastien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brønnøyveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burretråkket",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buråsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Busoppkleiva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Båntjernveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bønnas kneputesone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bønne i farta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chickenrace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Christian Frederiks vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cowboystien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH banen - Lutåsen til Lutvangen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dausjøveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Delegardsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Den Fredrikshaldske kongevei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Den Kongelige Bergensvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Driftsvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Egg & Becon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "En av purres favoritter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erics Chaussé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eriksensvingen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flagveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fleskumkleivene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuglemyrhøgda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Barlindveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Bråtanvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Greveveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Gruvevei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Gupuvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Hadelandsvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Heggelivei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Jarenvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Kampeseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Lilloseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Nordmarksvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Rustanvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Skjennungsvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Skådalsløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Stubdalsvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamle Trehørningsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geologistien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gjettumstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glassbergløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorilla V2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greveveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gryteveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grøttumskleivene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gudmundstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guritjernstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gyllaveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hadelandsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hagakleiva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hakadalsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halfpipestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hansemarka ned",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harald Stavostrands vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haugsåsen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haugsåsen på langs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haugtunveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Helgerudstiene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hellerudveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hengsengveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herrestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holsts vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holterbekkstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hornigata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hvitebjørnveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Høykrokholveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ivars rundløype",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jakobstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kampenbakkene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kampenhaugen DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karistien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karls vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kjagliadalen på tvers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kjerkestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kjærlighetsstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knutstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kollebakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kruttveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kryssbydalen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kudalen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kustinta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kvienleina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ladeveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lerkestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linjestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lysløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lysløype Grønliåsen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magnusbakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mastemyrveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Melkeveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Midtslepen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Migarskardsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mjølkebakka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Måneskinnsløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nedre Kanonvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nedre Midtslepen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nordskogveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nordslepen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olavstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oldtidsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oppvarmingsstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ostsundveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otertjernsbakkene",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peder Ankers vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilegrimsleden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Påls vei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ramsløk Enduro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravndal-stien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravnsborgveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reke i Revers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Retur fra Burudvann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rideveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sagåsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saltveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sarabråtveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sekserbakka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sem Sag 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seniorløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seterbråtveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sirirenna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sjakk matt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skansestien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skoglund Sti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skoslitern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skåbakke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skådalsløypa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sleeping Lion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slettåsen nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slottsveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sløyfeveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snake Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spikersmedbakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starrmåsavegen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stigbakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ståvi setervei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Svartbråtbakken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Søndre Løstad driftsvei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sør-Spinneren Vest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sørli rulleskianlegg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sørskogveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sørslepen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sørsløyfa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tjæregrasstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobias homerun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tokerudkleiva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour de Finance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vakerseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vendelveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vensåsseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viernveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vikseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vinterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widerbergveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "eba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Økriseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Østernseterveien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Østernvannstien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Østsløyfa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Øvre Midtslepen",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

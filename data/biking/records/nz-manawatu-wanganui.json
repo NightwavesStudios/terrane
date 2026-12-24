@@ -1,0 +1,989 @@
+{
+ "regionId": "nz-manawatu-wanganui",
+ "region": "Manawatu-Wanganui",
+ "country": "New Zealand",
+ "generated": "2026-12-24",
+ "bbox": [
+  -40.7751,
+  174.71838,
+  -38.47957,
+  176.62967
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 130 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "nz-manawatu-wanganui-arapuke-forest-park",
+   "slug": "nz-manawatu-wanganui-arapuke-forest-park",
+   "name": "Arapuke Forest Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "nz-manawatu-wanganui-manawatu-wanganui",
+   "slug": "nz-manawatu-wanganui-manawatu-wanganui",
+   "name": "Manawatu-Wanganui",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "nz-manawatu-wanganui-moki-track",
+   "slug": "moki-track",
+   "name": "Moki Track",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Manawatu-Wanganui",
+   "parentAreaId": "nz-manawatu-wanganui-manawatu-wanganui",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Manawatu-Wanganui, MTB scale 1, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nz-manawatu-wanganui-peka-peka-to-otaki-shared-path",
+   "slug": "peka-peka-to-otaki-shared-path",
+   "name": "Peka Peka to Ōtaki Shared Path",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Manawatu-Wanganui",
+   "parentAreaId": "nz-manawatu-wanganui-manawatu-wanganui",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Manawatu-Wanganui, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nz-manawatu-wanganui-river-track",
+   "slug": "river-track",
+   "name": "River Track",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Manawatu-Wanganui",
+   "parentAreaId": "nz-manawatu-wanganui-manawatu-wanganui",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Manawatu-Wanganui, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nz-manawatu-wanganui-swamp-monster",
+   "slug": "swamp-monster",
+   "name": "Swamp Monster",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Arapuke Forest Park",
+   "parentAreaId": "nz-manawatu-wanganui-arapuke-forest-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Arapuke Forest Park, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acid Drop",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Aratiatia Walkway",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ashhurst to Western Gateway Shared Path",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Billy Goat",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bushy",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Contact Tracing",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.57,
+   "reason": "same name as Craters Mountain Bike Park / Wairakei Forest"
+  },
+  {
+   "name": "Container Hub Link",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Debs trail",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Decompression",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Farm Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Foo Fighters",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Greenwoods Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hammer It",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Hi-Five",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Humpty Jumpty",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Ice Breaker Link",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Jack and the Beanstalk",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 1.45,
+   "reason": "same name as Arapuke Forest Park"
+  },
+  {
+   "name": "Jack's Link",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Kahuterawa Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Kissing Rock Link",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Links Road",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lucky",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Main Access Track",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Managers Corner Link #2",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Manawatū Gorge Road",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Mangatukutuku bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mangaturuturu Suspension Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Maramataha Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "NOS Link",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Nail It",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Old Hapuwhenua Viaduct",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Orakau Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Oroua Crpk - Heritage Lodge Tk",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Park Entry/Exit",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Pinners",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Rambo",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Riff Raff",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Shuttle Link",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Siberian Link",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Spinal Redemption",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Turitea Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Twister Link",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Twister Link",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Waikoura bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Waione Bridge",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Wrong Adress",
+   "parent": "Manawatu-Wanganui",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Yeah Nah",
+   "parent": "Arapuke Forest Park",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "2 Chooks Scratching",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "42nd Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alleyway Return Access Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arapaepae Lookout Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ascot MTB Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ashhurst Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BB Exit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beagle Boys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BellBird",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Branch Road Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bumble Bee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bumble Bee Contact (BBC)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burttons Track and Te Arar2oa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Busta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buzzard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino GT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chainlink",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Checkpoint Charlie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chewbacca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cole's Killer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contact Tracing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Craters of the Moon Express Delivery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crawler Tractor Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cyclonic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Debs Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dier Straights",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downer's Downa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Escot MTB Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foo Fighters",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gabriel's Gully",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halcombe Community Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hams Hoppa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "He Ara Kotahi Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hootenanny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ice Breaker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Incline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inwards Goods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack and the Beanstalk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jimmy Riddle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumping Jack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kahu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kawa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kissing Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurua Rd / Fishers Track (Te Araroa Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kārearea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Log Out",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Manawatū River Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mangaone Stream Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mangaone Stream Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mangapurua Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mangawhero Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Manu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mars Bar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Matapuna Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McKiwi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Megalicious",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milson Stream Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mind The Gap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miss Fortune",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Taylor Bush Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Taylor Lower Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr Twister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr and Mrs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murph's Lap of the Gods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Napier Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Retro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Range Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oakwood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Coach Road Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pan Handle Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pūpū Rahi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quail Ave to Homelands Ave Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quattro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranuka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redwoods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redwoods Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ressie's Rippa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rhythm and Vines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ripper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruataniwha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Russell Park Culvert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SH Fun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scotts Ferry Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scragg's Out",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scragg's Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siberian Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snakes 'n Ladders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spice Girls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staircase",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steamfields Resort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steamfields Sugar Daddy Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Daddy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Takapari Road To Diggers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Takapari Road To Traverse Hut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tank Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tank Stand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taonui Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taurewa Intake Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ahu a Turanga Shared Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ara Kaikohi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ara Mangawhero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ara o Mahurangi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Bends",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tiki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timber Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timona Park Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Titoki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Top Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tourist Trap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tree Trunk Gorge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tu Meke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tutaenui Reservoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tutaenui Reservoir Circuit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waipouwerawera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walter's Wiggles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whakapapa Bush Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zeezeetop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zip",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
