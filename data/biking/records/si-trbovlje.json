@@ -1,0 +1,127 @@
+{
+ "regionId": "si-trbovlje",
+ "region": "Trbovlje",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.05347,
+  14.98594,
+  46.19899,
+  15.11332
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-trbovlje-trbovlje",
+   "slug": "si-trbovlje-trbovlje",
+   "name": "Trbovlje",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-trbovlje-mtb-trail-dh-podmeja-2",
+   "slug": "mtb-trail-dh-podmeja-2",
+   "name": "MTB Trail DH Podmeja 2",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Trbovlje",
+   "parentAreaId": "si-trbovlje-trbovlje",
+   "routes": [
+    "DH Podmeja 2"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Trbovlje, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Prapretno pri Hrastniku",
+   "parent": "Trbovlje",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Čez Matco",
+   "parent": "Trbovlje",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Elica MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garaža MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hacksaw Ridge MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Javor MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jelovica MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumanji MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Trail DH Marija Reka 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Trail DH Marija Reka 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Trail DH Podmeja 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poseka MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "regionId": "si-bled",
+ "region": "Bled",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.29893,
+  13.84792,
+  46.44481,
+  14.15219
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Za Pecovco",
+   "parent": "Bled",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Žirovnica",
+   "parent": "Bled",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Cesta maršala Tita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Izletniška ulica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murglca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nivce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pot na Mirco",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

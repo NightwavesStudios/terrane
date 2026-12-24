@@ -1,0 +1,53 @@
+{
+ "regionId": "za-northern-cape",
+ "region": "Northern Cape",
+ "country": "South Africa",
+ "generated": "2026-12-24",
+ "bbox": [
+  -32.93685,
+  16.46998,
+  -24.75249,
+  25.52199
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Sir Frederic Suspension Bridge",
+   "parent": "Northern Cape",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Track to Africa Hut",
+   "parent": "Northern Cape",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Canyon Parking",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Die Trap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Khai Appel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Welcome Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "regionId": "si-ribnica",
+ "region": "Ribnica",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.63954,
+  14.587,
+  45.81798,
+  14.82238
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Velike Poljane",
+   "parent": "Ribnica",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Bukovec pri Poljanah",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finkovo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
