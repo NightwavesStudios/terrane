@@ -1,0 +1,137 @@
+{
+ "regionId": "us-st-clair-county-michigan",
+ "region": "St. Clair County, Michigan",
+ "country": "United States",
+ "generated": "2026-12-24",
+ "bbox": [
+  42.48899,
+  -82.99625,
+  43.17584,
+  -82.34673
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "us-st-clair-county-michigan-st-clair-county-michigan",
+   "slug": "us-st-clair-county-michigan-st-clair-county-michigan",
+   "name": "St. Clair County, Michigan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-st-clair-county-michigan-mountain-bike-trail",
+   "slug": "mountain-bike-trail",
+   "name": "Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "St. Clair County, Michigan",
+   "parentAreaId": "us-st-clair-county-michigan-st-clair-county-michigan",
+   "routes": [
+    "Mountain Bike Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in St. Clair County, Michigan, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-st-clair-county-michigan-unimproved-trail",
+   "slug": "unimproved-trail",
+   "name": "Unimproved Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "St. Clair County, Michigan",
+   "parentAreaId": "us-st-clair-county-michigan-st-clair-county-michigan",
+   "routes": [
+    "Unimproved Trail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in St. Clair County, Michigan, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-st-clair-county-michigan-waterfront-trail",
+   "slug": "waterfront-trail",
+   "name": "Waterfront Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "St. Clair County, Michigan",
+   "parentAreaId": "us-st-clair-county-michigan-st-clair-county-michigan",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in St. Clair County, Michigan, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Canoe/Kayak Trail",
+   "parent": "St. Clair County, Michigan",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Macomb Orchard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
