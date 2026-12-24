@@ -1,0 +1,137 @@
+{
+ "regionId": "si-maribor",
+ "region": "Maribor",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.50476,
+  15.51394,
+  46.64772,
+  15.76925
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-maribor-maribor",
+   "slug": "si-maribor-maribor",
+   "name": "Maribor",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-maribor-lobnica",
+   "slug": "lobnica",
+   "name": "Lobnica",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Maribor",
+   "parentAreaId": "si-maribor-maribor",
+   "routes": [
+    "Gla\u017eutarska",
+    "Na Areh"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Maribor, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "si-maribor-piramida",
+   "slug": "piramida",
+   "name": "Piramida",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Maribor",
+   "parentAreaId": "si-maribor-maribor",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Maribor, MTB scale 1, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bolfen\u0161ka ulica",
+   "parent": "Maribor",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Splavarska Brv",
+   "parent": "Maribor",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Strma ulica",
+   "parent": "Maribor",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Studen\u0161ka brv",
+   "parent": "Maribor",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Trije ribniki",
+   "parent": "Maribor",
+   "lengthKm": 0.02,
+   "reason": "length"
+  }
+ ]
+}

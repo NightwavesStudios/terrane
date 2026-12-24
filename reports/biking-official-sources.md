@@ -3699,3 +3699,45 @@ Withheld entries this batch, split by reason: **duplicates 1,632, under 0.35 km 
 Totals after batch 143 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **123,733 published trails** (9,851 official, 113,882 map-only), **1,741 riding areas**, **197,176 withheld**, **4,579 sources**. Queue: **4,976 regions — 4,683 done, 0 failed, 293 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 293 regions left, so it is above 30 and needs no refill.
 
 The crawl finished at 12:30 UTC, after the 12:23 UTC idle hour opened (remote `main` was idle since 11:23 UTC). The commit was made at 12:34 UTC and pushed once at 12:34 UTC.
+## Batch 144: the next 45 entries — 45 Slovenia municipalities
+
+Remote `main` at the start was `378bac3c` (this chat's own batch 143 push at 12:34 UTC), so the idle hour opens at 13:34 UTC.
+
+Batch work: the next 45 entries of the queue in order, from `si-sempeter-vrtojba` to `si-metlika` — the Slovenia municipalities Šempeter-Vrtojba, Miren-Kostanjevica, Komen, Sežana, Hrpelje-Kozina, Koper, Rogašovci, Cankova, Gornja Radgona, Apače, Šentilj, Kungota, Maribor, Selnica ob Dravi, Radlje ob Dravi, Muta, Dravograd, Podvelka, Ravne na Koroškem, Prevalje, Mežica, Črna na Koroškem, Tržič, Žirovnica, Jesenice, Solčava, Jezersko, Črenšovci, Ljutomer, Razkrižje, Ormož, Zavrč, Gorišnica, Videm, Podlehnik, Žetale, Rogašec, Rogaška Slatina, Bistrica ob Sotli, Podčetrtek, Brežice, Krško, Šentjernej, Novo Mesto and Metlika. The queue next continues at `si-crnomelj` (248 still queued). Existing records were not changed; nothing from them was republished, including the `slovenia` parent record and the existing records for other Slovenian municipalities and regions.
+
+Official check (`si`):
+- **Slovenia** — no reusable official open-licensed MTB route-line feed was found for these 45 municipalities. OPSI/podatki.gov.si has 21 cycling datasets, 15 open; in these municipalities they are Koper's `Urejene kolesarske poti v Mestni občini Koper` (GeoJSON/CSV with no licence stated, recording arranged street cycle paths and their condition, not named MTB trails) and Maribor's five datasets (`Kolesarske steze`, `Alternativne kolesarske poti (predlog projekta TRIBUTE)`, `Kolesarske turistične poti`, `Kolesarski koridorji`), all WMS-only with no licence stated and covering cycle lanes, urban corridors, road touring routes (Dravska kolesarska pot, EuroVelo 9) or pilot urban alternatives, not MTB trails; no `turnokolesarska` MTB dataset exists on OPSI for any of these municipalities. The PZS maPZS trail register has an official `Turnokolesarska pot` MTB category and per-track GPX/KML download including the Slovenska turnokolesarska pot (STKP), and STKP publishes 43 stage GPX files, but no open licence or documented bulk API is stated. Slovenia Outdoor / slovenia.info uses Outdooractive and its terms forbid reuse beyond personal non-commercial use. GURS eProstor/geoportal.gov.si and INSPIRE WFS cover cadastre, spatial units, addresses, public infrastructure and RoadLink with no recreation/MTB route layer. DRSI's state cycling connection register (DKP) is a statutory road-cycling network, not an MTB trail feed. Regional and municipal tourism portals publish GPX or JPG maps without a stated open licence. Community GPX sites and Trailforks are not official; OSM map-only candidates stay map-only. No duplicate slugs.
+
+Before the crawl, each queued region's extract path was checked against its box: all 45 regions use `europe/slovenia/slovenia`, and every region box intersects that extract polygon; no extract path needed a fix in this batch.
+
+The crawl started at 12:35 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart. It finished 45/45 with 0 failed at 13:11 UTC and deleted the 316 MB Slovenia extract (cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 144 adds **46 published trails (all map-only), 16 riding areas and 45 sources** (one official-check source per region), across 16 regions:
+- Komen 4: `Jakobova pot` 0.35 km, `Raša` 2.26 km, `Spacalova pot` 1.29 km, `Tupelče` 0.37 km (1 area).
+- Sežana 1: `Bazoviška cesta` 4.54 km (1 area).
+- Hrpelje-Kozina 3: `El Griza` 0.88 km, `Nuova Guinea` 1.85 km, `Oriente Express` 1.05 km (1 area).
+- Koper 6: `D1 - Adria Bike` 0.75 km, `Drugi Tir` 0.63 km, `Parenzana` 0.56 km, `Pomjan DH` 0.8 km, `Terre Nere` 1.97 km, `Texas` 0.4 km (1 area).
+- Apače 2: `Holzapfelweg` 0.76 km, `Zgornje Konjišče` 2.79 km (1 area).
+- Maribor 2: `Lobnica` 0.44 km, `Piramida` 1.48 km (1 area).
+- Ravne na Koroškem 1: `Bike park Poseka` 1.03 km (1 area).
+- Prevalje 12: `bike nomad's (blue noname)` 2.96 km, `bike nomad's (red noname)` 0.68 km, `bike nomad's A (EWS 1)` 0.98 km, `bike nomad's A,E` 1.12 km, `bike nomad's A1, Mlinarskar pot` 1.13 km, `bike nomad's A3 (blue)` 0.54 km, `bike nomad's A3/EWS1` 0.73 km, `bike nomad's E1` 0.98 km, `bike nomad's E3` 0.65 km, `bike nomad's U(phill)` 1.58 km, `bike nomad's U(phill), Mlinarskar pot` 0.46 km, `bike nomad's black (A1)` 0.37 km (1 area).
+- Črna na Koroškem 2: `Podpeca` 4.03 km, `Uršlja gora` 0.61 km (1 area).
+- Tržič 3: `Alter Loiblpass` 0.35 km, `Radetzkyjeva pot` 0.79 km, `Vistler nuevo` 0.95 km (1 area).
+- Žirovnica 2: `Foreplay` 1.84 km, `Nivce` 0.62 km (1 area).
+- Jesenice 4: `Cesta maršala Tita` 0.37 km, `Medji dol` 1.78 km, `Murglca` 1.79 km, `Pot na Mirco` 2.32 km (1 area).
+- Ormož 1: `Pušenci` 0.68 km (1 area).
+- Brežice 1: `Črna mlaka` 1.1 km (1 area).
+- Krško 1: `Pot trapistov` 0.64 km (1 area).
+- Metlika 1: `Kučar` 0.7 km (1 area).
+- The other 29 regions had no new trail. No duplicate slug exists within any region.
+
+The overlap filter withheld 19 candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing region record or a trail already kept in another region of this batch). Per region: si-sezana 7, si-sempeter-vrtojba 3, si-miren-kostanjevica 2, si-hrpelje-kozina 2, si-komen 1, si-koper 1, si-ravne-na-koroskem 1, si-zirovnica 1 and si-krsko 1. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 19, under 0.35 km 69, other reasons 0** (88 in total):
+- Duplicates (19): as listed above.
+- Under 0.35 km (69): largest regions si-prevalje 9, si-koper 8, si-novo-mesto 6, si-hrpelje-kozina 5, si-maribor 5, si-sempeter-vrtojba 4, si-sezana 3, si-apace 3 and si-miren-kostanjevica 2, plus 20 other regions with 1 or 2 each.
+- Other (0): none.
+
+Totals after batch 144 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **123,779 published trails** (9,851 official, 113,928 map-only), **1,757 riding areas**, **197,264 withheld**, **4,624 sources**, **286,656.9 km**. Queue: **4,976 regions — 4,728 done, 0 failed, 248 queued**. `npm run validate:biking` passed 41 checks; `npm run build` passed. The queue has 248 regions left, so it is above 30 and needs no refill.
+
+The crawl finished at 13:11 UTC and all three gates passed at 13:12 UTC, before the 13:34 UTC idle hour opened (remote `main` was idle since 12:34 UTC). The commit was held and made at 13:34 UTC, and pushed once at 13:34 UTC.

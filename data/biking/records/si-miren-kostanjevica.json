@@ -1,0 +1,45 @@
+{
+ "regionId": "si-miren-kostanjevica",
+ "region": "Miren-Kostanjevica",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.81903,
+  13.56597,
+  45.91233,
+  13.70917
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Opatje selo",
+   "parent": "Miren-Kostanjevica",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Štirna vrh Drage",
+   "parent": "Miren-Kostanjevica",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "75",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Protipožarna preseka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

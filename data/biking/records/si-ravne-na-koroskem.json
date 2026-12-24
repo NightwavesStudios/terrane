@@ -1,0 +1,91 @@
+{
+ "regionId": "si-ravne-na-koroskem",
+ "region": "Ravne na Koroškem",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  46.48946,
+  14.89406,
+  46.61502,
+  15.01421
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-ravne-na-koroskem-ravne-na-koroskem",
+   "slug": "si-ravne-na-koroskem-ravne-na-koroskem",
+   "name": "Ravne na Koroškem",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-ravne-na-koroskem-bike-park-poseka",
+   "slug": "bike-park-poseka",
+   "name": "Bike park Poseka",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Ravne na Koroškem",
+   "parentAreaId": "si-ravne-na-koroskem-ravne-na-koroskem",
+   "routes": [
+    "Bike park Poseka - FLOW TRAIL"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 1.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Ravne na Koroškem, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Javornik",
+   "parent": "Ravne na Koroškem",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ob Suhi",
+   "parent": "Ravne na Koroškem",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Uršlja gora",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

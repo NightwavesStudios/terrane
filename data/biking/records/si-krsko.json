@@ -1,0 +1,95 @@
+{
+ "regionId": "si-krsko",
+ "region": "Krško",
+ "country": "Slovenia",
+ "generated": "2026-12-24",
+ "bbox": [
+  45.77569,
+  15.35062,
+  46.06768,
+  15.58368
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "si-krsko-krsko",
+   "slug": "si-krsko-krsko",
+   "name": "Krško",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "si-krsko-pot-trapistov",
+   "slug": "pot-trapistov",
+   "name": "Pot trapistov",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Krško",
+   "parentAreaId": "si-krsko-krsko",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Krško, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Na Grmado",
+   "parent": "Krško",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Tercijalski most",
+   "parent": "Krško",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Črna mlaka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
