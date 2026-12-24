@@ -1,0 +1,79 @@
+{
+ "regionId": "id-kepulauan-riau",
+ "region": "Kepulauan Riau",
+ "country": "Indonesia",
+ "generated": "2026-12-24",
+ "bbox": [
+  -0.66172,
+  103.31479,
+  4.77237,
+  109.11394
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "id-kepulauan-riau-kepulauan-riau",
+   "slug": "id-kepulauan-riau-kepulauan-riau",
+   "name": "Kepulauan Riau",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "id-kepulauan-riau-jalan-jawa",
+   "slug": "jalan-jawa",
+   "name": "Jalan Jawa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kepulauan Riau",
+   "parentAreaId": "id-kepulauan-riau-kepulauan-riau",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kepulauan Riau, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Gang Al Makruf",
+   "parent": "Kepulauan Riau",
+   "lengthKm": 0.09,
+   "reason": "length"
+  }
+ ]
+}

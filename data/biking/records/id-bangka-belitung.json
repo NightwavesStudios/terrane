@@ -1,0 +1,53 @@
+{
+ "regionId": "id-bangka-belitung",
+ "region": "Bangka-Belitung",
+ "country": "Indonesia",
+ "generated": "2026-12-24",
+ "bbox": [
+  -3.24245,
+  105.1255,
+  -1.48919,
+  108.29371
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gang Andri",
+   "parent": "Bangka-Belitung",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gang Puyo",
+   "parent": "Bangka-Belitung",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gang RT 02",
+   "parent": "Bangka-Belitung",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Sambung",
+   "parent": "Bangka-Belitung",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Bukit Limau",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

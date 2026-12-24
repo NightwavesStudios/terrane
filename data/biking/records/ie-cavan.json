@@ -1,0 +1,59 @@
+{
+ "regionId": "ie-cavan",
+ "region": "Cavan",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.77336,
+  -8.04868,
+  54.29887,
+  -6.74829
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Deer enclosure trail",
+   "parent": "Cavan",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Edenmore Bog Walk",
+   "parent": "lwn",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Eel House Bridge",
+   "parent": "Cavan",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ballinamuck Bog Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Derreen Bog pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Killyconny Bog Walk Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sliabh an Iarainn Trail (Doon)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

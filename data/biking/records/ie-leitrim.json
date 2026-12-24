@@ -1,0 +1,61 @@
+{
+ "regionId": "ie-leitrim",
+ "region": "Leitrim",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.80808,
+  -8.41398,
+  54.47797,
+  -7.57532
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Edenmore Bog Walk",
+   "parent": "lwn",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Eel House Bridge",
+   "parent": "Leitrim",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ballinamuck Bog Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Derreen Bog pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miner's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarry Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sliabh an Iarainn Trail (Doon)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Towpath",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "regionId": "ie-waterford",
+ "region": "Waterford",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  51.94457,
+  -8.14774,
+  52.35985,
+  -6.95515
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aghavrellia Bridge",
+   "parent": "Waterford",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "1km path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gurteen Wood",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

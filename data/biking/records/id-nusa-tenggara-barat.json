@@ -1,0 +1,49 @@
+{
+ "regionId": "id-nusa-tenggara-barat",
+ "region": "Nusa Tenggara Barat",
+ "country": "Indonesia",
+ "generated": "2026-12-24",
+ "bbox": [
+  -9.10729,
+  115.82864,
+  -8.08327,
+  119.20362
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Jalan Beraringan - Sjongga",
+   "parent": "Nusa Tenggara Barat",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Sunwave",
+   "parent": "Nusa Tenggara Barat",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Pertanian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jalur Pendakian Gunung Rinjani via Sembalun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "tambora offroad trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

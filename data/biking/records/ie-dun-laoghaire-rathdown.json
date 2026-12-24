@@ -1,0 +1,210 @@
+{
+ "regionId": "ie-dun-laoghaire-rathdown",
+ "region": "Dún Laoghaire–Rathdown",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  53.19195,
+  -6.28558,
+  53.31725,
+  -6.08894
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ie-dun-laoghaire-rathdown-dun-laoghaire-rathdown",
+   "slug": "ie-dun-laoghaire-rathdown-dun-laoghaire-rathdown",
+   "name": "Dún Laoghaire–Rathdown",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ie-dun-laoghaire-rathdown-dublin-mountains-way",
+   "slug": "dublin-mountains-way",
+   "name": "Dublin Mountains Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dún Laoghaire–Rathdown",
+   "parentAreaId": "ie-dun-laoghaire-rathdown-dun-laoghaire-rathdown",
+   "routes": [
+    "Ticknock MTB Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dún Laoghaire–Rathdown, MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ie-dun-laoghaire-rathdown-wicklow-way",
+   "slug": "wicklow-way",
+   "name": "Wicklow Way",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dún Laoghaire–Rathdown",
+   "parentAreaId": "ie-dun-laoghaire-rathdown-dun-laoghaire-rathdown",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1-",
+     "4"
+    ]
+   },
+   "lengthKm": 4.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dún Laoghaire–Rathdown, MTB scale 0, 4.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Barnstormer",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ledwidge Crescent",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Nelsons Lane",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "New Murphy's Lane Climb",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Patrician Grove",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Bottom",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "The Metals",
+   "parent": "Dún Laoghaire–Rathdown",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Afterburner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blazin' Saddles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bomber",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boneshaker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Legends Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Devil's Elbow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tir na Shouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tomahawk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wibbly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wobbly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wonder",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

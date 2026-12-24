@@ -1,0 +1,49 @@
+{
+ "regionId": "ie-donegal",
+ "region": "Donegal",
+ "country": "Ireland",
+ "generated": "2026-12-24",
+ "bbox": [
+  54.46348,
+  -8.79776,
+  55.38638,
+  -6.93956
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Billy's Lane",
+   "parent": "Donegal",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Scramble path",
+   "parent": "Donegal",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Boardwalk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colmcille Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meenyanly",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

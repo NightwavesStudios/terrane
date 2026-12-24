@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue.json",
@@ -8,242 +8,17 @@
  },
  "counts": {
   "regions": 4976,
-  "done": 4413,
+  "done": 4458,
   "failed": 0,
-  "queued": 563,
-  "trails": 124357,
+  "queued": 518,
+  "trails": 124388,
   "official": 9616,
-  "mapOnly": 114741,
-  "withheld": 182308,
-  "areas": 1618,
-  "empty": 3334
+  "mapOnly": 114772,
+  "withheld": 182723,
+  "areas": 1625,
+  "empty": 3372
  },
  "queued": [
-  {
-   "id": "id-nusa-tenggara-timur",
-   "region": "Nusa Tenggara Timur",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-kalimantan-barat",
-   "region": "Kalimantan Barat",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-jawa-timur",
-   "region": "Jawa Timur",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-nusa-tenggara-barat",
-   "region": "Nusa Tenggara Barat",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sulawesi-selatan",
-   "region": "Sulawesi Selatan",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-jawa-tengah",
-   "region": "Jawa Tengah",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-jawa-barat",
-   "region": "Jawa Barat",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-jakarta-raya",
-   "region": "Jakarta Raya",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-banten",
-   "region": "Banten",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-yogyakarta",
-   "region": "Yogyakarta",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sulawesi-tenggara",
-   "region": "Sulawesi Tenggara",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-papua-barat",
-   "region": "Papua Barat",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sulawesi-tengah",
-   "region": "Sulawesi Tengah",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-maluku-utara",
-   "region": "Maluku Utara",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-kepulauan-riau",
-   "region": "Kepulauan Riau",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-riau",
-   "region": "Riau",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-gorontalo",
-   "region": "Gorontalo",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sulawesi-utara",
-   "region": "Sulawesi Utara",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sulawesi-barat",
-   "region": "Sulawesi Barat",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-jambi",
-   "region": "Jambi",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sumatera-selatan",
-   "region": "Sumatera Selatan",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-lampung",
-   "region": "Lampung",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-bengkulu",
-   "region": "Bengkulu",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sumatera-barat",
-   "region": "Sumatera Barat",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-sumatera-utara",
-   "region": "Sumatera Utara",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-aceh",
-   "region": "Aceh",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-kalimantan-tengah",
-   "region": "Kalimantan Tengah",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-kalimantan-selatan",
-   "region": "Kalimantan Selatan",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-bali",
-   "region": "Bali",
-   "country": "Indonesia"
-  },
-  {
-   "id": "id-bangka-belitung",
-   "region": "Bangka-Belitung",
-   "country": "Indonesia"
-  },
-  {
-   "id": "ie-donegal",
-   "region": "Donegal",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-leitrim",
-   "region": "Leitrim",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-cavan",
-   "region": "Cavan",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-monaghan",
-   "region": "Monaghan",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-louth",
-   "region": "Louth",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-dublin",
-   "region": "Dublin",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-dun-laoghaire-rathdown",
-   "region": "Dún Laoghaire–Rathdown",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-wicklow",
-   "region": "Wicklow",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-wexford",
-   "region": "Wexford",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-kilkenny",
-   "region": "Kilkenny",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-waterford",
-   "region": "Waterford",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-cork",
-   "region": "Cork",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-cork-ireland",
-   "region": "Cork (Ireland)",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-kerry",
-   "region": "Kerry",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-limerick",
-   "region": "Limerick",
-   "country": "Ireland"
-  },
   {
    "id": "ie-clare",
    "region": "Clare",
@@ -43553,6 +43328,342 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "id-aceh",
+   "region": "Aceh",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    2.01472,
+    95.01271,
+    5.9101,
+    98.28248
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-bali",
+   "region": "Bali",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/nusa-tenggara/nusa-tenggara",
+   "bbox": [
+    -8.85182,
+    114.44793,
+    -8.05511,
+    115.7142
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 10,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-bangka-belitung",
+   "region": "Bangka-Belitung",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/kalimantan/kalimantan",
+   "bbox": [
+    -3.24245,
+    105.1255,
+    -1.48919,
+    108.29371
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-banten",
+   "region": "Banten",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -7.0027,
+    105.11769,
+    -5.88104,
+    106.76618
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 10,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-bengkulu",
+   "region": "Bengkulu",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -5.49928,
+    101.0266,
+    -2.23625,
+    103.76527
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-gorontalo",
+   "region": "Gorontalo",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    0.29784,
+    121.16044,
+    1.02767,
+    123.50107
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-jakarta-raya",
+   "region": "Jakarta Raya",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -6.38152,
+    106.68411,
+    -6.05885,
+    106.98932
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 9,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-jambi",
+   "region": "Jambi",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -2.78236,
+    101.11391,
+    -0.74618,
+    104.53159
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-jawa-barat",
+   "region": "Jawa Barat",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -7.8185,
+    106.37537,
+    -5.91432,
+    108.89512
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 43,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-jawa-tengah",
+   "region": "Jawa Tengah",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -8.22637,
+    108.54689,
+    -5.83164,
+    111.6727
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 15,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-jawa-timur",
+   "region": "Jawa Timur",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -8.77793,
+    110.94435,
+    -5.72601,
+    115.89601
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 15,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-kalimantan-barat",
+   "region": "Kalimantan Barat",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/kalimantan/kalimantan",
+   "bbox": [
+    -3.08074,
+    108.67726,
+    2.08324,
+    114.20893
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-kalimantan-selatan",
+   "region": "Kalimantan Selatan",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/kalimantan/kalimantan",
+   "bbox": [
+    -4.82781,
+    114.31068,
+    -1.36074,
+    116.57289
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-kalimantan-tengah",
+   "region": "Kalimantan Tengah",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/kalimantan/kalimantan",
+   "bbox": [
+    -3.57204,
+    110.75424,
+    0.74006,
+    115.81658
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "id-kalimantan-timur",
    "region": "Kalimantan Timur",
    "country": "Indonesia",
@@ -43575,6 +43686,750 @@
    "areas": 0,
    "note": "no reusable official open-licensed MTB route-line feed was found for East Kalimantan (Kalimantan Timur): national and provincial open-data portals and Kaltim tourism and forestry pages publish general destination descriptions, statistics and administrative layers without named MTB trail route geometry or GPX; regional GIS portals hold boundaries, roads and land cover without a trail layer; community GPX and route-sharing sites (Bikemap, AllTrails, Rutein, CariRute, astacala, DIAZ) are not official; the existing `kalimantan` record holds 12 map-only trails and 0 official trails and is not changed; HDX layers are OSM roads only; OSM map-only candidates stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
    "sourceType": "Indonesia open data and Kaltim tourism/forestry pages hold destination text, statistics and administrative layers without MTB route lines; regional GIS portals hold boundaries, roads and land cover; community GPX sites are not official; the existing kalimantan record is not changed; HDX layers are OSM roads; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-kepulauan-riau",
+   "region": "Kepulauan Riau",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -0.66172,
+    103.31479,
+    4.77237,
+    109.11394
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-lampung",
+   "region": "Lampung",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -5.93043,
+    103.60815,
+    -3.75166,
+    105.90968
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-maluku-utara",
+   "region": "Maluku Utara",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/maluku/maluku",
+   "bbox": [
+    -2.47422,
+    124.30063,
+    2.63361,
+    129.57154
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-nusa-tenggara-barat",
+   "region": "Nusa Tenggara Barat",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/nusa-tenggara/nusa-tenggara",
+   "bbox": [
+    -9.10729,
+    115.82864,
+    -8.08327,
+    119.20362
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-nusa-tenggara-timur",
+   "region": "Nusa Tenggara Timur",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/nusa-tenggara/nusa-tenggara",
+   "bbox": [
+    -10.92262,
+    118.93539,
+    -8.06959,
+    125.16236
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-papua-barat",
+   "region": "Papua Barat",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/papua/papua",
+   "bbox": [
+    -4.30071,
+    129.71485,
+    1.07591,
+    135.26511
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-riau",
+   "region": "Riau",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -1.08495,
+    100.06571,
+    2.55455,
+    103.81397
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 21 mapped trails stay map-only.",
+   "source": null,
+   "trails": 21,
+   "official": 0,
+   "mapOnly": 21,
+   "withheld": 11,
+   "areas": 1,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 21 mapped trails stay map-only.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sulawesi-barat",
+   "region": "Sulawesi Barat",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    -3.57399,
+    118.75733,
+    -0.83369,
+    119.87349
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sulawesi-selatan",
+   "region": "Sulawesi Selatan",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    -7.41692,
+    119.35279,
+    -1.83767,
+    121.83709
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sulawesi-tengah",
+   "region": "Sulawesi Tengah",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    -3.24586,
+    119.48695,
+    1.35366,
+    123.88966
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sulawesi-tenggara",
+   "region": "Sulawesi Tenggara",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    -6.02744,
+    120.86769,
+    -2.86556,
+    124.07398
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sulawesi-utara",
+   "region": "Sulawesi Utara",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sulawesi/sulawesi",
+   "bbox": [
+    0.26651,
+    123.09719,
+    5.56538,
+    127.14576
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sumatera-barat",
+   "region": "Sumatera Barat",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -3.3344,
+    98.59376,
+    0.88806,
+    101.84255
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 29,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sumatera-selatan",
+   "region": "Sumatera Selatan",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -4.94673,
+    102.06682,
+    -1.68894,
+    106.07976
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-sumatera-utara",
+   "region": "Sumatera Utara",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/sumatra/sumatra",
+   "bbox": [
+    -0.5866,
+    97.06365,
+    4.29478,
+    100.44398
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "id-yogyakarta",
+   "region": "Yogyakarta",
+   "country": "Indonesia",
+   "extract": "asia/indonesia/java/java",
+   "bbox": [
+    -8.20084,
+    110.04274,
+    -7.56006,
+    110.84356
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no reusable official open-licensed MTB route-line feed was found for these 30 Indonesian provinces: data.go.id and Ina-Geoportal/Ina-SDI download catalogues hold base maps, boundaries, roads and land cover without an MTB trail or cycling route line layer; provincial geoportals (Bali TARUBALI, Yogyakarta, Kalsel, Jabar, Jakarta and Bandung) hold administrative, transport and urban bike-lane layers, not MTB trails; Kemenparekraf's geospatial portal holds only point attractions and JADESTA lists real MTB routes (for example Agam, Palopo, Jember and Buleleng) as text or points with no geometry or open licence; KLHK SIGAP holds forestry layers under restricted dissemination and Kemenhub holds only a Jabodetabek bike-lane statistic; Jakarta and Bandung publish urban road bike lanes (Pergub 128/2019 corridors) which are not MTB trails; community GPX and route-sharing sites (Bimakan, AllTrails, Rutein, CariRute, astacala, Trailforks, MTB Project) and OSM route=mtb relations are not official; the existing `kalimantan` record (12 map-only trails, 0 official) is not changed; no Indonesia parent record exists; HDX layers are OSM roads only; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches an existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "data.go.id, Ina-Geoportal and provincial geoportals hold base maps, boundaries, roads, land cover and urban bike lanes without an MTB trail layer; Kemenparekraf/JADESTA lists MTB routes as text or points with no geometry or open licence; KLHK data are restricted; Kemenhub holds only statistics; community GPX and OSM are not official; the existing kalimantan record is not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-cavan",
+   "region": "Cavan",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.77336,
+    -8.04868,
+    54.29887,
+    -6.74829
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-cork",
+   "region": "Cork",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    51.4457,
+    -10.16283,
+    52.37923,
+    -7.8518
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 56,
+   "areas": 1,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-cork-ireland",
+   "region": "Cork (Ireland)",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    51.85215,
+    -8.5436,
+    51.92391,
+    -8.3885
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-donegal",
+   "region": "Donegal",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    54.46348,
+    -8.79776,
+    55.38638,
+    -6.93956
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-dublin",
+   "region": "Dublin",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.30963,
+    -6.37737,
+    53.423,
+    -6.14977
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-dun-laoghaire-rathdown",
+   "region": "Dún Laoghaire–Rathdown",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.19195,
+    -6.28558,
+    53.31725,
+    -6.08894
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 20,
+   "areas": 1,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-kerry",
+   "region": "Kerry",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    51.68656,
+    -10.47818,
+    52.57722,
+    -9.11817
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-kilkenny",
+   "region": "Kilkenny",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.24735,
+    -7.66823,
+    52.88819,
+    -6.91996
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-leitrim",
+   "region": "Leitrim",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.80808,
+    -8.41398,
+    54.47797,
+    -7.57532
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-limerick",
+   "region": "Limerick",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.27681,
+    -9.36254,
+    52.75507,
+    -8.15523
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 58,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-louth",
+   "region": "Louth",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.71522,
+    -6.68437,
+    54.11065,
+    -6.10729
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-monaghan",
+   "region": "Monaghan",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.90513,
+    -7.33317,
+    54.41317,
+    -6.55053
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-waterford",
+   "region": "Waterford",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    51.94457,
+    -8.14774,
+    52.35985,
+    -6.95515
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-wexford",
+   "region": "Wexford",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.12466,
+    -7.01933,
+    52.79161,
+    -6.15103
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
+  },
+  {
+   "id": "ie-wicklow",
+   "region": "Wicklow",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.6818,
+    -6.78364,
+    53.22399,
+    -5.99352
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 43,
+   "areas": 0,
+   "note": "Sport Ireland's GetIrelandActive_TrailRoutes feed (CC BY 4.0) is an official open-licensed route-line feed, but its 20 records typed Mountain Biking Trail (Wicklow 12: Ballinastoe and Belmont; Limerick 5: Ballyhoura loops; Dublin 1: Ticknock; Galway 1: Derroura; Mayo 1: Rocky Mountain Way) are already held as 20 official trails in the parent `ireland-and-northern-ireland` record (204 trails, 20 official, 3 areas) with source ie-sport-ireland-trails-mtb and are not republished; the remaining Sport Ireland Cycling Off Road records in these counties are off-road family cycles and greenways (Monaghan Raon Rothar don Chlann, Leitrim Glenfarne Demesne cycle/walk, Wicklow Avondale Family Cycle, Louth Carlingford Greenway), not MTB trails; Coillte's Recreation Information layer holds Mountain Biking segments for Wicklow, Dublin/DLR, Cork and Limerick, but its data.gov.ie entry says CC BY 4.0 while the Coillte ArcGIS item and public geoportal terms restrict use to research or private study and forbid commercial use without permission, so the licence is unresolved and the data are not used; Failte Ireland open data holds accommodation, activity and event listings with no route geometry; local authority datasets (Limerick local-area-plan cycleways, Wexford TrailsOfWexford service which returned HTTP 404) are urban cycle networks or unavailable, not MTB trails; NTA Active Travel cycle network and greenways are on-road/urban and not MTB; trails.ie is a third-party re-publisher; community GPX and OSM are not official; the parent `ireland-and-northern-ireland` record is not changed; OSM map-only candidates for these 15 counties stay map-only unless the overlap filter matches a parent or existing record at the same name and point. No map-data trails were found.",
+   "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
   },
   {
    "id": "il-hadarom",
