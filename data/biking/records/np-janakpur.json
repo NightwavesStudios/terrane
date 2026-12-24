@@ -1,0 +1,163 @@
+{
+ "regionId": "np-janakpur",
+ "region": "Janakpur",
+ "country": "Nepal",
+ "generated": "2026-12-24",
+ "bbox": [
+  26.56613,
+  85.35394,
+  28.15652,
+  86.58973
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "np-janakpur-janakpur",
+   "slug": "np-janakpur-janakpur",
+   "name": "Janakpur",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "np-janakpur-langtang-trek-trail",
+   "slug": "langtang-trek-trail",
+   "name": "Langtang Trek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Janakpur",
+   "parentAreaId": "np-janakpur-janakpur",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Janakpur, MTB scale 3, 2.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bamti Khola Bridge",
+   "parent": "Janakpur",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Devithan Road",
+   "parent": "Janakpur",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Gaamdhoka - changu buspark road",
+   "parent": "Janakpur",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Lamatar to Thakuri gaon road",
+   "parent": "Janakpur",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Maijumilan Tole",
+   "parent": "Janakpur",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Niteynath Galli",
+   "parent": "Janakpur",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sankhu Trail",
+   "parent": "Janakpur",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Taukhal-Devidadha Road",
+   "parent": "Janakpur",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chuleyamu -Khoriya Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dadathok daduwa road (Prakash)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fulbari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Helambu Trek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Odare to Bimirey Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranger Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taukhal Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 15",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "डडुवा ,झुलेटार रोड (प्रकाश)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

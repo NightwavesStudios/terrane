@@ -1,0 +1,135 @@
+{
+ "regionId": "np-lumbini",
+ "region": "Lumbini",
+ "country": "Nepal",
+ "generated": "2026-12-24",
+ "bbox": [
+  27.33094,
+  82.67389,
+  28.25851,
+  84.42599
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "np-lumbini-lumbini",
+   "slug": "np-lumbini-lumbini",
+   "name": "Lumbini",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "np-lumbini-trail-91cb327f",
+   "slug": "trail-91cb327f",
+   "name": "तिलोत्तमा तिनाउ कोरिडोर",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lumbini",
+   "parentAreaId": "np-lumbini-lumbini",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lumbini, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Jal Devi Road",
+   "parent": "Lumbini",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Jungle janey bato",
+   "parent": "Lumbini",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Naya Sadak Marg",
+   "parent": "Lumbini",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Prithivi Path",
+   "parent": "Lumbini",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Shastri Marg",
+   "parent": "Lumbini",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Way To Sarangkot",
+   "parent": "Lumbini",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Way to DDC",
+   "parent": "Lumbini",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chhapaswara Anadu Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kichanas hattiya-Bajatidada Picnic Spot Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kodi Chhapaswara Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prabhu Dham Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triveni-Balmiki",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

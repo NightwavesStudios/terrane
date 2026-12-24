@@ -1,0 +1,33 @@
+{
+ "regionId": "mx-aguascalientes",
+ "region": "Aguascalientes",
+ "country": "Mexico",
+ "generated": "2026-12-24",
+ "bbox": [
+  21.67015,
+  -102.85635,
+  22.46478,
+  -101.84543
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino Terraceria",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo del Río",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

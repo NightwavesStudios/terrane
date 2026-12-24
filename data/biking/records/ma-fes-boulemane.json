@@ -1,0 +1,78 @@
+{
+ "regionId": "ma-fes-boulemane",
+ "region": "F\u00e8s - Boulemane",
+ "country": "Morocco",
+ "generated": "2026-12-24",
+ "bbox": [
+  32.61315,
+  -5.42052,
+  34.31072,
+  -2.92612
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "ma-fes-boulemane-fes-boulemane",
+   "slug": "ma-fes-boulemane-fes-boulemane",
+   "name": "F\u00e8s - Boulemane",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ma-fes-boulemane-centre-biyadate",
+   "slug": "centre-biyadate",
+   "name": "Centre Biyadate",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "F\u00e8s - Boulemane",
+   "parentAreaId": "ma-fes-boulemane-fes-boulemane",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in F\u00e8s - Boulemane, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": []
+}

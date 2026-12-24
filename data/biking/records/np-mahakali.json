@@ -1,0 +1,91 @@
+{
+ "regionId": "np-mahakali",
+ "region": "Mahakali",
+ "country": "Nepal",
+ "generated": "2026-12-24",
+ "bbox": [
+  28.56244,
+  80.03029,
+  30.21041,
+  81.08445
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "np-mahakali-mahakali",
+   "slug": "np-mahakali-mahakali",
+   "name": "Mahakali",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "np-mahakali-trail-aaf2702d",
+   "slug": "trail-aaf2702d",
+   "name": "\u092a\u0930\u0947\u0915\u0941\u0921\u093e \u091c\u093e\u0928\u0947 \u092c\u093e\u091f\u094b",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mahakali",
+   "parentAreaId": "np-mahakali-mahakali",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mahakali, IMBA 1, 2.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Great Himalaya Trail",
+   "parent": "Mahakali",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Way to Canteen and science lab",
+   "parent": "Mahakali",
+   "lengthKm": 0.05,
+   "reason": "length"
+  }
+ ]
+}
