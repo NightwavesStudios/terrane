@@ -1,0 +1,155 @@
+{
+ "regionId": "mx-quintana-roo",
+ "region": "Quintana Roo",
+ "country": "Mexico",
+ "generated": "2026-12-24",
+ "bbox": [
+  17.88847,
+  -89.41536,
+  21.62344,
+  -86.70059
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "mx-quintana-roo-quintana-roo",
+   "slug": "mx-quintana-roo-quintana-roo",
+   "name": "Quintana Roo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "mx-quintana-roo-avenida-garriones",
+   "slug": "avenida-garriones",
+   "name": "Avenida Garriones",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Quintana Roo",
+   "parentAreaId": "mx-quintana-roo-quintana-roo",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Quintana Roo, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Calle Cherna",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Coronado",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Martillo",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Mojarra",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Robalo",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Rubia",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Calle Sierra",
+   "parent": "Quintana Roo",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevares Tulum - Coba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calle Malecón Mahahual",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino Blanco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino a Maya Eden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ciclopista a Dzitnup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El everest MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inicia Camino hacia Maya Eden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Mohosa MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Vereda Tropical",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo Kuka Beach Path",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

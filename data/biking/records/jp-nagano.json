@@ -1,0 +1,99 @@
+{
+ "regionId": "jp-nagano",
+ "region": "Nagano",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  35.18816,
+  137.32323,
+  37.01539,
+  138.7157
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "jp-nagano-nagano",
+   "slug": "jp-nagano-nagano",
+   "name": "Nagano",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "jp-nagano-trail-2056d7b1",
+   "slug": "trail-2056d7b1",
+   "name": "\u9e7f\u843d\u3061",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nagano",
+   "parentAreaId": "jp-nagano-nagano",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nagano, MTB scale 0, 1.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bluebbery Hill",
+   "parent": "Nagano",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Green Mint Shaker",
+   "parent": "Nagano",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Red Stone Rock and Roll",
+   "parent": "Nagano",
+   "lengthKm": 0.11,
+   "reason": "length"
+  }
+ ]
+}

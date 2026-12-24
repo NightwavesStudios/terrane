@@ -1,0 +1,61 @@
+{
+ "regionId": "mx-coahuila",
+ "region": "Coahuila",
+ "country": "Mexico",
+ "generated": "2026-12-24",
+ "bbox": [
+  24.56496,
+  -103.96347,
+  29.89394,
+  -99.80696
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Sendero Prolongación Morelos",
+   "parent": "Coahuila",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Virgen Maria de Guadalupe",
+   "parent": "Coahuila",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "1A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Road West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino a minas viejas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "camino al rio salinas",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

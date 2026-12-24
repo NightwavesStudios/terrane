@@ -1,0 +1,79 @@
+{
+ "regionId": "jp-shiga",
+ "region": "Shiga",
+ "country": "Japan",
+ "generated": "2026-12-24",
+ "bbox": [
+  34.77369,
+  135.74286,
+  35.67501,
+  136.44318
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [
+  {
+   "id": "jp-shiga-shiga",
+   "slug": "jp-shiga-shiga",
+   "name": "Shiga",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "jp-shiga-trail-215984b9",
+   "slug": "trail-215984b9",
+   "name": "\u5802\u524d\u6a4b",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shiga",
+   "parentAreaId": "jp-shiga-shiga",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shiga, difficulty not published, 5.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "! Danger !",
+   "parent": "Shiga",
+   "lengthKm": 0.01,
+   "reason": "length"
+  }
+ ]
+}

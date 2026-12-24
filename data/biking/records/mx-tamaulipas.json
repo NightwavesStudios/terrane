@@ -1,0 +1,49 @@
+{
+ "regionId": "mx-tamaulipas",
+ "region": "Tamaulipas",
+ "country": "Mexico",
+ "generated": "2026-12-24",
+ "bbox": [
+  22.21978,
+  -100.12559,
+  27.67012,
+  -97.13927
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-24"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Plaza del 12",
+   "parent": "Tamaulipas",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "ciclopista",
+   "parent": "Tamaulipas",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Camino Rio de los Hombres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paseo La Escondida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "park trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
