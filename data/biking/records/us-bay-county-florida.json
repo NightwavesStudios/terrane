@@ -1,0 +1,143 @@
+{
+ "regionId": "us-bay-county-florida",
+ "region": "Bay County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  29.92325,
+  -85.99422,
+  30.56759,
+  -85.38411
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 16 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-bay-county-florida-bay-county-florida",
+   "slug": "us-bay-county-florida-bay-county-florida",
+   "name": "Bay County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-bay-county-florida-palmetto",
+   "slug": "palmetto",
+   "name": "Palmetto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bay County, Florida",
+   "parentAreaId": "us-bay-county-florida-bay-county-florida",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bay County, Florida, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Power Line Road",
+   "parent": "Bay County, Florida",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Buck Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crooked Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cypress Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diamondback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dragonfly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagle Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faye and Dutch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Longleaf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marshy Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Side Camp Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tree Frog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walt Obert Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitetail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

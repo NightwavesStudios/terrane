@@ -1,0 +1,55 @@
+{
+ "regionId": "us-orleans-parish-parish-louisiana",
+ "region": "Orleans Parish Parish, Louisiana",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  29.87511,
+  -90.14007,
+  30.17528,
+  -89.63956
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Lopez Bridge",
+   "parent": "Orleans Parish Parish, Louisiana",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mandeville ADA crossing",
+   "parent": "Orleans Parish Parish, Louisiana",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rusty Rainbow",
+   "parent": "Orleans Parish Parish, Louisiana",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Canal Street Neutral Ground",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Festival Grounds Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Terrace Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "regionId": "us-charlotte-county-florida",
+ "region": "Charlotte County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  26.71499,
+  -82.35395,
+  27.03528,
+  -81.56271
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-charlotte-county-florida-charlotte-county-florida",
+   "slug": "us-charlotte-county-florida-charlotte-county-florida",
+   "name": "Charlotte County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-charlotte-county-florida-palmetto-trail",
+   "slug": "palmetto-trail",
+   "name": "Palmetto Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charlotte County, Florida",
+   "parentAreaId": "us-charlotte-county-florida-charlotte-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 8.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charlotte County, Florida, difficulty not published, 8.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-charlotte-county-florida-river-trail",
+   "slug": "river-trail",
+   "name": "River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charlotte County, Florida",
+   "parentAreaId": "us-charlotte-county-florida-charlotte-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charlotte County, Florida, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Harborwalk",
+   "parent": "Charlotte County, Florida",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "US 41 Path",
+   "parent": "Charlotte County, Florida",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Chain of Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dick Cuda Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foresman Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gordon Smith Memorial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seaboard Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slash Pine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "To Mangrove Camp",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

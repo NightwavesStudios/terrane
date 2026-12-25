@@ -1,0 +1,135 @@
+{
+ "regionId": "us-brevard-county-florida",
+ "region": "Brevard County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  27.82205,
+  -80.98293,
+  28.79123,
+  -80.45092
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-brevard-county-florida-brevard-county-florida",
+   "slug": "us-brevard-county-florida-brevard-county-florida",
+   "name": "Brevard County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-brevard-county-florida-green-trail",
+   "slug": "green-trail",
+   "name": "Green Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Brevard County, Florida",
+   "parentAreaId": "us-brevard-county-florida-brevard-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Brevard County, Florida, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Florida Trail",
+   "parent": "Brevard County, Florida",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Quarterman Trail",
+   "parent": "Brevard County, Florida",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Trail",
+   "parent": "Brevard County, Florida",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Trail Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Briar Creek Boulevard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Capron Ridge West Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-74E",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-75",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Titusville Multi-Use Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tosohatchee WMA White Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Trail East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Trail West",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

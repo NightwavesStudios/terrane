@@ -1,0 +1,651 @@
+{
+ "regionId": "us-hillsborough-county-florida",
+ "region": "Hillsborough County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  27.64638,
+  -82.65116,
+  28.17326,
+  -82.05405
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 72 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-hillsborough-county-florida-hillsborough-county-florida",
+   "slug": "us-hillsborough-county-florida-hillsborough-county-florida",
+   "name": "Hillsborough County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-hillsborough-county-florida-palmetto",
+   "slug": "palmetto",
+   "name": "Palmetto",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hillsborough County, Florida",
+   "parentAreaId": "us-hillsborough-county-florida-hillsborough-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hillsborough County, Florida, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-hillsborough-county-florida-sinkhole",
+   "slug": "sinkhole",
+   "name": "Sinkhole",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hillsborough County, Florida",
+   "parentAreaId": "us-hillsborough-county-florida-hillsborough-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hillsborough County, Florida, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-hillsborough-county-florida-connector",
+   "slug": "connector",
+   "name": "connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hillsborough County, Florida",
+   "parentAreaId": "us-hillsborough-county-florida-hillsborough-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hillsborough County, Florida, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alderman Ford Park Trail",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Baby Nessie",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bridges Bypass",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chaos",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Climb to Vista Ridge",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Derailed",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "East Meadow branch",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Frankenstairs",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Gnarly Loop",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Interpretive Trail 2",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Lower West Meadow",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Main 14",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Max G's",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Meadows Edge",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Nemesis",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "North Creek Connector",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "OAF",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "OMG",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "One Way Ticket",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Pandemonium 2",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Pandemonium 3",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Razorback",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rick Garden",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Garden Bailout",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Garden multi use",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rollercoaster Access",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Scorpion",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Serpent",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sheriffs Posse Ranch Road",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Spiderberm Access",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "The Big Drop",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "The Plunge",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "The Spur",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Thunder Ridge",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "To Loch Ness",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Trout Creek Trail",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Turtle Two Track",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Vista Ridge",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Whoops",
+   "parent": "Hillsborough County, Florida",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alderman's Ford Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bald Cypress Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bayshore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buzzard Bay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enchanted",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eubanks Parkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gadsden Park Pedestrian/Bike Trail Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garden Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gator Bait",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gator Pit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gatorback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golf Cart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grandpa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravitron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heart Break Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Rivers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inception",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Interpretive Trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-112",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loch Ness",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Meadow Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magic Island",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main (Entrance)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main 15",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Misery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moonscape",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North (Red) Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Abyss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Bay Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northeast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northwest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pandemonium 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panther",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piglet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rabbit Ears",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Randy's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollercoaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollercoaster (South)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sand Pine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandpine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sasquatch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheriffs Posse Ranch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidewinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Abyss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southeast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southwest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spiderberm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spitfire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squiggy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "StarDust",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swamp Thing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Techno Pig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Sister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper West Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilderness Park Main (20-24)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilderness Park Main (25-47)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilderness Park Main (4-19)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

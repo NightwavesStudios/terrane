@@ -1,0 +1,131 @@
+{
+ "regionId": "us-palm-beach-county-florida",
+ "region": "Palm Beach County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  26.3242,
+  -80.88611,
+  26.97321,
+  -80.03238
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-palm-beach-county-florida-palm-beach-county-florida",
+   "slug": "us-palm-beach-county-florida-palm-beach-county-florida",
+   "name": "Palm Beach County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-palm-beach-county-florida-eagle-trail",
+   "slug": "eagle-trail",
+   "name": "Eagle Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Palm Beach County, Florida",
+   "parentAreaId": "us-palm-beach-county-florida-palm-beach-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Palm Beach County, Florida, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bryant Park Paved Roads",
+   "parent": "Palm Beach County, Florida",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "El Rio Trail",
+   "parent": "Palm Beach County, Florida",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "L-36",
+   "parent": "Palm Beach County, Florida",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bryant Park Paved Paths",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "F Road Recreational Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hog Hammock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-20",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-39",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-40",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L-7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Owahee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promontory Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

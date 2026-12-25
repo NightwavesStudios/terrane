@@ -1,0 +1,129 @@
+{
+ "regionId": "us-manatee-county-florida",
+ "region": "Manatee County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  27.20776,
+  -82.73253,
+  27.65005,
+  -82.05435
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-manatee-county-florida-manatee-county-florida",
+   "slug": "us-manatee-county-florida-manatee-county-florida",
+   "name": "Manatee County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-manatee-county-florida-fort-de-soto-recreational-trail",
+   "slug": "fort-de-soto-recreational-trail",
+   "name": "Fort De Soto Recreational Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Manatee County, Florida",
+   "parentAreaId": "us-manatee-county-florida-manatee-county-florida",
+   "routes": [
+    "Fort De Soto Recreational Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Manatee County, Florida, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Fort DeSoto Recreational Trail",
+   "parent": "Manatee County, Florida",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Leffis Key Overlook Path",
+   "parent": "Manatee County, Florida",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Leffis Key Pier Path",
+   "parent": "Manatee County, Florida",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Neal footpath",
+   "parent": "Manatee County, Florida",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Overlook Spots",
+   "parent": "Manatee County, Florida",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "All Weather Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heron Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leffis Key Foot Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Railroad Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Bug Slough Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
