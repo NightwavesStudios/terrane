@@ -1,0 +1,65 @@
+{
+ "regionId": "us-andrew-county-missouri",
+ "region": "Andrew County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  39.8196,
+  -95.05232,
+  40.12877,
+  -94.60281
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camp Road Loop",
+   "parent": "Andrew County, Missouri",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "No' Flow",
+   "parent": "Andrew County, Missouri",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Virgin Rocks",
+   "parent": "Andrew County, Missouri",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Wawa",
+   "parent": "Andrew County, Missouri",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Area Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lanowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Multi-Use Trail A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Multi-Use Trail B",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

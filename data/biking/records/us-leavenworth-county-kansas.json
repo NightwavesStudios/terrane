@@ -1,0 +1,153 @@
+{
+ "regionId": "us-leavenworth-county-kansas",
+ "region": "Leavenworth County, Kansas",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  38.96406,
+  -95.18796,
+  39.41995,
+  -94.81064
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 14 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-leavenworth-county-kansas-leavenworth-county-kansas",
+   "slug": "us-leavenworth-county-kansas-leavenworth-county-kansas",
+   "name": "Leavenworth County, Kansas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-leavenworth-county-kansas-red-valleys",
+   "slug": "red-valleys",
+   "name": "Red Valleys",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Leavenworth County, Kansas",
+   "parentAreaId": "us-leavenworth-county-kansas-leavenworth-county-kansas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Leavenworth County, Kansas, MTB scale 2, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alternate Path",
+   "parent": "Leavenworth County, Kansas",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Gary L. Haller Trail;Mill Creek Trail",
+   "parent": "Leavenworth County, Kansas",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lawrence River Trail Connector",
+   "parent": "Leavenworth County, Kansas",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Charcoal Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Country Running Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emerald Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunt Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indigo Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lawrence River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missouri River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mud Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rialto Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rose Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Creek Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Loop Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

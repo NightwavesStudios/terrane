@@ -1,0 +1,63 @@
+{
+ "regionId": "us-platte-county-missouri",
+ "region": "Platte County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  39.14434,
+  -95.09882,
+  39.53202,
+  -94.60009
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "1889 Half Pint",
+   "parent": "Platte County, Missouri",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Mud Alternate",
+   "parent": "Platte County, Missouri",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "The Rabbit Hole",
+   "parent": "Platte County, Missouri",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Donkey Conk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Legends Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missouri River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Glades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Lowdown",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
