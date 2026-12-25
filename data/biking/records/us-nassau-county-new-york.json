@@ -1,0 +1,239 @@
+{
+ "regionId": "us-nassau-county-new-york",
+ "region": "Nassau County, New York",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  40.57509,
+  -73.77142,
+  40.9176,
+  -73.42144
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 13 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-nassau-county-new-york-nassau-county-new-york",
+   "slug": "us-nassau-county-new-york-nassau-county-new-york",
+   "name": "Nassau County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-nassau-county-new-york-imba",
+   "slug": "imba",
+   "name": "IMBA",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nassau County, New York",
+   "parentAreaId": "us-nassau-county-new-york-nassau-county-new-york",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nassau County, New York, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Beach 13th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 17th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 19th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 24th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 25th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 26th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 27th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 28th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 29th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 30th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 32nd Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 35th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Beach 38th Street",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Boomerang",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Iguana",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Nassau/Suffolk Greenbelt Trail",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Red Trail",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Trail",
+   "parent": "Nassau County, New York",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boardwalk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CLIMB Black Trail \"Orange Blazes\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CLIMB Black Trail \"Pink Blazes\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CLIMB Black Trail \"Purple Blazes\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CLIMB Blue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CLIMB Green Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CLIMB Red Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Central Branch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Climb Blue MB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Climb/Greenbelt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teepee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thrilla",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

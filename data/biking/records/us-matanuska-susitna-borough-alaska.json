@@ -1,0 +1,469 @@
+{
+ "regionId": "us-matanuska-susitna-borough-alaska",
+ "region": "Matanuska-Susitna Borough, Alaska",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  61.19424,
+  -153.00511,
+  63.48291,
+  -146.42522
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 47 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-matanuska-susitna-borough-alaska-apunp",
+   "slug": "us-matanuska-susitna-borough-alaska-apunp",
+   "name": "APUNP",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-matanuska-susitna-borough-alaska-matanuska-susitna-borough-alaska",
+   "slug": "us-matanuska-susitna-borough-alaska-matanuska-susitna-borough-alaska",
+   "name": "Matanuska-Susitna Borough, Alaska",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-matanuska-susitna-borough-alaska-apu-singletrack",
+   "slug": "apu-singletrack",
+   "name": "APU Singletrack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "APUNP",
+   "parentAreaId": "us-matanuska-susitna-borough-alaska-apunp",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in APUNP, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-matanuska-susitna-borough-alaska-powerline",
+   "slug": "powerline",
+   "name": "Powerline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Matanuska-Susitna Borough, Alaska",
+   "parentAreaId": "us-matanuska-susitna-borough-alaska-matanuska-susitna-borough-alaska",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Matanuska-Susitna Borough, Alaska, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "APU Singletrack",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Amanita",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Amanita/Puffball",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Arboretum Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Arboretum Loop Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Campus Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Campus Middle Trail",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chester Creek Connector",
+   "parent": "APUNP",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chester Creek Trail",
+   "parent": "APUNP",
+   "lengthKm": 1.24,
+   "reason": "same name as Matanuska-Susitna Borough, Alaska"
+  },
+  {
+   "name": "Circle Junction",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Clamaka",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Deshka Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Edmonds Lake 2.5k",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Glenn Massay Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Gnarski Outer",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Iditarod National Historic Trail",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 97.35,
+   "reason": "length"
+  },
+  {
+   "name": "Mirror Lake Entrance Trail",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Puffball",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Rabbit Field Trail",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Serenity Hut Trail",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ship Creek Trail connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "The Bench",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "The Hook",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Valley Pathways Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Valley Thrash",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Victor-Long Lake Connector",
+   "parent": "Matanuska-Susitna Borough, Alaska",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "APU Ski Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albert Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arboretum Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bashful Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bearberry Bluff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bearbottom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birthday Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bog Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campus Upper Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chester Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "College Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Edmonds Lake Winter Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eklutna Lakeside ATV Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eklutna Lakeside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fiddlehead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Field of Dreams",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fireweed",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flat Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Four Seasons Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnarski n' Hucks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hillside Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hilly Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hilly Loop Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hot Tamale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jacobs Ladder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Julies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kangaroo Court Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kin-Win Trailhead Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larkspur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Lake Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Eagle River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirror Lake Winter Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monk's Hood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mushroom Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Cat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Lake Rd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RJSP Walking Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Return to Sender",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rootbear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "School Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Togowoods Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tony Knowles Coastal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Victor Lake Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willpower",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,1516 @@
+{
+ "regionId": "us-washington-county-utah",
+ "region": "Washington County, Utah",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  37.00237,
+  -114.04048,
+  37.61837,
+  -112.89935
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 215 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-washington-county-utah-green-valley",
+   "slug": "us-washington-county-utah-green-valley",
+   "name": "Green Valley",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-washington-county-utah-hurricane-cliffs",
+   "slug": "us-washington-county-utah-hurricane-cliffs",
+   "name": "Hurricane Cliffs",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-washington-county-utah-washington-county-utah",
+   "slug": "us-washington-county-utah-washington-county-utah",
+   "name": "Washington County, Utah",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 5,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-washington-county-utah-blowhard-trail",
+   "slug": "blowhard-trail",
+   "name": "Blowhard Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washington County, Utah",
+   "parentAreaId": "us-washington-county-utah-washington-county-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washington County, Utah, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-box-car",
+   "slug": "box-car",
+   "name": "Box Car",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "us-washington-county-utah-hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 2, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-canal-trail",
+   "slug": "canal-trail",
+   "name": "Canal Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washington County, Utah",
+   "parentAreaId": "us-washington-county-utah-washington-county-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washington County, Utah, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-connector",
+   "slug": "connector",
+   "name": "Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Green Valley",
+   "parentAreaId": "us-washington-county-utah-green-valley",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Green Valley, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-cottontail",
+   "slug": "cottontail",
+   "name": "Cottontail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washington County, Utah",
+   "parentAreaId": "us-washington-county-utah-washington-county-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washington County, Utah, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-magic-carpet",
+   "slug": "magic-carpet",
+   "name": "Magic Carpet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washington County, Utah",
+   "parentAreaId": "us-washington-county-utah-washington-county-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washington County, Utah, MTB scale 4, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-mine-shaft",
+   "slug": "mine-shaft",
+   "name": "Mine Shaft",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washington County, Utah",
+   "parentAreaId": "us-washington-county-utah-washington-county-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washington County, Utah, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washington-county-utah-steak-knife",
+   "slug": "steak-knife",
+   "name": "Steak Knife",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hurricane Cliffs",
+   "parentAreaId": "us-washington-county-utah-hurricane-cliffs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hurricane Cliffs, IMBA 2, 3.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Adams",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Adit Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Barrel Connector",
+   "parent": "Green Valley",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Barrel Road",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Bearclaw Poppy (Three Fingers of Death)",
+   "parent": "Green Valley",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Bearclaw Poppy Access",
+   "parent": "Green Valley",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bearclaw Poppy Trail Access",
+   "parent": "Green Valley",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Beginner/Intermediate Dirt Jump Track",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Bracken's Loop",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Church Rocks Playground",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Climb Out",
+   "parent": "Green Valley",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Cliffrose Trail System",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Guacamole",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Cove Wash West Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Dead Ringer",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Elusion",
+   "parent": "Santa Clara River Reserve",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Flicker",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Fort Pearce Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "GV Race",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.36,
+   "reason": "same name as Green Valley"
+  },
+  {
+   "name": "Gila",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Gould Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Green Valley Access",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.74,
+   "reason": "same name as Green Valley"
+  },
+  {
+   "name": "Grubstake Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Intermediate Skills Loop",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Intermediate/Advanced Pump Track",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "JEM/Carne Asada Connector Trail",
+   "parent": "Hurricane Cliffs",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Kid's Pump Track",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Kids Skills Loop",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ledges",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Lemon Drop Trail",
+   "parent": "Gooseberry Mesa",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Mano Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "McMullin",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Metate Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "North Rim Cnnector Trail",
+   "parent": "Gooseberry Mesa",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Overpass",
+   "parent": "Iron Hills Trail System",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Parking Lot Connector Trail",
+   "parent": "Grafton Mesa",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pioneer Rim Alt",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Pushing Tin Alt",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Quail Creek Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 1.7,
+   "reason": "same name as Boy Scout Trails"
+  },
+  {
+   "name": "Return to Zen",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rim Rock Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 1.27,
+   "reason": "same name as Santa Clara River Reserve"
+  },
+  {
+   "name": "Roundabout Access Trail",
+   "parent": "Iron Hills Trail System",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "School Yard Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Shortcut",
+   "parent": "Green Valley",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Sidewinder",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.4,
+   "reason": "same name as Santa Clara River Reserve"
+  },
+  {
+   "name": "Silver Mine Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "South Rim Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Stucki Gap",
+   "parent": "Green Valley",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "The Art of Motorcycle Maintenance",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tuacahn Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "U'Waiv Trail",
+   "parent": "Santa Clara River Reserve",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Wash",
+   "parent": "Boy Scout Trails",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "West Canyon Road",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Zen Connector",
+   "parent": "Green Valley",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Zen Summit",
+   "parent": "Green Valley",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Zen Trail",
+   "parent": "Washington County, Utah",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Adventure Scout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alger Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anasazi Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banded Hills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrel Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrel Roll Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrel Wash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Basalt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baseline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bearclaw Poppy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bearclaw Poppy Uphill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beck Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beginner Gravity Skills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Knolls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bloomington Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Barrel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bowls and Ledges Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boy Scout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boy Scout Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brackens Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Broken Mesa Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bullwinkle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bupstarch Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cactus Cliff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carne Asada Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "China Wash Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cholla Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chub Trace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chuckwalla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Church Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "City Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "City Creek Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Claim Jumper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clavicle Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Confluence Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Confluence View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coral Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cordura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cottonwood Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cove Wash Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cove Wash East Alt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cryptobionic Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cub Scout Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cub Scout Upper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Curley Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead Ringer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Desert Canyons Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dig It Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dino Cliffs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dino Cliffs Dry Fall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Robber Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drop In Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dry Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dry Wash Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duncan Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Reef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fazed Out Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fishhook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flying Monkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GV Race",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gander Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gardner Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gecko",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Get It Together Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goat Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goomba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goosebumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gould Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goulds Rim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grafton Mesa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grafton Wash Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grapevine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravity Jump Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Valley Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Valley Bench Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Valley Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guacamole Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guacamole West Link Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halfway Wash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hell Hole Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Grade Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Plains Drifter Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Historic Babylon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HoJ Wash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hollowpoint Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holy Guacamole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hurricane Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ice House Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ice House Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JEM Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jeezy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juniper On The Rocks Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Just My Pinyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kentucky Lucky Chicken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Verkin Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeside East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lange's Dugway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lazy Money Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leeds Reef Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lime With A Twist Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Purgatory",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Graveyard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Margarita Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mario World",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mary Bonner Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meanderthon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mega Zen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middleton Wash Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montezuma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "More Cowbell Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "More Money Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moto Out 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moto Out 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mustang Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NICA Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navajo Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ninja Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nung’wu Poa (Paiute) Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nung’wu Poa (Paiute) Trail - East Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nung’wu Poa (Paiute) Trail - Phase 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nung’wu Poa (Paiute) Trail - West Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Owen's Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PJ Party Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradise Rim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pigs in Space Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pillow Fight Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pioneer Hills",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pioneer Rim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Playground",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Playground TG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power Wash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Practice Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Precipice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prospector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pump and Bump Skills Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pushing Tin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pushing Tin Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quail Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quail Look Overlook",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quick Draw Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rally Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reach Around Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Reef East Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Ramble Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Reaper Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Runner Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock House Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock n Roll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rooster Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rowe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rusty Cliffs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rythm Blues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rythm Blues - Upper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Santa Clara River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Sauce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Show Me the Money Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidewinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siler Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snake Pit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Canal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stucki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stucki Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stucki Cutoff Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stucki Snakepit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stucki Spine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stucki Spring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T-Bone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tava'atsi Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tempi'po'op Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Temple Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Art of Motorcycle Maintenance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Falls Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Time Warp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tipple Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toquerville Twister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tortoise Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 31040",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turtle Wall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twist & Shout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Undisclosed Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uno Mas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Graveyard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Varsity Scout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virgin River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virgin River Trail South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Cinder Knoll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Reef Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winchester Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windmill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wire Mesa Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Extended Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Knolls Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zen Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

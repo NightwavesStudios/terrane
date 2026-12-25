@@ -1,0 +1,69 @@
+{
+ "regionId": "us-aleutians-west-census-area-alaska",
+ "region": "Aleutians West Census Area, Alaska",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  51.2154,
+  -179.1435,
+  57.25039,
+  179.78093
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Beach Spur Trail",
+   "parent": "Aleutians West Census Area, Alaska",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Trail - Cascade Creek Access",
+   "parent": "Aleutians West Census Area, Alaska",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "River View Trail",
+   "parent": "Aleutians West Census Area, Alaska",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Totem Trail",
+   "parent": "Aleutians West Census Area, Alaska",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Mount Verstovia Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Russian Memorial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sitka Cross Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starrigavan Multi-Use Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Totem Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

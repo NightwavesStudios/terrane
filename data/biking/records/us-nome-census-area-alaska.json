@@ -1,0 +1,81 @@
+{
+ "regionId": "us-nome-census-area-alaska",
+ "region": "Nome Census Area, Alaska",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  62.94522,
+  -171.85289,
+  66.59213,
+  -159.37937
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-nome-census-area-alaska-nome-census-area-alaska",
+   "slug": "us-nome-census-area-alaska-nome-census-area-alaska",
+   "name": "Nome Census Area, Alaska",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-nome-census-area-alaska-iditarod-national-historic-trail",
+   "slug": "iditarod-national-historic-trail",
+   "name": "Iditarod National Historic Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nome Census Area, Alaska",
+   "parentAreaId": "us-nome-census-area-alaska-nome-census-area-alaska",
+   "routes": [
+    "Iditarod National Historic Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 38.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nome Census Area, Alaska, difficulty not published, 38.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Kaltag Portage Trail",
+   "parent": "Nome Census Area, Alaska",
+   "lengthKm": 65.75,
+   "reason": "length"
+  }
+ ]
+}

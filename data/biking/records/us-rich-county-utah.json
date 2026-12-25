@@ -1,0 +1,113 @@
+{
+ "regionId": "us-rich-county-utah",
+ "region": "Rich County, Utah",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  41.14264,
+  -111.51088,
+  41.99988,
+  -111.05002
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-rich-county-utah-rich-county-utah",
+   "slug": "us-rich-county-utah-rich-county-utah",
+   "name": "Rich County, Utah",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-rich-county-utah-peter-sinks-road",
+   "slug": "peter-sinks-road",
+   "name": "Peter Sinks Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rich County, Utah",
+   "parentAreaId": "us-rich-county-utah-rich-county-utah",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Rich County, Utah, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bear Lake Legacy Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Spring Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bountiful Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cave Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hatch Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silvia Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silvia Powerline Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silvia Powerline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Pine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

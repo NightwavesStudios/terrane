@@ -1,0 +1,57 @@
+{
+ "regionId": "us-maui-county-hawaii",
+ "region": "Maui County, Hawaii",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  20.50471,
+  -157.30427,
+  21.22188,
+  -155.97955
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Secret Trail",
+   "parent": "Maui County, Hawaii",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Waikoloa Road",
+   "parent": "Maui County, Hawaii",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Kahakapao Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tweener Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waipoli Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

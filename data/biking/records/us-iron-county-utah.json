@@ -1,0 +1,559 @@
+{
+ "regionId": "us-iron-county-utah",
+ "region": "Iron County, Utah",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  37.47407,
+  -114.04075,
+  38.1492,
+  -112.46695
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 90 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-iron-county-utah-three-peaks-trail-system",
+   "slug": "us-iron-county-utah-three-peaks-trail-system",
+   "name": "Three Peaks Trail System",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-iron-county-utah-race-loop",
+   "slug": "race-loop",
+   "name": "Race Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Three Peaks Trail System",
+   "parentAreaId": "us-iron-county-utah-three-peaks-trail-system",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Three Peaks Trail System, IMBA 1, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Color Flow",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.4,
+   "reason": "same name as Brian Head Resort"
+  },
+  {
+   "name": "Electric Avenue Access Trail",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Henderickson Lake Trail",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Junior Giants Trail",
+   "parent": "Iron Hills Trail System",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Land of the Giants Trail",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Lil' Gritty Bypass",
+   "parent": "Brian Head Resort",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lodge Trail",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Lil' Gritty",
+   "parent": "Brian Head Resort",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Malicious Woods",
+   "parent": "Brian Head Resort",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Marathon Trail",
+   "parent": "Brian Head Resort",
+   "lengthKm": 2.45,
+   "reason": "same name as Iron County, Utah"
+  },
+  {
+   "name": "Megawatt Access Trail",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Orange Fork Connector",
+   "parent": "Three Peaks Trail System",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Overpass",
+   "parent": "Iron Hills Trail System",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Roundabout Access Trail",
+   "parent": "Iron Hills Trail System",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Spring Circle",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Thor's Hideout Loop",
+   "parent": "Thunderbird Canyons Trail System",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Timberline Exit",
+   "parent": "Brian Head Resort",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Town Trail",
+   "parent": "Iron County, Utah",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Whales Connect",
+   "parent": "Three Peaks Trail System",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Z-Line Connector",
+   "parent": "Brian Head Resort",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "13th Hole Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Meadows Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Hole Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black OPs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blowhard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boneyard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Dash Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breaks Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "C-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clear Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Color Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crystal Springs Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crystal Springs Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dark Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descender",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duncan Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Earl's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Electric Avenue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elevate Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Four Loco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghost Flats Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grissender",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highlands",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hump Back",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iron Giants Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumbled Jonah",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lava Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lava Link Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Left Fork Bunker Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lightning Switch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Creek Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Glitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost World",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lowder Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Glitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Timberline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lychen It Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mace's Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marathon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Megawatt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moby Dick",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navajo Lake Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navajo Lake Loop Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navajo Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navajo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Color Country",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orange Fork Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outer Limits Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outlaw Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradise DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petrified Whales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Practice Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Race Course Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Razorback Wash Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Razorback West Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Right Fork Bunker Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Side Hustle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidney Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southview Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruces Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnyside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweat Pea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tank's Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thor's Hideout Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thor's Hideout Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thor's Lookout Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Peaks Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Peaks Technical",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timber Glitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timberline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timberline Upper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toombstone Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turnpike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twilight Zone Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Ghost Flats Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Lil' Gritty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valhalla Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virgin River Rim Trail - Cascade Falls to Te-Ah Campground",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virgin River Rim Trail - Strawberry Point to Cascade Falls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virgin River Rim Trail - Te-Ah Campground to Woods Ranch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vista and Marathon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildflower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YES Please",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YES Sir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sYdewindErS",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
