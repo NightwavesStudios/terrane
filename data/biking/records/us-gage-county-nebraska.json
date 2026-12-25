@@ -1,0 +1,33 @@
+{
+ "regionId": "us-gage-county-nebraska",
+ "region": "Gage County, Nebraska",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  40.0001,
+  -96.9164,
+  40.52381,
+  -96.46363
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Blue River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chief Standing Bear Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

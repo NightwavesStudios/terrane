@@ -4324,3 +4324,30 @@ Withheld entries this batch, split by reason: **duplicates 14, under 0.35 km 7, 
 Totals after batch 161 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **130,051 published trails** (10,273 official, 119,778 map-only), **2,197 riding areas**, **241,702 withheld**, **5,413 sources**, **307,938.9 km**. Queue: **8,119 regions — 5,516 done, 0 failed, 2,603 queued**. `npm run validate:biking` passed 41 checks; `npm run biking:build` and `npm run build` passed. The queue has 2,603 regions left, so it is above 30 and needs no refill.
 
 The crawl finished at 11:32 UTC and the harvest and all three gates completed at 11:33 UTC, before the 12:11 UTC idle hour opened (remote `main` was idle since 11:11 UTC). The commit and single push were held and made at 12:11 UTC, after the idle hour opened.
+## Batch 162: the next 45 US admin-2 counties and county equivalents — Kansas, Nebraska, Oklahoma and Texas
+
+Remote `main` at the start was `2c6c8817` (this chat's own batch 161 push at 12:11 UTC), so the idle hour opened at 13:11 UTC.
+
+Batch work: the next 45 queued entries of the queue in order, from `us-marshall-county-kansas` to `us-bowie-county-texas`: Kansas 9 (Marshall, Washington, Republic, Jewell, Smith, Phillips, Norton, Decatur, Rawlins), Nebraska 10 (Gage, Jefferson, Thayer, Nuckolls, Webster, Franklin, Harlan, Furnas, Red Willow, Hitchcock), Oklahoma 12 (Cimarron, Beaver, Texas, Harmon, Beckham, Roger Mills, Ellis, Jackson, Tillman, Cotton, Jefferson, McCurtain) and Texas 14 (Sherman, Ochiltree, Hansford, Lipscomb, Childress, Collingsworth, Wheeler, Hemphill, Hardeman, Wilbarger, Wichita, Clay, Montague, Bowie). The queue next continues at `us-red-river-county-texas` (2,558 still queued). Existing records were not changed; nothing from the US country record, the parent state records (`us-kansas`, `us-nebraska`, `us-oklahoma`, `us-texas`) or any existing entry record was republished.
+
+Official checks:
+- **United States (`us`, 45 counties)** — no county-level official open-licensed MTB route-line feed was found for these counties. They sit inside the US state records already crawled in earlier batches, and those parent state records hold the mapped trails and official feeds: `us-kansas` (188 map-only), `us-nebraska` (83 trails, 7 official from `ne-platte-river-mtb`), `us-oklahoma` (99 trails, 4 official from `us-ok-lake-mcmurtry-trails`) and `us-texas` (699 map-only). The state trail layers give no named open route-line dataset and mark bicycle permission only under custom terms. Those parent official feeds and parent trails are not republished into counties, so the 45 entries stay map-only. County and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed. OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point. No duplicate slugs. The extract guard and all filters are unchanged.
+
+Before the crawl, each queued entry's extract path was checked against its box with the 4 Geofabrik `.poly` files: `kansas`, `nebraska`, `oklahoma` and `texas`. The 30×30 grid check found every region inside its extract polygon: `checked 45 BAD 0`; no extract path needed a fix.
+
+The crawl started at 12:12 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart. It finished **45/45 with 0 failed** at 13:14 UTC and deleted 1,125 MB of extracts (Kansas 119 MB, Nebraska 102 MB, Oklahoma 172 MB, Texas 733 MB; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 162 adds **0 published trails, 0 riding areas and 45 official-check sources**, across 0 regions; all 45 entries had no new trail because their candidates duplicate the parent state records or are under 0.35 km:
+- Kansas, Nebraska, Oklahoma and Texas: no new trail; all candidates duplicate the parent state records or are under 0.35 km.
+No duplicate slug exists within any region. No official trail was added: the official state-level trails stay only in the parent state records.
+
+The overlap filter withheld **16** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): Marshall 12, Gage 2, Jackson 1 and Hardeman 1. All match the parent state records or trails already kept in the same batch at the same name and point, as expected for counties inside those states. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 16, under 0.35 km 3, other reasons 0** (19 in total):
+- Duplicates (16): as listed above.
+- Under 0.35 km (3): Marshall 3.
+- Other (0): none this batch.
+
+Totals after batch 162 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **130,051 published trails** (10,273 official, 119,778 map-only), **2,197 riding areas**, **241,721 withheld**, **5,458 sources**, **307,938.9 km**. Queue: **8,119 regions — 5,561 done, 0 failed, 2,558 queued**. `npm run validate:biking` passed 41 checks; `npm run biking:build` and `npm run build` passed. The queue has 2,558 regions left, so it is above 30 and needs no refill.
+
+The crawl finished at 13:14 UTC and the harvest and all three gates completed at 13:16 UTC, after the 13:11 UTC idle hour opened (remote `main` was idle since 12:11 UTC). The commit and single push were made at 13:16 UTC.
