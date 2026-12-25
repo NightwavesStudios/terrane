@@ -1,0 +1,87 @@
+{
+ "regionId": "us-mckenzie-county-north-dakota",
+ "region": "McKenzie County, North Dakota",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  47.32838,
+  -104.04626,
+  48.16291,
+  -102.55964
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-mckenzie-county-north-dakota-mckenzie-county-north-dakota",
+   "slug": "us-mckenzie-county-north-dakota-mckenzie-county-north-dakota",
+   "name": "McKenzie County, North Dakota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-mckenzie-county-north-dakota-maah-daah-hey-trail",
+   "slug": "maah-daah-hey-trail",
+   "name": "Maah Daah Hey Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "McKenzie County, North Dakota",
+   "parentAreaId": "us-mckenzie-county-north-dakota-mckenzie-county-north-dakota",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in McKenzie County, North Dakota, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Wolf Trail",
+   "parent": "McKenzie County, North Dakota",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Long X Divide Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long X Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

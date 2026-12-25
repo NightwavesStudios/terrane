@@ -1,0 +1,77 @@
+{
+ "regionId": "us-richland-county-north-dakota",
+ "region": "Richland County, North Dakota",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  45.94175,
+  -97.28049,
+  46.64227,
+  -96.55634
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-richland-county-north-dakota-richland-county-north-dakota",
+   "slug": "us-richland-county-north-dakota-richland-county-north-dakota",
+   "name": "Richland County, North Dakota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-richland-county-north-dakota-north-country-national-scenic-trail",
+   "slug": "north-country-national-scenic-trail",
+   "name": "North Country National Scenic Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Richland County, North Dakota",
+   "parentAreaId": "us-richland-county-north-dakota-richland-county-north-dakota",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Richland County, North Dakota, difficulty not published, 9.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Hankinson Hills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
