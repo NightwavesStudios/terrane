@@ -1,0 +1,115 @@
+{
+ "regionId": "us-logan-county-colorado",
+ "region": "Logan County, Colorado",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  40.43529,
+  -103.58184,
+  40.99974,
+  -102.65087
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-logan-county-colorado-logan-county-colorado",
+   "slug": "us-logan-county-colorado-logan-county-colorado",
+   "name": "Logan County, Colorado",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-logan-county-colorado-dam-trail",
+   "slug": "dam-trail",
+   "name": "Dam Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Logan County, Colorado",
+   "parentAreaId": "us-logan-county-colorado-logan-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Logan County, Colorado, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Amphitheater Trail",
+   "parent": "Logan County, Colorado",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Balanced Rock Trail",
+   "parent": "Logan County, Colorado",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chimney View Trail",
+   "parent": "Logan County, Colorado",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Shooting Star Trail",
+   "parent": "Logan County, Colorado",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Swim Beach Trail",
+   "parent": "Logan County, Colorado",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Inlet Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Shoreline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunset Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
