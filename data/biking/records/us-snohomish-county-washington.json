@@ -1,0 +1,824 @@
+{
+ "regionId": "us-snohomish-county-washington",
+ "region": "Snohomish County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  47.77528,
+  -122.40612,
+  48.29853,
+  -120.9062
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 77 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-snohomish-county-washington-lord-hill-regional-park",
+   "slug": "us-snohomish-county-washington-lord-hill-regional-park",
+   "name": "Lord Hill Regional Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-snohomish-county-washington-paradise-valley-conservation-area",
+   "slug": "us-snohomish-county-washington-paradise-valley-conservation-area",
+   "name": "Paradise Valley Conservation Area",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-snohomish-county-washington-snohomish-county-washington",
+   "slug": "us-snohomish-county-washington-snohomish-county-washington",
+   "name": "Snohomish County, Washington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-snohomish-county-washington-loop-trail",
+   "slug": "loop-trail",
+   "name": "Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lord Hill Regional Park",
+   "parentAreaId": "us-snohomish-county-washington-lord-hill-regional-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lord Hill Regional Park, IMBA 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-snohomish-county-washington-north-creek-trail",
+   "slug": "north-creek-trail",
+   "name": "North Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Snohomish County, Washington",
+   "parentAreaId": "us-snohomish-county-washington-snohomish-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Snohomish County, Washington, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-snohomish-county-washington-pipeline-trail",
+   "slug": "pipeline-trail",
+   "name": "Pipeline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lord Hill Regional Park",
+   "parentAreaId": "us-snohomish-county-washington-lord-hill-regional-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 2.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lord Hill Regional Park, IMBA 1, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-snohomish-county-washington-quarry-trail",
+   "slug": "quarry-trail",
+   "name": "Quarry Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lord Hill Regional Park",
+   "parentAreaId": "us-snohomish-county-washington-lord-hill-regional-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lord Hill Regional Park, IMBA 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-snohomish-county-washington-two-trees-trail",
+   "slug": "two-trees-trail",
+   "name": "Two Trees Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Paradise Valley Conservation Area",
+   "parentAreaId": "us-snohomish-county-washington-paradise-valley-conservation-area",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Paradise Valley Conservation Area, MTB scale 3, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "105th Exit",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Beaver Lake Trail",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Bike Park",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Cedar Loop Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Crosscut",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Cruiser",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dawn of Spring",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ewe Tube",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Fallen Forest",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Faller",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Family Guy",
+   "parent": "Japanese Gulch",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Flowdeneye",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hooktender",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Huckberry Hits",
+   "parent": "Japanese Gulch",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Japanese Gulch Trail",
+   "parent": "Japanese Gulch",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Logger",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Groovy",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Loki",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Meridian Avenue South",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Old Rooty Route",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pipeline Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Poodle Dog Pass Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Private",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Red Hill Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rocket 88",
+   "parent": "Japanese Gulch",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Scaler",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Shell Creek Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Skid Row",
+   "parent": "Japanese Gulch",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sky Valley Lower Loop",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Slash",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Stossel Creek Road Northeast",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Structural Limit",
+   "parent": "Japanese Gulch",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sword Fern Trail",
+   "parent": "mtb",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "The Sink",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Thirdeye",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Tuck's Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Tye Lake Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Groovy",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Loki",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Weir Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "White Ox",
+   "parent": "Lord Hill Regional Park",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Whitehorse Connector",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Yarder",
+   "parent": "North Mountain Bike Skills Area",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Youngs River Truck Trail",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Zimmerman Road",
+   "parent": "Snohomish County, Washington",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Beaver Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bike Park-Big Ring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bike Park-Little Ring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boeing Property Ball Fields Perimeter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centennial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chocwich Mountain Bike Trail 647.5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Butte Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dueling Cedars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ear Therapy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy 8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ephemeral Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erratic (Rogue Knight)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldeneye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greg Ball Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greider/Boulder Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haulback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High-Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horseshoe Bend Mainline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Japanese Gulch Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Left \"Y\" Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liquid Bread",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lloyd Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Lake Mainline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lowdown Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Lot Entrance Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Springboard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lushootseed Whispers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mainline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mann Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Medusa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meet Cutter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mill Creek Blvd Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montare Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Cristo Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Cristo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mukraker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Road 22",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old White Chuck Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perry Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perry Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilchuck River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarrible",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Railroad Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Alder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Barn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River View Quarry Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Candy Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rogue Fern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roosevelt Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salish Songs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sky Valley Vista Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowy Creek Trail #1531",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southern Traverse Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steamshovel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sultan Evacuation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Temple Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tinder Match",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trunk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuck's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Hemlock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Two Bridges Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Elliott Trail 647",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Lot Entrance Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Springboard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wetland Plateau Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitehorse Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wishbone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woody Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yost to Pine Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

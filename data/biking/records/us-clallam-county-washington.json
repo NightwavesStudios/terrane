@@ -1,0 +1,803 @@
+{
+ "regionId": "us-clallam-county-washington",
+ "region": "Clallam County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  47.86651,
+  -124.73461,
+  48.39109,
+  -122.91877
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 96 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-clallam-county-washington-clallam-county-washington",
+   "slug": "us-clallam-county-washington-clallam-county-washington",
+   "name": "Clallam County, Washington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-clallam-county-washington-dungeness-trails",
+   "slug": "us-clallam-county-washington-dungeness-trails",
+   "name": "Dungeness Trails",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-clallam-county-washington-bluff-trail",
+   "slug": "bluff-trail",
+   "name": "Bluff Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clallam County, Washington",
+   "parentAreaId": "us-clallam-county-washington-clallam-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clallam County, Washington, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-clallam-county-washington-perimeter-trail",
+   "slug": "perimeter-trail",
+   "name": "Perimeter Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dungeness Trails",
+   "parentAreaId": "us-clallam-county-washington-dungeness-trails",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Dungeness Trails, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Beach Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Beeline",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Blood Puddle",
+   "parent": "Dry Hill",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Bluff Crossing",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bluff's Edge",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Bobcat",
+   "parent": "Dry Hill",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Bootlegger",
+   "parent": "Dry Hill",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Boundary Ridge Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Bullwinkle's",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Cable Route",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Camptown",
+   "parent": "Dry Hill",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Climbing Trail",
+   "parent": "Foothills Trails",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Crosscut",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Drop Bypass",
+   "parent": "Foothills Trails",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "East Highland Connector",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "East Phantom Bear Alternate",
+   "parent": "Foothills Trails",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Feline Frisky",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Forsaken Loop",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Happy Valley Ridge",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Heckler's Row",
+   "parent": "Dry Hill",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Horse",
+   "parent": "The Zoo",
+   "lengthKm": 1.88,
+   "reason": "same name as Clallam County, Washington"
+  },
+  {
+   "name": "Hot Pocket",
+   "parent": "Dry Hill",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "King Diamond",
+   "parent": "Dry Hill",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Pro",
+   "parent": "Dry Hill",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Machete",
+   "parent": "Dry Hill",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Marmot Den",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Middle White Knuckle",
+   "parent": "Dry Hill",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Motoguzzi",
+   "parent": "Dry Hill",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Muller Divide Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Olympic Adventure Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 5.65,
+   "reason": "same name as Olympic Adventure Trail"
+  },
+  {
+   "name": "Olympic View",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Peacock",
+   "parent": "The Zoo",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Perimeter Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pyramid Mountain Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Queen Diamond",
+   "parent": "Dry Hill",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Railage",
+   "parent": "Dry Hill",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rekluse",
+   "parent": "Dry Hill",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Road Cross Spur",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rocky's Rock",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Salalad",
+   "parent": "Dry Hill",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Salmon",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Short Shorts",
+   "parent": "Dry Hill",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sound Bike & Yak",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Spruce Railroad Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tie Piece",
+   "parent": "Foothills Trails",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Tom's Turns",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Up Trail",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Wapiti Run",
+   "parent": "Clallam County, Washington",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wapiti Run",
+   "parent": "Dungeness Trails",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "1st Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aces High",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alder Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altair Campground Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Ringer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluff Trail Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluff to Beach (B2B)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brappy Ending",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brazilian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bunker Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cakewalk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chunderdome",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clamborghini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Climb to Sugar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cougar's Lair",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Howl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dantes Inferno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadfall Trail #849",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diamond Point Boulevard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Donkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Bench",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Highland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Phantom Bear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Sunny Side",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fireweed Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Firnobyl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flutterby",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freefall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Giraffe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnarwhal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hangry Hippo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highland Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "I5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kloshe Nanitch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Llama Lady",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Dungeness Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Off-Ramp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sugar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Uproot (Climb Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower White Knuckle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Manzanita Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Angles Connection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Muller Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Pleasant DNR Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Zion Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mt. Muller Trail #882",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muffin Top",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Newt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Lyre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northern Trace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Yarrow Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olympic Adventure Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olympic Hot Springs Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "On Ramp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "One Liner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outer Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phantom Pit Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pop Vulture",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riff Raff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rusty Mcleod",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salalom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salmon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salsa Verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Santa's Village",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scaler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single  Track Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sitkum Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sitkum-Sol Duc Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South 40",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Lyre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southern Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stanky Legg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Striped Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Susie Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tight Like Tiger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Pro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Sugar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper White Knuckle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uproot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verne Samuelson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viewpoint South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Water World",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waynes World",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Bench",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Diamond Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Phantom Bear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Sunny Side",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey Bend Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yo Mama",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

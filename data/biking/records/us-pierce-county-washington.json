@@ -1,0 +1,1548 @@
+{
+ "regionId": "us-pierce-county-washington",
+ "region": "Pierce County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  46.72797,
+  -122.81493,
+  47.40461,
+  -121.37358
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 169 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-pierce-county-washington-black-diamond-open-space",
+   "slug": "us-pierce-county-washington-black-diamond-open-space",
+   "name": "Black Diamond Open Space",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-pierce-county-washington-pierce-county-washington",
+   "slug": "us-pierce-county-washington-pierce-county-washington",
+   "name": "Pierce County, Washington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-pierce-county-washington-buck-creek-trail",
+   "slug": "buck-creek-trail",
+   "name": "Buck Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pierce County, Washington",
+   "parentAreaId": "us-pierce-county-washington-pierce-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pierce County, Washington, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-pierce-county-washington-copper-creek-road",
+   "slug": "copper-creek-road",
+   "name": "Copper Creek Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pierce County, Washington",
+   "parentAreaId": "us-pierce-county-washington-pierce-county-washington",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Pierce County, Washington, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-pierce-county-washington-master-link",
+   "slug": "master-link",
+   "name": "Master Link",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Black Diamond Open Space",
+   "parentAreaId": "us-pierce-county-washington-black-diamond-open-space",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Black Diamond Open Space, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-pierce-county-washington-outer-loop-trail",
+   "slug": "outer-loop-trail",
+   "name": "Outer Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pierce County, Washington",
+   "parentAreaId": "us-pierce-county-washington-pierce-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pierce County, Washington, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-pierce-county-washington-ridge-trail",
+   "slug": "ridge-trail",
+   "name": "Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pierce County, Washington",
+   "parentAreaId": "us-pierce-county-washington-pierce-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pierce County, Washington, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "(Shortcut)",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "A.T.M.",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "ADA Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Back 9",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Bali To Ponds",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Bee Line",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Bermanator",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Big Mossy",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Big Tree",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Broken Arm",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chair Lift",
+   "parent": "Dockton Forest",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chilly Bin",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chuckie",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Connect the Dots",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Copperhead",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Creature",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Creekside West",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Crosscut",
+   "parent": "MTB Tehaleh",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Crossover",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Dr. Jekyll",
+   "parent": "Dockton Forest",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Drop & Roll Skill Zone",
+   "parent": "MTB Tehaleh",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Drops",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Elk Club",
+   "parent": "MTB Tehaleh",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Extra Credit",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Faerie Hill Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fairie Lane",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "False Flat / Black Bear Connector",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Family Time",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Feedback",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Feeder Line",
+   "parent": "Dockton Forest",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Road 9070-110",
+   "parent": "SummitNordic",
+   "lengthKm": 1.41,
+   "reason": "same name as Pierce County, Washington"
+  },
+  {
+   "name": "Frigid Air",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Grassy",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Green Party",
+   "parent": "SummitNordic;Summit Bike Park",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Green to Cedar Rivers Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Grey Street",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Heart Attack Hill",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Hippy",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Hufflepuff",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Humpty Dumpty",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Hustle to Light Rail Connector",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Instant Larry",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Brigade Shortcut",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Jack Leg",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jam Session Skill Zone",
+   "parent": "MTB Tehaleh",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Jason",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Joyride",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Juice Box",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Jumpin' Zac Flash",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Kiddie Pool",
+   "parent": "Dockton Forest",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Knucklehead",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Light Rail",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Lil' Red",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Little Dipper",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Little Something Extra",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Loopy Trail",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lorax",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lost and Found",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Macy's Zipper",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Mainline",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Manhole",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Martha's Trail",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Merry-Go-Round",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Miner",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Narnia",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Nave",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "O.S.W.",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Old School",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Oscar's Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Pedestrian Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Plan A",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Plan B",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Poisonless",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Quickie",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Rabbithole",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Recess",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ripper",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rocky Road",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Roller Coaster",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Roller Derby",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sasquatch",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Schrader",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Six Shooter",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Skookum Flats Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Slag",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Snoquera Falls Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sobriety",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "South Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Spike",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Spike",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Super Charger",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Super Pump",
+   "parent": "Black Diamond Open Space",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Switch Back",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "TNT",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Tahoma Crossing",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "The Downhill",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "The East Wing Lower",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Thirsty Thursday",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ticket to Ride",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Touchy",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Trials",
+   "parent": "Summit Ridge",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Trippy",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Twizzler",
+   "parent": "360 Regional Park",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Two Step",
+   "parent": "Lake Sawyer",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Wardrobe",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Water Tower Trail",
+   "parent": "Henry's Ridge Open Space",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Water Tower Trail",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Woody",
+   "parent": "Swan Creek Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Brick Road",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Yelm XC Course",
+   "parent": "Pierce County, Washington",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "9070-124",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aisle 17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anaconda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Annette Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anvil Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Awesome and Radical Journeys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bacon Pancakes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banner Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Tracks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beehive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bad Wolf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Bear Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Tail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blind Pig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blood Pressure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluffs to Huckleberry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bouncy House",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brain Bucket",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brain Wave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Braking Bad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Broadway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bumble Magic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bumpy Monkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bushy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caboose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coast or Brake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creekside East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creekside West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crooshal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crystal Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dalles Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deep Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Derailuer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dissidents Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Dip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drag Race",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eratic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Exodus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Extra Credit? (MTB One Way)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "False Flat Drag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fast & The Curious",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feeder Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feely",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flying Monkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foothills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 037",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 9070-110",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fresh Squeezed",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frog Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Funhouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "George Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnome",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gotcha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravel Grinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Party",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green to Cedar Rivers Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ground Control",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hansen Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harris Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heavy Nettle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highway To Heaven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hilltop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holy Roller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horsey Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoyt Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huckleberry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hustle and Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "IMBA Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inner Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iron Brigade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JLG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kathleen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Know It All Kid Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Koenemann Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Front",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Sawyer RR CO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lil Beaver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Something Special",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Log Jam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Logans Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Bermy Loamax",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Madrona Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mainline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Major Tom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maury Island Natural Area Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Max Eagle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missing Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mistress",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr. Hyde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murphy's Law",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "My Little Friend",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Naches Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "National Forest Development Road 9090",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Night Crawler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Dabs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Noble Knob Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ogre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Mike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Once Upon A Time",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osborne Mountain Trail #250",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PB&J",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palisades Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paul's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peace Sign Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pipeline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerlines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puget Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Purgatory",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puyallup Riverwalk Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Python",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quick Release",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RCA",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainier Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranger Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravensdale Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Real Life Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redemption",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Resto Mod",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Revival",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rhythm & Berms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock 'n' Roll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route 66",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salvation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sasquatch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shakedown Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shannon's Shin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skookum Flats Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slippery Slopes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snake/Beaver Tracks Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Fork Road East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spooky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Straight Shot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suntop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Supercharger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swamp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T.N.T.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T.V. Party",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarzan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Technical Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "That One Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The East Wing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ticket to Ride (MTB Trail - one-way)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toy Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tribulation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "UFO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Beaver Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Beaver Tracks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Elkspur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wapiti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterfall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westside Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilkeson-Carbonado Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Brick Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

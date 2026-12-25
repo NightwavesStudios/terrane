@@ -1,0 +1,945 @@
+{
+ "regionId": "us-marin-county-california",
+ "region": "Marin County, California",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  37.81637,
+  -123.02745,
+  38.31738,
+  -122.4388
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 116 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-marin-county-california-china-camp",
+   "slug": "us-marin-county-california-china-camp",
+   "name": "China Camp",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-marin-county-california-marin-county-california",
+   "slug": "us-marin-county-california-marin-county-california",
+   "name": "Marin County, California",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 8,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-marin-county-california-coastal-trail",
+   "slug": "coastal-trail",
+   "name": "Coastal Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-coyote-ridge-trail",
+   "slug": "coyote-ridge-trail",
+   "name": "Coyote Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Marin County, California, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-deer-creek-trail",
+   "slug": "deer-creek-trail",
+   "name": "Deer Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-meadow",
+   "slug": "meadow",
+   "name": "Meadow",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-miwok-trail",
+   "slug": "miwok-trail",
+   "name": "Miwok Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 5.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, MTB scale 1, 5.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-pipeline-trail",
+   "slug": "pipeline-trail",
+   "name": "Pipeline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-san-francisco-bay-trail",
+   "slug": "san-francisco-bay-trail",
+   "name": "San Francisco Bay Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-serpentine-trail",
+   "slug": "serpentine-trail",
+   "name": "Serpentine Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marin County, California",
+   "parentAreaId": "us-marin-county-california-marin-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marin County, California, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marin-county-california-shoreline-trail",
+   "slug": "shoreline-trail",
+   "name": "Shoreline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "China Camp",
+   "parentAreaId": "us-marin-county-california-china-camp",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in China Camp, IMBA 1, 2.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bates Canyon Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Bay View Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.35,
+   "reason": "same name as China Camp"
+  },
+  {
+   "name": "Bay View Trail Bridge 51",
+   "parent": "Marin County, California",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Marin Trail Bridge",
+   "parent": "Marin County, California",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Dipsea Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Gravesite Road Connector",
+   "parent": "Marin County, California",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Marie Dhority Bridge",
+   "parent": "Marin County, California",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Marlin Fire Road",
+   "parent": "Marin County, California",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Monte Vista Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Morgan Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Octopus Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Old Mine Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Old Railroad Grade Fr Road",
+   "parent": "Marin County, California",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Peace Trail",
+   "parent": "China Camp",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Peace Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Pine Point Road",
+   "parent": "Marin County, California",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Platform Bridge",
+   "parent": "Marin County, California",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Public Shore",
+   "parent": "Marin County, California",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ring Mountain Fire Road",
+   "parent": "Marin County, California",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "San Marin Fire Road",
+   "parent": "Marin County, California",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Shoreline Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.53,
+   "reason": "same name as China Camp"
+  },
+  {
+   "name": "Slacker Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Smith Trail",
+   "parent": "Marin County, California",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Truck",
+   "parent": "Marin County, California",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Valley Circle Bridge - SLP 282",
+   "parent": "Marin County, California",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Water Tower Connector",
+   "parent": "Marin County, California",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "White Hill Fire Road",
+   "parent": "Marin County, California",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "13 Oaks Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "680 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7-Eleven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abbotts Lagoon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alameda del Prado Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alchemist Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alta Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B-17 Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B-17 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Ranch Fire Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Band-tailed Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barnabe Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barnabe Mountain Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Batteries Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bay View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Rock Ridge Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bill's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobcat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bolinas Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Broken Dam Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bullpoint Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cascade Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Citron Ave Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coast Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coast View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coastal Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contour Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "County View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Marin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead Heifer Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Park Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Del Casa Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dias Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dixon Ridge Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drakes Head Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drown Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagle Rock trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Grade Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Echo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Endor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estero Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Filter Plant Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fish Grade Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "French Ranch Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glen Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldman Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravesite Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravity Car Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hamilton Field Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haypress Camp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hiltler/Sparkles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hobo Camp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homestead Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horse Hill Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inverness Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JT Howell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Julian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kent Pump Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirby Cove Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Summit Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luiz Ranch Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marincello Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marshall Beach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maytag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McCurdy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow X",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Green Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Summit Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Ridge Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Railroad Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Railroad Grade Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Stage Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olema Marsh Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olema Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peacock Gap Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ponti Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ponti Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porcupine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quercus II",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Randall Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Randall Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redwood Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reuben Kaehler Memorial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Fire Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rodeo Avenue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rodeo Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saddle Cut Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "San Carlos Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "School Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentine Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shepherd Way Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sky Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slacker Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smith Ridge Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Solstice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Solstice Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southern Marin Line Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stewart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunrise Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunset Beach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tenderfoot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tennessee Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tomahawk Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Peters Dam Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WB-01 Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WB-02 Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WB-03 Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wagon Wheel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westridge Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Worn Spring Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Worn Springs Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

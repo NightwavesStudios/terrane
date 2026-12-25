@@ -1,0 +1,317 @@
+{
+ "regionId": "us-mason-county-washington",
+ "region": "Mason County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  47.08263,
+  -123.50602,
+  47.607,
+  -122.80038
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 34 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-mason-county-washington-green-mountain-state-forest",
+   "slug": "us-mason-county-washington-green-mountain-state-forest",
+   "name": "Green Mountain State Forest",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-mason-county-washington-wildcat-trail",
+   "slug": "wildcat-trail",
+   "name": "Wildcat Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Green Mountain State Forest",
+   "parentAreaId": "us-mason-county-washington-green-mountain-state-forest",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Green Mountain State Forest, IMBA 3, 2.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Big Creek Confluence Trail #827.3",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Callanan Park Path",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "GM-101",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "GM-106",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "GM-91",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "GM-92",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "GM-921",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "GM-93",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "GM-941",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "GM-942",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Gold Creek Trail",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lower South Fork Skokomish River Trail #873",
+   "parent": "Mason County, Washington",
+   "lengthKm": 1.61,
+   "reason": "same name as Skokomish River"
+  },
+  {
+   "name": "Old Gold Creek Trail",
+   "parent": "Green Mountain State Forest",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Tasi Connector",
+   "parent": "Green Mountain State Forest",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Tin Mine Trail",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.38,
+   "reason": "same name as Green Mountain State Forest"
+  },
+  {
+   "name": "Trail 873.3",
+   "parent": "Skokomish River",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wildcat Trail",
+   "parent": "Mason County, Washington",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "1.9 Mile Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bayview",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Trail Northwest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Church Creek Shelter Trail #870",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dry Creek Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 2419",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GD 900",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-102",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-103",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-105",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-9",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GM-94",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "H-1020",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Howell Lake Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Howell Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower South Fork Skokomish River Trail #873",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mission Creek Staging Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mission Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Ellinor Connector Trail #827.2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Patch Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plummer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raines Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tahuya River Staging Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tahuya River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tin Mine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 873.2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Big Creek Loop Trail #827.1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Mount Ellinor Trail #812.1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,668 @@
+{
+ "regionId": "us-solano-county-california",
+ "region": "Solano County, California",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  38.04214,
+  -122.39652,
+  38.539,
+  -121.56741
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 76 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-solano-county-california-rockville-hills-regional-park",
+   "slug": "us-solano-county-california-rockville-hills-regional-park",
+   "name": "Rockville Hills Regional Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-solano-county-california-solano-county-california",
+   "slug": "us-solano-county-california-solano-county-california",
+   "name": "Solano County, California",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-solano-county-california-big-bend",
+   "slug": "big-bend",
+   "name": "Big Bend",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Solano County, California",
+   "parentAreaId": "us-solano-county-california-solano-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Solano County, California, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-solano-county-california-chaparral-trail",
+   "slug": "chaparral-trail",
+   "name": "Chaparral Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Solano County, California",
+   "parentAreaId": "us-solano-county-california-solano-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Solano County, California, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-solano-county-california-north-ridge-trail",
+   "slug": "north-ridge-trail",
+   "name": "North Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Solano County, California",
+   "parentAreaId": "us-solano-county-california-solano-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Solano County, California, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-solano-county-california-old-ranch-road",
+   "slug": "old-ranch-road",
+   "name": "Old Ranch Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rockville Hills Regional Park",
+   "parentAreaId": "us-solano-county-california-rockville-hills-regional-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rockville Hills Regional Park, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-solano-county-california-quarry",
+   "slug": "quarry",
+   "name": "Quarry",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rockville Hills Regional Park",
+   "parentAreaId": "us-solano-county-california-rockville-hills-regional-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rockville Hills Regional Park, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-solano-county-california-saddle-trail",
+   "slug": "saddle-trail",
+   "name": "Saddle Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Solano County, California",
+   "parentAreaId": "us-solano-county-california-solano-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Solano County, California, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-solano-county-california-unknown-trail",
+   "slug": "unknown-trail",
+   "name": "Unknown Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rockville Hills Regional Park",
+   "parentAreaId": "us-solano-county-california-rockville-hills-regional-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rockville Hills Regional Park, IMBA 3, 1.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bay Area Ridge Trail",
+   "parent": "Solano County, California",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Carquinez Loop Overlook Trail",
+   "parent": "Solano County, California",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Cascade Trail",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemise Loop",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Cliff View",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Coyote Track",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Linear Park Trail",
+   "parent": "Solano County, California",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Unknown Trail",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Manzanita",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.45,
+   "reason": "same name as Solano County, California"
+  },
+  {
+   "name": "Manzanita Bikers Bypass Trail",
+   "parent": "Solano County, California",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Mariposa Street",
+   "parent": "Solano County, California",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Moorland Street",
+   "parent": "Solano County, California",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Newell Loop to Prairie Ridge Connector",
+   "parent": "Solano County, California",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Overlook",
+   "parent": "Solano County, California",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Reservoir Trail",
+   "parent": "Solano County, California",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Marie Creek Trail",
+   "parent": "Solano County, California",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Upper to Lower Tilley Technical Downhill",
+   "parent": "Rockville Hills Regional Park",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Alta Hennessey Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bayleaf Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benicia Community Park to McAllister Drive Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Oak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Rock Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bombus Crotchii",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckaroo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckeye Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bull Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cappy's Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carquinez Overlook Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catacoula Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chance the Cowboy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chiles Creek Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chiles Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conn Peak Summit Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conn Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crockett Ranch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Backbone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dryfoot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Falls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heartland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hiddenbrooke Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hiddenbrooke Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jepson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jockey Junction",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ken's Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Front",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Levee Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Bend",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Mystic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Skyline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Tilley Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Manzanita Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marie Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mason Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "May-December",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Mystic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mini Rock Garden Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moore Creek Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moore Creek Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moore Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mystic Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northwest Shoreline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Man's Beard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outside Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passini Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perdida",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prarie Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redux Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River To Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rockville Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollye Wilkerson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sam the Eagle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shoreline Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Trail (Bay Area Ridge Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southeast Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suscol Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tower Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuteur Loop Trail (Bay Area Ridge Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Mystic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Quarry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Tilley Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valentine Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Washing Machine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

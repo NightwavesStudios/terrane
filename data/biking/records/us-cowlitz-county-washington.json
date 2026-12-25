@@ -1,0 +1,103 @@
+{
+ "regionId": "us-cowlitz-county-washington",
+ "region": "Cowlitz County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  45.84268,
+  -123.21783,
+  46.38804,
+  -122.24096
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-cowlitz-county-washington-cowlitz-county-washington",
+   "slug": "us-cowlitz-county-washington-cowlitz-county-washington",
+   "name": "Cowlitz County, Washington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-cowlitz-county-washington-loowit-trail",
+   "slug": "loowit-trail",
+   "name": "Loowit Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cowlitz County, Washington",
+   "parentAreaId": "us-cowlitz-county-washington-cowlitz-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cowlitz County, Washington, difficulty not published, 4.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cinnamon Trail",
+   "parent": "Cowlitz County, Washington",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 8123-176",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fossil Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nice MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Coldwater Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toutle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

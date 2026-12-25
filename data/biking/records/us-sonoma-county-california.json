@@ -1,0 +1,2015 @@
+{
+ "regionId": "us-sonoma-county-california",
+ "region": "Sonoma County, California",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  38.11352,
+  -123.53764,
+  38.85283,
+  -122.35657
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 237 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-sonoma-county-california-annadel-state-park",
+   "slug": "us-sonoma-county-california-annadel-state-park",
+   "name": "Annadel State Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-sonoma-county-california-sonoma-county-california",
+   "slug": "us-sonoma-county-california-sonoma-county-california",
+   "name": "Sonoma County, California",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 24,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-sonoma-county-california-bay-trail",
+   "slug": "bay-trail",
+   "name": "Bay Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-big-rock-trail",
+   "slug": "big-rock-trail",
+   "name": "Big Rock Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-camp-road",
+   "slug": "camp-road",
+   "name": "Camp Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-canyon-trail",
+   "slug": "canyon-trail",
+   "name": "Canyon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 6.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, IMBA 2, 6.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-cemetery-road",
+   "slug": "cemetery-road",
+   "name": "Cemetery Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-cougar-trail",
+   "slug": "cougar-trail",
+   "name": "Cougar Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-creekside-trail",
+   "slug": "creekside-trail",
+   "name": "Creekside Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-easy-does-it",
+   "slug": "easy-does-it",
+   "name": "Easy Does It",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-fern-trail",
+   "slug": "fern-trail",
+   "name": "Fern Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-huckleberry-trail",
+   "slug": "huckleberry-trail",
+   "name": "Huckleberry Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-live-oak-trail",
+   "slug": "live-oak-trail",
+   "name": "Live Oak Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Annadel State Park",
+   "parentAreaId": "us-sonoma-county-california-annadel-state-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Annadel State Park, IMBA 3, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-loop-trail",
+   "slug": "loop-trail",
+   "name": "Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-manzanita-road",
+   "slug": "manzanita-road",
+   "name": "Manzanita Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-meadow-trail",
+   "slug": "meadow-trail",
+   "name": "Meadow Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-moore-creek-fire-road",
+   "slug": "moore-creek-fire-road",
+   "name": "Moore Creek Fire Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-no-name-trail",
+   "slug": "no-name-trail",
+   "name": "No Name Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-northern-loop-singletrack",
+   "slug": "northern-loop-singletrack",
+   "name": "Northern Loop singletrack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-nutmeg-trail",
+   "slug": "nutmeg-trail",
+   "name": "Nutmeg Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-panorama-trail",
+   "slug": "panorama-trail",
+   "name": "Panorama Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-potato-hill-road",
+   "slug": "potato-hill-road",
+   "name": "Potato Hill Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-powerline-trail",
+   "slug": "powerline-trail",
+   "name": "Powerline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-redtail-trail",
+   "slug": "redtail-trail",
+   "name": "Redtail Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-ridge-trail",
+   "slug": "ridge-trail",
+   "name": "Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Annadel State Park",
+   "parentAreaId": "us-sonoma-county-california-annadel-state-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Annadel State Park, IMBA 2, 5.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-sand-hill",
+   "slug": "sand-hill",
+   "name": "Sand Hill",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sonoma County, California, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-valley-view-trail",
+   "slug": "valley-view-trail",
+   "name": "Valley View Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-sonoma-county-california-vista-trail",
+   "slug": "vista-trail",
+   "name": "Vista Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sonoma County, California",
+   "parentAreaId": "us-sonoma-county-california-sonoma-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sonoma County, California, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1 Mile Singletrack",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "4-H Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Ancient Redwood Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Angwish Freeride Option (abandoned)",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Asbury Creek Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Back Gate Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bail Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Big Boulder",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Bobsled",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Cruiser",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Divebomb",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Duff Ranch Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Easy Way",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Edgewood Singletrack",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Falcons Nest Camp spur",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Howell Mountain Road Shortcut",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Junkyard",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kawana Terrace Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "La Jota to Cold Springs Shortcut",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Las Posadas Entrance",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lawndale Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.75,
+   "reason": "same name as Annadel State Park"
+  },
+  {
+   "name": "Liz Burko Memorial Bridge",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Loop Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lupine Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Marsh Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 1.97,
+   "reason": "same name as Annadel State Park"
+  },
+  {
+   "name": "Moore Creek Pools Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "New Fallen Bridge Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Old Baldy Peak Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Orchard Meadow Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Orchard Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.5,
+   "reason": "same name as Annadel State Park"
+  },
+  {
+   "name": "Overlook",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Plum Tree Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Pythian Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Red Mountain Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Rico's Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ridge Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 1.88,
+   "reason": "same name as Annadel State Park"
+  },
+  {
+   "name": "Rim View",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rollercoaster",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Saddle Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "San Marin Fire Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Screamer",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Serpent",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Serpentine Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Service Rd.",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "South Foothill Boulevard Trailhead",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Spring Road",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Straight Shot",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Strawberry Creek Lower Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Switchbacks",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "The Wall / Hot Rod Hill (steep)",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Two Quarry Trail",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.95,
+   "reason": "same name as Annadel State Park"
+  },
+  {
+   "name": "Willies Line",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "shortcut",
+   "parent": "Sonoma County, California",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "13 Oaks Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "4H DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abbotts Lagoon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abreu Vineyard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alta Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Angwish Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apple Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apricot Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badfinger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bald Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Band-tailed Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barn Fork Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belleau Field Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blair Witch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodega Bay Coastal Prairie Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boggs S.F. Road 300",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boggs S.F. Road 500",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bummer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Busy Bee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Busy Bird",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buzzards Roost Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bypass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camp Via Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Candlestick Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catacoula Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Channel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clark Way Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cobb Mountain Old Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cobblestone Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colgan Highlands Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colgan Highlands Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conexion Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conn Peak Summit Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conn Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cooper Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cove Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creekside Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dan's Wild Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadwood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Punchbowl Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digger Pine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dogwood Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dry Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dryfoot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duncan's Landing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Meadow Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Panties Trail / East Sound of Music",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Ridge / Ramps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Ridge Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eastern Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Springs Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Tree and Badger Hill Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flat Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Full Monty Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gobo's Revenge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravel Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gray Pine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gully Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Half A Canoe Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hawk Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hayfields Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haystack Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Headwaters Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heartbreak Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hillside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hole in the Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holy Rollers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hood Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunters Camp Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inner Fern Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Islands in the Sky Vista Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jamboree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jamie's Cryin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "John Hoffnagle Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kawana Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ken's Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lawndale Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lawson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linda Falls Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lone Pine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Louis Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Colgan Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Johnson Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Old Barn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Madrone Point Camp spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Madrone Point Lower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Manzanita Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maple Glen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marsh Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marshall Beach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martin Spring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maxwell Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McLeod",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow View Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merganser Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Metcalf Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mid Forest Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Colgan Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Midway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mill Valley Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Rio Redwoods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moore Creek Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moore Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mossy Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Saint Helena Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neapolatin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nectar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Burma Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Ridgeside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Sonoma Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northwest Shoreline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Knoll Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oakwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Observatory Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Okin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Cazadero Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Howell Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Man's Beard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Sawmill Loop (overgrown)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Sawmill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Sawmill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orchard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outcrop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palisades Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panorama Ranch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pear Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picnic Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pig Flat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Flat Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pool Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powder House Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quercus Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R & R Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radar Love",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redux Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redwood Flat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reuben Kaehler Memorial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ritchey Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roosevelt Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rough-Go Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SDB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Point Trial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sam the Eagle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "San Carlos Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "San Francisco Bay Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sasquatch / Box Springs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schultz Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scoobies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Place Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentine Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seven Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shoreline Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skunk Creek Camp spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skunk Creek/Thumb camps shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sky Lupine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slackline Trail (Goat Track)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smith's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soap Plant Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Burma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Peak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Ridgeside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Meadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squirrel Trail Singletrack (.6mi)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stern Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Table Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Take 'Er Easy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teepee DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Chute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Great Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Maze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Office",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Lanes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Peaks Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tick Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timber Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trap Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Two Quarry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Umbrella Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Colgan Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Freeze Out Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Johnson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Old Barn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Rd (bushwhacking)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vacation Wonderland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valentine Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley of the Moon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vineyard Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WB-01 Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WB-02 Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WB-03 Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warren Richardson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Washing Machine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watershed View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Panties Trail / West Sound of Music",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Pole / Casini Overlook",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Western Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westridge Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whoop-de-doos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilderness Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Ridgetop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Window Tree Field",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodland Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dead end",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dirt road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "overgrown",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

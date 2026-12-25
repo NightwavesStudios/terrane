@@ -1,0 +1,115 @@
+{
+ "regionId": "us-lincoln-county-maine",
+ "region": "Lincoln County, Maine",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  43.78913,
+  -69.79843,
+  44.34284,
+  -69.28157
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-lincoln-county-maine-lincoln-county-maine",
+   "slug": "us-lincoln-county-maine-lincoln-county-maine",
+   "name": "Lincoln County, Maine",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-lincoln-county-maine-white-trail",
+   "slug": "white-trail",
+   "name": "White Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lincoln County, Maine",
+   "parentAreaId": "us-lincoln-county-maine-lincoln-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lincoln County, Maine, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Appalachie Pond Trail",
+   "parent": "Lincoln County, Maine",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Carousel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Joe's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katie's Way East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katie's Way West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lean-to Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morse Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tracy's Mill Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

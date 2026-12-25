@@ -1,0 +1,145 @@
+{
+ "regionId": "us-hancock-county-maine",
+ "region": "Hancock County, Maine",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  44.12897,
+  -68.83666,
+  45.25527,
+  -67.97114
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-hancock-county-maine-hancock-county-maine",
+   "slug": "us-hancock-county-maine-hancock-county-maine",
+   "name": "Hancock County, Maine",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-hancock-county-maine-connector-trail",
+   "slug": "connector-trail",
+   "name": "Connector Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hancock County, Maine",
+   "parentAreaId": "us-hancock-county-maine-hancock-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hancock County, Maine, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chickadee",
+   "parent": "Hancock County, Maine",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Duck Brook Bridge",
+   "parent": "Hancock County, Maine",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Lane",
+   "parent": "Hancock County, Maine",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Miles Lane Walking Trail",
+   "parent": "Hancock County, Maine",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bike Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Jay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Capstone Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead River Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Griffin Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heart Attack Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miles Lane Walking Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picnic Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinkham Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Western Mountain Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
