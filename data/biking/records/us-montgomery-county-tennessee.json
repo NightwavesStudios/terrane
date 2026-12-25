@@ -1,0 +1,113 @@
+{
+ "regionId": "us-montgomery-county-tennessee",
+ "region": "Montgomery County, Tennessee",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.31491,
+  -87.64123,
+  36.6513,
+  -87.11506
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-montgomery-county-tennessee-montgomery-county-tennessee",
+   "slug": "us-montgomery-county-tennessee-montgomery-county-tennessee",
+   "name": "Montgomery County, Tennessee",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-montgomery-county-tennessee-cumberland-river-bicentennial-trail",
+   "slug": "cumberland-river-bicentennial-trail",
+   "name": "Cumberland River Bicentennial Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Montgomery County, Tennessee",
+   "parentAreaId": "us-montgomery-county-tennessee-montgomery-county-tennessee",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Montgomery County, Tennessee, difficulty not published, 4.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Connector",
+   "parent": "Montgomery County, Tennessee",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Bottom Trail",
+   "parent": "Montgomery County, Tennessee",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "ADA Creekside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluebird Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clarksville Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farmers Bluff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Fern Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Cedar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Oak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
