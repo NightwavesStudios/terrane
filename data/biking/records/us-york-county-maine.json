@@ -1,0 +1,1188 @@
+{
+ "regionId": "us-york-county-maine",
+ "region": "York County, Maine",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  43.08381,
+  -70.97795,
+  43.82062,
+  -70.32165
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 122 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-york-county-maine-mount-agamenticus",
+   "slug": "us-york-county-maine-mount-agamenticus",
+   "name": "Mount Agamenticus",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-york-county-maine-york-county-maine",
+   "slug": "us-york-county-maine-york-county-maine",
+   "name": "York County, Maine",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 11,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-york-county-maine-bobcat",
+   "slug": "bobcat",
+   "name": "Bobcat",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mount Agamenticus",
+   "parentAreaId": "us-york-county-maine-mount-agamenticus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mount Agamenticus, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-cross-town-trail",
+   "slug": "cross-town-trail",
+   "name": "Cross Town Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-deer",
+   "slug": "deer",
+   "name": "Deer",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-greenline-trail",
+   "slug": "greenline-trail",
+   "name": "Greenline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-happy-cats-trail",
+   "slug": "happy-cats-trail",
+   "name": "Happy Cats Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-ledge",
+   "slug": "ledge",
+   "name": "Ledge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mount Agamenticus",
+   "parentAreaId": "us-york-county-maine-mount-agamenticus",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mount Agamenticus, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-rocky-ridge-trail",
+   "slug": "rocky-ridge-trail",
+   "name": "Rocky Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-saw-whet-trail",
+   "slug": "saw-whet-trail",
+   "name": "Saw Whet Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-updraft-trail",
+   "slug": "updraft-trail",
+   "name": "Updraft Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, MTB scale 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-white-trail",
+   "slug": "white-trail",
+   "name": "White Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-blue",
+   "slug": "blue",
+   "name": "blue",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-red",
+   "slug": "red",
+   "name": "red",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-york-county-maine-yellow",
+   "slug": "yellow",
+   "name": "yellow",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "York County, Maine",
+   "parentAreaId": "us-york-county-maine-york-county-maine",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in York County, Maine, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "10",
+   "parent": "York County, Maine",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "10 Odyssey",
+   "parent": "York County, Maine",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "12",
+   "parent": "York County, Maine",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "9",
+   "parent": "York County, Maine",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Black's Bridge",
+   "parent": "York County, Maine",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Bobcat Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.61,
+   "reason": "same name as Mount Agamenticus"
+  },
+  {
+   "name": "Boulder Hill Loop",
+   "parent": "York County, Maine",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Cedar Trail",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 1.09,
+   "reason": "same name as York County, Maine"
+  },
+  {
+   "name": "Cemetery Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "York County, Maine",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Desire",
+   "parent": "York County, Maine",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Fisher",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Gold Digger",
+   "parent": "York County, Maine",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Hairpin Trail",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Hawkes",
+   "parent": "York County, Maine",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Hawkes Loop Connector",
+   "parent": "York County, Maine",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hawkes Loop Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hidden",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Incline",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Kennebunk Elementary Cut-Through",
+   "parent": "York County, Maine",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kennebunk River Overlook",
+   "parent": "York County, Maine",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Momentum",
+   "parent": "York County, Maine",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Norman Mill Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Old Man Access",
+   "parent": "York County, Maine",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Old Mountain Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Old Weeks Road",
+   "parent": "York County, Maine",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Overlook Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Pheasant Knoll Connector",
+   "parent": "York County, Maine",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Pine Grove",
+   "parent": "York County, Maine",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Pond Loop",
+   "parent": "York County, Maine",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Porcupine Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Porcupine Trail Extension",
+   "parent": "York County, Maine",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Presidential Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Remick Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ring",
+   "parent": "York County, Maine",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Roll Um Easy Flow trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Saint Pierre Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Salamander Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Sappi Portage Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Second Hill",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Short Line Trail",
+   "parent": "York County, Maine",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Squirrel Love",
+   "parent": "York County, Maine",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Wheel Trail",
+   "parent": "Mount Agamenticus",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Witch Hazel",
+   "parent": "York County, Maine",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Connector",
+   "parent": "York County, Maine",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "orange",
+   "parent": "York County, Maine",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "red, purple",
+   "parent": "York County, Maine",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "#3 Bandsaw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "#4 Bullfrog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "#5 Fried Chicken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "#8 Mellow Groove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "#9 Timber",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5G",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7 Bridges Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alewive Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Atlantic Way Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beacon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Doubletrack Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobcat Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bushwhack Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bustamove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Candyland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chestnut Oak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clark Brook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connectivity",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Couch Potato",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crank Call",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Falmouth Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cumberland-Oxford Canal Towpath",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Darter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead Zone Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead Zone Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadzone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dennett Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diamond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emtrance Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falmouth Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falmouth SnoVoyagers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flow Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Den Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frazier Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goose Foot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Great Falls Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Great Marsh Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Line Squiggle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gun Powder Mill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hayfield Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hope Cemetery - Wiggins Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hope Cemetery Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huston Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KBK Blueberry Plains",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KWD/YWD - Yellow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kennebunk Bridle Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kennebunk Middle School Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lateralus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Littlefield Pond Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MBWEEE",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mill Brook Preserve South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moody Blues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mousam River Power Lines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murphy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nirvana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norman Mill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Notch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Man",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orange Crush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PRLT Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Party Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porcupine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power Lines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Presumpscot River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Presumpscot River Trail - East Bridge Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Presumpscot River Trail - Riverton Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rail to Orchard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raven Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Oak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Pine Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riverloop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roaming",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sanford-Springvale Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shakedown Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sledgehammer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southern Cross",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starflower Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steedman Woods Main Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steele Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stillings Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stone Fence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stone Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoneridge Extension Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stroudwater Trail to Smiling Hill Farm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugaree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet Fern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Switchboard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannery Trunk Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Secret Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Third Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tow Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trolley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unchained",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westbrook River Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Flag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Oak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitten Road Power Lines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wonderbrook Preserve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wonderbrook Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YKWD - Blue Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YKWD - Green Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YKWD - Orange Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YKWD - Purple Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YKWD - White Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YWD - Red Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "YWD/KWD - Silver Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "bue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "purple",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

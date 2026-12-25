@@ -1,0 +1,3218 @@
+{
+ "regionId": "us-douglas-county-oregon",
+ "region": "Douglas County, Oregon",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  42.70173,
+  -124.21891,
+  43.94513,
+  -121.97633
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 28 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-douglas-county-oregon-alpine-trails",
+   "slug": "us-douglas-county-oregon-alpine-trails",
+   "name": "Alpine Trails",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-douglas-county-oregon-douglas-county-oregon",
+   "slug": "us-douglas-county-oregon-douglas-county-oregon",
+   "name": "Douglas County, Oregon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 95,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-douglas-county-oregon-hardesty-portal",
+   "slug": "us-douglas-county-oregon-hardesty-portal",
+   "name": "Hardesty Portal",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 11,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-douglas-county-oregon-alpine-trail",
+   "slug": "alpine-trail",
+   "name": "Alpine Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alpine Trails",
+   "parentAreaId": "us-douglas-county-oregon-alpine-trails",
+   "routes": [
+    "ATCA",
+    "Alpine"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 26.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Alpine Trails, MTB scale 2, 26.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-alta-lake-trail",
+   "slug": "alta-lake-trail",
+   "name": "Alta Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-betty-lake-trail",
+   "slug": "betty-lake-trail",
+   "name": "Betty Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-blacktail-basin-road",
+   "slug": "blacktail-basin-road",
+   "name": "Blacktail Basin Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 5.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-blacktail-ridge-trail",
+   "slug": "blacktail-ridge-trail",
+   "name": "Blacktail Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-blair-lake-trail",
+   "slug": "blair-lake-trail",
+   "name": "Blair Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 6.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-bobby-lake-trail",
+   "slug": "bobby-lake-trail",
+   "name": "Bobby Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-brice-creek-trail-1403",
+   "slug": "brice-creek-trail-1403",
+   "name": "Brice Creek Trail #1403",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 7.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-calamut-lake-trail",
+   "slug": "calamut-lake-trail",
+   "name": "Calamut Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-calamut-way-trail",
+   "slug": "calamut-way-trail",
+   "name": "Calamut Way Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 6.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-cedar-spring-road",
+   "slug": "cedar-spring-road",
+   "name": "Cedar Spring Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 5.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-charlton-lake-trail",
+   "slug": "charlton-lake-trail",
+   "name": "Charlton Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, IMBA 2, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-charlton-trail",
+   "slug": "charlton-trail",
+   "name": "Charlton Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 3, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-chasm-creek-road",
+   "slug": "chasm-creek-road",
+   "name": "Chasm Creek Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-cooper-creek-trail",
+   "slug": "cooper-creek-trail",
+   "name": "Cooper Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 9.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-cottage-grove-dam-access-road",
+   "slug": "cottage-grove-dam-access-road",
+   "name": "Cottage Grove Dam Access Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-deception-butte-trail",
+   "slug": "deception-butte-trail",
+   "name": "Deception Butte Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 7.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 4, 7.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-deer-creek-east",
+   "slug": "deer-creek-east",
+   "name": "Deer Creek East",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-dog-farm",
+   "slug": "dog-farm",
+   "name": "Dog Farm",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-eagle-s-rest-trail",
+   "slug": "eagle-s-rest-trail",
+   "name": "Eagle's Rest Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-east-boundary-road",
+   "slug": "east-boundary-road",
+   "name": "East Boundary Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 6.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 6.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-eugene-to-pacific-crest",
+   "slug": "eugene-to-pacific-crest",
+   "name": "Eugene To Pacific Crest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 16.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 3, 16.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-eugene-to-crest-trail-3559",
+   "slug": "eugene-to-crest-trail-3559",
+   "name": "Eugene to Crest Trail #3559",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 4.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-eula-ridge-trail",
+   "slug": "eula-ridge-trail",
+   "name": "Eula Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 6.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 3, 6.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-forest-road-400",
+   "slug": "forest-road-400",
+   "name": "Forest Road 400",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-forest-road-800",
+   "slug": "forest-road-800",
+   "name": "Forest Road 800",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 5.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-fuji-mountain-trail",
+   "slug": "fuji-mountain-trail",
+   "name": "Fuji Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 8.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 8.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-gold-lake-trail",
+   "slug": "gold-lake-trail",
+   "name": "Gold Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 7.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 7.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-golden-stairs-ohv-trail",
+   "slug": "golden-stairs-ohv-trail",
+   "name": "Golden Stairs OHV Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-golden-stairs-trail",
+   "slug": "golden-stairs-trail",
+   "name": "Golden Stairs Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-goodman-creek-trail",
+   "slug": "goodman-creek-trail",
+   "name": "Goodman Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 6.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-grayback-road",
+   "slug": "grayback-road",
+   "name": "Grayback Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 7.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-hardesty-cut-off",
+   "slug": "hardesty-cut-off",
+   "name": "Hardesty Cut Off",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-hardesty-trail",
+   "slug": "hardesty-trail",
+   "name": "Hardesty Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 4.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-harralson-trail",
+   "slug": "harralson-trail",
+   "name": "Harralson Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, IMBA 2, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-hershberger-ohv-trail",
+   "slug": "hershberger-ohv-trail",
+   "name": "Hershberger OHV Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-high-divide-trail",
+   "slug": "high-divide-trail",
+   "name": "High Divide Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-horse-lake-trail",
+   "slug": "horse-lake-trail",
+   "name": "Horse Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-howlock-mountain-trail",
+   "slug": "howlock-mountain-trail",
+   "name": "Howlock Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-indigo-extension-trail",
+   "slug": "indigo-extension-trail",
+   "name": "Indigo Extension Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-indigo-lake-loop-trail",
+   "slug": "indigo-lake-loop-trail",
+   "name": "Indigo Lake Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-indigo-lake-trail",
+   "slug": "indigo-lake-trail",
+   "name": "Indigo Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-jim-weaver-loop-trail",
+   "slug": "jim-weaver-loop-trail",
+   "name": "Jim Weaver Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 31.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, IMBA 2, 31.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-june-lake-trail",
+   "slug": "june-lake-trail",
+   "name": "June Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-june-indigo-tie-trail",
+   "slug": "june-indigo-tie-trail",
+   "name": "June-Indigo Tie Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-koch-mountain-trail",
+   "slug": "koch-mountain-trail",
+   "name": "Koch Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-lawler-trail",
+   "slug": "lawler-trail",
+   "name": "Lawler Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 11.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 11.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-lemolo-lake-peninsula-trail",
+   "slug": "lemolo-lake-peninsula-trail",
+   "name": "Lemolo Lake Peninsula Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-lemolo-lake-trail",
+   "slug": "lemolo-lake-trail",
+   "name": "Lemolo Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 7.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-lone-wolf-patterson-mountain-trail",
+   "slug": "lone-wolf-patterson-mountain-trail",
+   "name": "Lone Wolf/Patterson Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-lost-creek-trail",
+   "slug": "lost-creek-trail",
+   "name": "Lost Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 4.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 3, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-lower-marilyn-lake-trail",
+   "slug": "lower-marilyn-lake-trail",
+   "name": "Lower Marilyn Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-maiden-lake-trail",
+   "slug": "maiden-lake-trail",
+   "name": "Maiden Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 9.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 9.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-maiden-peak-trail",
+   "slug": "maiden-peak-trail",
+   "name": "Maiden Peak Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 8.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 3, 8.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-marilyn-lakes-tie-trail",
+   "slug": "marilyn-lakes-tie-trail",
+   "name": "Marilyn Lakes Tie Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-marilyn-lakes-trail",
+   "slug": "marilyn-lakes-trail",
+   "name": "Marilyn Lakes Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-meek-lake-trail",
+   "slug": "meek-lake-trail",
+   "name": "Meek Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 4.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-metolius-windigo-trail",
+   "slug": "metolius-windigo-trail",
+   "name": "Metolius-Windigo Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 14.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 14.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-middle-fork-trail",
+   "slug": "middle-fork-trail",
+   "name": "Middle Fork Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 16.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 16.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-middle-ridge-trail",
+   "slug": "middle-ridge-trail",
+   "name": "Middle Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 6.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-moon-point-trail-3688",
+   "slug": "moon-point-trail-3688",
+   "name": "Moon Point Trail #3688",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-moore-creek-trail",
+   "slug": "moore-creek-trail",
+   "name": "Moore Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-mount-june-trail",
+   "slug": "mount-june-trail",
+   "name": "Mount June Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 3, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-mount-ray-trail",
+   "slug": "mount-ray-trail",
+   "name": "Mount Ray Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 4.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-noonday-wagon-trail",
+   "slug": "noonday-wagon-trail",
+   "name": "Noonday Wagon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 6.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-north-boundary-road",
+   "slug": "north-boundary-road",
+   "name": "North Boundary Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-north-gate-trail",
+   "slug": "north-gate-trail",
+   "name": "North Gate Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-north-umpqua-trail",
+   "slug": "north-umpqua-trail",
+   "name": "North Umpqua Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 7.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-north-umpqua-trail-hot-springs",
+   "slug": "north-umpqua-trail-hot-springs",
+   "name": "North Umpqua Trail: Hot Springs",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-oldenberg-lake-trail",
+   "slug": "oldenberg-lake-trail",
+   "name": "Oldenberg Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-powerline-road",
+   "slug": "powerline-road",
+   "name": "Powerline Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-red-rock-trail",
+   "slug": "red-rock-trail",
+   "name": "Red Rock Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-ridge-trail",
+   "slug": "ridge-trail",
+   "name": "Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-saddleblanket-trail-3487",
+   "slug": "saddleblanket-trail-3487",
+   "name": "Saddleblanket Trail #3487",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-sawtooth-trail",
+   "slug": "sawtooth-trail",
+   "name": "Sawtooth Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 4.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 3, 4.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-sevenmile-trail",
+   "slug": "sevenmile-trail",
+   "name": "Sevenmile Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-shadow-bay-shoreline-trail",
+   "slug": "shadow-bay-shoreline-trail",
+   "name": "Shadow Bay Shoreline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-silent-creek-trail",
+   "slug": "silent-creek-trail",
+   "name": "Silent Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-skyline-bike-trail",
+   "slug": "skyline-bike-trail",
+   "name": "Skyline Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-smith-river-spur",
+   "slug": "smith-river-spur",
+   "name": "Smith River Spur",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-soggy-bottoms-road",
+   "slug": "soggy-bottoms-road",
+   "name": "Soggy Bottoms Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 4.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-south-waldo-trail",
+   "slug": "south-waldo-trail",
+   "name": "South Waldo Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 5.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 5.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-south-willamette-trail",
+   "slug": "south-willamette-trail",
+   "name": "South Willamette Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hardesty Portal",
+   "parentAreaId": "us-douglas-county-oregon-hardesty-portal",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 7.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hardesty Portal, MTB scale 2, 7.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-south-windy-lakes-trail",
+   "slug": "south-windy-lakes-trail",
+   "name": "South Windy Lakes Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-spirit-lake-trail",
+   "slug": "spirit-lake-trail",
+   "name": "Spirit Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-spruce-ridge-trail",
+   "slug": "spruce-ridge-trail",
+   "name": "Spruce Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-start-o-williamette-trail",
+   "slug": "start-o-williamette-trail",
+   "name": "Start O'Williamette Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-summit-lake-trail",
+   "slug": "summit-lake-trail",
+   "name": "Summit Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 15.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 15.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-taits-loop-bike-trail",
+   "slug": "taits-loop-bike-trail",
+   "name": "Taits Loop Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-taits-loop-north-bike-tie-trail",
+   "slug": "taits-loop-north-bike-tie-trail",
+   "name": "Taits Loop North Bike Tie Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-talburt-trail",
+   "slug": "talburt-trail",
+   "name": "Talburt Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-teal-lake-trail",
+   "slug": "teal-lake-trail",
+   "name": "Teal Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-tenas-peak-trail",
+   "slug": "tenas-peak-trail",
+   "name": "Tenas Peak Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 4.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-the-twins-trail-19-1",
+   "slug": "the-twins-trail-19-1",
+   "name": "The Twins Trail #19.1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 4.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 3, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-thistle-ridge-trail",
+   "slug": "thistle-ridge-trail",
+   "name": "Thistle Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-timpanogas-lake-trail",
+   "slug": "timpanogas-lake-trail",
+   "name": "Timpanogas Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-tunnel-road",
+   "slug": "tunnel-road",
+   "name": "Tunnel Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-twin-peaks-trail",
+   "slug": "twin-peaks-trail",
+   "name": "Twin Peaks Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 5.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 3, 5.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-verdun-trail",
+   "slug": "verdun-trail",
+   "name": "Verdun Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-waldo-shoreline-trail",
+   "slug": "waldo-shoreline-trail",
+   "name": "Waldo Shoreline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-waterbag-way-trail",
+   "slug": "waterbag-way-trail",
+   "name": "Waterbag Way Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 7.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-west-barn-trail",
+   "slug": "west-barn-trail",
+   "name": "West Barn Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Douglas County, Oregon, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-white-rock-jeep-road",
+   "slug": "white-rock-jeep-road",
+   "name": "White Rock Jeep Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-winberry-divide-trail-3476",
+   "slug": "winberry-divide-trail-3476",
+   "name": "Winberry Divide Trail #3476",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alpine Trails",
+   "parentAreaId": "us-douglas-county-oregon-alpine-trails",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 6.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Alpine Trails, MTB scale 2, 7.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-windy-lakes-trail",
+   "slug": "windy-lakes-trail",
+   "name": "Windy Lakes Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 5.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-windy-pass-trail",
+   "slug": "windy-pass-trail",
+   "name": "Windy Pass Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 13.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 13.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-wood-river-trail",
+   "slug": "wood-river-trail",
+   "name": "Wood River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-douglas-county-oregon-young-s-rock-trail",
+   "slug": "young-s-rock-trail",
+   "name": "Young's Rock Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Douglas County, Oregon",
+   "parentAreaId": "us-douglas-county-oregon-douglas-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 8.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Douglas County, Oregon, MTB scale 2, 8.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bear Cutoff",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chuckle Springs Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Clearwater Plant Road",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Eugene to Crest Trail #3559",
+   "parent": "Alpine Trails",
+   "lengthKm": 0.91,
+   "reason": "same name as Douglas County, Oregon"
+  },
+  {
+   "name": "Forest Road 1900-202",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Road 1910-683",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Hardesty",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.65,
+   "reason": "same name as Hardesty Portal"
+  },
+  {
+   "name": "Indigo Springs Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kate's Cut-In",
+   "parent": "Alpine Trails",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Klovdahl Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lemolo Lake Tie Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Bunchgrass Drop-In",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "North Park Cutoff",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Opal Lake Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Porcupine Connection Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Salmon Creek Trail",
+   "parent": "Dead Mountain",
+   "lengthKm": 3.73,
+   "reason": "same name as Douglas County, Oregon"
+  },
+  {
+   "name": "Sawtooth Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 3.65,
+   "reason": "same name as Hardesty Portal"
+  },
+  {
+   "name": "Trail 8",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Youngs Rock Tie Trail",
+   "parent": "Douglas County, Oregon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Aubrey Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloverpatch Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloverpatch Tie Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloverpatch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Danny Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heart's Content",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jigiiyat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lactic Acid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larison Creek Trail #3646",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larison Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Tie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miller's Madness",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mud Bog Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NCCC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Trail #3666",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salmon Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slugfest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steaming Donkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinnon Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tire Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westfir Tie",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "regionId": "us-essex-county-new-jersey",
+ "region": "Essex County, New Jersey",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  40.67612,
+  -74.37189,
+  40.9086,
+  -74.11244
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-essex-county-new-jersey-essex-county-new-jersey",
+   "slug": "us-essex-county-new-jersey-essex-county-new-jersey",
+   "name": "Essex County, New Jersey",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-essex-county-new-jersey-patriots-path",
+   "slug": "patriots-path",
+   "name": "Patriots' Path",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Essex County, New Jersey",
+   "parentAreaId": "us-essex-county-new-jersey-essex-county-new-jersey",
+   "routes": [
+    "Patriots' Path"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Essex County, New Jersey, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Essex Way",
+   "parent": "Essex County, New Jersey",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "High Voltage",
+   "parent": "Essex County, New Jersey",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Lenape (Yellow)",
+   "parent": "Essex County, New Jersey",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Webster Road",
+   "parent": "Essex County, New Jersey",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wilson Avenue",
+   "parent": "Essex County, New Jersey",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Yantacaw Brook Park Path",
+   "parent": "Essex County, New Jersey",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Billy Goat Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Disco Stu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lenape Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mini ST",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
