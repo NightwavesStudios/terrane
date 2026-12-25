@@ -1,0 +1,35 @@
+{
+ "regionId": "us-gates-county-north-carolina",
+ "region": "Gates County, North Carolina",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.30516,
+  -76.96052,
+  36.55189,
+  -76.45363
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bicycle Trail",
+   "parent": "Gates County, North Carolina",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Fire Road / Lassiter Trail / Bicyle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

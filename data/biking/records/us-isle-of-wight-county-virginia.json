@@ -1,0 +1,111 @@
+{
+ "regionId": "us-isle-of-wight-county-virginia",
+ "region": "Isle of Wight County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.64404,
+  -76.92463,
+  37.1403,
+  -76.4816
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-isle-of-wight-county-virginia-isle-of-wight-county-virginia",
+   "slug": "us-isle-of-wight-county-virginia-isle-of-wight-county-virginia",
+   "name": "Isle of Wight County, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-isle-of-wight-county-virginia-washington-ditch-road",
+   "slug": "washington-ditch-road",
+   "name": "Washington Ditch Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Isle of Wight County, Virginia",
+   "parentAreaId": "us-isle-of-wight-county-virginia-isle-of-wight-county-virginia",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Isle of Wight County, Virginia, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Mariners' Lake Mountain Bike Trail",
+   "parent": "Isle of Wight County, Virginia",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Camp Ditch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hudnell Ditch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jericho Ditch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynn Ditch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Ditch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suffolk Seaboard Coastline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Williamson Ditch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windsor Castle Park Mountain Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

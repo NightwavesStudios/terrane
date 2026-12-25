@@ -1,0 +1,51 @@
+{
+ "regionId": "us-nassau-county-florida",
+ "region": "Nassau County, Florida",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  30.27339,
+  -82.05244,
+  30.82105,
+  -81.42858
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Willow Pond Nature Trail",
+   "parent": "Nassau County, Florida",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Cecil Field Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Egans Creek Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magnolia Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Primitive Group Camp Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Service Roads/Firebreaks",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

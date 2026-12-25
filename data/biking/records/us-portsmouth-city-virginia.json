@@ -1,0 +1,67 @@
+{
+ "regionId": "us-portsmouth-city-virginia",
+ "region": "Portsmouth City, Virginia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.78605,
+  -76.42037,
+  36.90205,
+  -76.28996
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Blue Heron Trail",
+   "parent": "Portsmouth City, Virginia",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Elizabeth River Trail",
+   "parent": "Portsmouth City, Virginia",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Otter Trail",
+   "parent": "Portsmouth City, Virginia",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Songbird Trail",
+   "parent": "Portsmouth City, Virginia",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Stewardship Circle",
+   "parent": "Portsmouth City, Virginia",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fox Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osprey Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildflower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
