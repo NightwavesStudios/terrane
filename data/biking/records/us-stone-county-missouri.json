@@ -1,0 +1,111 @@
+{
+ "regionId": "us-stone-county-missouri",
+ "region": "Stone County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.49983,
+  -93.61292,
+  36.9958,
+  -93.30435
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-stone-county-missouri-stone-county-missouri",
+   "slug": "us-stone-county-missouri-stone-county-missouri",
+   "name": "Stone County, Missouri",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-stone-county-missouri-white-connector-2",
+   "slug": "white-connector-2",
+   "name": "White Connector 2",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Stone County, Missouri",
+   "parentAreaId": "us-stone-county-missouri-stone-county-missouri",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Stone County, Missouri, IMBA 2, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cutoff Trail",
+   "parent": "Stone County, Missouri",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Feature Spur",
+   "parent": "Stone County, Missouri",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "White Connector 1",
+   "parent": "Stone County, Missouri",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Y Bridge",
+   "parent": "Stone County, Missouri",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "White River Valley Trail System - Blue Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White River Valley Trail System - Red Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

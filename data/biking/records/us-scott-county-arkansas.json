@@ -1,0 +1,47 @@
+{
+ "regionId": "us-scott-county-arkansas",
+ "region": "Scott County, Arkansas",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  34.66526,
+  -94.45597,
+  35.09967,
+  -93.70488
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ouachita Trail",
+   "parent": "Scott County, Arkansas",
+   "lengthKm": 65.3,
+   "reason": "length"
+  },
+  {
+   "name": "Black Fork Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Fork Mouuntain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brushy Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Fire Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

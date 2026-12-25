@@ -1,0 +1,103 @@
+{
+ "regionId": "us-baxter-county-arkansas",
+ "region": "Baxter County, Arkansas",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  35.97402,
+  -92.59108,
+  36.49983,
+  -92.15063
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-baxter-county-arkansas-baxter-county-arkansas",
+   "slug": "us-baxter-county-arkansas-baxter-county-arkansas",
+   "name": "Baxter County, Arkansas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-baxter-county-arkansas-jack-s-branch-access-trail",
+   "slug": "jack-s-branch-access-trail",
+   "name": "Jack's Branch Access Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Baxter County, Arkansas",
+   "parentAreaId": "us-baxter-county-arkansas-baxter-county-arkansas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Baxter County, Arkansas, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bad Branch Bailout 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bad Branch Bailout 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bad Branch Bailout 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bad Branch Loop - East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bad Branch Loop - West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack's Branch Loop - South",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
