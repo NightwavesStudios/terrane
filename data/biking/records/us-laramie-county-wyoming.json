@@ -1,0 +1,345 @@
+{
+ "regionId": "us-laramie-county-wyoming",
+ "region": "Laramie County, Wyoming",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  40.99983,
+  -105.28066,
+  41.65665,
+  -104.05236
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 32 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-laramie-county-wyoming-curt-gowdy-state-park",
+   "slug": "us-laramie-county-wyoming-curt-gowdy-state-park",
+   "name": "Curt Gowdy State Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-laramie-county-wyoming-highline",
+   "slug": "highline",
+   "name": "Highline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Curt Gowdy State Park",
+   "parentAreaId": "us-laramie-county-wyoming-curt-gowdy-state-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Curt Gowdy State Park, MTB scale 3, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "2%",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Albert's Alley",
+   "parent": "Laramie County, Wyoming",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Alto d'Alto",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Broke Bike Mountain",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Canyons",
+   "parent": "Laramie County, Wyoming",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Cardiac Arrest",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Crow Creek - Greenway",
+   "parent": "Laramie County, Wyoming",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Elevator Shaft",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "End O' Line",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Exfoliator",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Huck Fins Play Area",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Middle Kingdom A-line",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mo' Rocka",
+   "parent": "Laramie County, Wyoming",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Overlook",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Gym Play Area",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Rock N' Roller A-line",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Slip 'n Slide",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Stone King Play Area",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Stone Temple Circuit",
+   "parent": "Laramie County, Wyoming",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Suture Line",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "The Big Slabowski",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Todd's Doorway",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Via Viggo",
+   "parent": "Curt Gowdy State Park",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Albert's Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue's Cruz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bone Collector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cheyenne Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cliff Hanger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crystal Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Alto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Alto Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ferguson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finn's Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foxtail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Digger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Rush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Standard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Watch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Granite Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Falls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Igneoramous",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kate's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mahogany",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Kingdom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mo' Rocka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinball",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock N' Roller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock N'V",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sammy's Slide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shoreline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siabz!",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skin & Bones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stone Temple Circuit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twin Lakes",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

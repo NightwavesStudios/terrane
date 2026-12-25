@@ -1,0 +1,118 @@
+{
+ "regionId": "us-greenlee-county-arizona",
+ "region": "Greenlee County, Arizona",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  32.42617,
+  -109.50276,
+  33.77875,
+  -109.04709
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-greenlee-county-arizona-greenlee-county-arizona",
+   "slug": "us-greenlee-county-arizona-greenlee-county-arizona",
+   "name": "Greenlee County, Arizona",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-greenlee-county-arizona-blackjack-spur-trail-568a",
+   "slug": "blackjack-spur-trail-568a",
+   "name": "Blackjack Spur Trail (568A)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Greenlee County, Arizona",
+   "parentAreaId": "us-greenlee-county-arizona-greenlee-county-arizona",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Greenlee County, Arizona, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-greenlee-county-arizona-blackjack-trail-568",
+   "slug": "blackjack-trail-568",
+   "name": "Blackjack Trail (568)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Greenlee County, Arizona",
+   "parentAreaId": "us-greenlee-county-arizona-greenlee-county-arizona",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 5.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Greenlee County, Arizona, difficulty not published, 5.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Connector Trail",
+   "parent": "Greenlee County, Arizona",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Trail",
+   "parent": "Greenlee County, Arizona",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Acker Lake TR #17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hannagan Meadow Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "regionId": "us-archuleta-county-colorado",
+ "region": "Archuleta County, Colorado",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.99981,
+  -107.48212,
+  37.42294,
+  -106.47622
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 48 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-archuleta-county-colorado-archuleta-county-colorado",
+   "slug": "us-archuleta-county-colorado-archuleta-county-colorado",
+   "name": "Archuleta County, Colorado",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-archuleta-county-colorado-turkey-springs",
+   "slug": "us-archuleta-county-colorado-turkey-springs",
+   "name": "Turkey Springs",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-archuleta-county-colorado-continental-divide-nst",
+   "slug": "continental-divide-nst",
+   "name": "Continental Divide NST",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Archuleta County, Colorado",
+   "parentAreaId": "us-archuleta-county-colorado-archuleta-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Archuleta County, Colorado, difficulty not published, 9.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-archuleta-county-colorado-piedra-river-trail",
+   "slug": "piedra-river-trail",
+   "name": "Piedra River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Archuleta County, Colorado",
+   "parentAreaId": "us-archuleta-county-colorado-archuleta-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Archuleta County, Colorado, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-archuleta-county-colorado-powerline-trail",
+   "slug": "powerline-trail",
+   "name": "Powerline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Turkey Springs",
+   "parentAreaId": "us-archuleta-county-colorado-turkey-springs",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Turkey Springs, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Lake View Nature Trail",
+   "parent": "Archuleta County, Colorado",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Archuleta Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldy Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brockover Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckles Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckles and Harris Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catamount (#313)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catamount Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chris Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devils Hole Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dudley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gopher Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highlands Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hotz Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hughes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jungle Connect Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Rim (#309)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Medicine Mine Camp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Medicine Mine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moonlick Connect Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Newt Jack Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Park Ave Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piedra Stock Drive Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piedra Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline (#310)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quakie Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosa Walk-in Campsites Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Round Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sambrito Wetlands Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stock Drive ATV Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treasure Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkey Springs Bypass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkey Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uncle Charlie Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watchable Wildlife Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windsurf Beach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "regionId": "us-albany-county-wyoming",
+ "region": "Albany County, Wyoming",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  40.99983,
+  -106.32323,
+  42.43323,
+  -105.27174
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 63 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-albany-county-wyoming-happy-jack-recreational-area",
+   "slug": "us-albany-county-wyoming-happy-jack-recreational-area",
+   "name": "Happy Jack Recreational Area",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-albany-county-wyoming-pole-creek-trail",
+   "slug": "pole-creek-trail",
+   "name": "Pole Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Happy Jack Recreational Area",
+   "parentAreaId": "us-albany-county-wyoming-happy-jack-recreational-area",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Happy Jack Recreational Area, MTB scale 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-albany-county-wyoming-ridge-trail",
+   "slug": "ridge-trail",
+   "name": "Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Happy Jack Recreational Area",
+   "parentAreaId": "us-albany-county-wyoming-happy-jack-recreational-area",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Happy Jack Recreational Area, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aspen Trail",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Blackjack Loop Trail",
+   "parent": "Happy Jack Recreational Area",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Crow Creek Connection",
+   "parent": "Happy Jack Recreational Area",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Crow Creek Loop",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 1.03,
+   "reason": "same name as Happy Jack Recreational Area"
+  },
+  {
+   "name": "Express Trail",
+   "parent": "Happy Jack Recreational Area",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Extra Credit",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "GSD Connector",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Haunted Forest Connector",
+   "parent": "Happy Jack Recreational Area",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Homeroom",
+   "parent": "Pilot Hill/The Schoolyard",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Meadow Trail",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pole Creek Trail",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Roundabout",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Slide Bail-Out",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Summit Loop",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.52,
+   "reason": "same name as Happy Jack Recreational Area"
+  },
+  {
+   "name": "Trail 25",
+   "parent": "Albany County, Wyoming",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "123",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ABC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blackjack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blair Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluebird",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Browns Landing Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground By-Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cirrus Sky Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cliff Notes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crow Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crow Creek Loop South Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Damn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Death Crotch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Playground Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Slide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Black Diamond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dropout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haunted Forest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Headquarters National Recreation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Headquarters Overlook",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hooch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LIMBS Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LST",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Trail 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower UW Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lunch Lady",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Aspen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Happy Jack Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old School",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PB&J",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phallic Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilot Hill Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prom Date",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Regolith Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schoolhouse Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skeleton Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snow Day",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowshoe Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sticks and Stones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summit Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 13",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 19",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 26",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 27",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 6B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 6C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 9",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turtle Rock Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Trail 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper UW Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Massif Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Massif Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
