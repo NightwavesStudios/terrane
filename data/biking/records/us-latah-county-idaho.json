@@ -1,0 +1,354 @@
+{
+ "regionId": "us-latah-county-idaho",
+ "region": "Latah County, Idaho",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  46.54166,
+  -117.04149,
+  47.13037,
+  -116.33025
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 42 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-latah-county-idaho-moscow-mountain",
+   "slug": "us-latah-county-idaho-moscow-mountain",
+   "name": "Moscow Mountain",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-latah-county-idaho-cabin-trail",
+   "slug": "cabin-trail",
+   "name": "Cabin Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Moscow Mountain",
+   "parentAreaId": "us-latah-county-idaho-moscow-mountain",
+   "routes": [
+    "Cabin Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Moscow Mountain, MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-latah-county-idaho-sidewinder",
+   "slug": "sidewinder",
+   "name": "Sidewinder",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Moscow Mountain",
+   "parentAreaId": "us-latah-county-idaho-moscow-mountain",
+   "routes": [
+    "Sidewinder"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Moscow Mountain, IMBA 1, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Crumerine Creek Trail",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Flipside",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Huckle Up Connector",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Balsam Route",
+   "parent": "Latah County, Idaho",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Meadow Trail",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Moscow Mule",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Needle Drop",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "PLT to Cabin Connector",
+   "parent": "Latah County, Idaho",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Southside",
+   "parent": "Latah County, Idaho",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Southside",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Taco Bypass",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tusks Connector",
+   "parent": "Moscow Mountain",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Balsam Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cave Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Grove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Out",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foot-Moose Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foothill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gemini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grumpy Grouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hare Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Headwaters Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hey Noose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huckle Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack's Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jump Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kerttu Trail McCroskey State Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LaFortunes Flight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lickity Split",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower PLT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mild Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Marbles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nemesis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nemesis Landing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Contour Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Over Easy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PLT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Queen Mary's Revenge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock & A Hard Place",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Taco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SHades of Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scottie's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Somalia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Subaru Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Switchblade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swoosh",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Tusks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail McCroskey State Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triple Crown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Up & Over",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Velo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wagon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whoop De Doo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wonderpup",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

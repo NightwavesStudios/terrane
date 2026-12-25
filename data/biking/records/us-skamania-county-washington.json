@@ -1,0 +1,638 @@
+{
+ "regionId": "us-skamania-county-washington",
+ "region": "Skamania County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  45.57002,
+  -122.2497,
+  46.38923,
+  -121.51551
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 92 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-skamania-county-washington-dark-divide",
+   "slug": "us-skamania-county-washington-dark-divide",
+   "name": "Dark Divide",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-skamania-county-washington-mt-st-helens-national-volcanic-monument",
+   "slug": "us-skamania-county-washington-mt-st-helens-national-volcanic-monument",
+   "name": "Mt St. Helens National Volcanic Monument",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-skamania-county-washington-skamania-county-washington",
+   "slug": "us-skamania-county-washington-skamania-county-washington",
+   "name": "Skamania County, Washington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-skamania-county-washington-blue-lake-trail",
+   "slug": "blue-lake-trail",
+   "name": "Blue Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dark Divide",
+   "parentAreaId": "us-skamania-county-washington-dark-divide",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dark Divide, IMBA 3, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-skamania-county-washington-goat-mountain-trail-217",
+   "slug": "goat-mountain-trail-217",
+   "name": "Goat Mountain Trail #217",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Skamania County, Washington",
+   "parentAreaId": "us-skamania-county-washington-skamania-county-washington",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 8.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Skamania County, Washington, difficulty not published, 8.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-skamania-county-washington-south-coldwater-trail",
+   "slug": "south-coldwater-trail",
+   "name": "South Coldwater Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mt St. Helens National Volcanic Monument",
+   "parentAreaId": "us-skamania-county-washington-mt-st-helens-national-volcanic-monument",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mt St. Helens National Volcanic Monument, IMBA 2, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-skamania-county-washington-toutle-trail",
+   "slug": "toutle-trail",
+   "name": "Toutle Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Skamania County, Washington",
+   "parentAreaId": "us-skamania-county-washington-skamania-county-washington",
+   "routes": [
+    "Toutle Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 8.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Skamania County, Washington, difficulty not published, 8.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Boundary ORV Trail",
+   "parent": "Dark Divide",
+   "lengthKm": 15,
+   "reason": "same name as Skamania County, Washington"
+  },
+  {
+   "name": "Boundary Trail Access",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Craggy Peak ORV Trail",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Deadman's Lake",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ed's Trail",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Green Mountain Viewpoint Trail #110A",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "June Lake Trail",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Road B-1000",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sasquatch Trail",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 1.01,
+   "reason": "same name as Mt St. Helens National Volcanic Monument"
+  },
+  {
+   "name": "Siouxon Trail #130",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Wright Meadow Trail",
+   "parent": "Skamania County, Washington",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Alec Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ape Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Lake Butte Trail #119",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Lake Ridge Trail #271",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary ORV Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Trail #1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buck Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butte Camp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chinook Creek Trail #130A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coldwater Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Copper Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Craggy Peak ORV Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cussed Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dark Meadow Trail #263",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Hardy Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Equestrian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FR 83 Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falls Creek NWTA Trail 152",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falls Creek Trail #152",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 2588",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 5701 (closed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 6701-601",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frank Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorge Trail #400",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Mountain Trail #110",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green River Trail #213",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hamilton Ridge Trail #109A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Lakes Trail #116",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horse Camp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horseshoe Ridge Trail #140",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huffman Peak Trail #129",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack Pine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "June Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juniper Ridge Trail #261",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keenes Trail #120",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lava Cave Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Huckleberry Trail #49",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lookout Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop Trail #120A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loowit #216",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loowit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Siouxon Trail #130D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McClellan Meadows Trail #157",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Cristo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mouse Lake Trail #271C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "N-1300 Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "N-1600 Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "N-1700 Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "N-1730 Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "N-4000 Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Copper Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Forest Road 99",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Man Pass Trail #154",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradise Hills Trail #153",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Marten Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plains of Abraham",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ptarmigan Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quartz Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Mountain Lookout Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road N-050",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sasquatch Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sasquatch Middle Leg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sasquatch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sedum Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Service Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Star Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siouxon Trail #130",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smith Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Creek Trail #115",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strawberry Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunrise Trail #262",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swift Creek Ski Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terminator Trail #159",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tillicum Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tumwater Mountain Trail #218",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Hardy Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Ski Trail #151",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Trail #270",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vanson Ridge Trail #213A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wesley Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Fork Snowmobile Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Hardy Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildcat Trail #156",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wind River Road Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wright Meadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "easyCLIMB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

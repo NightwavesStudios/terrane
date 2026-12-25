@@ -1,0 +1,123 @@
+{
+ "regionId": "us-asotin-county-washington",
+ "region": "Asotin County, Washington",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  46.00095,
+  -117.48009,
+  46.47834,
+  -116.87883
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-asotin-county-washington-asotin-county-washington",
+   "slug": "us-asotin-county-washington-asotin-county-washington",
+   "name": "Asotin County, Washington",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-asotin-county-washington-mountain-view",
+   "slug": "mountain-view",
+   "name": "Mountain View",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Asotin County, Washington",
+   "parentAreaId": "us-asotin-county-washington-asotin-county-washington",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Asotin County, Washington, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Easy Street Cutoff",
+   "parent": "Asotin County, Washington",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Charlie's Peak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Slide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jawbone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laurel Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morning Song",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Billy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sundown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Rollers",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

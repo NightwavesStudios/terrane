@@ -1,0 +1,85 @@
+{
+ "regionId": "us-sherman-county-oregon",
+ "region": "Sherman County, Oregon",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  45.0817,
+  -121.02387,
+  45.73086,
+  -120.35969
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-sherman-county-oregon-sherman-county-oregon",
+   "slug": "us-sherman-county-oregon-sherman-county-oregon",
+   "name": "Sherman County, Oregon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-sherman-county-oregon-deschutes-river-trail",
+   "slug": "deschutes-river-trail",
+   "name": "Deschutes River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sherman County, Oregon",
+   "parentAreaId": "us-sherman-county-oregon-sherman-county-oregon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 30.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sherman County, Oregon, difficulty not published, 30.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Esau Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Corral Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinnacles Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

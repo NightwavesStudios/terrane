@@ -1,0 +1,856 @@
+{
+ "regionId": "us-bonner-county-idaho",
+ "region": "Bonner County, Idaho",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  47.8901,
+  -117.04295,
+  48.84736,
+  -116.0455
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 140 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-bonner-county-idaho-bonner-county-idaho",
+   "slug": "us-bonner-county-idaho-bonner-county-idaho",
+   "name": "Bonner County, Idaho",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-bonner-county-idaho-sidewinder",
+   "slug": "sidewinder",
+   "name": "Sidewinder",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bonner County, Idaho",
+   "parentAreaId": "us-bonner-county-idaho-bonner-county-idaho",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bonner County, Idaho, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bonner-county-idaho-the-rollers",
+   "slug": "the-rollers",
+   "name": "The Rollers",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bonner County, Idaho",
+   "parentAreaId": "us-bonner-county-idaho-bonner-county-idaho",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bonner County, Idaho, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "BSR",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Baby Rock Drop",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chipmunk Rapids Spur Trail",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chipmunk Rapids Trail",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 3.28,
+   "reason": "same name as Priest Lake Nordic/Chipmunk Rapids"
+  },
+  {
+   "name": "Connector",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Cutoff",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Dover Overlook",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "East Galena Valley Pit Road",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "East Galena Valley Pit Road",
+   "parent": "Priest Lake Nordic/Chipmunk Rapids",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "French Creek OHV B",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Greta's Connect",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Hanna Flat Trail",
+   "parent": "Priest Lake Nordic/Hanna Flats",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Heart Rate Hill",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Indian Creek Road H",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Jumpy's",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Little Dipper",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Little John Connector",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lost Lake Connector",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Mama Bear",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Platform Access Trail",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Garden Spur",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Steps",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rusty Bucket",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sherwood - Blue Gate Connector",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Shortcut",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Simple Jack Connector",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Spires - Highpoint Connector",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle Peak Summit",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Redemption",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wolf Ridge",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Zen Garden Connect",
+   "parent": "Bonner County, Idaho",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bear Grass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beetop-Roundtop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bier Bridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Dipper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Binarch Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boomerang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bulldog Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butterfly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butterstuff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cardiac Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caribou Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Dreams",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chaos Theory",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimney Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chipmunk Rapids Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloudwalker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Collab",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Collector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corkscrew",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cougar Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crooked Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downward Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Gate Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Extraterrestrial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fault Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fenceline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flume Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freedom to Loam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "French Creek OHV A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galaxie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnarnia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grandma's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gray Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Heart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greta's Segway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hanna Flat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highpoint",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homestread",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hucklberry Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hucks & Bucks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek Road C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek Road D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Intergalactic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack Pine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "John Wayne Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaniksu Marsh Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Darling Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeview Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little John",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lone Star Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Flo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower GRR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Gate Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martin Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McPearson OHV Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mickinnick Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mineral Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missing Lynx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moffit's Edge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Momentum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Trot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morris Mile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mud Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mushroom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Navigation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nordman Metalline Road F",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Gate Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outhouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Owl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pajama Party",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Papa Bear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pee Wee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peewee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pend Oreille Divide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pend d' Oreille Bay Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phone Home",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinch Flat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Ridge Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinecone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pipeline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quartz View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redemption",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reeder Bay Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reeder Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ripple",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riverview Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rolling Thunder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotarian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotarian Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruby",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Screech Owl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shedwater",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shenanigans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sherwood Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Solar Ecstasy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Gate Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sparky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squirrel Master",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stardust",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steep Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steep and Straight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stumpy's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnyside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telemark Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terraflow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thunder Cat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tola Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torrent Creek OHV Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uleda Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Bear Grass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Freedom to Loam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper GRR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Gnarnia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper High Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Missing Lynx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Priest Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ursa Major",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "View-Ski Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viewpoint Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wabi Sabi (侘 寂)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterfall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodrat Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yew Can Do It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zen Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zig Zag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ziggy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

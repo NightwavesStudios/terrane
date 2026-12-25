@@ -1,0 +1,126 @@
+{
+ "regionId": "us-modoc-county-california",
+ "region": "Modoc County, California",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  41.18348,
+  -121.4572,
+  41.99954,
+  -120.00057
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-modoc-county-california-modoc-county-california",
+   "slug": "us-modoc-county-california-modoc-county-california",
+   "name": "Modoc County, California",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-modoc-county-california-connector-trail",
+   "slug": "connector-trail",
+   "name": "Connector Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Modoc County, California",
+   "parentAreaId": "us-modoc-county-california-modoc-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.97,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Modoc County, California, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-modoc-county-california-lily-lake-trail",
+   "slug": "lily-lake-trail",
+   "name": "Lily Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Modoc County, California",
+   "parentAreaId": "us-modoc-county-california-modoc-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Modoc County, California, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cave Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crane Mountain National Recreation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highgrade National Recreation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Warner Spur Road BA",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Warner Spur Road BY",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Warner Spur Road C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

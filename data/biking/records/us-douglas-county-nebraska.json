@@ -1,0 +1,41 @@
+{
+ "regionId": "us-douglas-county-nebraska",
+ "region": "Douglas County, Nebraska",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  41.18073,
+  -96.45397,
+  41.39313,
+  -95.86977
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Martin Luther King Junior Bridge",
+   "parent": "Douglas County, Nebraska",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Paxton Boulevard Trail",
+   "parent": "Douglas County, Nebraska",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Omaha Riverfront Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

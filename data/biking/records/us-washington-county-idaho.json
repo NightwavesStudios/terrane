@@ -1,0 +1,43 @@
+{
+ "regionId": "us-washington-county-idaho",
+ "region": "Washington County, Idaho",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  44.15095,
+  -117.21535,
+  44.83864,
+  -116.30072
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Weiser River Trail",
+   "parent": "Washington County, Idaho",
+   "lengthKm": 79.44,
+   "reason": "length"
+  },
+  {
+   "name": "Cold Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Council Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stacy Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
