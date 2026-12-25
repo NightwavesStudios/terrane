@@ -1,0 +1,47 @@
+{
+ "regionId": "us-talbot-county-maryland",
+ "region": "Talbot County, Maryland",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  38.59285,
+  -76.34626,
+  38.94395,
+  -75.89718
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Wilbur's Cutoff Trail",
+   "parent": "Talbot County, Maryland",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Greiner's Fishing Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pee Wee's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandtown Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuckahoe Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "regionId": "us-lancaster-county-virginia",
+ "region": "Lancaster County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  37.62401,
+  -76.61315,
+  37.83881,
+  -76.30468
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-lancaster-county-virginia-lancaster-county-virginia",
+   "slug": "us-lancaster-county-virginia-lancaster-county-virginia",
+   "name": "Lancaster County, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-lancaster-county-virginia-bluebird-trail",
+   "slug": "bluebird-trail",
+   "name": "Bluebird Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lancaster County, Virginia",
+   "parentAreaId": "us-lancaster-county-virginia-lancaster-county-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lancaster County, Virginia, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Campground Spur",
+   "parent": "Lancaster County, Virginia",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mulberry Creek Boardwalk",
+   "parent": "Lancaster County, Virginia",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Dameron Marsh Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mud Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neck Fields Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porpoise Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watch House Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watchhouse Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Oak Swamp Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

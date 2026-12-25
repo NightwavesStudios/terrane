@@ -1,0 +1,237 @@
+{
+ "regionId": "us-st-mary-s-county-maryland",
+ "region": "St. Mary's County, Maryland",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  38.04384,
+  -76.86785,
+  38.51329,
+  -76.32051
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 18 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-st-mary-s-county-maryland-st-mary-s-county-maryland",
+   "slug": "us-st-mary-s-county-maryland-st-mary-s-county-maryland",
+   "name": "St. Mary's County, Maryland",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-st-mary-s-county-maryland-forest-road",
+   "slug": "forest-road",
+   "name": "Forest Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "St. Mary's County, Maryland",
+   "parentAreaId": "us-st-mary-s-county-maryland-st-mary-s-county-maryland",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in St. Mary's County, Maryland, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-st-mary-s-county-maryland-green-trail",
+   "slug": "green-trail",
+   "name": "Green Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "St. Mary's County, Maryland",
+   "parentAreaId": "us-st-mary-s-county-maryland-st-mary-s-county-maryland",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in St. Mary's County, Maryland, MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-st-mary-s-county-maryland-plantation-trail",
+   "slug": "plantation-trail",
+   "name": "Plantation Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "St. Mary's County, Maryland",
+   "parentAreaId": "us-st-mary-s-county-maryland-st-mary-s-county-maryland",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in St. Mary's County, Maryland, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Janky Bridge",
+   "parent": "St. Mary's County, Maryland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "North Pine Trail",
+   "parent": "St. Mary's County, Maryland",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "OG Mud Bypass",
+   "parent": "St. Mary's County, Maryland",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pine Trail Access",
+   "parent": "St. Mary's County, Maryland",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Puncheon",
+   "parent": "St. Mary's County, Maryland",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Walton Trail Bridge",
+   "parent": "St. Mary's County, Maryland",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Beach Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bell Lap Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mudbypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Logging Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Yellow trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oriole Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plantation Trail Deer Track Branch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road Less Traveled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Service Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walton Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Western Branch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

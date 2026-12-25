@@ -1,0 +1,149 @@
+{
+ "regionId": "us-arlington-county-virginia",
+ "region": "Arlington County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  38.83939,
+  -77.17217,
+  38.93406,
+  -77.0328
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-arlington-county-virginia-arlington-county-virginia",
+   "slug": "us-arlington-county-virginia-arlington-county-virginia",
+   "name": "Arlington County, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-arlington-county-virginia-chesapeake-and-ohio-canal-trail",
+   "slug": "chesapeake-and-ohio-canal-trail",
+   "name": "Chesapeake and Ohio Canal Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Arlington County, Virginia",
+   "parentAreaId": "us-arlington-county-virginia-arlington-county-virginia",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Arlington County, Virginia, IMBA 0, 3.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Jamestown Elementary Cut-Thru",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Lakeview Causeway",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Little Pimmit Run Extension",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Little Pimmit Trail Extension",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Little Pimmit Trail Extension Privite Land Public use Trail",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Lubber Run Trail",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "The Bridge to Nowhere",
+   "parent": "Arlington County, Virginia",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "N. River Street Pimmit Run Trail Connnector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palisades Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pimmit Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pimmit Run Trail (Downstream)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pimmit Run Trail (Upstream)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rough Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rough Woods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

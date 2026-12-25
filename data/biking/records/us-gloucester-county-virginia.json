@@ -1,0 +1,81 @@
+{
+ "regionId": "us-gloucester-county-virginia",
+ "region": "Gloucester County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  37.24912,
+  -76.69881,
+  37.60317,
+  -76.3719
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-gloucester-county-virginia-gloucester-county-virginia",
+   "slug": "us-gloucester-county-virginia-gloucester-county-virginia",
+   "name": "Gloucester County, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-gloucester-county-virginia-john-blair-trail",
+   "slug": "john-blair-trail",
+   "name": "John Blair Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gloucester County, Virginia",
+   "parentAreaId": "us-gloucester-county-virginia-gloucester-county-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gloucester County, Virginia, difficulty not published, 7.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Redoubt Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Youth Mountain Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
