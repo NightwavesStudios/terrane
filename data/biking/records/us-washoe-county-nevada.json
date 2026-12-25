@@ -1,0 +1,761 @@
+{
+ "regionId": "us-washoe-county-nevada",
+ "region": "Washoe County, Nevada",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  39.1655,
+  -120.00075,
+  41.99954,
+  -119.17063
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 120 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-washoe-county-nevada-washoe-county-nevada",
+   "slug": "us-washoe-county-nevada-washoe-county-nevada",
+   "name": "Washoe County, Nevada",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-washoe-county-nevada-connector",
+   "slug": "connector",
+   "name": "Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washoe County, Nevada",
+   "parentAreaId": "us-washoe-county-nevada-washoe-county-nevada",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washoe County, Nevada, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washoe-county-nevada-lower-loop",
+   "slug": "lower-loop",
+   "name": "Lower Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washoe County, Nevada",
+   "parentAreaId": "us-washoe-county-nevada-washoe-county-nevada",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washoe County, Nevada, MTB scale 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-washoe-county-nevada-tahoe-rim-trail",
+   "slug": "tahoe-rim-trail",
+   "name": "Tahoe Rim Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Washoe County, Nevada",
+   "parentAreaId": "us-washoe-county-nevada-washoe-county-nevada",
+   "routes": [
+    "Tahoe Rim Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 21.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Washoe County, Nevada, MTB scale 1, 21.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alleygator",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Alum Creek trail",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Another Bike Trail",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Arboretum Loop",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Fisticuffs",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Friend Zone",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Keystone-UNR Connector",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lunar",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Mia Vista Trail",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "National Forest Development Road 047",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Overlook Loop",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Progression Skills Zone",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Reno Mizpah Trail",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sierra Vista West Intermediate Perimeter Trail",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Skyline",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Snake Run",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Tabletop Run",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Tahoe Rim Trail (Marlette Peak)",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Truckee River Lane",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Truckee River Path",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tyrolean Alternate",
+   "parent": "MtRose",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Tyrolean Alternate",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tyrolean Downhill Shortcut",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Vista",
+   "parent": "Washoe County, Nevada",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "2nd Best",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allison Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "American Flats Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ash Canyon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ash Canyon to Kings Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B-Lite Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bacon Strip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldy Green",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ballardini Ranch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Basque Monument Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belli Front Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bitterbush Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blackjack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bob's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobsled",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brown's Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canoe Hills Singletrack Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cemetary Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimney Beach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "College Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colpo Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connector 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "County Road 224",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crispy Bacon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dry Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagle View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evans Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evans Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evidence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Expert Option",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Four Day",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fourteen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golf Course Outer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goni - 224 Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goni Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gray Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Fives",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highland Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hwy 50 Frontage Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Incline Flume Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inner Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack Rabbit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jackrabbit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "James Ranch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jones Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jones/Whites Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "K-Point/Red Line Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keystone Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kings Row Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Las Brisas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lingles Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Los Altos Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Climbing Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower College Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower N-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Thomas Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Whites Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mahogany Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marlette Dam Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marlette Flume Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marlette Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miners Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "National Forest Development Road 049",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Timberline Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norton's Toll Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Mount Rose Highway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Virginia Bike Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Over Easy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perimeter Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poedunk Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Railroad Grade Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rancho Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red House Flume Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reno Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rick Sutherland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollin' Coal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scrub Brush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seven Steps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shark Bair",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sierra Front Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sierra Vista Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snapdragon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snow Terrace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Park Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stagecoach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steamboat Ditch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunflower Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tahoe Rim Trail Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamarack Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Zipper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Trees",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toaster Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tom Cooke Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Total Recall Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tyrol Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tyrolean Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tyrolian/Tahoe Rim Trail Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "UNR DH Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unknown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Evans Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Jennifer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper N-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Thomas Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Tyrolian Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Tyrolian Entrance Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Tyrolian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Whites Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V&T Railroad Grade Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vicee - Lower Ash Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vicee Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watertank Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

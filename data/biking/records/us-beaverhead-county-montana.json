@@ -1,0 +1,577 @@
+{
+ "regionId": "us-beaverhead-county-montana",
+ "region": "Beaverhead County, Montana",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  44.37662,
+  -113.94935,
+  45.93863,
+  -111.44916
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 103 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-beaverhead-county-montana-beaverhead-county-montana",
+   "slug": "us-beaverhead-county-montana-beaverhead-county-montana",
+   "name": "Beaverhead County, Montana",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-beaverhead-county-montana-blm-13",
+   "slug": "blm-13",
+   "name": "BLM 13",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Beaverhead County, Montana",
+   "parentAreaId": "us-beaverhead-county-montana-beaverhead-county-montana",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Beaverhead County, Montana, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-beaverhead-county-montana-blm-18",
+   "slug": "blm-18",
+   "name": "BLM 18",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Beaverhead County, Montana",
+   "parentAreaId": "us-beaverhead-county-montana-beaverhead-county-montana",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Beaverhead County, Montana, MTB scale 1, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-beaverhead-county-montana-cdt",
+   "slug": "cdt",
+   "name": "CDT",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Beaverhead County, Montana",
+   "parentAreaId": "us-beaverhead-county-montana-beaverhead-county-montana",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 12.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Beaverhead County, Montana, IMBA 2, 12.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Blacktail Loop",
+   "parent": "Beaverhead County, Montana",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chero Spur",
+   "parent": "Beaverhead County, Montana",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "FS 6047",
+   "parent": "Beaverhead County, Montana",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Kings Cutoff ROad",
+   "parent": "Beaverhead County, Montana",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "376",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "62",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abandon Cabin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albro Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alder Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 14",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 15",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 16",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 20",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barton Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bell Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Buck Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blacktail Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blacktail Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blaine Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buttler Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cabin Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "California-mill Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camp Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cataract Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chero Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimney Trail (Upper Grading Camp)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cliff Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Continental Divide ADV Route (STEEP)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Continental Divide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Curly Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Davey Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagles Nest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Earl Everett",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Granite Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 1224A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 6405",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 6700",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8320",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8324",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8326",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8327",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8327C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8331",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8331A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 8611",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 9611",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 9613",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 9636",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grading Camp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Granite Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Granite View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hungry Hollow Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Idaho Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jackson Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kid Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kid Lake West Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kid Mountain Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kings Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leonard Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leonard Head Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lions Den Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Chero Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Mill Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Rader Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Meadows Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mud Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Deal Mine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nfs Route 1206",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Noble Fork Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Meadow Boundary",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Meadow Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Willow Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Milwaukee Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Patosi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Patosi Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quartz Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reimel Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reimel-Tolan Divide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sawlog Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scouts Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Camp Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skeeboggen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Baldy Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Meadow Leonard Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Meadow Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Sureshot Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Willow Creek Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Branch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steel Creek-Lily Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stone Chip Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sureshot Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Table Mountain Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Table Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tolan-Reimel Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "USFS 924",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Camp Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virginia Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WP 190",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Washington Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Meadow Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

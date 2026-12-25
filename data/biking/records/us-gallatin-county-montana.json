@@ -1,0 +1,1041 @@
+{
+ "regionId": "us-gallatin-county-montana",
+ "region": "Gallatin County, Montana",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  44.49788,
+  -111.80796,
+  46.19326,
+  -110.78394
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 164 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-gallatin-county-montana-cc-summer",
+   "slug": "us-gallatin-county-montana-cc-summer",
+   "name": "CC Summer",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-gallatin-county-montana-gallatin-county-montana",
+   "slug": "us-gallatin-county-montana-gallatin-county-montana",
+   "name": "Gallatin County, Montana",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-gallatin-county-montana-bangtail-divide-trail",
+   "slug": "bangtail-divide-trail",
+   "name": "Bangtail Divide Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gallatin County, Montana",
+   "parentAreaId": "us-gallatin-county-montana-gallatin-county-montana",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 18.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gallatin County, Montana, MTB scale 2, 18.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gallatin-county-montana-meadow-loop",
+   "slug": "meadow-loop",
+   "name": "Meadow Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "CC Summer",
+   "parentAreaId": "us-gallatin-county-montana-cc-summer",
+   "routes": [
+    "Meadow Loop"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in CC Summer, IMBA 1, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Blackfoot",
+   "parent": "Big Sky Resort",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "CC Summer",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Connector to Riverside Ski Trails",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Coolridge Connector",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Downey's Connector",
+   "parent": "CC Summer",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Downey’s Loop (1/3)",
+   "parent": "CC Summer",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "ELSH Connector",
+   "parent": "Big Sky Resort",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Elkhorn Loop",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "FS 504",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "FS 646",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "FS 662",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Fade To Green",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Fairy Lake",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Five Rings Road",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Five Rings Road",
+   "parent": "CC Summer",
+   "lengthKm": 0.56,
+   "reason": "same name as Crosscut;CC Summer"
+  },
+  {
+   "name": "Fs",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fs 3205",
+   "parent": "Hyalite",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hood Creek Trail",
+   "parent": "Hyalite",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "JOHNSON CANYON CUTOFF",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Jacob's Ladder",
+   "parent": "Big Sky Resort",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lodge Loop",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Logger's (1)",
+   "parent": "CC Summer",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Logger's (2)",
+   "parent": "CC Summer",
+   "lengthKm": 0.51,
+   "reason": "same name as Crosscut;CC Summer"
+  },
+  {
+   "name": "Logger's (4)",
+   "parent": "Crosscut;CC Summer",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Loggers Dive (CMSC)",
+   "parent": "CC Summer",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Loggers Dive (FS)",
+   "parent": "CC Summer",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Wildhorse Lick Trail",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.78,
+   "reason": "same name as Hyalite"
+  },
+  {
+   "name": "Mine Shaft",
+   "parent": "Big Sky Resort",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Mine Shaft",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Moser Jumpoff Road",
+   "parent": "Sourdough Canyon",
+   "lengthKm": 2.13,
+   "reason": "same name as Gallatin County, Montana"
+  },
+  {
+   "name": "Mythical Creature Path",
+   "parent": "Crosscut",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Nfs Route 1751",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Raptor View North",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Skills Park Connector",
+   "parent": "CC Summer",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Snake Charmer",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sneaky Weasel Connector",
+   "parent": "Big Sky Resort",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Soul Hole",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Takes Two",
+   "parent": "Big Sky Resort",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Thimbleberry",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Unnamed",
+   "parent": "CC Summer",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Moose Swan Cutoff Trail",
+   "parent": "Gallatin County, Montana",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Whiskely Gulch",
+   "parent": "CC Summer",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "1.23k SW fenceline connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Africa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BOSTWICK CANYON",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Divide Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bear Lake G Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bear Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Room",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boss Tweed",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridger Bowl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridger Foothills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brown Rice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buffalo Jump",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burke Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon View Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carrol Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Central Camp Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chestnut Mountain - FS 458",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chestnut Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cliff Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connector to Riverside Ski Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coolridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corbly Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Destroying Angel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downey’s Loop (2/3)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Downey’s Loop (3/3)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EAST BRIDGER SOUTH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ELKHORN RIDGE",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Bridger North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Rider",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elkhorn Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elkhorn Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emerald Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ewok Forest (North)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ewok Forest (South)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FELIX CANYON",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FELIX CANYON EAST",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 101",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 419",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 439",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 440",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 477",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 478",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 479",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 6235",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 6405",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 643",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 644",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 649",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 661",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 665",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 667",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 6700",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 9636",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fairy Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fairy Lakeshore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Five Rings Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flat Earth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flicker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Trot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fs 3205",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fs 421",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fs 425",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fs 8H",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gambler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gambler Jump Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Got To Love It (Blue)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Got To Love It (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Eagle North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Eagle South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HATFIELD MOUNTAIN",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HORSETHIEF MOUNTAIN",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Happy Hooves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haw Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Lakes Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Ore Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hood Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JOHNSON CANYON",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JONES CREEK",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jeep Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Joker Lips",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Key Hole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake of the Pines Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Last Waltz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Bear Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lobo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lodge Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Logger's (2)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower High Ore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Wildhorse Lick Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MILLER GULCH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTM Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Loop (North)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Loop (South)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merry Widow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mica Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mica Mine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Cottonwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moser Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moser Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moser Highlands Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moser Jumpoff Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mother Lode North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Hebgen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain to Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Must Come Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mystic Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NORTH COTTONWOOD",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neinfelt Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neversweat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nfs Route 1206",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ninja Marmot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northwest Passage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orchid Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otter Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otter Slide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otter Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Painted Hills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Tree Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pioneer Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "QUAW CREEK",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rabbit Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raptor view",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rat Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Cub Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Revenge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ross Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SOUTH FORK BRACKETT CREEK",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SOUTH FORK SIXTEENMILE",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sacagawea Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snake Charmer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sneaky Weasel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soul Hole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sourdough Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Fork Bracket Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Fork Swan Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Mother Lode (Upper)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Mother Lode (lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Storm Castle Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summer Road (1/2)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swan Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swifty Jump Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sypes Canyon Trail 531",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tango",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telephone Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trapper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trident",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Truman Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Biathlon Range Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Bracket Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper High Ore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Trapper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Wildhorse Lick Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wardance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Fraction",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "What Goes Up (1/2)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "What Goes Up (2/2)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildhorse Cutoff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilson Creek Divide Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yoda's Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yogi's",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

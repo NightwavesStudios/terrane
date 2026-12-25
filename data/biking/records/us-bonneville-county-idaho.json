@@ -1,0 +1,47 @@
+{
+ "regionId": "us-bonneville-county-idaho",
+ "region": "Bonneville County, Idaho",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  43.01921,
+  -112.52083,
+  43.62667,
+  -111.05067
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Southern Valley Trails",
+   "parent": "SouthernValleySki",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Drake Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Indian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinking Spring ATV (Upper)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinking Springs ATV (Lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
