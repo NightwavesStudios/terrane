@@ -1,0 +1,53 @@
+{
+ "regionId": "us-montgomery-county-kansas",
+ "region": "Montgomery County, Kansas",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  36.99981,
+  -95.96466,
+  37.38666,
+  -95.518
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Connector",
+   "parent": "Montgomery County, Kansas",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "River Trail and Inner Loop",
+   "parent": "Montgomery County, Kansas",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Inner Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tall Grass",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

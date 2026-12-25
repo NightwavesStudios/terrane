@@ -1,0 +1,167 @@
+{
+ "regionId": "us-minnehaha-county-south-dakota",
+ "region": "Minnehaha County, South Dakota",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  43.49646,
+  -97.12944,
+  43.84963,
+  -96.45356
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-minnehaha-county-south-dakota-minnehaha-county-south-dakota",
+   "slug": "us-minnehaha-county-south-dakota-minnehaha-county-south-dakota",
+   "name": "Minnehaha County, South Dakota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-minnehaha-county-south-dakota-frontier",
+   "slug": "frontier",
+   "name": "Frontier",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Minnehaha County, South Dakota",
+   "parentAreaId": "us-minnehaha-county-south-dakota-minnehaha-county-south-dakota",
+   "routes": [
+    "Frontier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Minnehaha County, South Dakota, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-minnehaha-county-south-dakota-legacy-park-hillside-trail",
+   "slug": "legacy-park-hillside-trail",
+   "name": "Legacy Park Hillside Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Minnehaha County, South Dakota",
+   "parentAreaId": "us-minnehaha-county-south-dakota-minnehaha-county-south-dakota",
+   "routes": [
+    "Legacy Park Hillside Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Minnehaha County, South Dakota, MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-minnehaha-county-south-dakota-legacy-park-singletrack",
+   "slug": "legacy-park-singletrack",
+   "name": "Legacy Park Singletrack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Minnehaha County, South Dakota",
+   "parentAreaId": "us-minnehaha-county-south-dakota-minnehaha-county-south-dakota",
+   "routes": [
+    "Legacy Park Singletrack"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Minnehaha County, South Dakota, MTB scale 1, 2.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Edith's Trail",
+   "parent": "Minnehaha County, South Dakota",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Seventh Inning Stretch",
+   "parent": "Minnehaha County, South Dakota",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Archery Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "regionId": "us-fannin-county-texas",
+ "region": "Fannin County, Texas",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  33.34111,
+  -96.38459,
+  33.89556,
+  -95.84889
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-fannin-county-texas-fannin-county-texas",
+   "slug": "us-fannin-county-texas-fannin-county-texas",
+   "name": "Fannin County, Texas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-fannin-county-texas-northeast-texas-trail",
+   "slug": "northeast-texas-trail",
+   "name": "Northeast Texas Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Fannin County, Texas",
+   "parentAreaId": "us-fannin-county-texas-fannin-county-texas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Fannin County, Texas, difficulty not published, 9.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Armadillo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bois d'Arc Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnarly Root Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
