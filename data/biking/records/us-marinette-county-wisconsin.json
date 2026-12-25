@@ -1,0 +1,131 @@
+{
+ "regionId": "us-marinette-county-wisconsin",
+ "region": "Marinette County, Wisconsin",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  44.76448,
+  -88.4281,
+  45.79019,
+  -87.43605
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-marinette-county-wisconsin-marinette-county-wisconsin",
+   "slug": "us-marinette-county-wisconsin-marinette-county-wisconsin",
+   "name": "Marinette County, Wisconsin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-marinette-county-wisconsin-nicolet-state-trail",
+   "slug": "nicolet-state-trail",
+   "name": "Nicolet State Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marinette County, Wisconsin",
+   "parentAreaId": "us-marinette-county-wisconsin-marinette-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 14.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marinette County, Wisconsin, difficulty not published, 14.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marinette-county-wisconsin-oconto-river-state-trail",
+   "slug": "oconto-river-state-trail",
+   "name": "Oconto River State Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marinette County, Wisconsin",
+   "parentAreaId": "us-marinette-county-wisconsin-marinette-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 11.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marinette County, Wisconsin, difficulty not published, 11.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-marinette-county-wisconsin-south-bay-trail",
+   "slug": "south-bay-trail",
+   "name": "South Bay Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marinette County, Wisconsin",
+   "parentAreaId": "us-marinette-county-wisconsin-marinette-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marinette County, Wisconsin, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Menekaunee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
