@@ -1,0 +1,442 @@
+{
+ "regionId": "us-shasta-county-california",
+ "region": "Shasta County, California",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  40.28688,
+  -123.06545,
+  41.18486,
+  -121.32107
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 61 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-shasta-county-california-shasta-county-california",
+   "slug": "us-shasta-county-california-shasta-county-california",
+   "name": "Shasta County, California",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-shasta-county-california-cut-off-trail",
+   "slug": "cut-off-trail",
+   "name": "Cut-Off Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shasta County, California",
+   "parentAreaId": "us-shasta-county-california-shasta-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shasta County, California, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-shasta-county-california-great-shasta-rail-trail-burney-branch",
+   "slug": "great-shasta-rail-trail-burney-branch",
+   "name": "Great Shasta Rail Trail: Burney Branch",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shasta County, California",
+   "parentAreaId": "us-shasta-county-california-shasta-county-california",
+   "routes": [
+    "Great Shasta Rail Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shasta County, California, difficulty not published, 9.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-shasta-county-california-headbanger",
+   "slug": "headbanger",
+   "name": "Headbanger",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shasta County, California",
+   "parentAreaId": "us-shasta-county-california-shasta-county-california",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Shasta County, California, IMBA 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-shasta-county-california-old-railroad-grade",
+   "slug": "old-railroad-grade",
+   "name": "Old Railroad Grade",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shasta County, California",
+   "parentAreaId": "us-shasta-county-california-shasta-county-california",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shasta County, California, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Clear Creek Access Trail",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "FB Shortcut",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Homesteader",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Oak Knoll Trailhead Connector",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Smith Street",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sugarloaf Peak Trail; Deer Lick Springs Road",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Trailhead Connector",
+   "parent": "Shasta County, California",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Boheh Sas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Holler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chamise Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chappie OHV Trail 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cheezit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "China Gardens Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clear Creek Ditch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clear Creek Gorge Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clear Creek Gorge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clear Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clikaputi Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clikaputi Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloverdale Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cosmos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Road Connect",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doney Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dredge Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enticer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Escalator",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FB Waterfall Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flanagan Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "French Fry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garden Gulch Tie Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenstone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hall City Caves Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hornbeck Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horsetown Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Igo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "K'aysas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "K'ulu:l",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Brandy Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sacramento Ditch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Salt Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meiner's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mule Mountain Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mule Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Older Railroad Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ono",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Owen's Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power joe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Princess Ditch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Creek Heights Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Creek Heights West Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheill Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sloppy Joe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarloaf Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarloaf Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terminator",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Summit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timbered Crater Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trinity Lakeshore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Sacramento Ditch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Salt Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Water Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wintu Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wintu Yemer",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "regionId": "us-san-benito-county-california",
+ "region": "San Benito County, California",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  36.20341,
+  -121.64391,
+  36.98821,
+  -120.59657
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-san-benito-county-california-san-benito-county-california",
+   "slug": "us-san-benito-county-california-san-benito-county-california",
+   "name": "San Benito County, California",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-san-benito-county-california-indians-road",
+   "slug": "indians-road",
+   "name": "Indians Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "San Benito County, California",
+   "parentAreaId": "us-san-benito-county-california-san-benito-county-california",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in San Benito County, California, difficulty not published, 3.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "San Lorenzo Trail",
+   "parent": "San Benito County, California",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Juan Bautista De Anza National Historic Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

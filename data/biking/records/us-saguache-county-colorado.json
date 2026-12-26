@@ -1,0 +1,434 @@
+{
+ "regionId": "us-saguache-county-colorado",
+ "region": "Saguache County, Colorado",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  37.7478,
+  -107.00188,
+  38.4553,
+  -105.42915
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 63 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-saguache-county-colorado-hartman-rocks",
+   "slug": "us-saguache-county-colorado-hartman-rocks",
+   "name": "Hartman Rocks",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-saguache-county-colorado-saguache-county-colorado",
+   "slug": "us-saguache-county-colorado-saguache-county-colorado",
+   "name": "Saguache County, Colorado",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-saguache-county-colorado-aberdeen-loop",
+   "slug": "aberdeen-loop",
+   "name": "Aberdeen Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-saguache-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 6.22,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 6.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-saguache-county-colorado-continental-divide-nst",
+   "slug": "continental-divide-nst",
+   "name": "Continental Divide NST",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saguache County, Colorado",
+   "parentAreaId": "us-saguache-county-colorado-saguache-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 8.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Saguache County, Colorado, IMBA 3, 8.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-saguache-county-colorado-indian-creek-trail",
+   "slug": "indian-creek-trail",
+   "name": "Indian Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saguache County, Colorado",
+   "parentAreaId": "us-saguache-county-colorado-saguache-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Saguache County, Colorado, difficulty not published, 7.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-saguache-county-colorado-sheep-creek-trail",
+   "slug": "sheep-creek-trail",
+   "name": "Sheep Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saguache County, Colorado",
+   "parentAreaId": "us-saguache-county-colorado-saguache-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Saguache County, Colorado, difficulty not published, 6.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "665",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "9-0",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aberdeen Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agate Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agate Creek Trail 484",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agate Spur Trail 484.2A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 6040",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 6051",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 6051C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM 6060",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bend Creek Trail 488",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bower's Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burn Gulch Trail (Easy 4WD Road)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CDNST Colorado Trail 1776",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Capulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail (Segment 18)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail (Segment 19)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dollhand Ravine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Butte Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Middle Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Horn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geban Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hermit Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hermit Pass Road (CR 160)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houghland Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iglesia de San Juan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek Cut-Off Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jicarilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kelly Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Garita Creek Cut-Off Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liberty Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Cochetopa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Los Hermanos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sheep Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lujan Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lunch Gut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Medano Pass Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milk Creek Trail 424",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miner's Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Crest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Crest Trail 531",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Carnero Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perry Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quakey Mountain West Trail 9538",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow (Crest Section)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow Branch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow Trail (FS 1336)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow Trail (FS1336)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RockDrops",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skull ByPass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skull Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Colony Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starvation Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SunshineKitty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tank Seven Creek Trail 480",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Razor Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ute Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wild Horse Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
