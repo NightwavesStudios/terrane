@@ -1,0 +1,3620 @@
+{
+ "regionId": "us-gunnison-county-colorado",
+ "region": "Gunnison County, Colorado",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  38.14707,
+  -107.63503,
+  39.25676,
+  -106.24544
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 482 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-gunnison-county-colorado-cmc-singletracks",
+   "slug": "us-gunnison-county-colorado-cmc-singletracks",
+   "name": "CMC Singletracks",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "slug": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "name": "Gunnison County, Colorado",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 13,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-gunnison-county-colorado-hartman-rocks",
+   "slug": "us-gunnison-county-colorado-hartman-rocks",
+   "name": "Hartman Rocks",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 16,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-gunnison-county-colorado-signal-peak",
+   "slug": "us-gunnison-county-colorado-signal-peak",
+   "name": "Signal Peak",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-gunnison-county-colorado-backbone",
+   "slug": "backbone",
+   "name": "Backbone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-bear-creek-trail",
+   "slug": "bear-creek-trail",
+   "name": "Bear Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 3, 3.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-becks",
+   "slug": "becks",
+   "name": "Becks",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-behind-the-rocks",
+   "slug": "behind-the-rocks",
+   "name": "Behind the Rocks",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-broken-shovel",
+   "slug": "broken-shovel",
+   "name": "Broken Shovel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 1, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-cat-s-castle",
+   "slug": "cat-s-castle",
+   "name": "Cat's Castle",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-continental-divide-nst",
+   "slug": "continental-divide-nst",
+   "name": "Continental Divide NST",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 3, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-coyote-den",
+   "slug": "coyote-den",
+   "name": "Coyote Den",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-dutch-creek-trail",
+   "slug": "dutch-creek-trail",
+   "name": "Dutch Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, difficulty not published, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-east-river",
+   "slug": "east-river",
+   "name": "East River",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, MTB scale 1, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-elk-run",
+   "slug": "elk-run",
+   "name": "Elk Run",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, MTB scale 0, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-enchanted-forest",
+   "slug": "enchanted-forest",
+   "name": "Enchanted Forest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-gateway",
+   "slug": "gateway",
+   "name": "Gateway",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 3.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-giddy-up",
+   "slug": "giddy-up",
+   "name": "Giddy Up",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "CMC Singletracks",
+   "parentAreaId": "us-gunnison-county-colorado-cmc-singletracks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in CMC Singletracks, MTB scale 0, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-goat-pasture",
+   "slug": "goat-pasture",
+   "name": "Goat Pasture",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-highline-trail",
+   "slug": "highline-trail",
+   "name": "Highline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 2, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-hobbit",
+   "slug": "hobbit",
+   "name": "Hobbit",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 3, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-luge",
+   "slug": "luge",
+   "name": "Luge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 1, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-mccabes",
+   "slug": "mccabes",
+   "name": "McCabes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-mountain-view-trail",
+   "slug": "mountain-view-trail",
+   "name": "Mountain View Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-outback",
+   "slug": "outback",
+   "name": "Outback",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-powerline",
+   "slug": "powerline",
+   "name": "Powerline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 2, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-ramble-on",
+   "slug": "ramble-on",
+   "name": "Ramble On",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, IMBA 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-ridge-trail",
+   "slug": "ridge-trail",
+   "name": "Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Signal Peak",
+   "parentAreaId": "us-gunnison-county-colorado-signal-peak",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Signal Peak, IMBA 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-ring-dike",
+   "slug": "ring-dike",
+   "name": "Ring Dike",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 3, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-sandy-wash",
+   "slug": "sandy-wash",
+   "name": "Sandy Wash",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 1, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-sandy-wash-bypass",
+   "slug": "sandy-wash-bypass",
+   "name": "Sandy Wash Bypass",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-skyline",
+   "slug": "skyline",
+   "name": "Skyline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-south-rim-trail",
+   "slug": "south-rim-trail",
+   "name": "South Rim Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Signal Peak",
+   "parentAreaId": "us-gunnison-county-colorado-signal-peak",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Signal Peak, IMBA 2, 4.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-swoosh",
+   "slug": "swoosh",
+   "name": "Swoosh",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gunnison County, Colorado",
+   "parentAreaId": "us-gunnison-county-colorado-gunnison-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gunnison County, Colorado, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-the-ridge",
+   "slug": "the-ridge",
+   "name": "The Ridge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 3, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-gunnison-county-colorado-top-of-the-world",
+   "slug": "top-of-the-world",
+   "name": "Top of the World",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hartman Rocks",
+   "parentAreaId": "us-gunnison-county-colorado-hartman-rocks",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hartman Rocks, MTB scale 2, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1420",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Admin Trail 820.1A",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Alonzos Connector",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Banzai Donwhill",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Base Area 1",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Base Area 2",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Base Area 4",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Base Area 4",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Becks Technical",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Beginner Track",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Boonedoogle",
+   "parent": "CMC",
+   "lengthKm": 0.72,
+   "reason": "same name as Gunnison County, Colorado"
+  },
+  {
+   "name": "Boulders",
+   "parent": "CMC",
+   "lengthKm": 1.36,
+   "reason": "same name as CMC Singletracks"
+  },
+  {
+   "name": "Clark's Cutoff Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Contour",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 1.79,
+   "reason": "same name as Signal Peak"
+  },
+  {
+   "name": "Copley Lake Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Cottonwood Lake Picnic Ground Road",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Cougar Canyon Road",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Cutoff",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Deli",
+   "parent": "CrestedButteEast",
+   "lengthKm": 0.52,
+   "reason": "same name as Gunnison County, Colorado"
+  },
+  {
+   "name": "Dutch #1",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Dutch #2",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Dutch #3",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Dutch #4",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Exercise Course",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Fangorn",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 1.13,
+   "reason": "same name as Crested Butte Mountain Bike Park"
+  },
+  {
+   "name": "Farris Connector",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Five Way",
+   "parent": "Crested Butte Mountain Bike Park",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Road 278.C Antero/Mt.White Cutoff",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Road 298 Alpine Tunnel",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Road 761.A Taylor Pass Divide",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Freefall Shortcut",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Golfcourse Overlook Road",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Goverment",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Gunnison Spur",
+   "parent": "Signal Peak",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gunsight Pass Road 585",
+   "parent": "CrestedButteWest",
+   "lengthKm": 0.42,
+   "reason": "same name as Gunnison County, Colorado"
+  },
+  {
+   "name": "Gunsight Pass Road Road",
+   "parent": "CrestedButteWest",
+   "lengthKm": 0.35,
+   "reason": "same name as Gunnison County, Colorado"
+  },
+  {
+   "name": "Horse Ranch",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Jump Track",
+   "parent": "Signal Peak",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Kebler Wagon Trail Spur",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lazy Man",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Lemonade",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Awakening",
+   "parent": "Crested Butte Mountain Bike Park",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Hunter Creek",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Loop Wide Path",
+   "parent": "CrestedButteWest",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Loop Wide Path",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Luge",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.84,
+   "reason": "same name as Crested Butte Mountain Bike Park"
+  },
+  {
+   "name": "Luge",
+   "parent": "Crested Butte Mountain Bike Park",
+   "lengthKm": 1.81,
+   "reason": "same name as Hartman Rocks"
+  },
+  {
+   "name": "Main Street",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Mascotte 99 Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "McClosky's Lot",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Meadow Descent",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Midnight Rambler A-Line",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Midnight Rambler B-Line",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Mollie Gibson Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Mollie Gibston Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mount Elbert Cutoff Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "No Problem Joe Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Old Car",
+   "parent": "Signal Peak",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Perma Grin",
+   "parent": "CMC",
+   "lengthKm": 0.62,
+   "reason": "same name as CMC Singletracks"
+  },
+  {
+   "name": "Pitkin Connector 647.1A",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Pooch's Paradise",
+   "parent": "CrestedButteWest",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Practice Jump Line",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ptarmigan Lake Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rattlesnake",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Red Lady Open Spce",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ridgeline",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.54,
+   "reason": "same name as Signal Peak"
+  },
+  {
+   "name": "Ring Dike West",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Ring Dyke West",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rosebud",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rustler Gulch Road 317.3C",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sandy Wash",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.8,
+   "reason": "same name as Hartman Rocks"
+  },
+  {
+   "name": "Scotties",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Seraque",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sheep Gulch/Hope Pass",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Silver Basin Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Skills Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Snyder Park Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "South Rim",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 1.86,
+   "reason": "same name as Signal Peak"
+  },
+  {
+   "name": "South Rim Social Access",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Spiral Point",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Squeezy",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Terral Wade Bridge",
+   "parent": "Aspen Trails",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "The Whoosh (Hurrickain)",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "To Battle Axe",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "To French Press",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "To Valkyrie",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "To Vapor",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "To Verde",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Tom Blake Trail",
+   "parent": "Snowmass",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tony's",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Tugs Bypass",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Collarbone Alley",
+   "parent": "Hartman Rocks",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Water Plant Trail",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Wedgie",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Where the Heck am I?",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Williams Ranch",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Woods Walk",
+   "parent": "CrestedButteWest",
+   "lengthKm": 0.67,
+   "reason": "same name as Gunnison County, Colorado"
+  },
+  {
+   "name": "Woods Walk Conn.",
+   "parent": "Gunnison County, Colorado",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Zig Zag",
+   "parent": "Signal Peak",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "10th Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "307W.IN",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "405.2A Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "405.3A Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "409 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "409.5A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "412",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "421",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "422.1A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "424",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7 Bridges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "9-0",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aberdeen Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aberdeen Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agate Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agate Creek Trail 484",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Agate Spur Trail 484.2A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Airline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ajax Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alonzos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpine Guard Station 225.1A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpine Trail 225",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpine Tunnel 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpine Tunnel Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpine Tunnel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anaerobic Nightmare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "And Again",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Animal Crackers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antero/Mt.White Cutoff Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "April Gulch Trail 635",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Park Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Awakening",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BLM Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BTS Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baby Doodle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back In",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bald Knob Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bald Mountain Tie In Trail 882",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bald Mountain Trail 644",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldwin Creek 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bambi's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bandit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bang Zoom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banzai Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Battle Axe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baxters",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Bait",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Creek Trail 415",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bend Creek Trail 488",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Box Trail 234",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Man Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Willis Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Cloud Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Block and Tackle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boonedoogle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Mason",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Mountain 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulders East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Braderich/S Thompson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brush Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brush Creek Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brush Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buck Mesa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Budd Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buddy Bear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butterline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buttermilk Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CDNST Colorado Trail 1776",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CDNST/ Monarch Crest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cactus Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Trail 408",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Candyland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Creek Trail 481",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Captain Jack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carbon Trail 436",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caves Trail #409",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cement Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cement Mountain/Julie Andrews Trail 553",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cemetery Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chicken Wing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "City Springs Spur A Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clohesy Lake 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Basin Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Train Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cold Feet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Collarbone Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail (Segment 11)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail (Segment 12)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail (Segment 15)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail (Segment 18)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Trail - Fooses Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Columbine #6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Congo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Continental Divide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Continental Divide Trail 414",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Continental Divide Trail and Colorado Trail (Segment 11)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cougar Canyon Trail 614",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "County Road 294",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cowboy Coffee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cozyline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Mtn.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crusader",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crystal Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cumberland Trail 9626",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Curecanti Trail 870",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Daisy Pass Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dark Canyon/Munsey Tie-in Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dave Moe's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadman Gulch Trail 420",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadman Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Creek Trail 568",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Desolation Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dexter Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Jumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirty Sock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Discovery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ditch Trail East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ditch Trail West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ditchline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Divine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doctor Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doctor Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dollar Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Top Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doubletop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Down Time",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dr. Park Bonus Trail 424.1A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drift Creek 815",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duane's World",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dust Bunny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dyer Connection Trail 886",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dyer Creek Trail 888",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dyke Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EZ-PZ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Brush Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Middle Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Rim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eccher Gulch Trail 9559",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Echo Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elitches Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Run Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ellebrecht Ditch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Empire Valley Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Espresso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Exercise Course",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Failes Creek Trail 230",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fangorn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fanny Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farris Creek Trail 409",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Five Mile Creek Trail 433",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Five Mile Trail 604",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flag Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flag Divide Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flow Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flying Dutch Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 129.1 Montezuma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 295 Hancock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 298.A Williams Pass Jeep",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fossil Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Free Fall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "French Press",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frequency",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "GB Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gargamel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golddigger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gonzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Good Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Government Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Graceland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Turk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Granite Basin Trail 9558",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Lake Trail 566",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grizzly Gulch 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gully Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunsight Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunsight Pass Road 585",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunsight Pass Road Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunsite Pass Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hancock Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Happy Hour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harmel's Point Trail 616",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hawk Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hay Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heffendoodle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herfendoodle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Five",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horseshoe Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horseshoe Trail 482",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hotdogger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houghland Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hummingbird trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunt Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunter Creek Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunter Creek Overlook",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunter Valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunter Valley North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunter Valley South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunters Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hurrakain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "I-bar to Western",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Incline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek Cut-Off Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inspectah Deck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inter Ocean Pass Trail 890",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Interlaken Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iowa Shaft",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iron Chest Mine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Irwin Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jacks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jones Creek #812",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Joshos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Josies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumbo Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kebler Wagon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kebler Wagon Trail 606",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kissing Gate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeview Campground Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lamborn Trail 894",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laplata Peak-Blackbear Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lemon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lily Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lily Lake Trail #639",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lily Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindley Cabin Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Cochetopa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Elk Basin Trail 892",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Mill Trail 455",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Nell Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lollipop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lollipop Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lone Cabin Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lone Cabin Tie In Trail 875",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lou Creek Trail 222",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Cement",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Cement Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Jacks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Loop Single Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Meander",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sheep Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Westside Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lowline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lowline Trail 438",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lujan Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lupine 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lupine 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MacLennons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Street Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maroon Gorge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mary Murphy Mine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mayfly Edu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McCormick Ranch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McDonck 10P Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadows Work Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meander",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mendicant Ridge Trail 884",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Cement Creek Trail 399",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milk Creek Trail 424",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mineral Belt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mogul Storage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Crest - CDNST Trail 531",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Crest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Crest Trail 531",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Ridge Spur 1A Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montezuma Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moonlight Trail 615",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Elbert Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Lamborn Trail 895",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Tilton Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Tilton Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain White 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munsey Ruby Stock Driveway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Music Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NY Canal Service Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Bald Pitkin Cutoff Trail 649",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fooses Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Lake Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Hunter Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Mount Elbert Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northwoods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Chub",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Kebler Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Tincup Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Painter Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pakkas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Papa Smurf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pearl Pass Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perma Grin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piburn Trail Trail 880",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Creek Trail 597",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plumber's Crack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Point Lookout Trail 445",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pointed Laccolith",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pomeroy Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pomeroy Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poplar Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Portal Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powderhouse Trail 647",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power of 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Primer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prospector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Psycho Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quakey Mountain West Trail 9538",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raggeds Tie-In Trail 823",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raggeds Trail 820",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Railroad Grade 730.1B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rasta Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rattlesnake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rebel Ridge North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Lady Open Spce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reno Ridge Trail 607",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reymcdon A1 Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge (East) Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge of Doom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Trail North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rim Trail South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio Grande Soft Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roaring Judy Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roaring Judy Trail 552",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock-n-Roll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosebud Trail 423",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruby Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sawtooth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scarp Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sea of Sage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Jedi Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sequel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seven Star",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shadyside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sharp Shooter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shitake Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sideshow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Signal Peak Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Signal Peak Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Queen Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sink Creek Trail 861",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skull ByPass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skull Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slant n' Dicular",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sleigh Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slip N Slide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snodgrass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snodgrass Spur 590.2A Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snodgrass Spur Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snodgrass Trail #590",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Dyer Trail 714",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Mount Elbert Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Rim Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spud Pass Trail 824",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stein Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stein Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strand Bonus Trail 407",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strand Hill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strand Hill Trail 556",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strawberry Trail 627",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sun Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sun Park 3230T",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sun Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunny D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnyside Plunge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnyside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet Shady Trail North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swoop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tailpipe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tank Seven Creek Trail 480",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taylor Divide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taylor River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teaser",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teddy's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teocalli Mtn Trail 554",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teocalli Ridge Trail 557",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Texas Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Texas Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Notch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Plunge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thousand Acre Flat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Mile Creek Trail 434",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Through Line Trail 860",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timberline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Time Table",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timeline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TinCup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tom Blake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tom Blake Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tomahawk Reservoir Trail 820.1B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tony's Trail 603",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tootsie Roll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 401",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 860A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Creek Trail 872",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trailriders 401 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tugs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turquoise Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Trees",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Up and Away",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Browns Creek 4Wd Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Deck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Loop Trail 435",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Razor Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Terminal Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Upper Trail 435.1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Westside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ute Point Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V-Drop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valhalla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valkyrie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Van Tuyl Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vapor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verena Mallory",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viewline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viking",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Village Bound",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virginia Creek Jeep Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Virginia Creek Spur F Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walrod Gulch Cutoff Trail #418",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walrod Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wapiti Whip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warm Springs 406",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Washington Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterfall Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterfall Cutoff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waunita Pass Trail 640",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Beaver Trail 447",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Brush Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Dyer Trail 885",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Flatiron Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Side",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wheelers Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Where the Heck am I?",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whetstone Vista Trail 602",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willis Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willis Gulch Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willis Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Cutoff Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woods Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Brick Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Young's Peak 4WD Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Youngs Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zip n' Out",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "cdt",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

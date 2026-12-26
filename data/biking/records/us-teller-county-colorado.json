@@ -1,0 +1,603 @@
+{
+ "regionId": "us-teller-county-colorado",
+ "region": "Teller County, Colorado",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  38.64759,
+  -105.32951,
+  39.13018,
+  -104.93898
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 61 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-teller-county-colorado-north-cheyenne-canon",
+   "slug": "us-teller-county-colorado-north-cheyenne-canon",
+   "name": "North Cheyenne Cañon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-teller-county-colorado-pikes-peak",
+   "slug": "us-teller-county-colorado-pikes-peak",
+   "name": "Pikes Peak",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-teller-county-colorado-teller-county-colorado",
+   "slug": "us-teller-county-colorado-teller-county-colorado",
+   "name": "Teller County, Colorado",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 7,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-teller-county-colorado-667",
+   "slug": "667",
+   "name": "667",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "North Cheyenne Cañon",
+   "parentAreaId": "us-teller-county-colorado-north-cheyenne-canon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in North Cheyenne Cañon, MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-barr-trail",
+   "slug": "barr-trail",
+   "name": "Barr Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pikes Peak",
+   "parentAreaId": "us-teller-county-colorado-pikes-peak",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "lengthKm": 7.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pikes Peak, MTB scale 5, 7.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-black-bear",
+   "slug": "black-bear",
+   "name": "Black Bear",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 4.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teller County, Colorado, IMBA 1, 4.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-blue-river-trail",
+   "slug": "blue-river-trail",
+   "name": "Blue River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Teller County, Colorado, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-catamount-trail",
+   "slug": "catamount-trail",
+   "name": "Catamount Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Teller County, Colorado, difficulty not published, 4.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-elk-meadow-trail",
+   "slug": "elk-meadow-trail",
+   "name": "Elk Meadow Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teller County, Colorado, IMBA 1, 3.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-mule-deer-trail",
+   "slug": "mule-deer-trail",
+   "name": "Mule Deer Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teller County, Colorado, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-red-rocks",
+   "slug": "red-rocks",
+   "name": "Red Rocks",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teller County, Colorado, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-teller-county-colorado-sunnyside-trail",
+   "slug": "sunnyside-trail",
+   "name": "Sunnyside Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Teller County, Colorado",
+   "parentAreaId": "us-teller-county-colorado-teller-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Teller County, Colorado, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Buffalo Rock Connector",
+   "parent": "Teller County, Colorado",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "New Jones Park -667",
+   "parent": "Pikes Peak",
+   "lengthKm": 2.48,
+   "reason": "same name as North Cheyenne Cañon"
+  },
+  {
+   "name": "School Pond Access",
+   "parent": "Teller County, Colorado",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "622A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Ponds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buffalo Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cahill Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centennial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cheesman Ranch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "County Line Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dynamite Cabin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elder-Fehn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 322 Balanced Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Road 322.A (Closed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Trail 667",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Trail 701",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Four Mile Overlook",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geer Pond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Camp Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golden Circle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grouse Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heizer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homestead Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horsethief Falls Trail (FS704AA)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horsethief Park Trail (FS704)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inlet Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Moraine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lawrence Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Longs Ranch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Still",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moonshine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Logger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nelson's Trail #672",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Jones Park - 667",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nichols Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nobel Cabin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North DIvide Trail 717C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail 357C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail 717",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail 717A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail 717B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail 717D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Divide Trail 717F",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osborn Homestead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pancake Rocks Trail (FS704A)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peak View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pipeline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Preacher's Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow Gulch Road (FR 300.A)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rampart Reservoir Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranger Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Pond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "School Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shubarth Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Signal Butte Multi Use Trail - 717",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoner Mill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ute Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Utn Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vayhingher Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

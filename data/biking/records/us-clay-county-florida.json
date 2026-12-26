@@ -1,0 +1,39 @@
+{
+ "regionId": "us-clay-county-florida",
+ "region": "Clay County, Florida",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  29.71866,
+  -82.04942,
+  30.19122,
+  -81.57795
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Cedar Road",
+   "parent": "Clay County, Florida",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Railroad Avenue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Blaze Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

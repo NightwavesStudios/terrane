@@ -1,0 +1,131 @@
+{
+ "regionId": "us-alachua-county-florida",
+ "region": "Alachua County, Florida",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  29.421,
+  -82.65856,
+  29.94515,
+  -82.04994
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-alachua-county-florida-alachua-county-florida",
+   "slug": "us-alachua-county-florida-alachua-county-florida",
+   "name": "Alachua County, Florida",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-alachua-county-florida-lake-trail",
+   "slug": "lake-trail",
+   "name": "Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alachua County, Florida",
+   "parentAreaId": "us-alachua-county-florida-alachua-county-florida",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Alachua County, Florida, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cypress Overlook Trail",
+   "parent": "Alachua County, Florida",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Lake Pithlachocco Trail",
+   "parent": "Alachua County, Florida",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mason Manor Boardwalk",
+   "parent": "Alachua County, Florida",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Northwest 55th Terrace",
+   "parent": "Alachua County, Florida",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Southwest 1st Place",
+   "parent": "Alachua County, Florida",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bolen Bluff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hogtown Creek Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kathy Cantwell Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Levy Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northwest 45th Avenue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandhill Restoration Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,743 @@
+{
+ "regionId": "us-clear-creek-county-colorado",
+ "region": "Clear Creek County, Colorado",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  39.56486,
+  -105.92637,
+  39.85196,
+  -105.39794
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 90 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-clear-creek-county-colorado-clear-creek-county-colorado",
+   "slug": "us-clear-creek-county-colorado-clear-creek-county-colorado",
+   "name": "Clear Creek County, Colorado",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-clear-creek-county-colorado-floyd-hill-open-space",
+   "slug": "us-clear-creek-county-colorado-floyd-hill-open-space",
+   "name": "Floyd Hill Open Space",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-clear-creek-county-colorado-virginia-canyon-mountain-park",
+   "slug": "us-clear-creek-county-colorado-virginia-canyon-mountain-park",
+   "name": "Virginia Canyon Mountain Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-clear-creek-county-colorado-clear-lake",
+   "slug": "clear-lake",
+   "name": "Clear Lake",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clear Creek County, Colorado",
+   "parentAreaId": "us-clear-creek-county-colorado-clear-creek-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clear Creek County, Colorado, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-clear-creek-county-colorado-crosscut",
+   "slug": "crosscut",
+   "name": "Crosscut",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Virginia Canyon Mountain Park",
+   "parentAreaId": "us-clear-creek-county-colorado-virginia-canyon-mountain-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Virginia Canyon Mountain Park, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-clear-creek-county-colorado-highline",
+   "slug": "highline",
+   "name": "Highline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clear Creek County, Colorado",
+   "parentAreaId": "us-clear-creek-county-colorado-clear-creek-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clear Creek County, Colorado, IMBA 2, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-clear-creek-county-colorado-meadow-loop-trail",
+   "slug": "meadow-loop-trail",
+   "name": "Meadow Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Floyd Hill Open Space",
+   "parentAreaId": "us-clear-creek-county-colorado-floyd-hill-open-space",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Floyd Hill Open Space, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-clear-creek-county-colorado-powerline",
+   "slug": "powerline",
+   "name": "Powerline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clear Creek County, Colorado",
+   "parentAreaId": "us-clear-creek-county-colorado-clear-creek-county-colorado",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.32,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clear Creek County, Colorado, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "22 Karat",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Craig Lange Memorial",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Crosscut Trail",
+   "parent": "Maryland Mountain",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Death Metal",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Drop Shaft Upper Connector",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Fire In The Hole",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ghost Town",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Half Moon",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Heavy Metal",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hidden Treasure Trail",
+   "parent": "Maryland Mountain",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Labyrinth Alt Line",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "M. Walter Pesman Trail",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mill Creek Ridge Trail",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Mount Flora Trail",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Mule Deer Spur To Camp Shelter 2 Trail",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Nexus",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Notch to ACRG connector Trail",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Old School Black Line",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Panic Switch Drop",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rock N Roll",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sluice",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Tectonic",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tectonic Drop",
+   "parent": "Virginia Canyon Mountain Park",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Tectonic Return",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Peru Creek Road",
+   "parent": "Clear Creek County, Colorado",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "7:30 Mine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anna Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Argentine Central Railroad Grade Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Argentine North Fork Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Argentine Pass Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Argentine Pass Trail / Continental Divide National Scenic Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbour Fork Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bard Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beartrack Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Brook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Meadows Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beavers Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berthoud Pass West Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Grouse Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butler Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buttermilk Peak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon View Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chicago Lakes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chihuahua Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chinook Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Claim Jumper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Continental Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Country Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote/Mule Deer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devils Canyon Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drift Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drop Shaft",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Money",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eureka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fast Money",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Floyds Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gauntlet Gold",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grays/Torreys Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hard Money",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hassell Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herman Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herman Gulch Trail/CDT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Historic Gilpin Tramway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hopper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horseshoe Basin Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunkidori Mine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Creek trail 41",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "James Peak South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jones Pass Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jones Pass Trail/CDT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kearney Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Labyrinth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leavenworth Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lenawee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lincoln Mountain Trail Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lincoln Mountain West Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mestaa' Ehehe Pass Spur Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Millsite Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morgan Gulch Trail\\CDT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morning Star",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Nystrom Trail/CDT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mule Deer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Myers Flyer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Notch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Notch Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Little Bear Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old School",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ore Chute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ore Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panic Switch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paymaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peru Creek High Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peru Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peruvian Mine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pioneer Union Ditch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Portal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pulaski",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quartz Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Railbed",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raspberry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Resthouse Meadows Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosa Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rutherford",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Dollar Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sluice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Chicago Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Fork Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sporting Times",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "St. Mary's Glacier Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stanley CDT Spur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Up at Arapahoe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warren Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watrous Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wheels Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winze",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
