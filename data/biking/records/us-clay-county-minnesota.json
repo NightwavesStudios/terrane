@@ -1,0 +1,99 @@
+{
+ "regionId": "us-clay-county-minnesota",
+ "region": "Clay County, Minnesota",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  46.62842,
+  -96.83591,
+  47.15128,
+  -96.17226
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-clay-county-minnesota-clay-county-minnesota",
+   "slug": "us-clay-county-minnesota-clay-county-minnesota",
+   "name": "Clay County, Minnesota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-clay-county-minnesota-agassiz-recreational-trail",
+   "slug": "agassiz-recreational-trail",
+   "name": "Agassiz Recreational Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clay County, Minnesota",
+   "parentAreaId": "us-clay-county-minnesota-clay-county-minnesota",
+   "routes": [
+    "Agassiz Recreational Trail"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 19.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clay County, Minnesota, difficulty not published, 19.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Lions",
+   "parent": "Clay County, Minnesota",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lions Trail System",
+   "parent": "Clay County, Minnesota",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "All American Trail North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horn Park MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lions MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

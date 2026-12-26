@@ -1,0 +1,55 @@
+{
+ "regionId": "us-cass-county-north-dakota",
+ "region": "Cass County, North Dakota",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  46.62922,
+  -97.70602,
+  47.23997,
+  -96.75925
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Iwen MTB Trail",
+   "parent": "Cass County, North Dakota",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lions",
+   "parent": "Cass County, North Dakota",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lions Trail System",
+   "parent": "Cass County, North Dakota",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "All American Trail North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horn Park MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lions MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

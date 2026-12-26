@@ -1,0 +1,85 @@
+{
+ "regionId": "us-fillmore-county-minnesota",
+ "region": "Fillmore County, Minnesota",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  43.50077,
+  -92.44953,
+  43.84827,
+  -91.73019
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-fillmore-county-minnesota-fillmore-county-minnesota",
+   "slug": "us-fillmore-county-minnesota-fillmore-county-minnesota",
+   "name": "Fillmore County, Minnesota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-fillmore-county-minnesota-outer-loop",
+   "slug": "outer-loop",
+   "name": "Outer Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Fillmore County, Minnesota",
+   "parentAreaId": "us-fillmore-county-minnesota-fillmore-county-minnesota",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Fillmore County, Minnesota, IMBA 2, 3.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1899 Gillette-Herzog Bridge",
+   "parent": "Fillmore County, Minnesota",
+   "lengthKm": 0.04,
+   "reason": "length"
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "regionId": "us-addison-county-vermont",
+ "region": "Addison County, Vermont",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  43.75852,
+  -73.43854,
+  44.30379,
+  -72.74141
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 81 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-addison-county-vermont-addison-county-vermont",
+   "slug": "us-addison-county-vermont-addison-county-vermont",
+   "name": "Addison County, Vermont",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-addison-county-vermont-boulder-dash",
+   "slug": "boulder-dash",
+   "name": "Boulder Dash",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Addison County, Vermont",
+   "parentAreaId": "us-addison-county-vermont-addison-county-vermont",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Addison County, Vermont, IMBA 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-addison-county-vermont-vast-trail",
+   "slug": "vast-trail",
+   "name": "VAST Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Addison County, Vermont",
+   "parentAreaId": "us-addison-county-vermont-addison-county-vermont",
+   "routes": [
+    "MTB Carse Hills"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Addison County, Vermont, IMBA 0, 3.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "At Rabbit Rock Trail",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Big Dog",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Boathouse Bridge",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Buttered Muffin",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Campground Trail",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Choiniere Road",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Col Road",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "East-West Connector",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Ellen Dr loop",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Funnel Cake",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Goshen Dam Trail",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Gravitational Disregard",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Heathcliff",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Kennedy Road",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Leicester Hollow Trail",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Mud Muffin",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Mute Swan",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Power Line",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sidewinder",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Silver Lake Trail",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ski Jump Loop",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Spring Street Connector",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Tornado of Souls",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Town Highway 24",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Voodoo Child",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "West Hill Extension",
+   "parent": "Addison County, Vermont",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Atlas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobo Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carey Strong Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cassidy's Chase",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chantrea Field",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chantrea Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chipman Hill Top Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chipman Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cider Hill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colin O’Neil Class of ’97 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Country Club Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creamery Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crown Royal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crucible",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dana Hill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Chair Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dinner at the Inlaws",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Earl's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farr Hill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Green",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frayed Sanity",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Front Door",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravel Loop Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halfdan Kuhnle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Power",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hogback Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hogback/Beginner's Cutoff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "House Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Interpretive Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jackson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marsh Brook Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meader Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MegaWatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Minnie Baker Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northern Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Carriage Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Center Fayston Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Gents (down)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Gents (up)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Town Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Playground",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Purinton Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rabbit Hole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Randolph Gap Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rehab",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Repeat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rube's Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sap Boiler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sherman Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Lake Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slide Brook Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slight Returns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smith ROW - USFS",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spreader",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stewart Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sucker Brook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Seven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swan Dive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TAM / Sidewinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Preacher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Wall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Town Highway 17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Town Highway 25",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Around Middlebury",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trumpeter Swan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tundra Swan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tweedle Dee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tweedle Dum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Sister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Underground Railroad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley of the Ferns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warren Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Water Tower Sundown Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whistling Swan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widow's Clearing Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
