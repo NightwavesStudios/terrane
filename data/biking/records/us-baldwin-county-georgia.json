@@ -1,0 +1,55 @@
+{
+ "regionId": "us-baldwin-county-georgia",
+ "region": "Baldwin County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  32.92614,
+  -83.42898,
+  33.18757,
+  -83.04432
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "WBW - Middle School",
+   "parent": "Baldwin County, Georgia",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Walter B MTB - Cut Through",
+   "parent": "Baldwin County, Georgia",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Walter B. Williams Park MTB - Trail Head",
+   "parent": "Baldwin County, Georgia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Selma Erwin Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walter B. Williams Park MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walter B. Williams Park MTB GCA Loop Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
