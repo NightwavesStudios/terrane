@@ -1,0 +1,127 @@
+{
+ "regionId": "us-murray-county-georgia",
+ "region": "Murray County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  34.58318,
+  -84.94994,
+  34.98833,
+  -84.58241
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-murray-county-georgia-murray-county-georgia",
+   "slug": "us-murray-county-georgia-murray-county-georgia",
+   "name": "Murray County, Georgia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-murray-county-georgia-pinhoti-trail",
+   "slug": "pinhoti-trail",
+   "name": "Pinhoti Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Murray County, Georgia",
+   "parentAreaId": "us-murray-county-georgia-murray-county-georgia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 14.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Murray County, Georgia, difficulty not published, 14.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "4WD",
+   "parent": "Murray County, Georgia",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Amadahy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Creek Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conasauga Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coon Branch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iron Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McCranie Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sumac Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sumac Creek Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tibbs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Emery Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windy Gap",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

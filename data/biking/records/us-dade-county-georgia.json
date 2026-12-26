@@ -1,0 +1,386 @@
+{
+ "regionId": "us-dade-county-georgia",
+ "region": "Dade County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-25",
+ "bbox": [
+  34.6238,
+  -85.60568,
+  34.98521,
+  -85.37241
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 41 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-25"
+ },
+ "areas": [
+  {
+   "id": "us-dade-county-georgia-dade-county-georgia",
+   "slug": "us-dade-county-georgia-dade-county-georgia",
+   "name": "Dade County, Georgia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-dade-county-georgia-lwn",
+   "slug": "us-dade-county-georgia-lwn",
+   "name": "lwn",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-dade-county-georgia-bluff-trail",
+   "slug": "bluff-trail",
+   "name": "Bluff Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lwn",
+   "parentAreaId": "us-dade-county-georgia-lwn",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in lwn, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-dade-county-georgia-turkey-trail",
+   "slug": "turkey-trail",
+   "name": "Turkey Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dade County, Georgia",
+   "parentAreaId": "us-dade-county-georgia-dade-county-georgia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dade County, Georgia, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-dade-county-georgia-white-lightning",
+   "slug": "white-lightning",
+   "name": "White Lightning",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dade County, Georgia",
+   "parentAreaId": "us-dade-county-georgia-dade-county-georgia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dade County, Georgia, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Access Trail",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Caprock Cut Thru",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Cut Thru Trail",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Durham Backcountry Campsite",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Fire Water",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Ford Trail",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Jackson Gap",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.41,
+   "reason": "same name as lwn"
+  },
+  {
+   "name": "Jedi Connector Trail",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "John Smith and Jackson Gap Trails",
+   "parent": "lwn",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Moonshine Campsite Connector",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Skyuka Trail",
+   "parent": "lwn",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Spur and Connector Trails",
+   "parent": "Dade County, Georgia",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "ATLATL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Access Road / Old RR Grade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back End",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bankhead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barkeater",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bellas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cap Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chalkeye Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chattanooga Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloudland Canyon Trail Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloudland Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cove Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Cut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DC and C",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Expert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "F4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Firewater",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foot Wall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuggett Lift",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hanging Wall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hogs Back Tailings North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homestead Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jackson Gap Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jedi Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "John Smartt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kettle Bottom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Micks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Hogsback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ovenbird Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pathkiller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peace Can",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prince Albert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slickenside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Hogsback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southend Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tailings Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torino Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windy Shot",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
