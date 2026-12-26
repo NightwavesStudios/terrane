@@ -1,0 +1,522 @@
+{
+ "regionId": "us-camas-county-idaho",
+ "region": "Camas County, Idaho",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  43.19759,
+  -115.08741,
+  43.85851,
+  -114.37545
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 98 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-camas-county-idaho-camas-county-idaho",
+   "slug": "us-camas-county-idaho-camas-county-idaho",
+   "name": "Camas County, Idaho",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-camas-county-idaho-alturas-lake-mattingly",
+   "slug": "alturas-lake-mattingly",
+   "name": "Alturas Lake-Mattingly",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Camas County, Idaho",
+   "parentAreaId": "us-camas-county-idaho-camas-county-idaho",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 8.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Camas County, Idaho, difficulty not published, 8.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-camas-county-idaho-spring-creek-trail",
+   "slug": "spring-creek-trail",
+   "name": "Spring Creek Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Camas County, Idaho",
+   "parentAreaId": "us-camas-county-idaho-camas-county-idaho",
+   "routes": [
+    "Spring Creek"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Camas County, Idaho, MTB scale 2, 2.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bullion Connecter",
+   "parent": "Camas County, Idaho",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Fox Creek Trail",
+   "parent": "BCRDLakeCreek",
+   "lengthKm": 1.2,
+   "reason": "same name as Camas County, Idaho"
+  },
+  {
+   "name": "Silver Creek Road",
+   "parent": "Camas County, Idaho",
+   "lengthKm": 1.88,
+   "reason": "same name as BCRDSnowmobile"
+  },
+  {
+   "name": "Trail 024",
+   "parent": "Camas County, Idaho",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Adams Rib Trail #142",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Adams-Lake Creek Connector #321",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alden Gulch Trail #144",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anderson Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barlow Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barr Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Flag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridge Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Broadway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bull Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bullion Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Castle Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centerline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cherry Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chocolate Gulch Trail #312",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Christmas Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Citizens Trail #143",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cow Creek #180",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cow Creek Short Cut Tr. #930",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cowhorn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Ridge Trail #153",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Creek Trail #158",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Creek Trail (OHV Section) #158",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dooley Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easley Hot Springs Tr. #148 (A.K.A. Curly's)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eve Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forbidden Fruit Trail #159",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Peak Connector Trail #938",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Free Gold Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Front Trail East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenhorn Trail #156",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Griffin Butte Connector Trail #839",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hand Cut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harper's Trail #323",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harriman Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Valley Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Howard's Trail #331",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Imperial Gulch Trail #315",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnson Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "King of the West Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kinsey-Curran Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lamb's Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lick Gulch/Poison Flat Trail #218",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lilly Marlane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lodgepole Trail #310",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lupine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mahoney Lodgepole Connector Trail #819",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mahoney Trail #821",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maiden Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Fork - South Fork Trail #199",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Fork Warm Springs #150",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mindbender",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monumental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Murdock Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Narrow Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Narrow Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "National Forest Development Road 097",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Big Smoky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Deer Creek Trail #157",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Ross Fork",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Soldier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Trail #303",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Adams Gulch Road -Trail #146",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oregon - Fox Connector Trail #311",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oregon Gulch Trail #183",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osberg Ridgeline Trail #147",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pale Rider",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradise Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phillips Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Placer Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poison Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poison Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Warrior Trail #152",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Warrior Warfield Trail #120",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rooks Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saddle Trail #326",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saddle Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Samson's Rampage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpent Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shadyside Trail #317",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skeleton Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skillern Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soldier Creek-Miller Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Cherry Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Cherry RIdge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Fork Line Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnyside - Lane's Trail #316",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Two Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Old Adams Gulch Road Trail #177",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderer's Way - Heidelberg Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warm Springs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilson Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

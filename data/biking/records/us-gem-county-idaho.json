@@ -1,0 +1,113 @@
+{
+ "regionId": "us-gem-county-idaho",
+ "region": "Gem County, Idaho",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  43.80674,
+  -116.71363,
+  44.50855,
+  -116.15337
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-gem-county-idaho-gem-county-idaho",
+   "slug": "us-gem-county-idaho-gem-county-idaho",
+   "name": "Gem County, Idaho",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-gem-county-idaho-weiser-river-trail",
+   "slug": "weiser-river-trail",
+   "name": "Weiser River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gem County, Idaho",
+   "parentAreaId": "us-gem-county-idaho-gem-county-idaho",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gem County, Idaho, difficulty not published, 7.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bovine Nirvana - #4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Magurt - #22",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenfield Flat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loopinus Maximus - #104",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pearly Gate - #113",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sagehen A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Towers of Power - #107",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Willow - #108",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Creek - #1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
