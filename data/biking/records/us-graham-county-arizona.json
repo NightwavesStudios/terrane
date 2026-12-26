@@ -1,0 +1,93 @@
+{
+ "regionId": "us-graham-county-arizona",
+ "region": "Graham County, Arizona",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  32.42502,
+  -110.45452,
+  33.67524,
+  -109.11398
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-graham-county-arizona-graham-county-arizona",
+   "slug": "us-graham-county-arizona-graham-county-arizona",
+   "name": "Graham County, Arizona",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-graham-county-arizona-webb-peak-road",
+   "slug": "webb-peak-road",
+   "name": "Webb Peak Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graham County, Arizona",
+   "parentAreaId": "us-graham-county-arizona-graham-county-arizona",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Graham County, Arizona, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Connector Trail",
+   "parent": "Graham County, Arizona",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Trail",
+   "parent": "Graham County, Arizona",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Acker Lake TR #17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hannagan Meadow Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
