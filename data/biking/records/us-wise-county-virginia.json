@@ -1,0 +1,129 @@
+{
+ "regionId": "us-wise-county-virginia",
+ "region": "Wise County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  36.79987,
+  -82.8843,
+  37.19605,
+  -82.30927
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-wise-county-virginia-wise-county-virginia",
+   "slug": "us-wise-county-virginia-wise-county-virginia",
+   "name": "Wise County, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-wise-county-virginia-wallen-ridge-trail",
+   "slug": "wallen-ridge-trail",
+   "name": "Wallen Ridge Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wise County, Virginia",
+   "parentAreaId": "us-wise-county-virginia-wise-county-virginia",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Wise County, Virginia, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Greenbelt Trail",
+   "parent": "Wise County, Virginia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Powell River Trail",
+   "parent": "Wise County, Virginia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lake Keokee Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Stony National Recreation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spearhead Trails - Trail 1A (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 1 (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 1A (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 28",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 29 (Black)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 5 (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 6 (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 79 (Black)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 8 (Green)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
