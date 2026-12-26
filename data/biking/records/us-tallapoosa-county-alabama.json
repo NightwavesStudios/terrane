@@ -1,0 +1,89 @@
+{
+ "regionId": "us-tallapoosa-county-alabama",
+ "region": "Tallapoosa County, Alabama",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  32.48933,
+  -86.00916,
+  33.10733,
+  -85.59315
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-tallapoosa-county-alabama-tallapoosa-county-alabama",
+   "slug": "us-tallapoosa-county-alabama-tallapoosa-county-alabama",
+   "name": "Tallapoosa County, Alabama",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-tallapoosa-county-alabama-bold-destiny-horse-trail",
+   "slug": "bold-destiny-horse-trail",
+   "name": "Bold Destiny Horse Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tallapoosa County, Alabama",
+   "parentAreaId": "us-tallapoosa-county-alabama-tallapoosa-county-alabama",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Tallapoosa County, Alabama, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cherokee Bluff Railroad Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cherokee Bluffs Railroad Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Two Bridge Ferry Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

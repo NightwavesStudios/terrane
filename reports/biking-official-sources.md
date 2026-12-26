@@ -4894,3 +4894,25 @@ Withheld entries this batch, split by reason: **duplicates 76, under 0.35 km 21,
 Totals after batch 181 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,284 published trails** (10,273 official, 122,011 map-only), **2,480 riding areas**, **261,630 withheld**, **6,313 sources**, **313,765.8 km**. Queue: **8,119 regions — 6,416 done, 0 failed, 1,703 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner. `free -m` before the build showed 15,988 MB total and 15,198 MB available. Peak RSS of the Vite process this round was 7,574,340 KB (about 7.2 GiB). The queue has 1,703 regions left, so it is above 30 and needs no refill. The next batch starts at `us-will-county-illinois`.
 
 The crawl finished at 10:35 UTC and the harvest and all three gates completed at 10:37 UTC, before the 10:52 UTC idle hour opened (remote `main` was idle since the 09:52 UTC push). The commit and single push were held and made at 10:52 UTC, after the idle hour opened.
+## Batch 182: the next 45 US admin-2 counties and county equivalents — Illinois, Indiana and Alabama
+
+Before the crawl, each queued entry's extract path was checked against its box with the Geofabrik `.poly` files `illinois`, `indiana` and `alabama`: 45 entries checked, 45 matched their box, 0 mismatches; no path changed.
+
+The crawl started at 10:53 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart or a download MD5 failure. It finished **45/45 with 0 failed** at 11:22 UTC and deleted 727 MB of extracts (Illinois 368 MB, Indiana 205 MB, Alabama 154 MB; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 182 adds **3 published trails (all map-only), 3 riding areas and 45 official-check sources**, across 3 regions; 42 entries had no new trail because their candidates duplicate the parent state records or are under 0.35 km:
+- Alabama: 2 map-only trails and 2 areas — Jefferson 1 (1 area), Tallapoosa 1 (1 area); the other 38 counties had none.
+- Illinois: 1 map-only trail and 1 area — Will 1 (1 area); Wabash, White and Edwards had none.
+- Indiana: no new trail; Gibson had none.
+No duplicate slug exists within any region. No official trail was added: the official state-level trails stay only in the parent state records.
+
+The overlap filter withheld **348** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): shelby-county-alabama 69, jefferson-county-alabama 54, will-county-illinois 47, calhoun-county-alabama 32, talladega-county-alabama 31, tuscaloosa-county-alabama 27, macon-county-alabama 25, bibb-county-alabama 17, marshall-county-alabama 8, blount-county-alabama 7, morgan-county-alabama 7, elmore-county-alabama 5, cullman-county-alabama 5, lawrence-county-alabama 5, tallapoosa-county-alabama 4, clay-county-alabama 3 and st-clair-county-alabama 2. All match the parent state records or trails already kept in the same batch at the same name and point. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 348, under 0.35 km 86, other reasons 0** (434 in total):
+- Duplicates (348): as listed above.
+- Under 0.35 km (86): will-county-illinois 40, shelby-county-alabama 13, tuscaloosa-county-alabama 9, jefferson-county-alabama 9, bibb-county-alabama 4, macon-county-alabama 3, morgan-county-alabama 3, calhoun-county-alabama 2, talladega-county-alabama 2 and lawrence-county-alabama 1.
+- Other (0): none.
+
+Totals after batch 182 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,287 published trails** (10,273 official, 122,014 map-only), **2,483 riding areas**, **262,064 withheld**, **6,358 sources**, **313,770.5 km**. Queue: **8,119 regions — 6,461 done, 0 failed, 1,658 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner. `free -m` before the build showed 15,988 MB total and 15,269 MB available. Peak RSS of the Vite process this round was 6,889,240 KB (about 6.6 GiB). The queue has 1,658 regions left, so it is above 30 and needs no refill. The next batch starts at `us-denali-borough-alaska`.
+
+The crawl finished at 11:22 UTC and the harvest and all three gates completed at 11:25 UTC, before the 11:52 UTC idle hour opened (remote `main` was idle since the 10:52 UTC push). The commit and single push were held and made at 11:52 UTC, after the idle hour opened.
