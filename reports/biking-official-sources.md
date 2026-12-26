@@ -4872,3 +4872,25 @@ Withheld entries this batch, split by reason: **duplicates 112, under 0.35 km 13
 Totals after batch 180 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,276 published trails** (10,273 official, 122,003 map-only), **2,477 riding areas**, **261,533 withheld**, **6,268 sources**, **313,745.7 km**. Queue: **8,119 regions — 6,371 done, 0 failed, 1,748 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner. `free -m` before the build showed 15,988 MB total and 15,197 MB available. Peak RSS of the Vite process this round was 7,061,780 KB (about 6.9 GB). The queue has 1,748 regions left, so it is above 30 and needs no refill. The next batch starts at `us-switzerland-county-indiana`.
 
 The crawl finished at 09:49 UTC and the harvest and all three gates completed at 09:50 UTC. A cloud runner restart occurred at 09:50 UTC after the gates, before the commit; no work was lost and the crawl was not repeated. Remote `main` was idle since the 08:36 UTC push, so the idle hour opened at 09:36 UTC; the commit and single push were made at 09:52 UTC.
+## Batch 181: the next 45 US admin-2 counties and county equivalents — Indiana, Kentucky, Michigan and Illinois
+
+Before the crawl, each queued entry's extract path was checked against its box with the Geofabrik `.poly` files `indiana`, `kentucky`, `michigan` and `illinois`: 45 entries checked, 45 matched their box, 0 mismatches; no path changed.
+
+The crawl started at 09:53 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart or a download MD5 failure. It finished **45/45 with 0 failed** at 10:35 UTC and deleted 1,051 MB of extracts (Illinois 368 MB, Michigan 321 MB, Indiana 205 MB, Kentucky 157 MB; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 181 adds **8 published trails (all map-only), 3 riding areas and 45 official-check sources**, across 3 regions; 42 entries had no new trail because their candidates duplicate the parent state records or are under 0.35 km:
+- Michigan: 5 map-only trails and 1 area — Cass 5 (1 area); St. Joseph and Branch had none.
+- Indiana: 3 map-only trails and 2 areas — LaPorte 2 (1 area), LaGrange 1 (1 area); the other 23 counties had none.
+- Kentucky and Illinois: no new trail; all 17 entries had none.
+No duplicate slug exists within any region. No official trail was added: the official state-level trails stay only in the parent state records.
+
+The overlap filter withheld **76** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): laporte-county-indiana 12, crawford-county-indiana 10, jefferson-county-kentucky 9, elkhart-county-indiana 7, harrison-county-indiana 6, st-joseph-county-indiana 6, hardin-county-kentucky 5, perry-county-indiana 4, vanderburgh-county-indiana 3, warrick-county-indiana 3, porter-county-indiana 3, clark-county-illinois 3, henderson-county-kentucky 2, vigo-county-indiana 2 and kankakee-county-illinois 1. All match the parent state records or trails already kept in the same batch at the same name and point. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 76, under 0.35 km 21, other reasons 0** (97 in total):
+- Duplicates (76): as listed above.
+- Under 0.35 km (21): laporte-county-indiana 9, porter-county-indiana 4, st-joseph-county-indiana 2, cass-county-michigan 2, jefferson-county-kentucky 1, clark-county-indiana 1, hardin-county-kentucky 1 and warrick-county-indiana 1.
+- Other (0): none.
+
+Totals after batch 181 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,284 published trails** (10,273 official, 122,011 map-only), **2,480 riding areas**, **261,630 withheld**, **6,313 sources**, **313,765.8 km**. Queue: **8,119 regions — 6,416 done, 0 failed, 1,703 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner. `free -m` before the build showed 15,988 MB total and 15,198 MB available. Peak RSS of the Vite process this round was 7,574,340 KB (about 7.2 GiB). The queue has 1,703 regions left, so it is above 30 and needs no refill. The next batch starts at `us-will-county-illinois`.
+
+The crawl finished at 10:35 UTC and the harvest and all three gates completed at 10:37 UTC, before the 10:52 UTC idle hour opened (remote `main` was idle since the 09:52 UTC push). The commit and single push were held and made at 10:52 UTC, after the idle hour opened.
