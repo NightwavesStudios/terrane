@@ -1,0 +1,172 @@
+{
+ "regionId": "us-polk-county-wisconsin",
+ "region": "Polk County, Wisconsin",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  45.20918,
+  -92.90173,
+  45.7287,
+  -92.15444
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-polk-county-wisconsin-polk-county-wisconsin",
+   "slug": "us-polk-county-wisconsin-polk-county-wisconsin",
+   "name": "Polk County, Wisconsin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-polk-county-wisconsin-cattail-state-trail",
+   "slug": "cattail-state-trail",
+   "name": "Cattail State Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Polk County, Wisconsin",
+   "parentAreaId": "us-polk-county-wisconsin-polk-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Polk County, Wisconsin, difficulty not published, 9.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-polk-county-wisconsin-sawmill-county-trail",
+   "slug": "sawmill-county-trail",
+   "name": "Sawmill County Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Polk County, Wisconsin",
+   "parentAreaId": "us-polk-county-wisconsin-polk-county-wisconsin",
+   "routes": [
+    "Sawmill County Trail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Polk County, Wisconsin, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-polk-county-wisconsin-stower-seven-lakes-state-trail",
+   "slug": "stower-seven-lakes-state-trail",
+   "name": "Stower Seven Lakes State Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Polk County, Wisconsin",
+   "parentAreaId": "us-polk-county-wisconsin-polk-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 21.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Polk County, Wisconsin, difficulty not published, 21.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-polk-county-wisconsin-woods-trail",
+   "slug": "woods-trail",
+   "name": "Woods Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Polk County, Wisconsin",
+   "parentAreaId": "us-polk-county-wisconsin-polk-county-wisconsin",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Polk County, Wisconsin, MTB scale 1, 1.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cattail Trail",
+   "parent": "Polk County, Wisconsin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Gandy Dancer State Trail",
+   "parent": "Polk County, Wisconsin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Meadmen Meadows Fire Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

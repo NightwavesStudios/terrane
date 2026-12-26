@@ -1,0 +1,115 @@
+{
+ "regionId": "us-jackson-county-iowa",
+ "region": "Jackson County, Iowa",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  42.03057,
+  -90.89837,
+  42.3822,
+  -90.14028
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-jackson-county-iowa-jackson-county-iowa",
+   "slug": "us-jackson-county-iowa-jackson-county-iowa",
+   "name": "Jackson County, Iowa",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-jackson-county-iowa-deer-trail",
+   "slug": "deer-trail",
+   "name": "Deer Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jackson County, Iowa",
+   "parentAreaId": "us-jackson-county-iowa-jackson-county-iowa",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jackson County, Iowa, IMBA 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Mill Creek Trail",
+   "parent": "Jackson County, Iowa",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Nature Trail",
+   "parent": "Jackson County, Iowa",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Bluff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodland Trail Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodland Trail Yellow",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

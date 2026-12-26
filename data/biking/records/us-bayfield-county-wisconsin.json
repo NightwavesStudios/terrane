@@ -1,0 +1,1480 @@
+{
+ "regionId": "us-bayfield-county-wisconsin",
+ "region": "Bayfield County, Wisconsin",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  46.15471,
+  -91.55343,
+  47.20816,
+  -90.73799
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 13 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "slug": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "name": "Bayfield County, Wisconsin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 38,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-mount-telemark-village",
+   "slug": "us-bayfield-county-wisconsin-mount-telemark-village",
+   "name": "Mount Telemark Village",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-bayfield-county-wisconsin-birkebeiner-trail",
+   "slug": "birkebeiner-trail",
+   "name": "Birkebeiner Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mount Telemark Village",
+   "parentAreaId": "us-bayfield-county-wisconsin-mount-telemark-village",
+   "routes": [
+    "Short & Fat"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mount Telemark Village, difficulty not published, 3.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-danky-dank-trail",
+   "slug": "danky-dank-trail",
+   "name": "Danky Dank Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Danky Dank Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 5.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 5.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-dirt-candy",
+   "slug": "dirt-candy",
+   "name": "Dirt Candy",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Dirt Candy"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-dirt-candy-alternate",
+   "slug": "dirt-candy-alternate",
+   "name": "Dirt Candy Alternate",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Dirt Candy"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-downward-spiral",
+   "slug": "downward-spiral",
+   "name": "Downward Spiral",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Dirt Candy"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-emerson-lake-cut-off",
+   "slug": "emerson-lake-cut-off",
+   "name": "Emerson Lake Cut-off",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Hildebrand Lake Loop"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-esker-trail",
+   "slug": "esker-trail",
+   "name": "Esker Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Esker Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 6.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 6.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-evenflow",
+   "slug": "evenflow",
+   "name": "Evenflow",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 2, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-field-trip",
+   "slug": "field-trip",
+   "name": "Field Trip",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-forest-road-1727",
+   "slug": "forest-road-1727",
+   "name": "Forest Road 1727",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Patsy Lake Trail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bayfield County, Wisconsin, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-glacier-trail",
+   "slug": "glacier-trail",
+   "name": "Glacier Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Glacier Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 4.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 1, 4.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-jumptimus-prime",
+   "slug": "jumptimus-prime",
+   "name": "Jumptimus Prime",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-krusen",
+   "slug": "krusen",
+   "name": "Krusen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-missing-link",
+   "slug": "missing-link",
+   "name": "Missing Link",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-money",
+   "slug": "money",
+   "name": "Money",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-namakagon-rock-lake-link",
+   "slug": "namakagon-rock-lake-link",
+   "name": "Namakagon & Rock Lake Link",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Namakagon Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-namakagon-trail",
+   "slug": "namakagon-trail",
+   "name": "Namakagon Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Namakagon Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 8.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 8.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-namakagon-trail-patsy-lake-trail",
+   "slug": "namakagon-trail-patsy-lake-trail",
+   "name": "Namakagon Trail / Patsy Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Namakagon Trail",
+    "Patsy Lake Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-nirvana",
+   "slug": "nirvana",
+   "name": "Nirvana",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 2, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-north-end-ski-trail",
+   "slug": "north-end-ski-trail",
+   "name": "North End Ski Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Sleigh Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-ojibwe-trail",
+   "slug": "ojibwe-trail",
+   "name": "Ojibwe Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Ojibwe Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 16.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 16.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-old-korte-west",
+   "slug": "old-korte-west",
+   "name": "Old Korte West",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mount Telemark Village",
+   "parentAreaId": "us-bayfield-county-wisconsin-mount-telemark-village",
+   "routes": [
+    "Sleigh Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 2.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Mount Telemark Village, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-once",
+   "slug": "once",
+   "name": "Once",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 1, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-parker-road",
+   "slug": "parker-road",
+   "name": "Parker Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Wild River"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bayfield County, Wisconsin, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-patsy-lake-trail",
+   "slug": "patsy-lake-trail",
+   "name": "Patsy Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Patsy Lake Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 1, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-recess",
+   "slug": "recess",
+   "name": "Recess",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-rendal",
+   "slug": "rendal",
+   "name": "Rendal",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-rock-lake-trail",
+   "slug": "rock-lake-trail",
+   "name": "Rock Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Rock Lake 5-mile Cut-off",
+    "Rock Lake Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 12.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 3, 12.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-rock-lake-trail-hildebrand-lake-loop",
+   "slug": "rock-lake-trail-hildebrand-lake-loop",
+   "name": "Rock Lake Trail - Hildebrand Lake Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Hildebrand Lake Loop",
+    "Rock Lake Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 4.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 4, 4.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-rumble-bee",
+   "slug": "rumble-bee",
+   "name": "Rumble Bee",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-short-fat-summer",
+   "slug": "short-fat-summer",
+   "name": "Short & Fat - Summer",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Short & Fat"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 2, 3.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-short-fat-birkebeiner-trail",
+   "slug": "short-fat-birkebeiner-trail",
+   "name": "Short & Fat/Birkebeiner Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mount Telemark Village",
+   "parentAreaId": "us-bayfield-county-wisconsin-mount-telemark-village",
+   "routes": [
+    "Short & Fat"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mount Telemark Village, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-stormoen",
+   "slug": "stormoen",
+   "name": "Stormoen",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 3, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-tapley",
+   "slug": "tapley",
+   "name": "Tapley",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-tony-wise-trail",
+   "slug": "tony-wise-trail",
+   "name": "Tony Wise Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-trail-lake-trail",
+   "slug": "trail-lake-trail",
+   "name": "Trail Lake Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trail Lake Trail"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bayfield County, Wisconsin, IMBA 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-treasures-trace",
+   "slug": "treasures-trace",
+   "name": "Treasures' Trace",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Treasures' Trace"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 6.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Bayfield County, Wisconsin, IMBA 2, 6.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-tri-county-corridor",
+   "slug": "tri-county-corridor",
+   "name": "Tri County Corridor",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, difficulty not published, 6.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-tri-county-corridor-multi-use-trail",
+   "slug": "tri-county-corridor-multi-use-trail",
+   "name": "Tri County Corridor Multi-Use Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 37.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, difficulty not published, 37.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-wild-river-trail",
+   "slug": "wild-river-trail",
+   "name": "Wild River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Wild River"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-bayfield-county-wisconsin-wisenup",
+   "slug": "wisenup",
+   "name": "Wisenup",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bayfield County, Wisconsin",
+   "parentAreaId": "us-bayfield-county-wisconsin-bayfield-county-wisconsin",
+   "routes": [
+    "Trek Trails Powered by OTM"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bayfield County, Wisconsin, IMBA 1, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Base Camp",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bauer",
+   "parent": "Mount Telemark Village",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Birkie Classic",
+   "parent": "Mount Telemark Village",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Elevator Shaft",
+   "parent": "Mount Telemark Village",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Emerson Lake Trail",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "FlowMama-Ojibwe Connector",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hovland Loop",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Namekagon-Patsy Lake Connector Trail",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Ojibwe Connector",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Old Korte East",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Roller",
+   "parent": "Mount Telemark Village",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Telemark Traverse",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "The Carousel",
+   "parent": "Mount Telemark Village",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Winding Pine Trail - S14 to S16",
+   "parent": "Bayfield County, Wisconsin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Beam Me Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diesel Bear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Lip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frog Bay Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hessian's Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hooten Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hot Saw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lady Slipper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magic Carpet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raven Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stick Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trogdor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tsuga Daddy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

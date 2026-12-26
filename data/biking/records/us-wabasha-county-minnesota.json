@@ -1,0 +1,104 @@
+{
+ "regionId": "us-wabasha-county-minnesota",
+ "region": "Wabasha County, Minnesota",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  44.10698,
+  -92.55086,
+  44.46193,
+  -91.84475
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-wabasha-county-minnesota-wabasha-county-minnesota",
+   "slug": "us-wabasha-county-minnesota-wabasha-county-minnesota",
+   "name": "Wabasha County, Minnesota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-wabasha-county-minnesota-motorcycle-trail",
+   "slug": "motorcycle-trail",
+   "name": "Motorcycle Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wabasha County, Minnesota",
+   "parentAreaId": "us-wabasha-county-minnesota-wabasha-county-minnesota",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wabasha County, Minnesota, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-wabasha-county-minnesota-trout-valley-trail",
+   "slug": "trout-valley-trail",
+   "name": "Trout Valley Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wabasha County, Minnesota",
+   "parentAreaId": "us-wabasha-county-minnesota-wabasha-county-minnesota",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "rock/dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wabasha County, Minnesota, difficulty not published, 6.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Lawrence Boulevard West",
+   "parent": "Wabasha County, Minnesota",
+   "lengthKm": 0.24,
+   "reason": "length"
+  }
+ ]
+}

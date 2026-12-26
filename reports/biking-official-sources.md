@@ -4823,3 +4823,28 @@ Withheld entries this batch, split by reason: **duplicates 2,195, under 0.35 km 
 Totals after batch 178 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **131,894 published trails** (10,273 official, 121,621 map-only), **2,442 riding areas**, **261,015 withheld**, **6,178 sources**, **312,664.7 km**. Queue: **8,119 regions — 6,281 done, 0 failed, 1,838 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner (peak about 5.46 GB RSS). The queue has 1,838 regions left, so it is above 30 and needs no refill. The next batch starts at `us-mitchell-county-iowa`.
 
 The crawl finished at 07:34 UTC and the harvest and all three gates completed at 07:35 UTC. Remote `main` was idle since the 06:36 UTC push, so the commit and single push were held and made at 07:36 UTC, after the idle hour opened.
+## Batch 179: the next 45 US admin-2 counties and county equivalents — Iowa, Minnesota, Ohio, Michigan, Wisconsin and Illinois
+
+Before the crawl, each queued entry's extract path was checked against its box with the Geofabrik `.poly` files `iowa`, `minnesota`, `ohio`, `michigan`, `wisconsin` and `illinois`: 45 entries checked, 45 matched their box, 0 mismatches; no path changed.
+
+The crawl started at 07:37 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart or a download MD5 failure. It finished **45/45 with 0 failed** at 08:33 UTC and deleted 1,750 MB of extracts (Illinois 368 MB, Ohio 333 MB, Michigan 321 MB, Wisconsin 297 MB, Minnesota 296 MB, Iowa 135 MB; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 179 adds **309 published trails (all map-only), 26 riding areas and 45 official-check sources**, across 23 regions; 22 entries had no new trail because their candidates duplicate the parent state records or are under 0.35 km:
+- Wisconsin: 233 map-only trails and 14 areas — La Crosse 54 (1 area), Burnett 43 (3 areas), Bayfield 41 (2 areas), St. Croix 28 (1 area), Grant 22 (1 area), Vernon 21 (1 area), Pierce 13 (1 area), Polk 4 (1 area), Douglas 3 (1 area), Trempealeau 3 (1 area), Buffalo 1 (1 area); Crawford and Pepin had none.
+- Minnesota: 70 map-only trails and 7 areas — Dakota 40 (1 area), Winona 8 (1 area), Pine 6 (1 area), Washington 6 (1 area), Goodhue 5 (1 area), Carlton 3 (1 area), Wabasha 2 (1 area); Freeborn, Faribault, Martin, Jackson, Nobles and Chisago had none.
+- Michigan: 3 map-only trails and 2 areas — Lenawee 2 (1 area), Hillsdale 1 (1 area).
+- Iowa: 2 map-only trails and 2 areas — Jackson 1 (1 area), Clayton 1 (1 area); the other 10 counties had none.
+- Ohio: 1 map-only trail and 1 area — Fulton 1 (1 area); Williams had none.
+- Illinois: no new trail; all 3 entries had none.
+No duplicate slug exists within any region. No official trail was added: the official state-level trails stay only in the parent state records.
+
+The overlap filter withheld **109** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): washington-county-minnesota 24, dubuque-county-iowa 18, carlton-county-minnesota 15, bayfield-county-wisconsin 13, mitchell-county-iowa 9, jo-daviess-county-illinois 7, pine-county-minnesota 6, jackson-county-iowa 6, fulton-county-ohio 2, dickinson-county-iowa 1, osceola-county-iowa 1, vernon-county-wisconsin 1, douglas-county-wisconsin 1, polk-county-wisconsin 1, winona-county-minnesota 1, pepin-county-wisconsin 1, des-moines-county-iowa 1 and louisa-county-iowa 1. All match the parent state records or trails already kept in the same batch at the same name and point. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 109, under 0.35 km 160, other reasons 0** (269 in total):
+- Duplicates (109): as listed above.
+- Under 0.35 km (160): dakota-county-minnesota 34, washington-county-minnesota 24, la-crosse-county-wisconsin 22, bayfield-county-wisconsin 14, burnett-county-wisconsin 12, dubuque-county-iowa 8, grant-county-wisconsin 7, carlton-county-minnesota 6, pierce-county-wisconsin 6, st-croix-county-wisconsin 6, pine-county-minnesota 5, mitchell-county-iowa 2, vernon-county-wisconsin 2, polk-county-wisconsin 2, winona-county-minnesota 2, jackson-county-iowa 2, lenawee-county-michigan 1, trempealeau-county-wisconsin 1, wabasha-county-minnesota 1, goodhue-county-minnesota 1, jo-daviess-county-illinois 1 and des-moines-county-iowa 1.
+- Other (0): none.
+
+Totals after batch 179 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,203 published trails** (10,273 official, 121,930 map-only), **2,468 riding areas**, **261,284 withheld**, **6,223 sources**, **313,522.5 km**. Queue: **8,119 regions — 6,326 done, 0 failed, 1,793 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner (peak about 6.4 GB RSS). The queue has 1,793 regions left, so it is above 30 and needs no refill. The next batch starts at `us-rock-island-county-illinois`.
+
+The crawl finished at 08:33 UTC and the harvest and all three gates completed at 08:35 UTC. Remote `main` was idle since the 07:36 UTC push, so the commit and single push were held and made at 08:36 UTC, after the idle hour opened.
