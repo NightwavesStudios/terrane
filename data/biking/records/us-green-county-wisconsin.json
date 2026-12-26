@@ -1,0 +1,79 @@
+{
+ "regionId": "us-green-county-wisconsin",
+ "region": "Green County, Wisconsin",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  42.50281,
+  -89.8384,
+  42.85744,
+  -89.36601
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-green-county-wisconsin-green-county-wisconsin",
+   "slug": "us-green-county-wisconsin-green-county-wisconsin",
+   "name": "Green County, Wisconsin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-green-county-wisconsin-cheese-country-trail",
+   "slug": "cheese-country-trail",
+   "name": "Cheese Country Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Green County, Wisconsin",
+   "parentAreaId": "us-green-county-wisconsin-green-county-wisconsin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 12.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Green County, Wisconsin, difficulty not published, 12.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Jane Addams Trail",
+   "parent": "Green County, Wisconsin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  }
+ ]
+}

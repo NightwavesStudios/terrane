@@ -1,0 +1,55 @@
+{
+ "regionId": "us-mchenry-county-illinois",
+ "region": "McHenry County, Illinois",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  42.15355,
+  -88.70734,
+  42.49817,
+  -88.19683
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Lyons Loop",
+   "parent": "McHenry County, Illinois",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Moraine View Trail",
+   "parent": "McHenry County, Illinois",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Whispering Oaks Trail Path",
+   "parent": "McHenry County, Illinois",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Fen View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kettle View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

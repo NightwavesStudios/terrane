@@ -4848,3 +4848,27 @@ Withheld entries this batch, split by reason: **duplicates 109, under 0.35 km 16
 Totals after batch 179 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,203 published trails** (10,273 official, 121,930 map-only), **2,468 riding areas**, **261,284 withheld**, **6,223 sources**, **313,522.5 km**. Queue: **8,119 regions — 6,326 done, 0 failed, 1,793 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner (peak about 6.4 GB RSS). The queue has 1,793 regions left, so it is above 30 and needs no refill. The next batch starts at `us-rock-island-county-illinois`.
 
 The crawl finished at 08:33 UTC and the harvest and all three gates completed at 08:35 UTC. Remote `main` was idle since the 07:36 UTC push, so the commit and single push were held and made at 08:36 UTC, after the idle hour opened.
+## Batch 180: the next 45 US admin-2 counties and county equivalents — Illinois, Iowa, Kentucky, Michigan, Wisconsin, Indiana and Ohio
+
+Before the crawl, each queued entry's extract path was checked against its box with the Geofabrik `.poly` files `illinois`, `iowa`, `kentucky`, `michigan`, `wisconsin`, `indiana` and `ohio`. One entry was flagged: `us-rock-island-county-illinois` (Illinois extract) has 45% of its box inside Illinois and 56% inside Iowa across the Mississippi River, with its box centre in Iowa. The county is Rock Island County, Illinois (FIPS 17-161), so the Illinois extract is the correct one; the Iowa extract would hold none of the county. The box is a normal river border straddle and no path was changed. All other 44 paths matched.
+
+The crawl started at 08:37 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart or a download MD5 failure. It finished **45/45 with 0 failed** at 09:49 UTC and deleted 1,816 MB of extracts (Illinois 368 MB, Ohio 333 MB, Michigan 321 MB, Wisconsin 297 MB, Indiana 205 MB, Kentucky 157 MB, Iowa 135 MB; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test.
+
+Batch 180 adds **73 published trails (all map-only), 9 riding areas and 45 official-check sources**, across 9 regions; 36 entries had no new trail because their candidates duplicate the parent state records or are under 0.35 km:
+- Wisconsin: 39 map-only trails and 4 areas — Walworth 27 (1 area), Rock 8 (1 area), Lafayette 3 (1 area), Green 1 (1 area).
+- Ohio: 17 map-only trails and 3 areas — Butler 12 (1 area), Preble 4 (1 area), Darke 1 (1 area); Mercer, Van Wert, Paulding and Defiance had none.
+- Michigan: 11 map-only trails and 1 area — Berrien 11 (1 area); Van Buren had none.
+- Illinois: 6 map-only trails and 1 area — Cook 6 (1 area); the other 13 counties had none.
+- Iowa, Kentucky and Indiana: no new trail; all 18 entries had none.
+No duplicate slug exists within any region. No official trail was added: the official state-level trails stay only in the parent state records.
+
+The overlap filter withheld **112** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): cook-county-illinois 71, winnebago-county-illinois 11, preble-county-ohio 6, allen-county-indiana 6, livingston-county-kentucky 5, whiteside-county-illinois 4, mchenry-county-illinois 3, pope-county-illinois 2, clinton-county-iowa 1, lake-county-illinois 1, stephenson-county-illinois 1 and dekalb-county-indiana 1. All match the parent state records or trails already kept in the same batch at the same name and point. Only trails new to the catalogue were published.
+
+Withheld entries this batch, split by reason: **duplicates 112, under 0.35 km 137, other reasons 0** (249 in total):
+- Duplicates (112): as listed above.
+- Under 0.35 km (137): cook-county-illinois 79, allen-county-indiana 13, butler-county-ohio 9, walworth-county-wisconsin 6, preble-county-ohio 6, winnebago-county-illinois 5, rock-county-wisconsin 5, darke-county-ohio 4, lake-county-illinois 3, mchenry-county-illinois 3, berrien-county-michigan 2, rock-island-county-illinois 1 and green-county-wisconsin 1.
+- Other (0): none.
+
+Totals after batch 180 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **132,276 published trails** (10,273 official, 122,003 map-only), **2,477 riding areas**, **261,533 withheld**, **6,268 sources**, **313,745.7 km**. Queue: **8,119 regions — 6,371 done, 0 failed, 1,748 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner. `free -m` before the build showed 15,988 MB total and 15,197 MB available. Peak RSS of the Vite process this round was 7,061,780 KB (about 6.9 GB). The queue has 1,748 regions left, so it is above 30 and needs no refill. The next batch starts at `us-switzerland-county-indiana`.
+
+The crawl finished at 09:49 UTC and the harvest and all three gates completed at 09:50 UTC. A cloud runner restart occurred at 09:50 UTC after the gates, before the commit; no work was lost and the crawl was not repeated. Remote `main` was idle since the 08:36 UTC push, so the idle hour opened at 09:36 UTC; the commit and single push were made at 09:52 UTC.
