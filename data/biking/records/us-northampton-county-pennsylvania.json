@@ -1,0 +1,627 @@
+{
+ "regionId": "us-northampton-county-pennsylvania",
+ "region": "Northampton County, Pennsylvania",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  40.53679,
+  -75.60898,
+  40.96724,
+  -75.05761
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 72 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-northampton-county-pennsylvania-northampton-county-pennsylvania",
+   "slug": "us-northampton-county-pennsylvania-northampton-county-pennsylvania",
+   "name": "Northampton County, Pennsylvania",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-northampton-county-pennsylvania-north-shore-trail",
+   "slug": "north-shore-trail",
+   "name": "North Shore Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Northampton County, Pennsylvania",
+   "parentAreaId": "us-northampton-county-pennsylvania-northampton-county-pennsylvania",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Northampton County, Pennsylvania, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-northampton-county-pennsylvania-orange-trail",
+   "slug": "orange-trail",
+   "name": "Orange Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Northampton County, Pennsylvania",
+   "parentAreaId": "us-northampton-county-pennsylvania-northampton-county-pennsylvania",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Northampton County, Pennsylvania, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-northampton-county-pennsylvania-wild-turkey",
+   "slug": "wild-turkey",
+   "name": "Wild Turkey",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Northampton County, Pennsylvania",
+   "parentAreaId": "us-northampton-county-pennsylvania-northampton-county-pennsylvania",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Northampton County, Pennsylvania, IMBA 2, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Back Loop",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Beechnut",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Boneyard",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Brighton Access",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chetwyn Terrace",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Delaware Canal Towpath",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Dual Slalom",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Fear & Loaming",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Happy Ending",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Henry's Woods Trail (Orange Blazed)",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Homestead Loop",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Kicken Chicken",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Lehigh Canal Towpath Trail",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Lower King Tut",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Moto",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "O.C.D.",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Pinball",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ponds Loop (outer)",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Progression Drops",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Red Trail",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rollercoaster",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Root Down",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "S.H.E.",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Satan Tree",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Skytop",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Spruce Lane",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "T.B.D",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "The Swartz",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Top Road",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Tree Stand",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Water Towers Path",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Woody's Bridge",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "X",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Trail",
+   "parent": "Northampton County, Pennsylvania",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Abandoned road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue (Uplands)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridge to Nowhere (BTN)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bug Trail (Black)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chunkleberry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chutes and Ladders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creekside Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "D&L Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "D&L Trail - National Canal Museum Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dave Fleetwood Memorial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Down Below",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Down Draft",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dustkicker Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Camino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ewok Village",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Extra Credit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Field Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Formula",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fun Stuff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Girlyman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldenrod Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravy Train",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Happy Yummy Fun Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hard Left",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homestead Trail (blue blazed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ironton Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jacobsburg Trail (red blazed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johny's Mail Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lavender (Robert Rodale)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lenni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loose Cannon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Empire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luby Land",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luby Loops",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Midway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miles of Smiles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monocacy Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nacho",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nacho Supreme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Bones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "O.C.S.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orange (Alpine Street)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plainfield Township Recreational Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ponds Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ponds Loop (inner)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red (Trout Run)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ripple",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Robert Rodale Trail (Lavender)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Toaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roundabout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sand Island Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shake & Bake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shakedown Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sober's Run Connector Trail (yellow/green blazed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sober's Run Explorer Trail (red/green blazed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sober's Run Main Loop Trail (green blazed)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Mountain Gateway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockertown Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Delight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Boulevard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trout Creek Parkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Empire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper King Tut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Witch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow (Mountain Top)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

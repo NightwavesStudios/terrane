@@ -1,0 +1,95 @@
+{
+ "regionId": "us-columbia-county-new-york",
+ "region": "Columbia County, New York",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  41.97797,
+  -73.94465,
+  42.50965,
+  -73.35159
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-columbia-county-new-york-columbia-county-new-york",
+   "slug": "us-columbia-county-new-york-columbia-county-new-york",
+   "name": "Columbia County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-columbia-county-new-york-red-trail",
+   "slug": "red-trail",
+   "name": "red trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Columbia County, New York",
+   "parentAreaId": "us-columbia-county-new-york-columbia-county-new-york",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Columbia County, New York, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Hudson River Skywalk",
+   "parent": "Columbia County, New York",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Crosstown/Barret Pond (red)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Father Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shelter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkey Hill Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

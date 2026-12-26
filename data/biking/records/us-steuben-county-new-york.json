@@ -1,0 +1,107 @@
+{
+ "regionId": "us-steuben-county-new-york",
+ "region": "Steuben County, New York",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  41.99834,
+  -77.74994,
+  42.58031,
+  -76.96503
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-steuben-county-new-york-steuben-county-new-york",
+   "slug": "us-steuben-county-new-york-steuben-county-new-york",
+   "name": "Steuben County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-steuben-county-new-york-taylor-road",
+   "slug": "taylor-road",
+   "name": "Taylor Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Steuben County, New York",
+   "parentAreaId": "us-steuben-county-new-york-steuben-county-new-york",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Steuben County, New York, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bridges",
+   "parent": "Steuben County, New York",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Cut Short",
+   "parent": "Steuben County, New York",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Whiskey Lake Trail",
+   "parent": "Steuben County, New York",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lower OFB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Cut Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "OFB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Weaver Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

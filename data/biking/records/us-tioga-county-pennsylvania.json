@@ -1,0 +1,101 @@
+{
+ "regionId": "us-tioga-county-pennsylvania",
+ "region": "Tioga County, Pennsylvania",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  41.54226,
+  -77.60982,
+  41.99872,
+  -76.87506
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-tioga-county-pennsylvania-tioga-county-pennsylvania",
+   "slug": "us-tioga-county-pennsylvania-tioga-county-pennsylvania",
+   "name": "Tioga County, Pennsylvania",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-tioga-county-pennsylvania-bake-oven-trail",
+   "slug": "bake-oven-trail",
+   "name": "Bake Oven Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Tioga County, Pennsylvania",
+   "parentAreaId": "us-tioga-county-pennsylvania-tioga-county-pennsylvania",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Tioga County, Pennsylvania, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Beginner's Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Cherry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Branch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "OConner Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rexford Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sand Run Falls Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wild Apple Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
