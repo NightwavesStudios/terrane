@@ -1,0 +1,119 @@
+{
+ "regionId": "us-graham-county-north-carolina",
+ "region": "Graham County, North Carolina",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  35.21805,
+  -84.04606,
+  35.46178,
+  -83.58253
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-graham-county-north-carolina-graham-county-north-carolina",
+   "slug": "us-graham-county-north-carolina-graham-county-north-carolina",
+   "name": "Graham County, North Carolina",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-graham-county-north-carolina-benton-mackaye-trail",
+   "slug": "benton-mackaye-trail",
+   "name": "Benton MacKaye Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Graham County, North Carolina",
+   "parentAreaId": "us-graham-county-north-carolina-graham-county-north-carolina",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Graham County, North Carolina, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Stairway to Heaven Trail",
+   "parent": "Graham County, North Carolina",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bee Cove Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fontana Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoor Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lewellyn Cove Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lookout Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Fontana Forest Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piney Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squatter Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkey Chute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiting Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

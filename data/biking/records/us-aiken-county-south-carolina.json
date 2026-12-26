@@ -1,0 +1,138 @@
+{
+ "regionId": "us-aiken-county-south-carolina",
+ "region": "Aiken County, South Carolina",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  33.18939,
+  -82.01361,
+  33.87722,
+  -81.17569
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-aiken-county-south-carolina-aiken-county-south-carolina",
+   "slug": "us-aiken-county-south-carolina-aiken-county-south-carolina",
+   "name": "Aiken County, South Carolina",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-aiken-county-south-carolina-connector",
+   "slug": "connector",
+   "name": "Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aiken County, South Carolina",
+   "parentAreaId": "us-aiken-county-south-carolina-aiken-county-south-carolina",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Aiken County, South Carolina, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-aiken-county-south-carolina-nature-trail",
+   "slug": "nature-trail",
+   "name": "Nature Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aiken County, South Carolina",
+   "parentAreaId": "us-aiken-county-south-carolina-aiken-county-south-carolina",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aiken County, South Carolina, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "River Levee Trail",
+   "parent": "Aiken County, South Carolina",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Shortcut",
+   "parent": "Aiken County, South Carolina",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "\"Four Logs\" Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Pump House South Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Pump House Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hero Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Augusta Greeneway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Psycho Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

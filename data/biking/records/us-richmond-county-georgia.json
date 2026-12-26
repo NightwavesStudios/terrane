@@ -1,0 +1,59 @@
+{
+ "regionId": "us-richmond-county-georgia",
+ "region": "Richmond County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  33.22776,
+  -82.35351,
+  33.54571,
+  -81.83122
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Euchee Creek Greenway",
+   "parent": "Richmond County, Georgia",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Razor's Edge",
+   "parent": "Richmond County, Georgia",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Shortcut",
+   "parent": "Richmond County, Georgia",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Augusta Canal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Pump House South Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal Pump House Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Levee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
