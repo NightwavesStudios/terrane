@@ -1,0 +1,133 @@
+{
+ "regionId": "us-jefferson-county-west-virginia",
+ "region": "Jefferson County, West Virginia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  39.14417,
+  -78.02411,
+  39.50188,
+  -77.73469
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-jefferson-county-west-virginia-jefferson-county-west-virginia",
+   "slug": "us-jefferson-county-west-virginia-jefferson-county-west-virginia",
+   "name": "Jefferson County, West Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-jefferson-county-west-virginia-power-line-trail",
+   "slug": "power-line-trail",
+   "name": "Power Line Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jefferson County, West Virginia",
+   "parentAreaId": "us-jefferson-county-west-virginia-jefferson-county-west-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jefferson County, West Virginia, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "China Folk House Trail",
+   "parent": "Jefferson County, West Virginia",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Perimeter / School House Camp Tyler Trail",
+   "parent": "Jefferson County, West Virginia",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Byrd Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chesapeake and Ohio Canal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Boulevard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langdon Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mission Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niles Cabin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perimeter Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perimeter Trail / Langdon Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge to River / Perimeter / Power Line Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge to River / Perimeter Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge to River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "School House Camp Tyler Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

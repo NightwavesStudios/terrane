@@ -1,0 +1,53 @@
+{
+ "regionId": "us-clarke-county-virginia",
+ "region": "Clarke County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  38.97947,
+  -78.15198,
+  39.26329,
+  -77.83574
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Corporal Morgan Trail",
+   "parent": "Clarke County, Virginia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rolling Meadows Trail",
+   "parent": "Clarke County, Virginia",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Boston Mill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mission Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge to River trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Third Battle of Winchester Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

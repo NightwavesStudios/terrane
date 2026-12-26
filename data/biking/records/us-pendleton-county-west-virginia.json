@@ -1,0 +1,113 @@
+{
+ "regionId": "us-pendleton-county-west-virginia",
+ "region": "Pendleton County, West Virginia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  38.42432,
+  -79.64275,
+  38.95761,
+  -79.06147
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [
+  {
+   "id": "us-pendleton-county-west-virginia-pendleton-county-west-virginia",
+   "slug": "us-pendleton-county-west-virginia-pendleton-county-west-virginia",
+   "name": "Pendleton County, West Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-pendleton-county-west-virginia-north-fork-mountain-trail",
+   "slug": "north-fork-mountain-trail",
+   "name": "North Fork Mountain Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pendleton County, West Virginia",
+   "parentAreaId": "us-pendleton-county-west-virginia-pendleton-county-west-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 8.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pendleton County, West Virginia, IMBA 3, 8.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "North River Trail Spur",
+   "parent": "Pendleton County, West Virginia",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Allegheny Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glade Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hall Spring Forest Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hall Spring Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hickory Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roy Gap Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The High Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "regionId": "us-greenbrier-county-west-virginia",
+ "region": "Greenbrier County, West Virginia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  37.68397,
+  -80.88708,
+  38.26744,
+  -79.9593
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Droop Mountain Tunnel",
+   "parent": "Greenbrier County, West Virginia",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Watoga Bridge",
+   "parent": "Greenbrier County, West Virginia",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Bat Lick Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenbrier River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
