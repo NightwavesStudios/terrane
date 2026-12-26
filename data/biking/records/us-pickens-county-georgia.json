@@ -1,0 +1,43 @@
+{
+ "regionId": "us-pickens-county-georgia",
+ "region": "Pickens County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  34.38046,
+  -84.65432,
+  34.56348,
+  -84.25686
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Wildcat Creek Road",
+   "parent": "Pickens County, Georgia",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Falls Creek Road and Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobacco Pouch Road and Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildcat Creek Road / Turner Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

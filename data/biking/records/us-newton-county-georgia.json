@@ -1,0 +1,35 @@
+{
+ "regionId": "us-newton-county-georgia",
+ "region": "Newton County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  33.37804,
+  -84.0502,
+  33.74416,
+  -83.67772
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Hamlin Road",
+   "parent": "Newton County, Georgia",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "abandoned track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

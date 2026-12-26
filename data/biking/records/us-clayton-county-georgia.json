@@ -1,0 +1,39 @@
+{
+ "regionId": "us-clayton-county-georgia",
+ "region": "Clayton County, Georgia",
+ "country": "United States",
+ "generated": "2026-12-26",
+ "bbox": [
+  33.35248,
+  -84.45866,
+  33.64886,
+  -84.25309
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-26"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Clayton Connects Trail",
+   "parent": "Clayton County, Georgia",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Dickson Springs Park path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jester Creek Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
