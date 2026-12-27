@@ -1,0 +1,397 @@
+{
+ "regionId": "us-anderson-county-tennessee",
+ "region": "Anderson County, Tennessee",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.91016,
+  -84.44893,
+  36.3028,
+  -83.94171
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 47 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-anderson-county-tennessee-anderson-county-tennessee",
+   "slug": "us-anderson-county-tennessee-anderson-county-tennessee",
+   "name": "Anderson County, Tennessee",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-anderson-county-tennessee-sharps-ridge",
+   "slug": "us-anderson-county-tennessee-sharps-ridge",
+   "name": "Sharps Ridge",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-anderson-county-tennessee-east-ridge",
+   "slug": "east-ridge",
+   "name": "East Ridge",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Anderson County, Tennessee",
+   "parentAreaId": "us-anderson-county-tennessee-anderson-county-tennessee",
+   "routes": [
+    "Haw Ridge Trails"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt;unpaved;dirt;dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Anderson County, Tennessee, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-anderson-county-tennessee-lincoln",
+   "slug": "lincoln",
+   "name": "Lincoln",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sharps Ridge",
+   "parentAreaId": "us-anderson-county-tennessee-sharps-ridge",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sharps Ridge, IMBA 1, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-anderson-county-tennessee-low-gap",
+   "slug": "low-gap",
+   "name": "Low Gap",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Anderson County, Tennessee",
+   "parentAreaId": "us-anderson-county-tennessee-anderson-county-tennessee",
+   "routes": [
+    "Haw Ridge Trails"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Anderson County, Tennessee, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-anderson-county-tennessee-sharp-shin",
+   "slug": "sharp-shin",
+   "name": "Sharp Shin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sharps Ridge",
+   "parentAreaId": "us-anderson-county-tennessee-sharps-ridge",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Sharps Ridge, IMBA 3, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Christmas Fern Trail",
+   "parent": "Anderson County, Tennessee",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lake View Trail",
+   "parent": "Anderson County, Tennessee",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Push Line Trail",
+   "parent": "Sharps Ridge",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "West Entrance",
+   "parent": "Anderson County, Tennessee",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Around the Bend",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belmont Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CCC Acess Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camp SamTrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Challenger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contender",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Lookout Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Shore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Edge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eric Harold Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Firebreak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forester's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fortitude",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harbor Pointe Perimeter Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highpoint Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hustle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Independence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Independence Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaboom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeside Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeview Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loyston Point Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mill Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Ridge Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "OMB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obervation Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Observation Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oppurtunity",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perseverence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raccoon Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainbow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Shore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Relentless Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Renegade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reservoir Hill Circle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scott Cleland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skinny D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Shore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tall Timbers Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vin and Vigor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Shore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "virtue",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
