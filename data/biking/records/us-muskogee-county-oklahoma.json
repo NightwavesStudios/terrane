@@ -1,0 +1,53 @@
+{
+ "regionId": "us-muskogee-county-oklahoma",
+ "region": "Muskogee County, Oklahoma",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.27737,
+  -95.76626,
+  35.85718,
+  -95.05517
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Centennial Trail",
+   "parent": "Muskogee County, Oklahoma",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Coody Creek Trail",
+   "parent": "Muskogee County, Oklahoma",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hatbox Loop Connection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hatbox Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Forks Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
