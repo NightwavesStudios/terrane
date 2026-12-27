@@ -1,0 +1,47 @@
+{
+ "regionId": "us-orange-county-indiana",
+ "region": "Orange County, Indiana",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.39406,
+  -86.6831,
+  38.68865,
+  -86.30779
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Shortcut",
+   "parent": "Orange County, Indiana",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Garden Rock Loop Trail (Trail #4)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 3",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

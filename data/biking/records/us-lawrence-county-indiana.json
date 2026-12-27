@@ -1,0 +1,47 @@
+{
+ "regionId": "us-lawrence-county-indiana",
+ "region": "Lawrence County, Indiana",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.68655,
+  -86.6831,
+  38.9924,
+  -86.27785
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Hunters Creek Road",
+   "parent": "Lawrence County, Indiana",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hickory Ridge Horse Trail 90",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hickory Ridge Trail 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Railroad bed quad, running, hiking (preliminary)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
