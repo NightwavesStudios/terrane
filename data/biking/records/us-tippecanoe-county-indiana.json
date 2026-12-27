@@ -1,0 +1,45 @@
+{
+ "regionId": "us-tippecanoe-county-indiana",
+ "region": "Tippecanoe County, Indiana",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  40.21435,
+  -87.09524,
+  40.56288,
+  -86.69467
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Northwest Greenway Trail",
+   "parent": "Tippecanoe County, Indiana",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Prophetstown Bike and Walk Trail",
+   "parent": "Tippecanoe County, Indiana",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Amphitheater MTB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hiking Trail 3",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

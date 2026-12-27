@@ -1,0 +1,55 @@
+{
+ "regionId": "us-jackson-county-indiana",
+ "region": "Jackson County, Indiana",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.72534,
+  -86.31813,
+  39.07047,
+  -85.79535
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Fire Lane",
+   "parent": "Jackson County, Indiana",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hickory Ridge Trail 18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hickory Ridge Trail 19",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeshore Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nebo Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old roadbed",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
