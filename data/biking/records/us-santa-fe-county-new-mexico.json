@@ -1,0 +1,1326 @@
+{
+ "regionId": "us-santa-fe-county-new-mexico",
+ "region": "Santa Fe County, New Mexico",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.04006,
+  -106.24915,
+  36.00235,
+  -105.71447
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 212 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-santa-fe-county-new-mexico-santa-fe-county-new-mexico",
+   "slug": "us-santa-fe-county-new-mexico-santa-fe-county-new-mexico",
+   "name": "Santa Fe County, New Mexico",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-santa-fe-county-new-mexico-santa-fe-mountains",
+   "slug": "us-santa-fe-county-new-mexico-santa-fe-mountains",
+   "name": "Santa Fe Mountains",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-santa-fe-county-new-mexico-camp-hamilton-trail",
+   "slug": "camp-hamilton-trail",
+   "name": "Camp Hamilton Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Santa Fe County, New Mexico",
+   "parentAreaId": "us-santa-fe-county-new-mexico-santa-fe-county-new-mexico",
+   "routes": [
+    "Hamilton/Zipline Loop"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Santa Fe County, New Mexico, MTB scale 3, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-santa-fe-county-new-mexico-juan-trail",
+   "slug": "juan-trail",
+   "name": "Juan Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Santa Fe Mountains",
+   "parentAreaId": "us-santa-fe-county-new-mexico-santa-fe-mountains",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Santa Fe Mountains, IMBA 3, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-santa-fe-county-new-mexico-pipeline-road",
+   "slug": "pipeline-road",
+   "name": "Pipeline Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Santa Fe County, New Mexico",
+   "parentAreaId": "us-santa-fe-county-new-mexico-santa-fe-county-new-mexico",
+   "routes": [
+    "La Tierra Trails"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Santa Fe County, New Mexico, MTB scale 1, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "10-5",
+   "parent": "Dale Ball",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "10-9",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "11-10",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "11-12",
+   "parent": "Dale Ball",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "16-14",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "19-18",
+   "parent": "Dale Ball",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "19-21",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "25-11",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "35-33",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "4-3",
+   "parent": "Dale Ball",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "6-5",
+   "parent": "Dale Ball",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "7-10",
+   "parent": "Dale Ball",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "7-6",
+   "parent": "Dale Ball",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "8-7",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "8-9",
+   "parent": "Dale Ball",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Access Trail to Estante Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Amble to Annie's",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Andorra Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Arroyo Chamisos Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Atalaya Trail Bypass",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Dot Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Borrego Campground Road",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Borrego Trail (150)",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.78,
+   "reason": "same name as Santa Fe Mountains"
+  },
+  {
+   "name": "Cinque's Spur",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Cottonwood Trailhead Access",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Dear Canyon Road",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Dereck's Shortcut",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "FS 412",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Road 24A",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Service Road 306GS",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ghost House",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Glenn's & Mark's Connector",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Gretl's Sister",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Half Clyde",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Kwage Mesa Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Mirador Overlook Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "North Connection",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pacheco Canyon Shortcut",
+   "parent": "Santa Fe Mountains",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Picacho Peak Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pretty Canyon Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Red Dawg",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rio en Medio Trail (163)",
+   "parent": "Santa Fe Mountains",
+   "lengthKm": 3.16,
+   "reason": "same name as Santa Fe County, New Mexico"
+  },
+  {
+   "name": "Santa Fe Rail Trail",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "South Wagon Connector",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Tesuque Creek Trail (152)",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.61,
+   "reason": "same name as Santa Fe Mountains"
+  },
+  {
+   "name": "Troll Bridge",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Viejo Trail (179)",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 1.95,
+   "reason": "same name as Santa Fe Mountains"
+  },
+  {
+   "name": "Whoop-Tees Trail Connector",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wiggle Connector",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Winsor Trail (254)",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.37,
+   "reason": "same name as Santa Fe Mountains"
+  },
+  {
+   "name": "Winsor Trail (Trail 254)",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "thumb connector",
+   "parent": "Santa Fe County, New Mexico",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "1-2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "11-10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "12-11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "12-13",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "14-12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "17-16",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "17-18-19",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "18-12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "19-11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2-1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2-3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "20-18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "20-19",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "21-",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "21-11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "24-20",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "24-25",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "25-26",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "29-9",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "30 Acre Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "31-32",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "33-31",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5 Stopper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5-4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5-6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "6-2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "6-7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7-1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7-8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "8-1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "8-6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "9-7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "9-8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alamos Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alt Baptist Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Annie's Amble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apache Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apache Crossup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apache Screamer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arbolitos Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arroyo Hondo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arroyo Hondo Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arroyo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arroyo de los Angeles Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Ranch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Atalaya Trail (170)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldy Trail (175)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baptist Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bayo Canyon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Wallow Trail (182)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Best Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Moon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bob Was Here",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bob's Crossing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bonnie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Borrego Mesa Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Borrego Trail (150)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brent's Bon Temps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cairn Me Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canada Ancha Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Preserve Interpretive Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Capulin Trail (158)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carol to Burn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carol to Juan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cerritos Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chamisa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chamisa Trail Alt Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Charging Elk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chili Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chips and Salsa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clyde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connector West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cosmo's Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crankshaft",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Derek's Delight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Discount",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorothy Stewart Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Electric Avenue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eliza's Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emma Pearl's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estante Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Estante trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 306",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FS 79",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fence Canyon Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feral Adventures",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306E",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306EA",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306EAB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306G",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306GC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306GJ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 306GSA",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Service Road 439M",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frijoles Canyon Trail (154)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galante's Gambol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Game On",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghost Town (177) / Broken Arrow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghost Town Trail (177)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghost Trailer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glenn's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glorieta Baldy Trail (272)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glorieta Baldy Trail (272) / Ruiz Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glorieta Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glorieta Jump Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Trail Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gretchen's Grace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gretl's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HBD",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hagen Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hard Atalaya Trail (172)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heisenberg's Uncertainty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Henry's World",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holy Mole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hustle and Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jagged Axe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jawbone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jax's Jaunt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Julia's Crossing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kate's Koan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knife Edge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kobe's Cut-Off",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Piedra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leona's Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liam's Lark",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lion Cave Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Tesuque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Atalaya Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Water Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lyon Tracks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mark's Reach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maverick's Mile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mineral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nana's Surprise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nathan's Trace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Net Zero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Go",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Road Middle Fork",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Road, North Fork",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Road, South Fork",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pacheco Canyon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panama Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pase de Cuervo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Needle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pocket Protector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Potrillo Canyon Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Potrillo Mesa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puertecito Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravens Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Richard's Ramble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio En Medio Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio Medio Trail (155)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio Nambe Trail (160)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio en Medio Trail (163)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rio en Medio Trail Alt Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rito Quemado Trail (157)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rockin' Angie East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rockin' Angie West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky's Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roscoe's Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosie's Rescue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route 66",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route 66B",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saint John's Trail (174)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shelf Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shepherd's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sierra Mosca Trail (156)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skylar's Loop E",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skylar's Loop W",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skyline Trail (251)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slacker P",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snack Pack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sophie's Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Summit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Wagon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "St John's Arroyo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starr Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarantula Juice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Technical Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tesuque Creek Trail (152)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thompson Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thornburg Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail 147",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treehouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Arroyo Chamisa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Pacheco Canyon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Ruiz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vespa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viejo Trail (179)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Village Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Water Canyon Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watershed Boundary",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wee Whoop-Tees Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weller's Wiggle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Chile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West La Piedra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Rock Canyon Rim Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Rock Canyon Rim Trail Upper Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Rock Grotto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whoop-Tees Trail (Technical)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windsor Trail (254)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winsor Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winsor Trail (254)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zip A Dee Doo Dawg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

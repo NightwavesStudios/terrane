@@ -1,0 +1,127 @@
+{
+ "regionId": "us-valencia-county-new-mexico",
+ "region": "Valencia County, New Mexico",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  34.43736,
+  -107.20465,
+  34.95806,
+  -106.41096
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-valencia-county-new-mexico-valencia-county-new-mexico",
+   "slug": "us-valencia-county-new-mexico-valencia-county-new-mexico",
+   "name": "Valencia County, New Mexico",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-valencia-county-new-mexico-kayser-mill-trail-80",
+   "slug": "kayser-mill-trail-80",
+   "name": "Kayser Mill Trail (80)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Valencia County, New Mexico",
+   "parentAreaId": "us-valencia-county-new-mexico-valencia-county-new-mexico",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Valencia County, New Mexico, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Overlook and Summit Trails",
+   "parent": "Valencia County, New Mexico",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Overlook and Sunrise Trails",
+   "parent": "Valencia County, New Mexico",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rattlesnake Trail",
+   "parent": "Valencia County, New Mexico",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Bowl Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Celaya Boulevard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cottonwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kayser Mill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Largo Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Shadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunrise Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
