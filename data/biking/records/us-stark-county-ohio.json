@@ -1,0 +1,133 @@
+{
+ "regionId": "us-stark-county-ohio",
+ "region": "Stark County, Ohio",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  40.63459,
+  -81.65004,
+  40.98851,
+  -81.08667
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-stark-county-ohio-stark-county-ohio",
+   "slug": "us-stark-county-ohio-stark-county-ohio",
+   "name": "Stark County, Ohio",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-stark-county-ohio-hoover-park-connector-trail",
+   "slug": "hoover-park-connector-trail",
+   "name": "Hoover Park Connector Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Stark County, Ohio",
+   "parentAreaId": "us-stark-county-ohio-stark-county-ohio",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Stark County, Ohio, difficulty not published, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-stark-county-ohio-mountain-bike-trail",
+   "slug": "mountain-bike-trail",
+   "name": "Mountain Bike Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Stark County, Ohio",
+   "parentAreaId": "us-stark-county-ohio-stark-county-ohio",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 4.12,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Stark County, Ohio, MTB scale 1, 4.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-stark-county-ohio-sippo-valley-trail",
+   "slug": "sippo-valley-trail",
+   "name": "Sippo Valley Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Stark County, Ohio",
+   "parentAreaId": "us-stark-county-ohio-stark-county-ohio",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 12.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Stark County, Ohio, difficulty not published, 12.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Sandy Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

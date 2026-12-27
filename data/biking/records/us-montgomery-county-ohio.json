@@ -1,0 +1,51 @@
+{
+ "regionId": "us-montgomery-county-ohio",
+ "region": "Montgomery County, Ohio",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  39.57798,
+  -84.48538,
+  39.92255,
+  -84.05103
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Connector",
+   "parent": "Montgomery County, Ohio",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Switchback",
+   "parent": "Montgomery County, Ohio",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Tot Track",
+   "parent": "Montgomery County, Ohio",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Creekside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hilltop Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

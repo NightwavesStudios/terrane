@@ -1,0 +1,162 @@
+{
+ "regionId": "us-greene-county-ohio",
+ "region": "Greene County, Ohio",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  39.55025,
+  -84.11419,
+  39.85045,
+  -83.64717
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-greene-county-ohio-greene-county-ohio",
+   "slug": "us-greene-county-ohio-greene-county-ohio",
+   "name": "Greene County, Ohio",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-greene-county-ohio-creekside",
+   "slug": "creekside",
+   "name": "Creekside",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Greene County, Ohio",
+   "parentAreaId": "us-greene-county-ohio-greene-county-ohio",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Greene County, Ohio, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-greene-county-ohio-hilltop-flow-trail",
+   "slug": "hilltop-flow-trail",
+   "name": "Hilltop Flow Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Greene County, Ohio",
+   "parentAreaId": "us-greene-county-ohio-greene-county-ohio",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Greene County, Ohio, IMBA 1, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Connector",
+   "parent": "Greene County, Ohio",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Orton Mountain Bike Connector",
+   "parent": "Greene County, Ohio",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Switchback",
+   "parent": "Greene County, Ohio",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Tot Track",
+   "parent": "Greene County, Ohio",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Abracadabra Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arboretum Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frankenlight Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hamilton Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Great Scott Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Great Scott",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
