@@ -1,0 +1,37 @@
+{
+ "regionId": "us-lyon-county-kansas",
+ "region": "Lyon County, Kansas",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.17091,
+  -96.35723,
+  38.73911,
+  -95.94592
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camp Alexander Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campus Woods Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ESU Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

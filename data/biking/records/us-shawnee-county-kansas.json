@@ -1,0 +1,169 @@
+{
+ "regionId": "us-shawnee-county-kansas",
+ "region": "Shawnee County, Kansas",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.86886,
+  -96.03556,
+  39.21651,
+  -95.50025
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 18 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-shawnee-county-kansas-shawnee-county-kansas",
+   "slug": "us-shawnee-county-kansas-shawnee-county-kansas",
+   "name": "Shawnee County, Kansas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-shawnee-county-kansas-blue-trail",
+   "slug": "blue-trail",
+   "name": "Blue Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Shawnee County, Kansas",
+   "parentAreaId": "us-shawnee-county-kansas-shawnee-county-kansas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Shawnee County, Kansas, IMBA 2, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Connector",
+   "parent": "Shawnee County, Kansas",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Double Red Trail",
+   "parent": "Shawnee County, Kansas",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Shawnee County, Kansas",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bottom Dweller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Dauber (Downhill)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dornwood Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Field Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Trail Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hornet's Haymaker (Downhill)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ichabod Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaw River Red Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Summit Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Root Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Summit Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunrise Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunset Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Washburn Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wasps Way Up (Uphill)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
