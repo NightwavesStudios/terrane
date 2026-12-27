@@ -1,0 +1,45 @@
+{
+ "regionId": "us-chouteau-county-montana",
+ "region": "Chouteau County, Montana",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  47.41625,
+  -111.40926,
+  48.30647,
+  -109.53292
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Rivers Edge Trail South",
+   "parent": "Chouteau County, Montana",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Shep's Overlook Walking Path",
+   "parent": "Chouteau County, Montana",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rivers Edge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steamboat Levee Walking Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

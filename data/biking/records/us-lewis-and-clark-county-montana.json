@@ -1,0 +1,955 @@
+{
+ "regionId": "us-lewis-and-clark-county-montana",
+ "region": "Lewis and Clark County, Montana",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  46.41848,
+  -113.16541,
+  47.954,
+  -111.49647
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 139 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-lewis-and-clark-county-montana-lewis-and-clark-county-montana",
+   "slug": "us-lewis-and-clark-county-montana-lewis-and-clark-county-montana",
+   "name": "Lewis and Clark County, Montana",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-lewis-and-clark-county-montana-south-hills",
+   "slug": "us-lewis-and-clark-county-montana-south-hills",
+   "name": "South Hills",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-lewis-and-clark-county-montana-easy-rider-trail",
+   "slug": "easy-rider-trail",
+   "name": "Easy Rider Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lewis and Clark County, Montana",
+   "parentAreaId": "us-lewis-and-clark-county-montana-lewis-and-clark-county-montana",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lewis and Clark County, Montana, IMBA 1, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-lewis-and-clark-county-montana-northwest-passage-trail",
+   "slug": "northwest-passage-trail",
+   "name": "Northwest Passage Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "South Hills",
+   "parentAreaId": "us-lewis-and-clark-county-montana-south-hills",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in South Hills, IMBA 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-lewis-and-clark-county-montana-powerline-trail",
+   "slug": "powerline-trail",
+   "name": "Powerline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "South Hills",
+   "parentAreaId": "us-lewis-and-clark-county-montana-south-hills",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in South Hills, IMBA 4, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-lewis-and-clark-county-montana-south-loop",
+   "slug": "south-loop",
+   "name": "South Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lewis and Clark County, Montana",
+   "parentAreaId": "us-lewis-and-clark-county-montana-lewis-and-clark-county-montana",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lewis and Clark County, Montana, IMBA 3, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-lewis-and-clark-county-montana-cdt",
+   "slug": "cdt",
+   "name": "cdt",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lewis and Clark County, Montana",
+   "parentAreaId": "us-lewis-and-clark-county-montana-lewis-and-clark-county-montana",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 5.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lewis and Clark County, Montana, IMBA 2, 5.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Acropolis Crest Trails",
+   "parent": "South Hills",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ambrose Alternate",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bitterroot to Daisy Hill Connector",
+   "parent": "South Hills",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Capitol View Trail",
+   "parent": "South Hills",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Eagle Scout Trail",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.35,
+   "reason": "same name as South Hills"
+  },
+  {
+   "name": "Emmett-Mini Ridge Connector",
+   "parent": "South Hills",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Entertainment Trail - Direct",
+   "parent": "South Hills",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Far East Connector",
+   "parent": "South Hills",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Fast and Loose",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Head Lane Connector",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Holmes Gulch Road",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Access",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Little Moab Connector",
+   "parent": "South Hills",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lookout Trail",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Meatloaf Loop",
+   "parent": "South Hills",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Meatloaf Overlook Trail",
+   "parent": "South Hills",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mini Ridge Trail",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Mount Ascension Ridge Trail",
+   "parent": "South Hills",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Nob Hill Loop",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Offshoot",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Pail Rider Trail",
+   "parent": "South Hills",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Poorman Road",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Powerline to Prospect",
+   "parent": "South Hills",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Prickly Pear Cutoff Trail",
+   "parent": "South Hills",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rhode Island Way",
+   "parent": "South Hills",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ridge Rider",
+   "parent": "South Hills",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rodney Cutoff",
+   "parent": "South Hills",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Shellies Trail",
+   "parent": "Lewis and Clark County, Montana",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "115 Beaver Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "117 Pole Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1906 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2006 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2006 Trail above Arrowroot Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "301 Montgomery Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "302 McClellan Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "343 Casey Meadows",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "343 Casey Meadows Trail - Upper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "344 Jackson Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "374 Casey Peak",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aftershock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ambrose Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ambrose Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Archery Range Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Backside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bacside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banner Creek Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barking Dog Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barking Dog Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Trap Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beartrap Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Dorothy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bitterroot Way Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Forest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Hall Meadows Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blacktail Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bompart Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bullion Parks Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catch Up Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cattle Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centennial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chessman Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colorado Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cruse Control Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cutreef Creek Trail #275",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dearborn River",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diretissima Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Don't Fence Me In Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dump Out Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagle Scout Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Rider to Prickly Pear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Echo Lane South Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eddye McClure East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eddye McClure West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eddye Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emmett's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Entertainment Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evans Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Far East Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Field Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flatline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flume Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frolf Course",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goin' EZ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunn Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halfway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hanging Draw Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hanging Draw Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hanging Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hannan Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hannan Gulch West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauser Hiking Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Head Lane Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hi-Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hogback Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Home Gulch - Lime Gulch #267",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horse Biscuits",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hunters Gulch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kading Grade Single Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Moab",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower DeFord Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Powerline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magpie Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McKelvey Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McMasters East Loop Contour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McMasters Hills West Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mini Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montgomery Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mortimer Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mt Ascension Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mt Helena Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NEVER SWEAT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norris Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North 40",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norwegian Gulch Trail #271",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Chevy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outer Limits",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overlook",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paydirt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peerless-Jennie Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinchot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pony Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prickly Pear Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prospect Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prospect Shafts Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reeder's Village Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rent Money",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road to Mars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocks and Needles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocky Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rodney Meadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rodney Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roger Fuchs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scratch Gravel Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scratch Gravel Single Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scratch Gravels Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scratch Gravels Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Short Cut Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Show-Me-The-Horse Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Dump Gulch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Fork",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spring Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stairway To Heaven Trail - Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stairway To Heaven Trail - Upper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunny Vista Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swaney Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T.R. Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trout Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Davis Bike Course",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper DeFord Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wakina Gully",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wakina Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wakina Sky Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterline Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West End Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "connector",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
