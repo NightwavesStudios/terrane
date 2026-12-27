@@ -1,0 +1,65 @@
+{
+ "regionId": "us-lafayette-county-missouri",
+ "region": "Lafayette County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.90888,
+  -94.11417,
+  39.28608,
+  -93.48083
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Higginsville City Lake Trails: Connector",
+   "parent": "Lafayette County, Missouri",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Higginsville City Lake Trails: North Prairie Loop",
+   "parent": "Lafayette County, Missouri",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Higginsville City Lake Trails: South Point",
+   "parent": "Lafayette County, Missouri",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Higginsville City Lake Trails: South Prairie Loop",
+   "parent": "Lafayette County, Missouri",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Corder Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Higginsville City Lake Trails: Main Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Higginsville City Lake Trails: West Side",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Lexington Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "regionId": "us-shannon-county-missouri",
+ "region": "Shannon County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  36.88385,
+  -91.65802,
+  37.42272,
+  -91.01715
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "White Connector 1",
+   "parent": "Shannon County, Missouri",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "White Connector 2",
+   "parent": "Shannon County, Missouri",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "White Connector 3",
+   "parent": "Shannon County, Missouri",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ozark Trail - Between The Rivers Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ozark Trail - Blair Creek Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Painter Ridge Trail - North Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Painter Ridge Trail - South Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

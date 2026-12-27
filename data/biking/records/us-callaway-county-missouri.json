@@ -1,0 +1,47 @@
+{
+ "regionId": "us-callaway-county-missouri",
+ "region": "Callaway County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.56184,
+  -92.22566,
+  39.06449,
+  -91.63399
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Cedar Creek Trail",
+   "parent": "Callaway County, Missouri",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Burkside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Creek Trail - Smith Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Creek Trail - South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Creek Trail - South Moon Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

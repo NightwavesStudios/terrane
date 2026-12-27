@@ -1,0 +1,35 @@
+{
+ "regionId": "us-morgan-county-missouri",
+ "region": "Morgan County, Missouri",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  38.18729,
+  -93.07783,
+  38.69306,
+  -92.62518
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bittersweet Trail Connector",
+   "parent": "Morgan County, Missouri",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Bittersweet Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
