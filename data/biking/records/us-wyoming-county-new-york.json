@@ -1,0 +1,89 @@
+{
+ "regionId": "us-wyoming-county-new-york",
+ "region": "Wyoming County, New York",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  42.51915,
+  -78.48814,
+  42.87026,
+  -77.95497
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-wyoming-county-new-york-wyoming-county-new-york",
+   "slug": "us-wyoming-county-new-york-wyoming-county-new-york",
+   "name": "Wyoming County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-wyoming-county-new-york-genesee-valley-greenway",
+   "slug": "genesee-valley-greenway",
+   "name": "Genesee Valley Greenway",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wyoming County, New York",
+   "parentAreaId": "us-wyoming-county-new-york-wyoming-county-new-york",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 10.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wyoming County, New York, difficulty not published, 10.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Big Bend Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluejay Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finger Lakes/North Country/GVG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saint Helena Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

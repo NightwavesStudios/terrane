@@ -1,0 +1,41 @@
+{
+ "regionId": "us-alexander-county-north-carolina",
+ "region": "Alexander County, North Carolina",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.77995,
+  -81.34312,
+  36.04575,
+  -81.00353
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "CDWC Road A",
+   "parent": "Alexander County, North Carolina",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rascal Trail",
+   "parent": "Alexander County, North Carolina",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Quarry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

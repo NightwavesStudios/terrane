@@ -1,0 +1,110 @@
+{
+ "regionId": "us-harnett-county-north-carolina",
+ "region": "Harnett County, North Carolina",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.19225,
+  -79.22223,
+  35.58275,
+  -78.53057
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-harnett-county-north-carolina-harnett-county-north-carolina",
+   "slug": "us-harnett-county-north-carolina-harnett-county-north-carolina",
+   "name": "Harnett County, North Carolina",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-harnett-county-north-carolina-rcw-loop-trail",
+   "slug": "rcw-loop-trail",
+   "name": "RCW Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Harnett County, North Carolina",
+   "parentAreaId": "us-harnett-county-north-carolina-harnett-county-north-carolina",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Harnett County, North Carolina, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-harnett-county-north-carolina-turkey-oak-loop-trail",
+   "slug": "turkey-oak-loop-trail",
+   "name": "Turkey Oak Loop Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Harnett County, North Carolina",
+   "parentAreaId": "us-harnett-county-north-carolina-harnett-county-north-carolina",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Harnett County, North Carolina, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cypress Point Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fire Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rockefeller Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

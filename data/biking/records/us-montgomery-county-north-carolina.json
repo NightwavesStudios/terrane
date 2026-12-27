@@ -1,0 +1,41 @@
+{
+ "regionId": "us-montgomery-county-north-carolina",
+ "region": "Montgomery County, North Carolina",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.13455,
+  -80.16736,
+  35.51145,
+  -79.61433
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "FS 6655",
+   "parent": "Montgomery County, North Carolina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "West Morris Mountain Campground",
+   "parent": "Montgomery County, North Carolina",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "West Morris Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

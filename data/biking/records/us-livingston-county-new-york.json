@@ -1,0 +1,193 @@
+{
+ "regionId": "us-livingston-county-new-york",
+ "region": "Livingston County, New York",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  42.47121,
+  -78.06778,
+  42.98836,
+  -77.48687
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 14 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-livingston-county-new-york-hhnp",
+   "slug": "us-livingston-county-new-york-hhnp",
+   "name": "HHNP",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "us-livingston-county-new-york-livingston-county-new-york",
+   "slug": "us-livingston-county-new-york-livingston-county-new-york",
+   "name": "Livingston County, New York",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-livingston-county-new-york-bypass",
+   "slug": "bypass",
+   "name": "Bypass",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "HHNP",
+   "parentAreaId": "us-livingston-county-new-york-hhnp",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in HHNP, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-livingston-county-new-york-deer-run",
+   "slug": "deer-run",
+   "name": "Deer Run",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Livingston County, New York",
+   "parentAreaId": "us-livingston-county-new-york-livingston-county-new-york",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Livingston County, New York, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Letchworth-Finger Lakes Trail",
+   "parent": "Livingston County, New York",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Pines",
+   "parent": "HHNP",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ruthie's Run",
+   "parent": "HHNP",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Bear Cub Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bend Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Oak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Spruce Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluejay Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cannonball",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doremus Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finger Lakes/North Country/GVG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Genesee Valley Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Racoon Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saint Helena Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Track 26",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiteface",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "regionId": "us-schoharie-county-new-york",
+ "region": "Schoharie County, New York",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  42.35501,
+  -74.71158,
+  42.82955,
+  -74.16468
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Huntersfield Lean-To Access (Yellow)",
+   "parent": "Schoharie County, New York",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Huntersfield Access Trail / Long Path Spur (red)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New York Long Path",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
