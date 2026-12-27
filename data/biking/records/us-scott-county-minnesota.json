@@ -1,0 +1,138 @@
+{
+ "regionId": "us-scott-county-minnesota",
+ "region": "Scott County, Minnesota",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  44.54305,
+  -93.90942,
+  44.8155,
+  -93.27816
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-scott-county-minnesota-scott-county-minnesota",
+   "slug": "us-scott-county-minnesota-scott-county-minnesota",
+   "name": "Scott County, Minnesota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-scott-county-minnesota-big-woods-regional-trail",
+   "slug": "big-woods-regional-trail",
+   "name": "Big Woods Regional Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Scott County, Minnesota",
+   "parentAreaId": "us-scott-county-minnesota-scott-county-minnesota",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Scott County, Minnesota, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-scott-county-minnesota-minnesota-river-bottoms-singletrack-trail",
+   "slug": "minnesota-river-bottoms-singletrack-trail",
+   "name": "Minnesota River Bottoms Singletrack Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Scott County, Minnesota",
+   "parentAreaId": "us-scott-county-minnesota-scott-county-minnesota",
+   "routes": [
+    "Minnesota River Bottoms"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 6.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Scott County, Minnesota, difficulty not published, 6.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Jab's Dike Trail",
+   "parent": "Scott County, Minnesota",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bluff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flood's Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gifford Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnson Slough Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mazomani Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Minnesota Valley State Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "State Trail Access Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

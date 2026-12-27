@@ -1,0 +1,107 @@
+{
+ "regionId": "us-wright-county-minnesota",
+ "region": "Wright County, Minnesota",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  44.97795,
+  -94.26081,
+  45.42285,
+  -93.52151
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-wright-county-minnesota-wright-county-minnesota",
+   "slug": "us-wright-county-minnesota-wright-county-minnesota",
+   "name": "Wright County, Minnesota",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-wright-county-minnesota-delano-park-walking-path",
+   "slug": "delano-park-walking-path",
+   "name": "Delano Park Walking Path",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wright County, Minnesota",
+   "parentAreaId": "us-wright-county-minnesota-wright-county-minnesota",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wright County, Minnesota, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Wild Hare",
+   "parent": "Wright County, Minnesota",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Huck Harbor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kame Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Rebecca MTB Single-Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochness",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riparian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soggy Bottoms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Throttle",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
