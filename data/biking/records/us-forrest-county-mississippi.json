@@ -1,0 +1,35 @@
+{
+ "regionId": "us-forrest-county-mississippi",
+ "region": "Forrest County, Mississippi",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  30.90987,
+  -89.45161,
+  31.43405,
+  -89.13796
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Patton Avenue",
+   "parent": "Forrest County, Mississippi",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Walking Track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

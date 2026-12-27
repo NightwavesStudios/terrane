@@ -5254,3 +5254,24 @@ Withheld entries this batch, split by reason: **duplicates 60, under 0.35 km 109
 Totals after batch 198 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **134,274 published trails** (10,273 official, 124,001 map-only), **2,679 riding areas**, **276,187 withheld**, **7,078 sources**, **318,819.4 km**. Queue: **8,119 regions — 7,181 done, 0 failed, 938 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner. `free -m` before the build showed 15,988 MB total and 15,290 MB available. Peak RSS of the Vite process this round was 7,650,496 KB (about 7.3 GiB). The queue has 938 regions left, so it is above 30 and needs no refill. The next batch starts at `us-red-lake-county-minnesota`.
 
 The crawl ran 08:39–09:08 UTC and the harvest and all three gates completed at 09:09 UTC, before the 09:37 UTC idle hour opened (remote `main` was idle since the 08:37 UTC push). The commit and single push were held and made at 09:37 UTC, after the idle hour opened.
+## Batch 199: the next 45 US admin-2 counties — Minnesota and Mississippi
+
+Before the crawl, each queued entry's extract path was checked against its box with the Geofabrik `.poly` files `minnesota` and `mississippi`: 45 entries checked, 45 matched their box, 0 mismatches; no path changed.
+
+The crawl started at 09:39 UTC with 4 workers (`--concurrency 4`) and ran without a runner restart or a download MD5 failure. It finished **45/45 with 0 failed** at 09:49 UTC and deleted 392 MB of extracts (Minnesota 296 MB for the one Red Lake County entry, Mississippi 96 MB; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test. The round took about 10 minutes for the crawl; with the harvest, gates and build it was about 12 minutes (09:39–09:50 UTC), followed by the wait for the idle hour.
+
+Batch 199 adds **1 published trail (map-only), 1 riding area and 45 official-check sources**, across 1 region; 44 entries had no new trail — their candidates were all withheld (duplicates or under 0.35 km) or the entry had no candidate:
+- Minnesota: Red Lake County had no new trail.
+- Mississippi: 1 map-only trail and 1 area — Hinds 1 (1 area); the other 43 counties had none (Franklin, Prentiss, Lincoln, Attala, Choctaw, Winston, Leake, Madison, Holmes, Carroll, Montgomery, Union, Sunflower, Leflore, Grenada, Chickasaw, Lee, Clay, Webster, Calhoun, Pontotoc, Oktibbeha, Jasper, Tallahatchie, Quitman, Copiah, Simpson, Lawrence, Covington, Jones, Forrest, Lamar, Jefferson Davis, Smith, Tate, Perry, Stone, Yalobusha, Rankin, Yazoo, Humphreys, Sharkey, Newton).
+No duplicate slug exists within any region. No official trail was added: the official state-level trails stay only in the parent state records `us-minnesota` (91 trails, all official) and `us-mississippi` (26 trails, 4 official), which are not republished.
+
+The overlap filter withheld **9** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): oktibbeha-county-mississippi 3, tate-county-mississippi 2, perry-county-mississippi 2, forrest-county-mississippi 1 and rankin-county-mississippi 1. No candidate was withheld for any other reason.
+
+Withheld entries this batch, split by reason: **duplicates 9, under 0.35 km 1, other reasons 0** (10 in total):
+- Duplicates (9): as listed above.
+- Under 0.35 km (1): forrest-county-mississippi 1.
+- Other (0): none.
+
+Totals after batch 199 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **134,275 published trails** (10,273 official, 124,002 map-only), **2,680 riding areas**, **276,197 withheld**, **7,123 sources**, **318,820.5 km**. Queue: **8,119 regions — 7,226 done, 0 failed, 893 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner; the build was not killed for memory. `free -m` before the build showed 15,988 MB total and 15,272 MB available. Peak RSS of the Vite process this round was 7,212,476 KB (about 6.9 GiB). The queue has 893 regions left, so it is above 30 and needs no refill. The next batch starts at `us-neshoba-county-mississippi`.
+
+The crawl ran 09:39–09:49 UTC and the harvest and all three gates completed at 09:50 UTC, before the 10:37 UTC idle hour opened (remote `main` was idle since the 09:37 UTC push). The commit and single push were held and made at 10:37 UTC, after the idle hour opened.
