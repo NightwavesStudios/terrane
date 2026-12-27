@@ -1,0 +1,45 @@
+{
+ "regionId": "us-davie-county-north-carolina",
+ "region": "Davie County, North Carolina",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  35.75133,
+  -80.70763,
+  36.05095,
+  -80.35875
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Heron Way",
+   "parent": "Davie County, North Carolina",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Warbler Way",
+   "parent": "Davie County, North Carolina",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Butterfly Boulevard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
