@@ -1,0 +1,85 @@
+{
+ "regionId": "us-jackson-county-michigan",
+ "region": "Jackson County, Michigan",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  42.07036,
+  -84.71849,
+  42.42469,
+  -84.13077
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-jackson-county-michigan-jackson-county-michigan",
+   "slug": "us-jackson-county-michigan-jackson-county-michigan",
+   "name": "Jackson County, Michigan",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-jackson-county-michigan-museum-trail-loop",
+   "slug": "museum-trail-loop",
+   "name": "Museum Trail Loop",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Jackson County, Michigan",
+   "parentAreaId": "us-jackson-county-michigan-jackson-county-michigan",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Jackson County, Michigan, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Inter-City Trail",
+   "parent": "Jackson County, Michigan",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Museum Trail",
+   "parent": "Jackson County, Michigan",
+   "lengthKm": 0.11,
+   "reason": "length"
+  }
+ ]
+}
