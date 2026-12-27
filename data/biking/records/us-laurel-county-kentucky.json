@@ -1,0 +1,99 @@
+{
+ "regionId": "us-laurel-county-kentucky",
+ "region": "Laurel County, Kentucky",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  36.94127,
+  -84.36364,
+  37.33458,
+  -83.86249
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-laurel-county-kentucky-laurel-county-kentucky",
+   "slug": "us-laurel-county-kentucky-laurel-county-kentucky",
+   "name": "Laurel County, Kentucky",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-laurel-county-kentucky-horse-lick-road",
+   "slug": "horse-lick-road",
+   "name": "Horse Lick Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Laurel County, Kentucky",
+   "parentAreaId": "us-laurel-county-kentucky-laurel-county-kentucky",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Laurel County, Kentucky, MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cut Gap Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FR 730A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sand Gap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheltowee Trace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Oak Branch Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
