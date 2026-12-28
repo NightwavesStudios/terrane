@@ -1,0 +1,105 @@
+{
+ "regionId": "us-austin-county-texas",
+ "region": "Austin County, Texas",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  29.60166,
+  -96.62198,
+  30.09612,
+  -96.01643
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [
+  {
+   "id": "us-austin-county-texas-austin-county-texas",
+   "slug": "us-austin-county-texas-austin-county-texas",
+   "name": "Austin County, Texas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-austin-county-texas-cottonwood-trail",
+   "slug": "cottonwood-trail",
+   "name": "Cottonwood Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Austin County, Texas",
+   "parentAreaId": "us-austin-county-texas-austin-county-texas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Austin County, Texas, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Deer Walk Trail",
+   "parent": "Austin County, Texas",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Dewberry Trail",
+   "parent": "Austin County, Texas",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Barred Owl Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brazos Bottom Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ironwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pileated Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sycamore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "regionId": "us-randall-county-texas",
+ "region": "Randall County, Texas",
+ "country": "United States",
+ "generated": "2026-12-27",
+ "bbox": [
+  34.74741,
+  -102.16883,
+  35.18323,
+  -101.62293
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-27"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Sagebrush Trail",
+   "parent": "Randall County, Texas",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Cottonwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kiowa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
