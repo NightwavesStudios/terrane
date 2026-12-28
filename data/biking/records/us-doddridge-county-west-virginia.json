@@ -1,0 +1,93 @@
+{
+ "regionId": "us-doddridge-county-west-virginia",
+ "region": "Doddridge County, West Virginia",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  39.09052,
+  -80.91367,
+  39.45063,
+  -80.53029
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-doddridge-county-west-virginia-doddridge-county-west-virginia",
+   "slug": "us-doddridge-county-west-virginia-doddridge-county-west-virginia",
+   "name": "Doddridge County, West Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-doddridge-county-west-virginia-north-bend-rail-trail",
+   "slug": "north-bend-rail-trail",
+   "name": "North Bend Rail Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Doddridge County, West Virginia",
+   "parentAreaId": "us-doddridge-county-west-virginia-doddridge-county-west-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Doddridge County, West Virginia, difficulty not published, 9.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Shannon Tunnel #5 Cut",
+   "parent": "Doddridge County, West Virginia",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Sherwood Tunnel #4",
+   "parent": "Doddridge County, West Virginia",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Central Station (Doe Run) Tunnel #6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilderness Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

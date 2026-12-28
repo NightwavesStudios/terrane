@@ -1,0 +1,79 @@
+{
+ "regionId": "us-wirt-county-west-virginia",
+ "region": "Wirt County, West Virginia",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  38.89571,
+  -81.58129,
+  39.18546,
+  -81.16229
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-wirt-county-west-virginia-wirt-county-west-virginia",
+   "slug": "us-wirt-county-west-virginia-wirt-county-west-virginia",
+   "name": "Wirt County, West Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-wirt-county-west-virginia-north-bend-rail-trail",
+   "slug": "north-bend-rail-trail",
+   "name": "North Bend Rail Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wirt County, West Virginia",
+   "parentAreaId": "us-wirt-county-west-virginia-wirt-county-west-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wirt County, West Virginia, difficulty not published, 6.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Farrell's Tunnel #23 Cut",
+   "parent": "Wirt County, West Virginia",
+   "lengthKm": 0.16,
+   "reason": "length"
+  }
+ ]
+}
