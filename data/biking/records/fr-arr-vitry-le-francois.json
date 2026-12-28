@@ -1,0 +1,143 @@
+{
+ "regionId": "fr-arr-vitry-le-francois",
+ "region": "Vitry-le-François",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  48.52522,
+  4.31499,
+  48.9276,
+  5.01566
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-vitry-le-francois-vitry-le-francois",
+   "slug": "fr-arr-vitry-le-francois-vitry-le-francois",
+   "name": "Vitry-le-François",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-vitry-le-francois-la-bicycl-est-v-52",
+   "slug": "la-bicycl-est-v-52",
+   "name": "La Bicycl'Est (V 52)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vitry-le-François",
+   "parentAreaId": "fr-arr-vitry-le-francois-vitry-le-francois",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 9.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Vitry-le-François, difficulty not published, 9.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Accès Aire de Pique-nique de la V52",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Accès La Bicycl'Est (V 52)",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Accés Aire de pique-nique",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Brézillon",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Deauville",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Place de l'Europe",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Revers Ciemntière 1",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fontenelles",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Coopérative",
+   "parent": "Vitry-le-François",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural d'Andernay à Mognéville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural des Bois de Marne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit de Cheminon à Mognéville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison Vitry le Francois à V52",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

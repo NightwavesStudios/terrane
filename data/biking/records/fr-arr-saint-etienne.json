@@ -1,0 +1,643 @@
+{
+ "regionId": "fr-arr-saint-etienne",
+ "region": "Saint-Étienne",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  45.23103,
+  4.21786,
+  45.58845,
+  4.76038
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 63 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-saint-etienne-saint-etienne",
+   "slug": "fr-arr-saint-etienne-saint-etienne",
+   "name": "Saint-Étienne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-saint-etienne-ancienne-voie-ferree-c-r-l",
+   "slug": "ancienne-voie-ferree-c-r-l",
+   "name": "Ancienne Voie Ferrée C.R.L.",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saint-Étienne",
+   "parentAreaId": "fr-arr-saint-etienne-saint-etienne",
+   "routes": [
+    "Les coteaux de Chabanière"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Saint-Étienne, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-saint-etienne-chemin-de-la-planche",
+   "slug": "chemin-de-la-planche",
+   "name": "chemin de la Planche",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saint-Étienne",
+   "parentAreaId": "fr-arr-saint-etienne-saint-etienne",
+   "routes": [
+    "Découverte de Beauvallon",
+    "Le Grand Tour du Pays Mornantais"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Saint-Étienne, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Accès VF",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Guy Huguet",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Coventry",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Orée du Bois",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Clapeuses",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Séquoias",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Écoles",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Père Chossonnière",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Béatrix de Roussillon",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Ecossieux",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Écossieux-le-Vieux",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Prade",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pré Saint-Jean",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Varagne à le Bas aux Six Chemins",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Varagnes",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Vissenty aux Biens",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Gibertière",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Guillotiere",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Piscine",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Vigneronde",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Violette",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Barraques",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fauges",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Frères Boyer",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Garennes de Chazelle",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Meules",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Mines",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pins",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Remparts",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Six Chemins",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bachat",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Barrot",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Tour de la Roche de la Rivoire",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Vignes",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "L'Arzalie",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "La Trisande",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Montée des Baudes",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Jean Macé",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Émile Romanet",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bonson",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Bois",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Bourg à Dargoire",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Dombasle",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pierre Semard",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Fontaine",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tour du Barrage",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Pupil",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de la Boutonne",
+   "parent": "Saint-Étienne",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Barques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Bord de Loire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural d'Artruc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de la Ciove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural du Mas à Bourg-Argental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beauregard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chanal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coutroye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cros-Bardet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fenivou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marcieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Messe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mirecouly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pinet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Piquavent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sainty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Trachalard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Volpate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Volpatte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ancienne Voie Ferrée C.R.L.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Collomb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Digue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fouilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Madone de Féline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Petite Chomienne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pinatelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rivoire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rochette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Combassières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grands Maillères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Perrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Écoliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Chasseur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gandillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Garras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lizeron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mincieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Peu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Viaduc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin la Clé des Champs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Tontonière à Sainty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de la Barollière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cours Fauriel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH du Mont Ministre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coursière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Grand Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Chauassoux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée de Chichiveiux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée du Grand Champ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Montméat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Péalussin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Paix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Jean-Jacques Rousseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Marcellin Champagnat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier botanique (Sentier de découverte)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Valotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Faux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Grangent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fluvia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin de la Petite Rivoire",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

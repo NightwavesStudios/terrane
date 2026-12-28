@@ -1,0 +1,77 @@
+{
+ "regionId": "fr-arr-agen",
+ "region": "Agen",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  44.02409,
+  0.30888,
+  44.3796,
+  0.9509
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Chemin Rural Laspeyr",
+   "parent": "Agen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Guillamou",
+   "parent": "Agen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Guillemon Bas",
+   "parent": "Agen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Fonroche",
+   "parent": "Agen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Pech",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Las Couettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jammes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Point du Jour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Lavergne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sourdabat",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

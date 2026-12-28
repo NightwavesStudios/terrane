@@ -1,0 +1,47 @@
+{
+ "regionId": "fr-arr-nerac",
+ "region": "Nérac",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  43.97257,
+  -0.14069,
+  44.36548,
+  0.58577
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Place Emmanuel Delbousquet",
+   "parent": "Nérac",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Jammes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Coutché",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Point du Jour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sourdabat",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

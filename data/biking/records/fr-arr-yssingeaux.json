@@ -1,0 +1,422 @@
+{
+ "regionId": "fr-arr-yssingeaux",
+ "region": "Yssingeaux",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  44.99845,
+  3.91383,
+  45.39283,
+  4.49082
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 39 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-yssingeaux-yssingeaux",
+   "slug": "fr-arr-yssingeaux-yssingeaux",
+   "name": "Yssingeaux",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-yssingeaux-chemin-des-blaches",
+   "slug": "chemin-des-blaches",
+   "name": "Chemin des Blaches",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yssingeaux",
+   "parentAreaId": "fr-arr-yssingeaux-yssingeaux",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Yssingeaux, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-yssingeaux-dolce-via",
+   "slug": "dolce-via",
+   "name": "Dolce Via",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Yssingeaux",
+   "parentAreaId": "fr-arr-yssingeaux-yssingeaux",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Yssingeaux, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée des Iris",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne route de Vienne",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Les Blés",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chasse",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fourcherie",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Usine de Chaux",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Cime du Bourg",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Scie Bonnette",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des 9 Sources",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bâteaux",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Carottes",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Frères Boyer",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Garennes de Chazelle",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pins",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Planchettes",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Plateaux de Ribeyre",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Sabotiers",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Vignettes",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bachat",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mont",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Petit Nice",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Galoche",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière du Lizieux",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Église",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel des Ribes",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Chavalamard - Via Fluvia",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Faurie",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de la Fourcherie",
+   "parent": "Yssingeaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bel Air",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chazeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Japarinard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Malacrose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mondet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pic l'Oiseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pré Haut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Retournac à Yssingeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Rochepaille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Écu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Galoche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Reche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rochette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Barraques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bois de Mazeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Châtaigniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Eyvers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pêcheurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Salins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Dragon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Faure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Four",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Golf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pêcheur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Riche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Rocher Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Ruisseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse de Lachaud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coursière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Chatel de Pouchon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Chauassoux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée vers Orsier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Montméat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Bel Air",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour de Jalore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Fluvia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Velay",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

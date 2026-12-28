@@ -1,0 +1,880 @@
+{
+ "regionId": "fr-arr-angers",
+ "region": "Angers",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  47.19733,
+  -0.96128,
+  47.78094,
+  -0.17356
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 75 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-angers-angers",
+   "slug": "fr-arr-angers-angers",
+   "name": "Angers",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-angers-chemin-rural",
+   "slug": "chemin-rural",
+   "name": "Chemin Rural",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Angers",
+   "parentAreaId": "fr-arr-angers-angers",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Angers, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-angers-voie-verte-de-chateau-gontier-a-segre-en-anjou-bleu",
+   "slug": "voie-verte-de-chateau-gontier-a-segre-en-anjou-bleu",
+   "name": "Voie Verte de Château-Gontier à Segré-en-Anjou Bleu",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Angers",
+   "parentAreaId": "fr-arr-angers-angers",
+   "routes": [
+    "Itinéraire Segré Chateau-Gontier"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 12.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Angers, difficulty not published, 12.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Berthe Morisot",
+   "parent": "Angers",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Kepler",
+   "parent": "Angers",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Raymond Aron",
+   "parent": "Angers",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée René Bazin",
+   "parent": "Angers",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Beau-Soleil",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de La Motte Féodale",
+   "parent": "Angers",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Chaussetterie",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Fritillaire Pintade",
+   "parent": "Angers",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Ceps",
+   "parent": "Angers",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Galets Blancs",
+   "parent": "Angers",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Grand Chaumineau",
+   "parent": "Angers",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Président Chirac (Mail des Présidents)",
+   "parent": "Angers",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Président Giscard d'Estaing (Mail des Présidents)",
+   "parent": "Angers",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Lattre de Tassigny",
+   "parent": "Angers",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Forestier",
+   "parent": "Angers",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural Champ Fleuri",
+   "parent": "Angers",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Anthaise",
+   "parent": "Angers",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Beauvau",
+   "parent": "Angers",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Halage de la Mayenne",
+   "parent": "Angers",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Louvaines",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Mardron",
+   "parent": "Angers",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Molières",
+   "parent": "Angers",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Monplaisir",
+   "parent": "Angers",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Appentis",
+   "parent": "Angers",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ecluse",
+   "parent": "Angers",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ouchette",
+   "parent": "Angers",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Butte de Gohier",
+   "parent": "Angers",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chaîne",
+   "parent": "Angers",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Conserverie",
+   "parent": "Angers",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Grotte",
+   "parent": "Angers",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Perussaie",
+   "parent": "Angers",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Petite Amourette",
+   "parent": "Angers",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Baillis",
+   "parent": "Angers",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Chuchardières",
+   "parent": "Angers",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fontanelles",
+   "parent": "Angers",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Lions aux Paillaudières",
+   "parent": "Angers",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Minières",
+   "parent": "Angers",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Reines des Prés",
+   "parent": "Angers",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Robinières",
+   "parent": "Angers",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Vignaiseries",
+   "parent": "Angers",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Chapeau",
+   "parent": "Angers",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cloteau",
+   "parent": "Angers",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Petit Ruse",
+   "parent": "Angers",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Quartier Pierre",
+   "parent": "Angers",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Digue du Petit Louet",
+   "parent": "Angers",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Bois Jarry",
+   "parent": "Angers",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Bord de l'Eau",
+   "parent": "Angers",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "La Cochetière",
+   "parent": "Angers",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "La Cohetière",
+   "parent": "Angers",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "La Coulée Verte",
+   "parent": "Angers",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Le Mail",
+   "parent": "Angers",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mail Jacqueline de Romilly",
+   "parent": "Angers",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Mail Paul Valéry",
+   "parent": "Angers",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mail des Compagnons d'Emmaüs",
+   "parent": "Angers",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Parcours Santé",
+   "parent": "Angers",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Passage de la Beausse",
+   "parent": "Angers",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Planches",
+   "parent": "Angers",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Trois Moines",
+   "parent": "Angers",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Place Vasco de Gama",
+   "parent": "Angers",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Barré",
+   "parent": "Angers",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pont PMR",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Grès",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Yolande d’Aragon",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Davières",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Anatole France",
+   "parent": "Angers",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Antoine Paillard",
+   "parent": "Angers",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Descartes",
+   "parent": "Angers",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Georges Gautier",
+   "parent": "Angers",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Champigné",
+   "parent": "Angers",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Létanduère",
+   "parent": "Angers",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Hermitage",
+   "parent": "Angers",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Bleuets",
+   "parent": "Angers",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Poinsettias",
+   "parent": "Angers",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Pommiers",
+   "parent": "Angers",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Ponts-de-Cé",
+   "parent": "Angers",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Grands Jardins",
+   "parent": "Angers",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Square Auguste Rodin",
+   "parent": "Angers",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "V43",
+   "parent": "Angers",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle de L'Abreuvoir",
+   "parent": "Angers",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte",
+   "parent": "Angers",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Gaston Morin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Lieutement Andrew J Keller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Grange aux Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie ferrée du Petit Anjou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Jeanne d'Arc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boucle Verte (Ancienne Voie Ferrée)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boucle Verte de la Mayenne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Piéton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de la Table au Roi à Sauloup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bois-Jarry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lonquille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pront",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vireloin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de halage de la Levée de Bouchemaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Enclose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Île Chevrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Boire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bougette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Breille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Brosse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carinière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Coutançaie à Colombeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix Mercier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Forêt des Echats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fosse du Chêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Haloperie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Niverdière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pâture Picot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ramée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Roche-Piau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ruette Pierreuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Aulnays",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Boisnières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Communs d'Amont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Convois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Coulées",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hautes Fouassières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Moulins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Orchidées",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Ouches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés Bas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sables",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tranchandières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Trois Quartiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Barrage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Barrage de Pont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Brinçon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois d'Angers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois d'Epinard aux Mortiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Fossé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grillaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Loir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Midi de la Machelouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin des Chardons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Petit Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de Ségré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Jar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Louet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural Côteau Marron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "D 768",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laison Douce La Membrolle - Pruillé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Levée Napoléon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison Douce Le Plessis Macé–La Meignanne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Edgard Pisani",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Jean Turc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de l'Oudon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade des Trois Piliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Monge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de l'Hôpital",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Enclose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Vieille Sarthe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Bellevue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Bois d'Olivet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Pouancé à Segré-en-Anjou Bleu",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

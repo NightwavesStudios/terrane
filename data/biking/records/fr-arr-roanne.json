@@ -1,0 +1,449 @@
+{
+ "regionId": "fr-arr-roanne",
+ "region": "Roanne",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  45.80262,
+  3.69106,
+  46.27658,
+  4.43893
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 61 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-roanne-roanne",
+   "slug": "fr-arr-roanne-roanne",
+   "name": "Roanne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-roanne-chemin-du-bois-de-pamole",
+   "slug": "chemin-du-bois-de-pamole",
+   "name": "Chemin du Bois de Pamole",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Roanne",
+   "parentAreaId": "fr-arr-roanne-roanne",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Roanne, MTB scale 1, 1.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée de Bagdad",
+   "parent": "Roanne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Troènes",
+   "parent": "Roanne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Halage",
+   "parent": "Roanne",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Loresse",
+   "parent": "Roanne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Galmier",
+   "parent": "Roanne",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Verdilly",
+   "parent": "Roanne",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Lame",
+   "parent": "Roanne",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Tour",
+   "parent": "Roanne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l’Écluse d’Artaix",
+   "parent": "Roanne",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "parent": "Roanne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Genêts",
+   "parent": "Roanne",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Hauterets",
+   "parent": "Roanne",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Écoliers",
+   "parent": "Roanne",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clair de Lune",
+   "parent": "Roanne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Coton",
+   "parent": "Roanne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Viaduc",
+   "parent": "Roanne",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Château d'Eau",
+   "parent": "Roanne",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Renaison",
+   "parent": "Roanne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Pont des Chevenottes",
+   "parent": "Roanne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Neubourg",
+   "parent": "Roanne",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Bois des Fées",
+   "parent": "Roanne",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Allèe du Marly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Amiral Merveilleux du Vignaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Monastir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Soissons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Billodière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Saint-Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin au Col du Bouchet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Ecoche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beauregard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chez Luquet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Goutte Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Moulin Cherier aux Rivières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Moulins Chérier à Mesire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sainte-Marie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bruyère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix du Tu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Poterne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Alouettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Aubépines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bleuets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Brosses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chevenottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Galoches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gassottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grandes Roches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grandes Terres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Marcillières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pins Boulangers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cheval de Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château d'Amann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Creux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Laitier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Petit Châtelus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Point du Jour à La Murette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tacot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vernay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Cherier à Les Moulins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corré Noës",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Rivolette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Véloire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Grand Chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée de la Madone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Lucien Burdin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Pierres du Jour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Napoléon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Ouches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Croix Rouillée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Bray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Goutte de Sac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Loge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Pirotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Poirier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Vieux Cherier à Les Moulins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Iguerande - Vindecy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte dit de l'arsenal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte du Quai Commandant de Fourcauld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Véloire",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
