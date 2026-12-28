@@ -1,0 +1,781 @@
+{
+ "regionId": "fr-arr-castellane",
+ "region": "Castellane",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  43.73448,
+  6.2454,
+  44.32331,
+  6.94396
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 105 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-castellane-castellane",
+   "slug": "fr-arr-castellane-castellane",
+   "name": "Castellane",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-castellane-chemin-de-saint-pierre",
+   "slug": "chemin-de-saint-pierre",
+   "name": "Chemin de Saint-Pierre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Castellane",
+   "parentAreaId": "fr-arr-castellane-castellane",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "sand",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Castellane, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-castellane-chemin-du-plan",
+   "slug": "chemin-du-plan",
+   "name": "Chemin du Plan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Castellane",
+   "parentAreaId": "fr-arr-castellane-castellane",
+   "routes": [
+    "Ondres"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Castellane, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-castellane-grande-traversee-des-prealpes",
+   "slug": "grande-traversee-des-prealpes",
+   "name": "Grande Traversée des Préalpes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Castellane",
+   "parentAreaId": "fr-arr-castellane-castellane",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 4.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "cobblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Castellane, MTB scale 0, 4.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin de Chasse",
+   "parent": "Castellane",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fouent Bourboute",
+   "parent": "Castellane",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Suech",
+   "parent": "Castellane",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Baumelle",
+   "parent": "Castellane",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Melau",
+   "parent": "Castellane",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Espinasses",
+   "parent": "Castellane",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Champ d'Avin",
+   "parent": "Castellane",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Claus",
+   "parent": "Castellane",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Ligné",
+   "parent": "Castellane",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pommier",
+   "parent": "Castellane",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vabre",
+   "parent": "Castellane",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Dead Sheep",
+   "parent": "Castellane",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "FFC n°26 - Randuro des Terres Noires",
+   "parent": "Castellane",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Gr406",
+   "parent": "Castellane",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Gravières",
+   "parent": "Castellane",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "La Rasta Rocket",
+   "parent": "Castellane",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Le Baou",
+   "parent": "Castellane",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Le Mur",
+   "parent": "Castellane",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Montée des Jardiniers",
+   "parent": "Castellane",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Original Gangsta (Lower)",
+   "parent": "Castellane",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Henriotti",
+   "parent": "Castellane",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Éole",
+   "parent": "Castellane",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de Chasse",
+   "parent": "Castellane",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Piste des Jardins des Brouettes",
+   "parent": "Castellane",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Place des Palabres",
+   "parent": "Castellane",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Haut",
+   "parent": "Castellane",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Carajuan",
+   "parent": "Castellane",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rocade Sud",
+   "parent": "Castellane",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Eaux Chaudes",
+   "parent": "Castellane",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Lac",
+   "parent": "Castellane",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Glandèves",
+   "parent": "Castellane",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fours",
+   "parent": "Castellane",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Lilas",
+   "parent": "Castellane",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Lavoir",
+   "parent": "Castellane",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Barre du Plan",
+   "parent": "Castellane",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Cascade",
+   "parent": "Castellane",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Châtaigneraie",
+   "parent": "Castellane",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Variante Rouge",
+   "parent": "Castellane",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Chemin de Colmars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banastier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Andon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bas Bourras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beuil à Péone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bouisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Caussols à Cipières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Charcherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Dalosto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Douroulles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de La Clue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montruvel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Méouilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Ondres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pont Haut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Prémin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Rougon à Trigance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Villegrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Énergie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Charcherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Salaou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chasseurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mujouls à Aiglun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Carton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Clapier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Facteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Porte-Drapeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Serre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crêtes XXL - Crêtes fines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Full Gars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirty Wave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Black Mamba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro bleu n°8 Pinguiller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro noire n°10 Giordy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro rouge n°9 L'oeil du Mele",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro verte n°7 Tetra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FFC VTT n°16",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FFC n° 21 montée de l'Escure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FFC n°26 - Randuro des Terres Noires Chemin de Dalosto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gr 406 - Grande traversée des Préalpes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gr406 - Grande Traversée des Préalpes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grp Tour du Haut Verdon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gtpa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse de la Gorge du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Blonde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Charbonnière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coupe Régionale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Dolly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La EZ Does It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Far-Away",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Frappadingue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Grosse Tête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Hugh Pocahontas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Kaskas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Rallye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Variante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mardaric",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Original Gangsta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste René Peyron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste d'Adom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste d'Emporte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Autapie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Hubac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de la Mamelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Cougourdières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Liouc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste forestière de Sumaure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raccourci du Percepteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Pont de la Serre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Bouchier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Faillefeu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Houmée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Colette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Pelons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Brec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Col de la Cine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Gaou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Plan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Serre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière du Col de la Cèpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Pré Garnier et Cerisières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Savage Train",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Savage Train (Lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Aérien des Gorges de Saint-Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier La Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Blieux à La Melle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Dindière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Portes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Ravin de la Lare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier découverte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slate Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Séolane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour du Haut Verdon Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Verdon VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TransVerdon VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie de Boullard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whip it",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "balcon aérien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin Paradise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin des Charbonniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "les toboggans des terres noires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentier de la Plaine",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

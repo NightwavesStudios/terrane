@@ -25,7 +25,8 @@ the gate fails if a gravel or road record publishes.
 
 | Path | What it is |
 | --- | --- |
-| `data/biking/crawl/queue.json` | The world queue: one riding region per entry, with its country, bbox and Geofabrik extract. |
+| `data/biking/crawl/queue.json` | The drained world queue: one riding region per entry, with its country, bbox and Geofabrik extract. Kept as it is. |
+| `data/biking/crawl/queue-admin3.json` | The current queue the crawl runner points at: admin-3 France (320 arrondissements) and Germany (401 districts), from geoBoundaries gbOpen used only to set each bbox; no boundary geometry is stored or published. |
 | `data/biking/crawl/ledger.json` | The crawl ledger: regions done with their counts, regions failed with the reason, and what is still queued. |
 | `data/biking/crawl/access.json` | The access decision for each crawled region: `official` with the page, or `map-only` with the reason. |
 | `data/biking/curation/<region>.json` | The reviewed part: which riding areas have an official page, the evidence for each status, the region page where one covers every trail, the overrides and the exclusions. |

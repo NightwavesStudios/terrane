@@ -1,0 +1,661 @@
+{
+ "regionId": "fr-arr-barcelonnette",
+ "region": "Barcelonnette",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  44.25141,
+  6.23277,
+  44.65999,
+  6.96916
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 86 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-barcelonnette-barcelonnette",
+   "slug": "fr-arr-barcelonnette-barcelonnette",
+   "name": "Barcelonnette",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-barcelonnette-chemin-de-saint-apollinaire",
+   "slug": "chemin-de-saint-apollinaire",
+   "name": "Chemin de Saint-Apollinaire",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Barcelonnette",
+   "parentAreaId": "fr-arr-barcelonnette-barcelonnette",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Barcelonnette, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-barcelonnette-route-du-brec",
+   "slug": "route-du-brec",
+   "name": "Route du Brec",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Barcelonnette",
+   "parentAreaId": "fr-arr-barcelonnette-barcelonnette",
+   "routes": [
+    "Le Brec"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Barcelonnette, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-barcelonnette-sentier-des-pepinieres",
+   "slug": "sentier-des-pepinieres",
+   "name": "Sentier des Pepinières",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Barcelonnette",
+   "parentAreaId": "fr-arr-barcelonnette-barcelonnette",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0+",
+    "values": [
+     "0+"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Barcelonnette, MTB scale 0+, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Arête de Peyre Grosse",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Calade de la Grave",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Baumelle",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Masse",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Mure",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bonnets",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Nautes",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pasquiers",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Sagnes",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Liou",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pain de Sucre",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Villaret",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Digue Paul Garcin",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "La Voie",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "La traverse des enfants du Pays",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Le Mélézet",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle sur la Durance",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pont des Chèvres",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Bérard",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Clot",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Réal",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière des Blaches",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Gineste",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Haute",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Église Saint-Clément",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Marteaux",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Magnane",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Transubayenne VTT",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de Roche-Rousse",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel du Combas",
+   "parent": "Barcelonnette",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Canal du Méale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belvédère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Horizontal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Charcherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Combe Chauve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Courtez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Faysses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Malmort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Prémin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Sauveur au Méale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ubac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Énergie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Charcherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Diligence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagne des Rousses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rouvière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Salce Haute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Berthes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bonniards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cognetons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Florins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Marmottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bouis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Clapier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Clausal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mas de l'Isère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Puy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Serre du Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Black Patrol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Cool Rider",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Coupe de France",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Follow me",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro La Teigneuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Cougneton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Ruban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Chamois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Clots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marmottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passage des Petits Pas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Forestière et Pastorale de Chenarette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Sagnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Retour Télésiège",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Bouche Clauze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Joubelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Naudet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Serre Verger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de l'Eyrette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Grande Cabane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Grande Rocade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Eaux Pendantes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Fontaniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Mont Guillaume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Bouchier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Chagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Colette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Douçonne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Fontaine des Miracles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Scierie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Guillens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Lauzeron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Muretier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Parpaillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du vallon de Maurin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route militaire du fort de Viraysse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Découverte de Boscodon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Charance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Découverte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Jalavez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Plat Aiguille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Moines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Pyramides",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Facteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Morgon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serre Pierra - Écluse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Séolane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel de Saint-Martin-la-Blache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel du Derbézi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "U67",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "les tourniquets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "piste de la selette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sentier pietons et vtt Seyne-St Pons",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

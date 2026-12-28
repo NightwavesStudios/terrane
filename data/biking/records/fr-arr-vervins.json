@@ -1,0 +1,943 @@
+{
+ "regionId": "fr-arr-vervins",
+ "region": "Vervins",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  49.60854,
+  3.44693,
+  50.0695,
+  4.25584
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 142 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-vervins-vervins",
+   "slug": "fr-arr-vervins-vervins",
+   "name": "Vervins",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-vervins-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vervins",
+   "parentAreaId": "fr-arr-vervins-vervins",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Vervins, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-vervins-chemin-des-longs-tilleuls",
+   "slug": "chemin-des-longs-tilleuls",
+   "name": "Chemin des Longs Tilleuls",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vervins",
+   "parentAreaId": "fr-arr-vervins-vervins",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Vervins, MTB scale 0, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin de Guise",
+   "parent": "Vervins",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Rethueil",
+   "parent": "Vervins",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Cascade",
+   "parent": "Vervins",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Gare",
+   "parent": "Vervins",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Haie Parrain",
+   "parent": "Vervins",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Maquisards",
+   "parent": "Vervins",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Protestants",
+   "parent": "Vervins",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Trois Puits",
+   "parent": "Vervins",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois",
+   "parent": "Vervins",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois Monsieur",
+   "parent": "Vervins",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Calvaire",
+   "parent": "Vervins",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cavin",
+   "parent": "Vervins",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Monument",
+   "parent": "Vervins",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Viel Hermitage",
+   "parent": "Vervins",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin le Long des Blés",
+   "parent": "Vervins",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Dépot de Munition Sud",
+   "parent": "Vervins",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Hermoine",
+   "parent": "Vervins",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Laie Blanche",
+   "parent": "Vervins",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Laie Micorda",
+   "parent": "Vervins",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Le Petit Paris",
+   "parent": "Vervins",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ligne de Busigny à Hirson",
+   "parent": "Vervins",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue d'Haution",
+   "parent": "Vervins",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Bovalon",
+   "parent": "Vervins",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Abreuvoir",
+   "parent": "Vervins",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Motte",
+   "parent": "Vervins",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fontaines",
+   "parent": "Vervins",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Proux - Hennepieux",
+   "parent": "Vervins",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Château",
+   "parent": "Vervins",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pont Marteau",
+   "parent": "Vervins",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Rejet Quenivet",
+   "parent": "Vervins",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Despret",
+   "parent": "Vervins",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Barrière",
+   "parent": "Vervins",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Tour",
+   "parent": "Vervins",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Silex",
+   "parent": "Vervins",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Tonneau Tonnette",
+   "parent": "Vervins",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Tour de Ville",
+   "parent": "Vervins",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rural dit de la Montagne",
+   "parent": "Vervins",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Haut",
+   "parent": "Vervins",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Single",
+   "parent": "Vervins",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Single Contrebandier",
+   "parent": "Vervins",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Single Fontaine à l'Argent",
+   "parent": "Vervins",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Single Terre des Roses",
+   "parent": "Vervins",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Single des Mal Assises",
+   "parent": "Vervins",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Single du Château",
+   "parent": "Vervins",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Single du Gland",
+   "parent": "Vervins",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne Ligne Ferroviaire Busigny à Hirson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Axe Vert de Thiérache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Axe Vert de la Thiérache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemain de la Vaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Jean Robert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Latéral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Pinson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Angin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Haution à Voulpaix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bellevue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Landouzy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Proix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Regnicourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Riqueval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Voulpaix à Franqueville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Armée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Helpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Épinette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Borne d'Haution",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Briqueterie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cense Aux Lièvres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Chapelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Petite Haie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rue au Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Sablière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Taille de l'Église",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vallée Guillot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Voix des Dames",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Foulons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mineurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Moulins Robert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tilleuls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Beau Faux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Beau Frêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bierge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Coq Hardi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Faux Plart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fond des Roques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Guet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin Husson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin Préat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin des Ilots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Séru",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Puits à Vaches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Trésor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Seboncourt à Grougis et Mennevret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Heule Tisserand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dépot de Munition Est",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dépot de Munition Ruine Chateau d'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falaise Bouclard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Ombre de la Cascade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Clé des Champs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Blnache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Nicaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Sylvie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Warme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie d'Artoise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de Gratte Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de Parpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de Wez des Boules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de l'Ermitage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de l'Inspecteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Boulande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Bovette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Fontaine aux Corbeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Gendarmerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Potasserie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Cara",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Fourneau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Long Fossé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Quartier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Bois Dodefoy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Cheminot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Surginet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Val de Serre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Vieux Chemin de Marle à La Capelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maquenoise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parcours de Santé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petit Chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Blot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Berignon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Bélimont Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Bélimont Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Cendron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Grande Barrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Queue du Grès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Sapins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Jacques Aucouteau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Saint-Joseph",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Hennepieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Buironfosse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Ceinture",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gratte Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Ranguillies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Régnicourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Croix des Veneurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Queue de Boué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Bons Garçons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Logettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Grand-Wez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Puits des Halliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Tignon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière de la Presselette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière du blocus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Saint-Joseph",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de l'Étoile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Halliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Tour de Ville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle des Soupirs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle du Bourrelier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Alexandre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Artoise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Axe Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Berge du Gland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Brocard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Grand Riaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Matisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Micorda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Pré Lorquin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de Cendron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de la Gendarmerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de la Petite Arrouaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de la Pisselotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des Bunkers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des Colonies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des Verts de Terre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Charme Baudet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Culot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Gravier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Vieux Fourneau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière de la Pépinière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière du Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière du Vivier Brichot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieux Chemin de Menevret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de l'Avesnois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

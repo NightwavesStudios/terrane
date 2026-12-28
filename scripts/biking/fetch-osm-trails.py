@@ -190,6 +190,17 @@ def relation_ride_signal(tags):
     return False
 
 
+# Fast scan helpers: pyosmium's C++ filters drop objects that the collector
+# would drop anyway, so only the ways and nodes the rules can keep are passed
+# to Python. The checks in each handler stay exactly the same.
+
+def scan(pbf, *filters):
+    processor = osmium.FileProcessor(pbf)
+    for item in filters:
+        processor = processor.with_filter(item)
+    return processor
+
+
 class RelationIndex(osmium.SimpleHandler):
     """Pass 0: every mountain-bike route relation, so a way can list the rides it
     is on and join them even when the relation has no name."""
@@ -197,6 +208,10 @@ class RelationIndex(osmium.SimpleHandler):
     def __init__(self):
         super().__init__()
         self.relations = {}
+
+    def apply(self, pbf):
+        for r in scan(pbf, osmium.filter.EntityFilter(osmium.osm.RELATION)):
+            self.relation(r)
 
     def relation(self, r):
         tags = {tag.k: tag.v for tag in r.tags}
@@ -218,6 +233,15 @@ class Collector(osmium.SimpleHandler):
         self.ways = {}
         self.wanted_nodes = set()
         self.relation_members = set()
+
+    def apply(self, pbf):
+        for w in scan(
+            pbf,
+            osmium.filter.EntityFilter(osmium.osm.WAY),
+            osmium.filter.KeyFilter("highway"),
+            osmium.filter.KeyFilter("name"),
+        ):
+            self.way(w)
 
     def way(self, w):
         tags = {tag.k: tag.v for tag in w.tags}
@@ -243,6 +267,16 @@ class NodeIndex(osmium.SimpleHandler):
         super().__init__()
         self.wanted = wanted
         self.locations = {}
+
+    def apply(self, pbf):
+        if not self.wanted:
+            return
+        for n in scan(
+            pbf,
+            osmium.filter.EntityFilter(osmium.osm.NODE),
+            osmium.filter.IdFilter(self.wanted),
+        ):
+            self.node(n)
 
     def node(self, n):
         if n.id in self.wanted:
@@ -322,14 +356,14 @@ def main():
     exclude_pattern = re.compile(curation.get("excludeNamePattern", r"$^"), re.IGNORECASE)
 
     relation_index = RelationIndex()
-    relation_index.apply_file(args.pbf)
+    relation_index.apply(args.pbf)
     relations = relation_index.relations
     collector = Collector()
     collector.relation_members = {way for rel in relations.values() for way in rel["members"]}
-    collector.apply_file(args.pbf)
+    collector.apply(args.pbf)
 
     index = NodeIndex(collector.wanted_nodes)
-    index.apply_file(args.pbf)
+    index.apply(args.pbf)
 
     by_key = defaultdict(list)
     meta = defaultdict(

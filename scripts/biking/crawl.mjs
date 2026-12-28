@@ -2,9 +2,10 @@
 /**
  * Work the world queue for the mountain-biking crawl.
  *
- * The crawl is a queue, not a one-off. `data/biking/crawl/queue.json` lists the
- * riding regions of the world, each one a bbox inside a Geofabrik OpenStreetMap
- * extract. This runner takes the next `--batch` regions, runs the collector on
+ * The crawl is a queue, not a one-off. `data/biking/crawl/queue-admin3.json` lists
+ * the current riding regions (the admin-3 France + Germany layer), each one a
+ * bbox inside a Geofabrik OpenStreetMap extract. The drained world queue stays
+ * in `data/biking/crawl/queue.json` and is kept as it is. This runner takes the next `--batch` regions, runs the collector on
  * each, and writes what it did to `data/biking/crawl/ledger.json` after every
  * region. A later run therefore starts where the last one stopped: a region is
  * skipped when the ledger says it is done, unless `--retry` names it.
@@ -54,7 +55,8 @@ import path from "node:path";
 import process from "node:process";
 
 const ROOT = process.cwd();
-const QUEUE_FILE = path.join(ROOT, "data", "biking", "crawl", "queue.json");
+const QUEUE_FILE = path.join(ROOT, "data", "biking", "crawl", "queue-admin3.json");
+const QUEUE_REL = "data/biking/crawl/queue-admin3.json";
 const LEDGER_FILE = path.join(ROOT, "data", "biking", "crawl", "ledger.json");
 const ACCESS_FILE = path.join(ROOT, "data", "biking", "crawl", "access.json");
 const CACHE_DIR = path.join(ROOT, ".cache", "biking", "crawl");
@@ -412,7 +414,7 @@ async function main() {
   }
   if (!batch.length) {
     console.log(
-      "crawl: the queue has no region left to do. Add regions to data/biking/crawl/queue.json.",
+      `crawl: the queue has no region left to do. Add regions to ${QUEUE_REL}.`,
     );
     return 0;
   }
@@ -530,12 +532,12 @@ function writeLedger(ledger, regions) {
     note:
       "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
     queue: {
-      file: "data/biking/crawl/queue.json",
-      updated: ledger.queue?.updated ?? today(),
+      file: QUEUE_REL,
+      updated: today(),
       regions: regions.length,
     },
     counts: {
-      regions: regions.length,
+      regions: doneIds.size + failedIds.size + queued.length,
       done: ledger.done.length,
       failed: ledger.failed.length,
       queued: queued.length,

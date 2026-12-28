@@ -1,24 +1,3455 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
-  "file": "data/biking/crawl/queue.json",
-  "updated": "2026-12-24",
-  "regions": 8119
+  "file": "data/biking/crawl/queue-admin3.json",
+  "updated": "2026-12-28",
+  "regions": 721
  },
  "counts": {
-  "regions": 8119,
-  "done": 8119,
+  "regions": 8840,
+  "done": 8154,
   "failed": 0,
-  "queued": 0,
-  "trails": 136844,
+  "queued": 686,
+  "trails": 136892,
   "official": 10164,
-  "mapOnly": 126680,
-  "withheld": 290773,
-  "areas": 2911,
-  "empty": 5928
+  "mapOnly": 126728,
+  "withheld": 295243,
+  "areas": 2931,
+  "empty": 5943
  },
- "queued": [],
+ "queued": [
+  {
+   "id": "fr-arr-bar-sur-aube",
+   "region": "Bar-sur-Aube",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nogent-sur-seine",
+   "region": "Nogent-sur-Seine",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-troyes",
+   "region": "Troyes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-carcassonne",
+   "region": "Carcassonne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-limoux",
+   "region": "Limoux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-narbonne",
+   "region": "Narbonne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-millau",
+   "region": "Millau",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-rodez",
+   "region": "Rodez",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-villefranche-de-rouergue",
+   "region": "Villefranche-de-Rouergue",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-aix-en-provence",
+   "region": "Aix-en-Provence",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-arles",
+   "region": "Arles",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-marseille",
+   "region": "Marseille",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-istres",
+   "region": "Istres",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bayeux",
+   "region": "Bayeux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-caen",
+   "region": "Caen",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lisieux",
+   "region": "Lisieux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vire-normandie",
+   "region": "Vire Normandie",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-aurillac",
+   "region": "Aurillac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mauriac",
+   "region": "Mauriac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-flour",
+   "region": "Saint-Flour",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-angouleme",
+   "region": "Angoulême",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-cognac",
+   "region": "Cognac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-confolens",
+   "region": "Confolens",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-jonzac",
+   "region": "Jonzac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-rochefort",
+   "region": "Rochefort",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-la-rochelle",
+   "region": "La Rochelle",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saintes",
+   "region": "Saintes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-jean-d-angely",
+   "region": "Saint-Jean-d'Angély",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bourges",
+   "region": "Bourges",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-amand-montrond",
+   "region": "Saint-Amand-Montrond",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vierzon",
+   "region": "Vierzon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-brive-la-gaillarde",
+   "region": "Brive-la-Gaillarde",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-tulle",
+   "region": "Tulle",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-ussel",
+   "region": "Ussel",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-beaune",
+   "region": "Beaune",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dijon",
+   "region": "Dijon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montbard",
+   "region": "Montbard",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dinan",
+   "region": "Dinan",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-guingamp",
+   "region": "Guingamp",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lannion",
+   "region": "Lannion",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-brieuc",
+   "region": "Saint-Brieuc",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-aubusson",
+   "region": "Aubusson",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-gueret",
+   "region": "Guéret",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bergerac",
+   "region": "Bergerac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nontron",
+   "region": "Nontron",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-perigueux",
+   "region": "Périgueux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-sarlat-la-caneda",
+   "region": "Sarlat-la-Canéda",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-besancon",
+   "region": "Besançon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montbeliard",
+   "region": "Montbéliard",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-pontarlier",
+   "region": "Pontarlier",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-die",
+   "region": "Die",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nyons",
+   "region": "Nyons",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-valence",
+   "region": "Valence",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-les-andelys",
+   "region": "Les Andelys",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bernay",
+   "region": "Bernay",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-evreux",
+   "region": "Évreux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chartres",
+   "region": "Chartres",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chateaudun",
+   "region": "Châteaudun",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dreux",
+   "region": "Dreux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nogent-le-rotrou",
+   "region": "Nogent-le-Rotrou",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-brest",
+   "region": "Brest",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chateaulin",
+   "region": "Châteaulin",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-morlaix",
+   "region": "Morlaix",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-quimper",
+   "region": "Quimper",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-ales",
+   "region": "Alès",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nimes",
+   "region": "Nîmes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-le-vigan",
+   "region": "Le Vigan",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-muret",
+   "region": "Muret",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-gaudens",
+   "region": "Saint-Gaudens",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-toulouse",
+   "region": "Toulouse",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-auch",
+   "region": "Auch",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-condom",
+   "region": "Condom",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mirande",
+   "region": "Mirande",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-blaye",
+   "region": "Blaye",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bordeaux",
+   "region": "Bordeaux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-langon",
+   "region": "Langon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lesparre-medoc",
+   "region": "Lesparre-Médoc",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-libourne",
+   "region": "Libourne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-arcachon",
+   "region": "Arcachon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-beziers",
+   "region": "Béziers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lodeve",
+   "region": "Lodève",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montpellier",
+   "region": "Montpellier",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-fougeres",
+   "region": "Fougères",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-redon",
+   "region": "Redon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-rennes",
+   "region": "Rennes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-malo",
+   "region": "Saint-Malo",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-le-blanc",
+   "region": "Le Blanc",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chateauroux",
+   "region": "Châteauroux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-la-chatre",
+   "region": "La Châtre",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-issoudun",
+   "region": "Issoudun",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chinon",
+   "region": "Chinon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-tours",
+   "region": "Tours",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-loches",
+   "region": "Loches",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-grenoble",
+   "region": "Grenoble",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-la-tour-du-pin",
+   "region": "La Tour-du-Pin",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vienne",
+   "region": "Vienne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dole",
+   "region": "Dole",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lons-le-saunier",
+   "region": "Lons-le-Saunier",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-claude",
+   "region": "Saint-Claude",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dax",
+   "region": "Dax",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mont-de-marsan",
+   "region": "Mont-de-Marsan",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-blois",
+   "region": "Blois",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vendome",
+   "region": "Vendôme",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-romorantin-lanthenay",
+   "region": "Romorantin-Lanthenay",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montbrison",
+   "region": "Montbrison",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-roanne",
+   "region": "Roanne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-etienne",
+   "region": "Saint-Étienne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-brioude",
+   "region": "Brioude",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-le-puy-en-velay",
+   "region": "Le Puy-en-Velay",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-yssingeaux",
+   "region": "Yssingeaux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nantes",
+   "region": "Nantes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-nazaire",
+   "region": "Saint-Nazaire",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chateaubriant",
+   "region": "Châteaubriant",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montargis",
+   "region": "Montargis",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-orleans",
+   "region": "Orléans",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-pithiviers",
+   "region": "Pithiviers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-cahors",
+   "region": "Cahors",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-figeac",
+   "region": "Figeac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-gourdon",
+   "region": "Gourdon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-agen",
+   "region": "Agen",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-marmande",
+   "region": "Marmande",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-villeneuve-sur-lot",
+   "region": "Villeneuve-sur-Lot",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nerac",
+   "region": "Nérac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-florac-trois-rivieres",
+   "region": "Florac Trois Rivières",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mende",
+   "region": "Mende",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-angers",
+   "region": "Angers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-cholet",
+   "region": "Cholet",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saumur",
+   "region": "Saumur",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-segre-en-anjou-bleu",
+   "region": "Segré-en-Anjou Bleu",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-avranches",
+   "region": "Avranches",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-cherbourg-en-cotentin",
+   "region": "Cherbourg-en-Cotentin",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-coutances",
+   "region": "Coutances",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-lo",
+   "region": "Saint-Lô",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chalons-en-champagne",
+   "region": "Châlons-en-Champagne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-epernay",
+   "region": "Épernay",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-reims",
+   "region": "Reims",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vitry-le-francois",
+   "region": "Vitry-le-François",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chaumont",
+   "region": "Chaumont",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-langres",
+   "region": "Langres",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-dizier",
+   "region": "Saint-Dizier",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chateau-gontier-sur-mayenne",
+   "region": "Château-Gontier-sur-Mayenne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-laval",
+   "region": "Laval",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mayenne",
+   "region": "Mayenne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-val-de-briey",
+   "region": "Val de Briey",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-luneville",
+   "region": "Lunéville",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nancy",
+   "region": "Nancy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-toul",
+   "region": "Toul",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bar-le-duc",
+   "region": "Bar-le-Duc",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-commercy",
+   "region": "Commercy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-verdun",
+   "region": "Verdun",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lorient",
+   "region": "Lorient",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-pontivy",
+   "region": "Pontivy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vannes",
+   "region": "Vannes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-forbach",
+   "region": "Forbach",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-sarrebourg",
+   "region": "Sarrebourg",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-sarreguemines",
+   "region": "Sarreguemines",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-thionville",
+   "region": "Thionville",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-metz",
+   "region": "Metz",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chateau-chinon-ville",
+   "region": "Château-Chinon (Ville)",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-clamecy",
+   "region": "Clamecy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nevers",
+   "region": "Nevers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-cosne-cours-sur-loire",
+   "region": "Cosne-Cours-sur-Loire",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-avesnes-sur-helpe",
+   "region": "Avesnes-sur-Helpe",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-cambrai",
+   "region": "Cambrai",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-douai",
+   "region": "Douai",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dunkerque",
+   "region": "Dunkerque",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lille",
+   "region": "Lille",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-valenciennes",
+   "region": "Valenciennes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-beauvais",
+   "region": "Beauvais",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-clermont",
+   "region": "Clermont",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-compiegne",
+   "region": "Compiègne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-senlis",
+   "region": "Senlis",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-alencon",
+   "region": "Alençon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-argentan",
+   "region": "Argentan",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mortagne-au-perche",
+   "region": "Mortagne-au-Perche",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-arras",
+   "region": "Arras",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bethune",
+   "region": "Béthune",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-boulogne-sur-mer",
+   "region": "Boulogne-sur-Mer",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montreuil",
+   "region": "Montreuil",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-omer",
+   "region": "Saint-Omer",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-calais",
+   "region": "Calais",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lens",
+   "region": "Lens",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-ambert",
+   "region": "Ambert",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-clermont-ferrand",
+   "region": "Clermont-Ferrand",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-issoire",
+   "region": "Issoire",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-riom",
+   "region": "Riom",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-thiers",
+   "region": "Thiers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bayonne",
+   "region": "Bayonne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-oloron-sainte-marie",
+   "region": "Oloron-Sainte-Marie",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-pau",
+   "region": "Pau",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-argeles-gazost",
+   "region": "Argelès-Gazost",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bagneres-de-bigorre",
+   "region": "Bagnères-de-Bigorre",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-tarbes",
+   "region": "Tarbes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-ceret",
+   "region": "Céret",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-perpignan",
+   "region": "Perpignan",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-prades",
+   "region": "Prades",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-haguenau",
+   "region": "Haguenau",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-molsheim",
+   "region": "Molsheim",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saverne",
+   "region": "Saverne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-selestat",
+   "region": "Sélestat",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-strasbourg",
+   "region": "Strasbourg",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-altkirch",
+   "region": "Altkirch",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-colmar",
+   "region": "Colmar",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mulhouse",
+   "region": "Mulhouse",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-thann",
+   "region": "Thann",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lyon",
+   "region": "Lyon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-villefranche-sur-saone",
+   "region": "Villefranche-sur-Saône",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-lure",
+   "region": "Lure",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-vesoul",
+   "region": "Vesoul",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-autun",
+   "region": "Autun",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chalon-sur-saone",
+   "region": "Chalon-sur-Saône",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-charolles",
+   "region": "Charolles",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-louhans",
+   "region": "Louhans",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-macon",
+   "region": "Mâcon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-la-fleche",
+   "region": "La Flèche",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mamers",
+   "region": "Mamers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-le-mans",
+   "region": "Le Mans",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-albertville",
+   "region": "Albertville",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chambery",
+   "region": "Chambéry",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-jean-de-maurienne",
+   "region": "Saint-Jean-de-Maurienne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-annecy",
+   "region": "Annecy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bonneville",
+   "region": "Bonneville",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-julien-en-genevois",
+   "region": "Saint-Julien-en-Genevois",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-thonon-les-bains",
+   "region": "Thonon-les-Bains",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-paris",
+   "region": "Paris",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-dieppe",
+   "region": "Dieppe",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-le-havre",
+   "region": "Le Havre",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-rouen",
+   "region": "Rouen",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-meaux",
+   "region": "Meaux",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-melun",
+   "region": "Melun",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-provins",
+   "region": "Provins",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-fontainebleau",
+   "region": "Fontainebleau",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-torcy",
+   "region": "Torcy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-mantes-la-jolie",
+   "region": "Mantes-la-Jolie",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-rambouillet",
+   "region": "Rambouillet",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-germain-en-laye",
+   "region": "Saint-Germain-en-Laye",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-versailles",
+   "region": "Versailles",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bressuire",
+   "region": "Bressuire",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-niort",
+   "region": "Niort",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-parthenay",
+   "region": "Parthenay",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-abbeville",
+   "region": "Abbeville",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-amiens",
+   "region": "Amiens",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montdidier",
+   "region": "Montdidier",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-peronne",
+   "region": "Péronne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-albi",
+   "region": "Albi",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-castres",
+   "region": "Castres",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-castelsarrasin",
+   "region": "Castelsarrasin",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montauban",
+   "region": "Montauban",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-draguignan",
+   "region": "Draguignan",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-toulon",
+   "region": "Toulon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-brignoles",
+   "region": "Brignoles",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-apt",
+   "region": "Apt",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-avignon",
+   "region": "Avignon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-carpentras",
+   "region": "Carpentras",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-fontenay-le-comte",
+   "region": "Fontenay-le-Comte",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-la-roche-sur-yon",
+   "region": "La Roche-sur-Yon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-les-sables-d-olonne",
+   "region": "Les Sables-d'Olonne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-chatellerault",
+   "region": "Châtellerault",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-montmorillon",
+   "region": "Montmorillon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-poitiers",
+   "region": "Poitiers",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bellac",
+   "region": "Bellac",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-limoges",
+   "region": "Limoges",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-rochechouart",
+   "region": "Rochechouart",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-epinal",
+   "region": "Épinal",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-neufchateau",
+   "region": "Neufchâteau",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-die-des-vosges",
+   "region": "Saint-Dié-des-Vosges",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-auxerre",
+   "region": "Auxerre",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-avallon",
+   "region": "Avallon",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-sens",
+   "region": "Sens",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-belfort",
+   "region": "Belfort",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-etampes",
+   "region": "Étampes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-evry-courcouronnes",
+   "region": "Évry-Courcouronnes",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-palaiseau",
+   "region": "Palaiseau",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-antony",
+   "region": "Antony",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nanterre",
+   "region": "Nanterre",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-boulogne-billancourt",
+   "region": "Boulogne-Billancourt",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-bobigny",
+   "region": "Bobigny",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-le-raincy",
+   "region": "Le Raincy",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-saint-denis",
+   "region": "Saint-Denis",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-creteil",
+   "region": "Créteil",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-nogent-sur-marne",
+   "region": "Nogent-sur-Marne",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-l-hay-les-roses",
+   "region": "L'Haÿ-les-Roses",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-argenteuil",
+   "region": "Argenteuil",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-sarcelles",
+   "region": "Sarcelles",
+   "country": "France"
+  },
+  {
+   "id": "fr-arr-pontoise",
+   "region": "Pontoise",
+   "country": "France"
+  },
+  {
+   "id": "de-district-stuttgart-stadtkreis",
+   "region": "Stuttgart, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-boblingen",
+   "region": "Böblingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-esslingen",
+   "region": "Esslingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-goppingen",
+   "region": "Göppingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ludwigsburg",
+   "region": "Ludwigsburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rems-murr-kreis",
+   "region": "Rems-Murr-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-heilbronn-stadtkreis",
+   "region": "Heilbronn, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-heilbronn-landkreis",
+   "region": "Heilbronn, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hohenlohekreis",
+   "region": "Hohenlohekreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schwabisch-hall",
+   "region": "Schwäbisch Hall",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-main-tauber-kreis",
+   "region": "Main-Tauber-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-heidenheim",
+   "region": "Heidenheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ostalbkreis",
+   "region": "Ostalbkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-baden-baden-stadtkreis",
+   "region": "Baden-Baden, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-karlsruhe-stadtkreis",
+   "region": "Karlsruhe, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-karlsruhe-landkreis",
+   "region": "Karlsruhe, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rastatt",
+   "region": "Rastatt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-heidelberg-stadtkreis",
+   "region": "Heidelberg, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mannheim-stadtkreis",
+   "region": "Mannheim, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neckar-odenwald-kreis",
+   "region": "Neckar-Odenwald-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-neckar-kreis",
+   "region": "Rhein-Neckar-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-pforzheim-stadtkreis",
+   "region": "Pforzheim, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-calw",
+   "region": "Calw",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-enzkreis",
+   "region": "Enzkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-freudenstadt",
+   "region": "Freudenstadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-freiburg-im-breisgau-stadtkreis",
+   "region": "Freiburg im Breisgau, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-breisgau-hochschwarzwald",
+   "region": "Breisgau-Hochschwarzwald",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-emmendingen",
+   "region": "Emmendingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ortenaukreis",
+   "region": "Ortenaukreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rottweil",
+   "region": "Rottweil",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schwarzwald-baar-kreis",
+   "region": "Schwarzwald-Baar-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-tuttlingen",
+   "region": "Tuttlingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-konstanz",
+   "region": "Konstanz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-lorrach",
+   "region": "Lörrach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-waldshut",
+   "region": "Waldshut",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-reutlingen",
+   "region": "Reutlingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-tubingen-landkreis",
+   "region": "Tübingen, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-zollernalbkreis",
+   "region": "Zollernalbkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ulm-stadtkreis",
+   "region": "Ulm, Stadtkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-alb-donau-kreis",
+   "region": "Alb-Donau-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-biberach",
+   "region": "Biberach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bodenseekreis",
+   "region": "Bodenseekreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ravensburg",
+   "region": "Ravensburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-sigmaringen",
+   "region": "Sigmaringen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ingolstadt-kreisfreie-stadt",
+   "region": "Ingolstadt, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-munchen-kreisfreie-stadt",
+   "region": "München, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rosenheim-kreisfreie-stadt",
+   "region": "Rosenheim, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-altotting",
+   "region": "Altötting",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-berchtesgadener-land",
+   "region": "Berchtesgadener Land",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bad-tolz-wolfratshausen",
+   "region": "Bad Tölz-Wolfratshausen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dachau",
+   "region": "Dachau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ebersberg",
+   "region": "Ebersberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-eichstatt",
+   "region": "Eichstätt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-erding",
+   "region": "Erding",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-freising",
+   "region": "Freising",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-furstenfeldbruck",
+   "region": "Fürstenfeldbruck",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-garmisch-partenkirchen",
+   "region": "Garmisch-Partenkirchen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-landsberg-am-lech",
+   "region": "Landsberg am Lech",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-miesbach",
+   "region": "Miesbach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-muhldorf-a-inn",
+   "region": "Mühldorf a. Inn",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-munchen-landkreis",
+   "region": "München, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neuburg-schrobenhausen",
+   "region": "Neuburg-Schrobenhausen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-pfaffenhofen-a-d-ilm",
+   "region": "Pfaffenhofen a.d. Ilm",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rosenheim-landkreis",
+   "region": "Rosenheim, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-starnberg",
+   "region": "Starnberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-traunstein",
+   "region": "Traunstein",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-weilheim-schongau",
+   "region": "Weilheim-Schongau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-landshut-kreisfreie-stadt",
+   "region": "Landshut, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-passau-kreisfreie-stadt",
+   "region": "Passau, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-straubing-kreisfreie-stadt",
+   "region": "Straubing, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-deggendorf",
+   "region": "Deggendorf",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-freyung-grafenau",
+   "region": "Freyung-Grafenau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kelheim",
+   "region": "Kelheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-landshut-landkreis",
+   "region": "Landshut, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-passau-landkreis",
+   "region": "Passau, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-regen",
+   "region": "Regen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rottal-inn",
+   "region": "Rottal-Inn",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-straubing-bogen",
+   "region": "Straubing-Bogen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dingolfing-landau",
+   "region": "Dingolfing-Landau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-amberg-kreisfreie-stadt",
+   "region": "Amberg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-regensburg-kreisfreie-stadt",
+   "region": "Regensburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-weiden-i-d-opf-kreisfreie-stadt",
+   "region": "Weiden i.d. Opf, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-amberg-sulzbach",
+   "region": "Amberg-Sulzbach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-cham",
+   "region": "Cham",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neumarkt-i-d-opf",
+   "region": "Neumarkt i.d. OPf.",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neustadt-a-d-waldnaab",
+   "region": "Neustadt a.d. Waldnaab",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-regensburg-landkreis",
+   "region": "Regensburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schwandorf",
+   "region": "Schwandorf",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-tirschenreuth",
+   "region": "Tirschenreuth",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bamberg-kreisfreie-stadt",
+   "region": "Bamberg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bayreuth-kreisfreie-stadt",
+   "region": "Bayreuth, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-coburg-kreisfreie-stadt",
+   "region": "Coburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hof-kreisfreie-stadt",
+   "region": "Hof, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bamberg-landkreis",
+   "region": "Bamberg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bayreuth-landkreis",
+   "region": "Bayreuth, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-coburg-landkreis",
+   "region": "Coburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-forchheim",
+   "region": "Forchheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hof-landkreis",
+   "region": "Hof, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kronach",
+   "region": "Kronach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kulmbach",
+   "region": "Kulmbach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-lichtenfels",
+   "region": "Lichtenfels",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wunsiedel-i-fichtelgebirge",
+   "region": "Wunsiedel i. Fichtelgebirge",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ansbach-kreisfreie-stadt",
+   "region": "Ansbach, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-erlangen-kreisfreie-stadt",
+   "region": "Erlangen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-furth-kreisfreie-stadt",
+   "region": "Fürth, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nurnberg-kreisfreie-stadt",
+   "region": "Nürnberg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schwabach-kreisfreie-stadt",
+   "region": "Schwabach, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ansbach-landkreis",
+   "region": "Ansbach, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-erlangen-hochstadt",
+   "region": "Erlangen-Höchstadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-furth-landkreis",
+   "region": "Fürth, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nurnberger-land",
+   "region": "Nürnberger Land",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neustadt-a-d-aisch-bad-windsheim",
+   "region": "Neustadt a.d. Aisch-Bad Windsheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-roth",
+   "region": "Roth",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wei-enburg-gunzenhausen",
+   "region": "Weißenburg-Gunzenhausen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-aschaffenburg-kreisfreie-stadt",
+   "region": "Aschaffenburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schweinfurt-kreisfreie-stadt",
+   "region": "Schweinfurt, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wurzburg-kreisfreie-stadt",
+   "region": "Würzburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-aschaffenburg-landkreis",
+   "region": "Aschaffenburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bad-kissingen",
+   "region": "Bad Kissingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhon-grabfeld",
+   "region": "Rhön-Grabfeld",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ha-berge",
+   "region": "Haßberge",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kitzingen",
+   "region": "Kitzingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-miltenberg",
+   "region": "Miltenberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-main-spessart",
+   "region": "Main-Spessart",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schweinfurt-landkreis",
+   "region": "Schweinfurt, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wurzburg-landkreis",
+   "region": "Würzburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-augsburg-kreisfreie-stadt",
+   "region": "Augsburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kaufbeuren-kreisfreie-stadt",
+   "region": "Kaufbeuren, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kempten-allgau-kreisfreie-stadt",
+   "region": "Kempten (Allgäu), Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-memmingen-kreisfreie-stadt",
+   "region": "Memmingen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-aichach-friedberg",
+   "region": "Aichach-Friedberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-augsburg-landkreis",
+   "region": "Augsburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dillingen-a-d-donau",
+   "region": "Dillingen a.d. Donau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gunzburg",
+   "region": "Günzburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neu-ulm",
+   "region": "Neu-Ulm",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-lindau-bodensee",
+   "region": "Lindau (Bodensee)",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ostallgau",
+   "region": "Ostallgäu",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-unterallgau",
+   "region": "Unterallgäu",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-donau-ries",
+   "region": "Donau-Ries",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oberallgau",
+   "region": "Oberallgäu",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-berlin",
+   "region": "Berlin",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-brandenburg-an-der-havel-kreisfreie-stadt",
+   "region": "Brandenburg an der Havel, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-cottbus-kreisfreie-stadt",
+   "region": "Cottbus, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-frankfurt-oder-kreisfreie-stadt",
+   "region": "Frankfurt (Oder), Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-potsdam-kreisfreie-stadt",
+   "region": "Potsdam, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-barnim",
+   "region": "Barnim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dahme-spreewald",
+   "region": "Dahme-Spreewald",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-elbe-elster",
+   "region": "Elbe-Elster",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-havelland",
+   "region": "Havelland",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-markisch-oderland",
+   "region": "Märkisch-Oderland",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oberhavel",
+   "region": "Oberhavel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oberspreewald-lausitz",
+   "region": "Oberspreewald-Lausitz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oder-spree",
+   "region": "Oder-Spree",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ostprignitz-ruppin",
+   "region": "Ostprignitz-Ruppin",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-potsdam-mittelmark",
+   "region": "Potsdam-Mittelmark",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-prignitz",
+   "region": "Prignitz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-spree-nei-e",
+   "region": "Spree-Neiße",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-teltow-flaming",
+   "region": "Teltow-Fläming",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-uckermark",
+   "region": "Uckermark",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bremen-kreisfreie-stadt",
+   "region": "Bremen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bremerhaven-kreisfreie-stadt",
+   "region": "Bremerhaven, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hamburg",
+   "region": "Hamburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-darmstadt-kreisfreie-stadt",
+   "region": "Darmstadt, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-frankfurt-am-main-kreisfreie-stadt",
+   "region": "Frankfurt am Main, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-offenbach-am-main-kreisfreie-stadt",
+   "region": "Offenbach am Main, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wiesbaden-kreisfreie-stadt",
+   "region": "Wiesbaden, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bergstra-e",
+   "region": "Bergstraße",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-darmstadt-dieburg",
+   "region": "Darmstadt-Dieburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gro-gerau",
+   "region": "Groß-Gerau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hochtaunuskreis",
+   "region": "Hochtaunuskreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-main-kinzig-kreis",
+   "region": "Main-Kinzig-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-main-taunus-kreis",
+   "region": "Main-Taunus-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-odenwaldkreis",
+   "region": "Odenwaldkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-offenbach-landkreis",
+   "region": "Offenbach, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rheingau-taunus-kreis",
+   "region": "Rheingau-Taunus-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wetteraukreis",
+   "region": "Wetteraukreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gie-en-landkreis",
+   "region": "Gießen, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-lahn-dill-kreis",
+   "region": "Lahn-Dill-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-limburg-weilburg",
+   "region": "Limburg-Weilburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-marburg-biedenkopf",
+   "region": "Marburg-Biedenkopf",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-vogelsbergkreis",
+   "region": "Vogelsbergkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kassel-kreisfreie-stadt",
+   "region": "Kassel, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-fulda",
+   "region": "Fulda",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hersfeld-rotenburg",
+   "region": "Hersfeld-Rotenburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kassel-landkreis",
+   "region": "Kassel, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schwalm-eder-kreis",
+   "region": "Schwalm-Eder-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-waldeck-frankenberg",
+   "region": "Waldeck-Frankenberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-werra-mei-ner-kreis",
+   "region": "Werra-Meißner-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rostock-kreisfreie-stadt",
+   "region": "Rostock, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schwerin-kreisfreie-stadt",
+   "region": "Schwerin, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mecklenburgische-seenplatte",
+   "region": "Mecklenburgische Seenplatte",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-landkreis-rostock",
+   "region": "Landkreis Rostock",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-vorpommern-rugen",
+   "region": "Vorpommern-Rügen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nordwestmecklenburg",
+   "region": "Nordwestmecklenburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-vorpommern-greifswald",
+   "region": "Vorpommern-Greifswald",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ludwigslust-parchim",
+   "region": "Ludwigslust-Parchim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-braunschweig-kreisfreie-stadt",
+   "region": "Braunschweig, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-salzgitter-kreisfreie-stadt",
+   "region": "Salzgitter, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wolfsburg-kreisfreie-stadt",
+   "region": "Wolfsburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gifhorn",
+   "region": "Gifhorn",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-goslar",
+   "region": "Goslar",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-helmstedt",
+   "region": "Helmstedt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-northeim",
+   "region": "Northeim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-peine",
+   "region": "Peine",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wolfenbuttel",
+   "region": "Wolfenbüttel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gottingen",
+   "region": "Göttingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-diepholz",
+   "region": "Diepholz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hameln-pyrmont",
+   "region": "Hameln-Pyrmont",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hildesheim",
+   "region": "Hildesheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-holzminden",
+   "region": "Holzminden",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nienburg-weser",
+   "region": "Nienburg (Weser)",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schaumburg",
+   "region": "Schaumburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-region-hannover",
+   "region": "Region Hannover",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-celle",
+   "region": "Celle",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-cuxhaven",
+   "region": "Cuxhaven",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-harburg",
+   "region": "Harburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-luchow-dannenberg",
+   "region": "Lüchow-Dannenberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-luneburg-landkreis",
+   "region": "Lüneburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-osterholz",
+   "region": "Osterholz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rotenburg-wumme",
+   "region": "Rotenburg (Wümme)",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-heidekreis",
+   "region": "Heidekreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-stade",
+   "region": "Stade",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-uelzen",
+   "region": "Uelzen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-verden",
+   "region": "Verden",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-delmenhorst-kreisfreie-stadt",
+   "region": "Delmenhorst, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-emden-kreisfreie-stadt",
+   "region": "Emden, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oldenburg-oldenburg-kreisfreie-stadt",
+   "region": "Oldenburg (Oldenburg), Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-osnabruck-kreisfreie-stadt",
+   "region": "Osnabrück, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wilhelmshaven-kreisfreie-stadt",
+   "region": "Wilhelmshaven, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ammerland",
+   "region": "Ammerland",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-aurich",
+   "region": "Aurich",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-cloppenburg",
+   "region": "Cloppenburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-emsland",
+   "region": "Emsland",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-friesland-de",
+   "region": "Friesland (DE)",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-grafschaft-bentheim",
+   "region": "Grafschaft Bentheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-leer",
+   "region": "Leer",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oldenburg-landkreis",
+   "region": "Oldenburg, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-osnabruck-landkreis",
+   "region": "Osnabrück, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-vechta",
+   "region": "Vechta",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wesermarsch",
+   "region": "Wesermarsch",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wittmund",
+   "region": "Wittmund",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dusseldorf-kreisfreie-stadt",
+   "region": "Düsseldorf, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-duisburg-kreisfreie-stadt",
+   "region": "Duisburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-essen-kreisfreie-stadt",
+   "region": "Essen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-krefeld-kreisfreie-stadt",
+   "region": "Krefeld, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-monchengladbach-kreisfreie-stadt",
+   "region": "Mönchengladbach, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mulheim-an-der-ruhr-kreisfreie-stadt",
+   "region": "Mülheim an der Ruhr, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oberhausen-kreisfreie-stadt",
+   "region": "Oberhausen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-remscheid-kreisfreie-stadt",
+   "region": "Remscheid, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-solingen-kreisfreie-stadt",
+   "region": "Solingen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wuppertal-kreisfreie-stadt",
+   "region": "Wuppertal, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kleve",
+   "region": "Kleve",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mettmann",
+   "region": "Mettmann",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-kreis-neuss",
+   "region": "Rhein-Kreis Neuss",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-viersen",
+   "region": "Viersen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wesel",
+   "region": "Wesel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bonn-kreisfreie-stadt",
+   "region": "Bonn, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-koln-kreisfreie-stadt",
+   "region": "Köln, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-leverkusen-kreisfreie-stadt",
+   "region": "Leverkusen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-duren",
+   "region": "Düren",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-erft-kreis",
+   "region": "Rhein-Erft-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-euskirchen",
+   "region": "Euskirchen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-heinsberg",
+   "region": "Heinsberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-oberbergischer-kreis",
+   "region": "Oberbergischer Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rheinisch-bergischer-kreis",
+   "region": "Rheinisch-Bergischer Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-sieg-kreis",
+   "region": "Rhein-Sieg-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-stadteregion-aachen",
+   "region": "Städteregion Aachen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bottrop-kreisfreie-stadt",
+   "region": "Bottrop, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gelsenkirchen-kreisfreie-stadt",
+   "region": "Gelsenkirchen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-munster-kreisfreie-stadt",
+   "region": "Münster, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-borken",
+   "region": "Borken",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-coesfeld",
+   "region": "Coesfeld",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-recklinghausen",
+   "region": "Recklinghausen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-steinfurt",
+   "region": "Steinfurt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-warendorf",
+   "region": "Warendorf",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bielefeld-kreisfreie-stadt",
+   "region": "Bielefeld, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gutersloh",
+   "region": "Gütersloh",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-herford",
+   "region": "Herford",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hoxter",
+   "region": "Höxter",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-lippe",
+   "region": "Lippe",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-minden-lubbecke",
+   "region": "Minden-Lübbecke",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-paderborn",
+   "region": "Paderborn",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bochum-kreisfreie-stadt",
+   "region": "Bochum, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dortmund-kreisfreie-stadt",
+   "region": "Dortmund, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hagen-kreisfreie-stadt",
+   "region": "Hagen, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hamm-kreisfreie-stadt",
+   "region": "Hamm, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-herne-kreisfreie-stadt",
+   "region": "Herne, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ennepe-ruhr-kreis",
+   "region": "Ennepe-Ruhr-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hochsauerlandkreis",
+   "region": "Hochsauerlandkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-markischer-kreis",
+   "region": "Märkischer Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-olpe",
+   "region": "Olpe",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-siegen-wittgenstein",
+   "region": "Siegen-Wittgenstein",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-soest",
+   "region": "Soest",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-unna",
+   "region": "Unna",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-koblenz-kreisfreie-stadt",
+   "region": "Koblenz, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ahrweiler",
+   "region": "Ahrweiler",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-altenkirchen-westerwald",
+   "region": "Altenkirchen (Westerwald)",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bad-kreuznach",
+   "region": "Bad Kreuznach",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-birkenfeld",
+   "region": "Birkenfeld",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mayen-koblenz",
+   "region": "Mayen-Koblenz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neuwied",
+   "region": "Neuwied",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-lahn-kreis",
+   "region": "Rhein-Lahn-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-westerwaldkreis",
+   "region": "Westerwaldkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-cochem-zell",
+   "region": "Cochem-Zell",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-hunsruck-kreis",
+   "region": "Rhein-Hunsrück-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-trier-kreisfreie-stadt",
+   "region": "Trier, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bernkastel-wittlich",
+   "region": "Bernkastel-Wittlich",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-eifelkreis-bitburg-prum",
+   "region": "Eifelkreis Bitburg-Prüm",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-vulkaneifel",
+   "region": "Vulkaneifel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-trier-saarburg",
+   "region": "Trier-Saarburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-frankenthal-pfalz-kreisfreie-stadt",
+   "region": "Frankenthal (Pfalz), Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kaiserslautern-kreisfreie-stadt",
+   "region": "Kaiserslautern, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-landau-in-der-pfalz-kreisfreie-stadt",
+   "region": "Landau in der Pfalz, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ludwigshafen-am-rhein-kreisfreie-stadt",
+   "region": "Ludwigshafen am Rhein, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mainz-kreisfreie-stadt",
+   "region": "Mainz, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neustadt-an-der-weinstra-e-kreisfreie-stadt",
+   "region": "Neustadt an der Weinstraße, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-pirmasens-kreisfreie-stadt",
+   "region": "Pirmasens, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-speyer-kreisfreie-stadt",
+   "region": "Speyer, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-worms-kreisfreie-stadt",
+   "region": "Worms, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-zweibrucken-kreisfreie-stadt",
+   "region": "Zweibrücken, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-alzey-worms",
+   "region": "Alzey-Worms",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bad-durkheim",
+   "region": "Bad Dürkheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-donnersbergkreis",
+   "region": "Donnersbergkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-germersheim",
+   "region": "Germersheim",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kaiserslautern-landkreis",
+   "region": "Kaiserslautern, Landkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kusel",
+   "region": "Kusel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-sudliche-weinstra-e",
+   "region": "Südliche Weinstraße",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rhein-pfalz-kreis",
+   "region": "Rhein-Pfalz-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mainz-bingen",
+   "region": "Mainz-Bingen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-sudwestpfalz",
+   "region": "Südwestpfalz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-regionalverband-saarbrucken",
+   "region": "Regionalverband Saarbrücken",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-merzig-wadern",
+   "region": "Merzig-Wadern",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neunkirchen",
+   "region": "Neunkirchen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-saarlouis",
+   "region": "Saarlouis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-saarpfalz-kreis",
+   "region": "Saarpfalz-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-st-wendel",
+   "region": "St. Wendel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dresden-kreisfreie-stadt",
+   "region": "Dresden, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-bautzen",
+   "region": "Bautzen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gorlitz",
+   "region": "Görlitz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mei-en",
+   "region": "Meißen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-sachsische-schweiz-osterzgebirge",
+   "region": "Sächsische Schweiz-Osterzgebirge",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-chemnitz-kreisfreie-stadt",
+   "region": "Chemnitz, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-erzgebirgskreis",
+   "region": "Erzgebirgskreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mittelsachsen",
+   "region": "Mittelsachsen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-vogtlandkreis",
+   "region": "Vogtlandkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-zwickau",
+   "region": "Zwickau",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-leipzig-kreisfreie-stadt",
+   "region": "Leipzig, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-leipzig",
+   "region": "Leipzig",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nordsachsen",
+   "region": "Nordsachsen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dessau-ro-lau-kreisfreie-stadt",
+   "region": "Dessau-Roßlau, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-halle-saale-kreisfreie-stadt",
+   "region": "Halle (Saale), Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-magdeburg-kreisfreie-stadt",
+   "region": "Magdeburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-altmarkkreis-salzwedel",
+   "region": "Altmarkkreis Salzwedel",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-anhalt-bitterfeld",
+   "region": "Anhalt-Bitterfeld",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-jerichower-land",
+   "region": "Jerichower Land",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-borde",
+   "region": "Börde",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-burgenlandkreis",
+   "region": "Burgenlandkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-harz",
+   "region": "Harz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-mansfeld-sudharz",
+   "region": "Mansfeld-Südharz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-saalekreis",
+   "region": "Saalekreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-salzlandkreis",
+   "region": "Salzlandkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-stendal",
+   "region": "Stendal",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wittenberg",
+   "region": "Wittenberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-flensburg-kreisfreie-stadt",
+   "region": "Flensburg, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kiel-kreisfreie-stadt",
+   "region": "Kiel, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-lubeck-kreisfreie-stadt",
+   "region": "Lübeck, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-neumunster-kreisfreie-stadt",
+   "region": "Neumünster, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-dithmarschen",
+   "region": "Dithmarschen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-herzogtum-lauenburg",
+   "region": "Herzogtum Lauenburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nordfriesland",
+   "region": "Nordfriesland",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ostholstein",
+   "region": "Ostholstein",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-pinneberg",
+   "region": "Pinneberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-plon",
+   "region": "Plön",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-rendsburg-eckernforde",
+   "region": "Rendsburg-Eckernförde",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schleswig-flensburg",
+   "region": "Schleswig-Flensburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-segeberg",
+   "region": "Segeberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-steinburg",
+   "region": "Steinburg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-stormarn",
+   "region": "Stormarn",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-erfurt-kreisfreie-stadt",
+   "region": "Erfurt, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gera-kreisfreie-stadt",
+   "region": "Gera, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-jena-kreisfreie-stadt",
+   "region": "Jena, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-suhl-kreisfreie-stadt",
+   "region": "Suhl, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-weimar-kreisfreie-stadt",
+   "region": "Weimar, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-eichsfeld",
+   "region": "Eichsfeld",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-nordhausen",
+   "region": "Nordhausen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-unstrut-hainich-kreis",
+   "region": "Unstrut-Hainich-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-kyffhauserkreis",
+   "region": "Kyffhäuserkreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-schmalkalden-meiningen",
+   "region": "Schmalkalden-Meiningen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-gotha",
+   "region": "Gotha",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-sommerda",
+   "region": "Sömmerda",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-hildburghausen",
+   "region": "Hildburghausen",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-ilm-kreis",
+   "region": "Ilm-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-weimarer-land",
+   "region": "Weimarer Land",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-sonneberg",
+   "region": "Sonneberg",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-saalfeld-rudolstadt",
+   "region": "Saalfeld-Rudolstadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-saale-holzland-kreis",
+   "region": "Saale-Holzland-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-saale-orla-kreis",
+   "region": "Saale-Orla-Kreis",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-greiz",
+   "region": "Greiz",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-altenburger-land",
+   "region": "Altenburger Land",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-eisenach-kreisfreie-stadt",
+   "region": "Eisenach, Kreisfreie Stadt",
+   "country": "Germany"
+  },
+  {
+   "id": "de-district-wartburgkreis",
+   "region": "Wartburgkreis",
+   "country": "Germany"
+  }
+ ],
  "done": [
   {
    "id": "act",
@@ -27373,6 +30804,846 @@
    "areas": 1,
    "note": "no reusable official MTB route-line feed was found for these France department admin-1 regions: the official-first checks for the parent region records were already done — `fr-nord-pas-de-calais-hauts-de-france` (FFC Sites VTT Hauts-de-France, Hauts-de-France open data and Pas-de-Calais PDIPR: open layers cover hiking and road-cycle routes, not an MTB route-line feed), `fr-champagne-ffc-pnr` (ADT Ardennes espaces VTT-FFC, PNR Ardennes and DataGrandEst: no reusable MTB route-line feed) and `fr-picardie-oise-somme-aisne` (Oise and Somme PDIPR layers are not open data; Somme and Aisne tourism and FFC VTT publish text pages) — and those parent region records `nord-pas-de-calais`, `champagne-ardenne` and `picardie` hold no official route lines; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; OSM map-only candidates stay map-only unless the overlap filter matches a parent record at the same name and point. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "parent region checks `fr-nord-pas-de-calais-hauts-de-france`, `fr-champagne-ffc-pnr` and `fr-picardie-oise-somme-aisne` found no reusable official MTB route-line feed; parent records hold map-only trails; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-ajaccio",
+   "region": "Ajaccio",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    41.69914,
+    8.53468,
+    42.38153,
+    9.25229
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 16,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-barcelonnette",
+   "region": "Barcelonnette",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    44.25141,
+    6.23277,
+    44.65999,
+    6.96916
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 116,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-bastia",
+   "region": "Bastia",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    42.51375,
+    9.3095,
+    43.02769,
+    9.53433
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-belley",
+   "region": "Belley",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    45.61109,
+    5.04013,
+    46.12872,
+    5.83506
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 169,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-bourg-en-bresse",
+   "region": "Bourg-en-Bresse",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    45.79789,
+    4.72807,
+    46.51992,
+    5.51314
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 212,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-briancon",
+   "region": "Briançon",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    44.53883,
+    6.20236,
+    45.12684,
+    7.07717
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 204,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-calvi",
+   "region": "Calvi",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    42.31594,
+    8.57331,
+    42.75115,
+    9.42142
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 27,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-castellane",
+   "region": "Castellane",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    43.73448,
+    6.2454,
+    44.32331,
+    6.94396
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 143,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-charleville-mezieres",
+   "region": "Charleville-Mézières",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.54702,
+    4.20592,
+    50.16931,
+    4.89711
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 87,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-chateau-thierry",
+   "region": "Château-Thierry",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.83721,
+    3.07195,
+    49.26676,
+    3.75258
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 28,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-corte",
+   "region": "Corte",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    41.83218,
+    8.85717,
+    42.56727,
+    9.56009
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 19,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-digne-les-bains",
+   "region": "Digne-les-Bains",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    43.73618,
+    5.86436,
+    44.42746,
+    6.54681
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 247,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-foix",
+   "region": "Foix",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    42.57147,
+    1.35093,
+    43.10139,
+    2.17586
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 51,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-forcalquier",
+   "region": "Forcalquier",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    43.66833,
+    5.4968,
+    44.4781,
+    6.27724
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 287,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-gap",
+   "region": "Gap",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    44.18648,
+    5.41836,
+    44.87423,
+    6.68339
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 298,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-gex",
+   "region": "Gex",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    46.08516,
+    5.81364,
+    46.41791,
+    6.17006
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 114,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-grasse",
+   "region": "Grasse",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    43.48031,
+    6.63541,
+    43.91845,
+    7.21604
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 430,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-laon",
+   "region": "Laon",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.34497,
+    3.09359,
+    49.78642,
+    4.07755
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 243,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-largentiere",
+   "region": "Largentière",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    44.26434,
+    3.8611,
+    44.93853,
+    4.64325
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 233,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-montlucon",
+   "region": "Montluçon",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    46.11836,
+    2.27679,
+    46.74849,
+    3.0394
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 35,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-moulins",
+   "region": "Moulins",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    46.16126,
+    2.82063,
+    46.80429,
+    4.00574
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 64,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-nantua",
+   "region": "Nantua",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    45.98348,
+    5.25421,
+    46.34485,
+    5.86921
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 43,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-nice",
+   "region": "Nice",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    43.64548,
+    6.68639,
+    44.36129,
+    7.71898
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 366,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-pamiers",
+   "region": "Pamiers",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    42.81296,
+    1.45327,
+    43.29365,
+    2.00628
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 36,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-privas",
+   "region": "Privas",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    44.27034,
+    4.35935,
+    44.94503,
+    4.82258
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 120,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-rethel",
+   "region": "Rethel",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.31386,
+    4.02449,
+    49.74032,
+    4.60231
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 33,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-saint-girons",
+   "region": "Saint-Girons",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    42.70793,
+    0.826,
+    43.31621,
+    1.52199
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 17,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-saint-quentin",
+   "region": "Saint-Quentin",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.67834,
+    3.05533,
+    50.03685,
+    3.63865
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 192,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-sartene",
+   "region": "Sartène",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    41.33356,
+    8.7742,
+    41.86813,
+    9.40804
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-sedan",
+   "region": "Sedan",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.49738,
+    4.81882,
+    49.80186,
+    5.39429
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 26,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-soissons",
+   "region": "Soissons",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.13358,
+    2.95804,
+    49.50107,
+    3.74217
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 88,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-tournon-sur-rhone",
+   "region": "Tournon-sur-Rhône",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    44.77091,
+    4.2165,
+    45.36619,
+    4.88647
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 171,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-vervins",
+   "region": "Vervins",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.60854,
+    3.44693,
+    50.0695,
+    4.25584
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 187,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-vichy",
+   "region": "Vichy",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    45.93073,
+    2.9098,
+    46.4583,
+    4.0047
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 98,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-vouziers",
+   "region": "Vouziers",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.22696,
+    4.37373,
+    49.59432,
+    5.11586
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 61,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "fr-aube",

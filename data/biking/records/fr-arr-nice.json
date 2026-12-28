@@ -1,0 +1,1837 @@
+{
+ "regionId": "fr-arr-nice",
+ "region": "Nice",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  43.64548,
+  6.68639,
+  44.36129,
+  7.71898
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 235 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-nice-nice",
+   "slug": "fr-arr-nice-nice",
+   "name": "Nice",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-nice-dh-comombo",
+   "slug": "dh-comombo",
+   "name": "DH Comombo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nice",
+   "parentAreaId": "fr-arr-nice-nice",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nice, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-nice-le-terme-blanc",
+   "slug": "le-terme-blanc",
+   "name": "Le Terme Blanc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nice",
+   "parentAreaId": "fr-arr-nice-nice",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nice, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Charles Martin Sauvagio",
+   "parent": "Nice",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Cyprès",
+   "parent": "Nice",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Tilleuls",
+   "parent": "Nice",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Chemin de Mons",
+   "parent": "Nice",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Chemin du Broc à Vence",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Chemin du Ray et d'Aspremont",
+   "parent": "Nice",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien chemin de Scariboun",
+   "parent": "Nice",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Alpes",
+   "parent": "Nice",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bliauge Variante",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Camin de la Touré",
+   "parent": "Nice",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Croix de Saint-Joseph",
+   "parent": "Nice",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Nord de la Gaudasse",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Saint-Michel",
+   "parent": "Nice",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Camp-Sobran",
+   "parent": "Nice",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Cayans",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Clavary",
+   "parent": "Nice",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Cortéo",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Font Rocaille",
+   "parent": "Nice",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de La Gaude à Gattières",
+   "parent": "Nice",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Mirail",
+   "parent": "Nice",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Notre-Dame",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Peyre Long",
+   "parent": "Nice",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Ronde",
+   "parent": "Nice",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint Andrieu",
+   "parent": "Nice",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Estève",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Martin",
+   "parent": "Nice",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de San-Peire",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Adret",
+   "parent": "Nice",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Estelle",
+   "parent": "Nice",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Cabergue",
+   "parent": "Nice",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Carrière d'Estrèche",
+   "parent": "Nice",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Colmiane",
+   "parent": "Nice",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Condamine",
+   "parent": "Nice",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Farigoulette",
+   "parent": "Nice",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Font de l'Ormeau",
+   "parent": "Nice",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fumette",
+   "parent": "Nice",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fuont Vieille",
+   "parent": "Nice",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Garrigue",
+   "parent": "Nice",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Madone Noire",
+   "parent": "Nice",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Marbrière",
+   "parent": "Nice",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Miaine",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Papaline",
+   "parent": "Nice",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pierre de Fresquet",
+   "parent": "Nice",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Poterne",
+   "parent": "Nice",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Puade",
+   "parent": "Nice",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pétuga",
+   "parent": "Nice",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Vallière",
+   "parent": "Nice",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin dei Ferreiro",
+   "parent": "Nice",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Collets",
+   "parent": "Nice",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Condamines",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Coteaux Inférieurs",
+   "parent": "Nice",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Ferraillons",
+   "parent": "Nice",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fontaites",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Loisirs",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Moulins Supérieurs",
+   "parent": "Nice",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Treize Dames",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Vérans Bas",
+   "parent": "Nice",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Écoliers",
+   "parent": "Nice",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Brusquet",
+   "parent": "Nice",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Castel",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clap",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Claus",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clot",
+   "parent": "Nice",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut Rouret",
+   "parent": "Nice",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Peyrouas",
+   "parent": "Nice",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Planestel",
+   "parent": "Nice",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pommier",
+   "parent": "Nice",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pous au Camp Gellard",
+   "parent": "Nice",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pousson",
+   "parent": "Nice",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Prei",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Puy",
+   "parent": "Nice",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Serras",
+   "parent": "Nice",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Touroun",
+   "parent": "Nice",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemins des Vars",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "DH Comombo bis",
+   "parent": "Nice",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dead Sheep",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Don Bosco - Fac St J d'Angely",
+   "parent": "Nice",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Esplanade des Goélands",
+   "parent": "Nice",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Forçage EDF",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "La Petite Afrique",
+   "parent": "Nice",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "La Rasta Rocket",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Le Mur",
+   "parent": "Nice",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Les Balcons du Mercantour",
+   "parent": "Nice",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Montée des Jardiniers",
+   "parent": "Nice",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Henriotti",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passage de la Grande Clue",
+   "parent": "Nice",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Ferrages",
+   "parent": "Nice",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Éole",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Paul Durand-Cazelles",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Saint-Georges",
+   "parent": "Nice",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Luona",
+   "parent": "Nice",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Paillon",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pian du Mangio",
+   "parent": "Nice",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Piste des Jardins des Brouettes",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Piste du Curnier",
+   "parent": "Nice",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Piste du Macaron",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Place des Palabres",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Cerise",
+   "parent": "Nice",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Lune",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Général Édouard Corniglion-Molinier",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade des Flots Bleus",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Raccourci du Pilon",
+   "parent": "Nice",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rocade Sud",
+   "parent": "Nice",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Lac",
+   "parent": "Nice",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Docteur Victor Dalbera",
+   "parent": "Nice",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Honoré Passeron",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Joseph Aubert",
+   "parent": "Nice",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Glandèves",
+   "parent": "Nice",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Fontaine",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Turbie",
+   "parent": "Nice",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fours",
+   "parent": "Nice",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Lilas",
+   "parent": "Nice",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Collet",
+   "parent": "Nice",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Hameau de Gorblaou",
+   "parent": "Nice",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sente des Groules",
+   "parent": "Nice",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Siagne PR8",
+   "parent": "Nice",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de l'Eurier",
+   "parent": "Nice",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Barre du Plan",
+   "parent": "Nice",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Châtaigneraie",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Muletiers",
+   "parent": "Nice",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Portion",
+   "parent": "Nice",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Balcone",
+   "parent": "Nice",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Tira Andréani",
+   "parent": "Nice",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Traverse du Pèbre d'Aï",
+   "parent": "Nice",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Traverse du Vieux Moulin",
+   "parent": "Nice",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Variante Rouge",
+   "parent": "Nice",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alpina",
+   "parent": "Nice",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de la Cagne",
+   "parent": "Nice",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux Chemin de Gilette et Bonson",
+   "parent": "Nice",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux Chemin de Vence",
+   "parent": "Nice",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Communale de Camp-Sobran",
+   "parent": "Nice",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "44 Bis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alta Via dei Monti Ligure Variante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Bouyon à Fougassière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Canaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Gilette à Saint-Martin du Var",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de La Gaude à Gattières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Villars-sur-Var à Thiéry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de l'Iscla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin dit de la Rouïrane à Gilette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien chemin de Massoins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berges du Var",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bleue de Chauffe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bois de Gourdon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caire Soutran",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canal du Loup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ch. de Menda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Camin de la Puada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Eugène Balducci",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin La Brigue-Lubeira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Militaire des Granges de la Brasque au Caïre Gros",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Saint-Martin du Var à la Roquette sur Var",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Vicinal Ordinaire N° 5 de Levens à Coaraze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Andon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Entrevaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Utelle à Manonive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beuil à Péone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Blancard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bourgémo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bouscarle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Caussols à Cipières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Châteauneuf-Villevieille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Conille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Conségude",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Courmes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coursegoules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coursegoules à Roquestéron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Font Testaye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fougassière à Bouyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gabeyrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Grasse à Coursegoules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de La Clue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Loda à Peïra Cava",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marie à Clans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Notre-Dame aux Terres Blanches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pélasque à Rastuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Riméùt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Antoine à Saint-Blaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Paul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Romain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Roman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sainte-Anne ou du Monar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Scariboun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Siruol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sospel au Morigon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sospel à Olivetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Tourrettes-sur-Loup à Saint-Paul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Trona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Trémagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Valaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Issart d'Enghien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Énergie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Baisse de Venanson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Colle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix de Saint-Estève",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontbonne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Foux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Gaude",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Madeleine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagne à Figaret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagne à Utelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Tira d'Andréani",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vigna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Berges du Var",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Casernes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Condamines Supérieur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Douaniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fontainiers de Bellet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Italiens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Moulins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mujouls à Aiglun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Rabassiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Rochettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Serres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Seules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tuyaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Broc à la Bastié",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Carrousset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Clos de la Gêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Col de la Madeleine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cros à Utelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Debram",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Facteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fort du Mont Alban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Malvan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont Vial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Morigon à L'Albaréa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Muras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Paradis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de la Cagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pélaous",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tombeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tour du Collet Saint-Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tournairet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vallon du Curnier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Caussols à Châteauneuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit des Moulins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cobarmont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crébasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crêtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Basses Garamagnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Full Gars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Hautes Garamagnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Marines de Siagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH du Pont de Fer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Defens de Valbouissole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente du Pilon 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente du Pilon 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro bleu n°8 Pinguiller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro noire n°10 Giordy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro rouge n°9 L'oeil du Mele",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro verte n°7 Tetra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ex strada militare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Snake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kіlоmètrе Vеrtіcаl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Berdine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Blonde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Charbonnière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coupe Régionale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Dolly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La EZ Does It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Far-Away",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Frappadingue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Grosse Tête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Hugh Pocahontas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Kaskas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Rallye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Variante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lago di San Bernolfo - Collalunga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Goulet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison noire+rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Machine à Coudre Est de Cavillore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Machine à Coudre Sud de Cavillore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mercantour Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Shore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nouvelle Piste de Castillon à Sainte-Agnès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste DFCI",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste René Peyron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Vigie Vanade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste d'Adom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste d'Inciaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de Bessounes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de Ferisson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de Selva Plane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de Serre de Guignon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de Spégi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de Tavanière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Amandier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de l'Hubac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de la Colle Saint-Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de la Mamelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de la Tour de la Madone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Carriers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Celles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Cougourdières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Granges de Tiecs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste des Granges du Colonel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Bois d'Opio Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Bois de Gourdon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Castellas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Clamarquier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Claret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Collet des Espères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Darbousson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Gaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Liouc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Mounard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Peissaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste du Puet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste forestière de Sumaure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste forestière du Camp Romain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prom' du Berger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quartier de Gerbières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raccouci Auguste Conte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raccourci de l'Église de Gairaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rising Sun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rot-Weiß",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Fracha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Aiguillette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Amitié",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Houmée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Hauts de Montagnac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Bois Noir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Col des Banquettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Marguareis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Serre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SP76 Colle Melosa - Garezzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Botanique de Gilette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier La Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Oswald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Valléen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier d'Interprétation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Cipières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Découverte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Portissuola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Selva-Plana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Siagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Rade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Rocaille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Treille-en-Boutique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des 3 Riviéres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Englades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Panoramas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Portes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Bois de Gourdon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Curnier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Fouloup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Ravin de la Lare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier découverte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Passo della Lausa, Passo di Vens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siagnole Paradise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Speed Frachette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Ex-Militare Monesi - Col di Tenda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Provinciale 69",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada romana Limone - Colle di Tenda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tournerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Marenca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Romaine du Plateau de Cavillore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

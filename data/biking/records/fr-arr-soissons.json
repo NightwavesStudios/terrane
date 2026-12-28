@@ -1,0 +1,535 @@
+{
+ "regionId": "fr-arr-soissons",
+ "region": "Soissons",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  49.13358,
+  2.95804,
+  49.50107,
+  3.74217
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 64 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-soissons-soissons",
+   "slug": "fr-arr-soissons-soissons",
+   "name": "Soissons",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-soissons-chemin-de-laval-a-urcel",
+   "slug": "chemin-de-laval-a-urcel",
+   "name": "Chemin de Laval à Urcel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Soissons",
+   "parentAreaId": "fr-arr-soissons-soissons",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Soissons, MTB scale 1, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-soissons-route-tournante-sur-le-mont-collet",
+   "slug": "route-tournante-sur-le-mont-collet",
+   "name": "Route Tournante sur le Mont Collet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Soissons",
+   "parentAreaId": "fr-arr-soissons-soissons",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Soissons, MTB scale 0, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-soissons-route-du-grand-veneur",
+   "slug": "route-du-grand-veneur",
+   "name": "Route du Grand Veneur",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Soissons",
+   "parentAreaId": "fr-arr-soissons-soissons",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Soissons, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin de Laon",
+   "parent": "Soissons",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Argentel",
+   "parent": "Soissons",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Buriau",
+   "parent": "Soissons",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Jardin",
+   "parent": "Soissons",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mont à Berny",
+   "parent": "Soissons",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Ressus",
+   "parent": "Soissons",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Stade",
+   "parent": "Soissons",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de Vauxcelles à Aizy",
+   "parent": "Soissons",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural dit de la Creute Bernard",
+   "parent": "Soissons",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Compiègne-Troësnes",
+   "parent": "Soissons",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Laie de la Grotte",
+   "parent": "Soissons",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Le Lorrain",
+   "parent": "Soissons",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Les Grandes Allées",
+   "parent": "Soissons",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des Anglais",
+   "parent": "Soissons",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Place Saint-Michel",
+   "parent": "Soissons",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route Lambin",
+   "parent": "Soissons",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Hautwison",
+   "parent": "Soissons",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Godebert",
+   "parent": "Soissons",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Cosne",
+   "parent": "Soissons",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Boise",
+   "parent": "Soissons",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Sablonnière",
+   "parent": "Soissons",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Marotte",
+   "parent": "Soissons",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sente Rurale des Derceaudes",
+   "parent": "Soissons",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Lièvres",
+   "parent": "Soissons",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "18 - Chemin du Bois de la Noue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne ligne C.B.R.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de la Grivette Roblin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Berneuil à Saint-Crépin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bitry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vic Sur Aisne à Port Fontenoy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Couture",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine Maître Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fosse Tobise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Glorelin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Muette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pierre Jacquetin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fonds de Mourson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pierrettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Portel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Presles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Rougelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin dit de la Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Boujot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Chauffé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bosquet Coq D'Inde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Dessus des Vignards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gras Faux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont de Chevregny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont de Missy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont du Larris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Roi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit de la Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Bois des Vervins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Fond des Vervins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Du dessous de la Ville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Fontaine des Graviers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Genévrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Tuilerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie des Brûlis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie des Têtes de Bourcq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Poirier d'Oignon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Renard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Verger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Saint-Waast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rond Montebello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Chrétiennette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Droite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Gibert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Saint-Antoine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante sous le Mont Collet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante sous le Mont Saint-Marc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Boursonne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Brèche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Queue d'Ham",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Tournelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Faîte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Mont Collet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Briqueterie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle Quartier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle d'Autrêche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle de Chimy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle des Barillets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle des Boeufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Genèves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de l'Ailette",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
