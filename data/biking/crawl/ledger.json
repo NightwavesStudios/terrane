@@ -8,133 +8,17 @@
  },
  "counts": {
   "regions": 8119,
-  "done": 8096,
+  "done": 8119,
   "failed": 0,
-  "queued": 23,
-  "trails": 136750,
+  "queued": 0,
+  "trails": 136844,
   "official": 10164,
-  "mapOnly": 126586,
-  "withheld": 290545,
-  "areas": 2894,
-  "empty": 5921
+  "mapOnly": 126680,
+  "withheld": 290773,
+  "areas": 2911,
+  "empty": 5928
  },
- "queued": [
-  {
-   "id": "us-richland-county-wisconsin",
-   "region": "Richland County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-jefferson-county-wisconsin",
-   "region": "Jefferson County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-iowa-county-wisconsin",
-   "region": "Iowa County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-washington-county-wisconsin",
-   "region": "Washington County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-waukesha-county-wisconsin",
-   "region": "Waukesha County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-oconto-county-wisconsin",
-   "region": "Oconto County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-langlade-county-wisconsin",
-   "region": "Langlade County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-oneida-county-wisconsin",
-   "region": "Oneida County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-monroe-county-wisconsin",
-   "region": "Monroe County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-menominee-county-wisconsin",
-   "region": "Menominee County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-shawano-county-wisconsin",
-   "region": "Shawano County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-lincoln-county-wisconsin",
-   "region": "Lincoln County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-price-county-wisconsin",
-   "region": "Price County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-waupaca-county-wisconsin",
-   "region": "Waupaca County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-sawyer-county-wisconsin",
-   "region": "Sawyer County, Wisconsin",
-   "country": "United States"
-  },
-  {
-   "id": "us-platte-county-wyoming",
-   "region": "Platte County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-converse-county-wyoming",
-   "region": "Converse County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-johnson-county-wyoming",
-   "region": "Johnson County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-washakie-county-wyoming",
-   "region": "Washakie County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-fremont-county-wyoming",
-   "region": "Fremont County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-natrona-county-wyoming",
-   "region": "Natrona County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-hot-springs-county-wyoming",
-   "region": "Hot Springs County, Wyoming",
-   "country": "United States"
-  },
-  {
-   "id": "us-sublette-county-wyoming",
-   "region": "Sublette County, Wyoming",
-   "country": "United States"
-  }
- ],
+ "queued": [],
  "done": [
   {
    "id": "act",
@@ -126198,6 +126082,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-washington, us-maine, us-california, us-alaska) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-converse-county-wyoming",
+   "region": "Converse County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    42.28886,
+    -106.07806,
+    43.49963,
+    -104.89243
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 33,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-conway-county-arkansas",
    "region": "Conway County, Arkansas",
    "country": "United States",
@@ -134932,6 +134840,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-texas, us-oklahoma, us-kansas, us-south-dakota, us-iowa, us-nebraska) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-fremont-county-wyoming",
+   "region": "Fremont County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    42.26135,
+    -110.05362,
+    44.00802,
+    -107.50141
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 55,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-fresno-county-california",
    "region": "Fresno County, California",
    "country": "United States",
@@ -142323,6 +142255,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-alaska, us-arizona, us-arkansas) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-hot-springs-county-wyoming",
+   "region": "Hot Springs County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    43.45961,
+    -109.31293,
+    44.07975,
+    -107.59509
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-houghton-county-michigan",
    "region": "Houghton County, Michigan",
    "country": "United States",
@@ -143566,6 +143522,30 @@
    "areas": 0,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 45 Indiana counties and Iowa counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-indiana (152 trails, 13 official) and us-iowa (198 trails, 4 official) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-indiana, us-iowa) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-iowa-county-wisconsin",
+   "region": "Iowa County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    42.81285,
+    -90.43004,
+    43.23271,
+    -89.83816
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "source": null,
+   "trails": 20,
+   "official": 0,
+   "mapOnly": 20,
+   "withheld": 6,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-iredell-county-north-carolina",
@@ -145416,6 +145396,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-west-virginia, us-virginia, us-north-carolina) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-jefferson-county-wisconsin",
+   "region": "Jefferson County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    42.84267,
+    -89.01348,
+    43.1979,
+    -88.53584
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-jefferson-davis-county-mississippi",
    "region": "Jefferson Davis County, Mississippi",
    "country": "United States",
@@ -145990,6 +145994,30 @@
    "areas": 0,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 35 Texas counties; these counties sit inside the US state record already crawled in an earlier batch, which holds the parent official feeds and mapped trails, and that parent record is not republished: us-texas (699 trails, all map-only) holds the parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state record) at the same name and point, so heavy overlap with the state record is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent US state record already holds the mapped trails and official feeds (us-texas) and is not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-johnson-county-wyoming",
+   "region": "Johnson County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    43.49146,
+    -107.36961,
+    44.56397,
+    -106.00919
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-johnston-county-north-carolina",
@@ -149302,6 +149330,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-pennsylvania, us-new-jersey, us-new-york, us-connecticut, us-rhode-island, us-massachusetts, us-new-hampshire, us-maine, us-oregon) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-langlade-county-wisconsin",
+   "region": "Langlade County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    45.02874,
+    -89.42595,
+    45.46958,
+    -88.63817
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-lanier-county-georgia",
    "region": "Lanier County, Georgia",
    "country": "United States",
@@ -151604,6 +151656,30 @@
    "areas": 0,
    "note": "no county-level or city-level official open-licensed MTB route-line feed was found for these 35 entries (10 in Virginia, 9 in Washington, 16 in West Virginia); these entries sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-virginia (934 trails, all map-only), us-washington (2,104 trails, all map-only) and us-west-virginia (449 trails, 13 official) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-virginia, us-washington, us-west-virginia) and are not republished; no county-level or city-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-lincoln-county-wisconsin",
+   "region": "Lincoln County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    45.11913,
+    -90.04681,
+    45.55616,
+    -89.42421
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "source": null,
+   "trails": 12,
+   "official": 0,
+   "mapOnly": 12,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-lincoln-county-wyoming",
@@ -156739,6 +156815,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-wisconsin, us-michigan, us-missouri, us-illinois) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-menominee-county-wisconsin",
+   "region": "Menominee County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    44.85534,
+    -88.98216,
+    45.11801,
+    -88.48368
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-merced-county-california",
    "region": "Merced County, California",
    "country": "United States",
@@ -158657,6 +158757,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-west-virginia, us-virginia, us-north-carolina) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-monroe-county-wisconsin",
+   "region": "Monroe County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    43.72533,
+    -90.97354,
+    44.16238,
+    -90.31177
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-montague-county-texas",
    "region": "Montague County, Texas",
    "country": "United States",
@@ -160454,6 +160578,30 @@
    "areas": 0,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 45 Louisiana parishes and Maine, Maryland, Massachusetts and Michigan counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-louisiana (95 trails, 1 official), us-maine (442 trails, 10 official), us-maryland (650 trails, 11 official), us-massachusetts (no trails) and us-michigan (149 trails, all official) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-louisiana, us-maine, us-maryland, us-massachusetts, us-michigan) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-natrona-county-wyoming",
+   "region": "Natrona County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    42.43071,
+    -107.54351,
+    43.50162,
+    -106.07266
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-navajo-county-arizona",
@@ -162274,6 +162422,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-georgia, us-south-carolina, us-north-carolina, us-tennessee) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-oconto-county-wisconsin",
+   "region": "Oconto County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    44.67236,
+    -88.68006,
+    45.37867,
+    -87.7601
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-ogemaw-county-michigan",
    "region": "Ogemaw County, Michigan",
    "country": "United States",
@@ -162799,6 +162971,30 @@
    "areas": 1,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 27 New York and 33 North Carolina counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-new-york (1054 trails, map-only) and us-north-carolina (570 trails, map-only) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-new-york, us-north-carolina) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-oneida-county-wisconsin",
+   "region": "Oneida County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    45.46475,
+    -90.04485,
+    45.90146,
+    -89.04631
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-onondaga-county-new-york",
@@ -166449,6 +166645,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-nebraska, us-nevada, us-new-hampshire, us-new-jersey, us-new-mexico) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-platte-county-wyoming",
+   "region": "Platte County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    41.65267,
+    -105.2865,
+    42.61035,
+    -104.65324
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 34,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-pleasants-county-west-virginia",
    "region": "Pleasants County, West Virginia",
    "country": "United States",
@@ -167695,6 +167915,30 @@
    "areas": 1,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 45 Pennsylvania counties, Ohio counties, West Virginia counties, Kentucky counties, Louisiana parishes and Texas counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-pennsylvania (1967 map-only), us-ohio (151 official from oh-odnr-parks-trails), us-west-virginia (449 trails, 13 official from wv-canaan-map, wv-kanawha-trails, wv-5-parks, wv-valley-falls-map and wv-cacapon-map), us-kentucky (190 trails, 5 official from usfs-lbl-trails, usfs-nps-big-south-fork-biking and ky-state-parks-mtb), us-louisiana (95 trails, 1 official from usfs-kisatchie-sandstone) and us-texas (699 map-only) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-pennsylvania, us-ohio, us-west-virginia, us-kentucky, us-louisiana, us-texas) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-price-county-wisconsin",
+   "region": "Price County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    45.3769,
+    -90.67956,
+    45.98194,
+    -90.04227
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-prince-edward-county-virginia",
@@ -169637,6 +169881,30 @@
    "areas": 1,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 15 South Carolina and 35 South Dakota counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-south-carolina (217 trails, 16 official) and us-south-dakota (84 trails, 2 official) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-south-carolina, us-south-dakota) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-richland-county-wisconsin",
+   "region": "Richland County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    43.17597,
+    -90.67165,
+    43.55499,
+    -90.18932
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-richland-parish-parish-louisiana",
@@ -172375,6 +172643,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-nebraska, us-nevada, us-new-hampshire, us-new-jersey, us-new-mexico) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-sawyer-county-wisconsin",
+   "region": "Sawyer County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    45.63749,
+    -91.5518,
+    46.15725,
+    -90.67696
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 27 mapped trails stay map-only.",
+   "source": null,
+   "trails": 27,
+   "official": 0,
+   "mapOnly": 27,
+   "withheld": 10,
+   "areas": 2,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 27 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-schenectady-county-new-york",
    "region": "Schenectady County, New York",
    "country": "United States",
@@ -173501,6 +173793,30 @@
    "areas": 1,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 45 Arkansas counties, California counties and Colorado counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-arkansas (548 trails, 7 official), us-california (3,861 map-only) and us-colorado (3,080 map-only) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-arkansas, us-california, us-colorado) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-shawano-county-wisconsin",
+   "region": "Shawano County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    44.58478,
+    -89.22433,
+    45.02979,
+    -88.24284
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-shawnee-county-kansas",
@@ -176667,6 +176983,30 @@
    "areas": 0,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 11 North Carolina, 29 North Dakota and 10 Ohio counties; these counties sit inside the US state records already crawled in earlier batches, which hold the parent official feeds and mapped trails, and those parent records are not republished: us-north-carolina (570 trails, map-only), us-north-dakota (25 trails, 2 official) and us-ohio (151 trails, all official) hold the parent state records; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-north-carolina, us-north-dakota, us-ohio) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-sublette-county-wyoming",
+   "region": "Sublette County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    42.26331,
+    -110.62346,
+    43.46478,
+    -109.04379
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 60,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-suffolk-city-virginia",
@@ -182425,6 +182765,30 @@
    "sourceType": "the parent US state record already holds the mapped trails and official feeds (us-minnesota) and is not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-washakie-county-wyoming",
+   "region": "Washakie County, Wyoming",
+   "country": "United States",
+   "extract": "north-america/us/wyoming/wyoming",
+   "bbox": [
+    43.50028,
+    -108.55075,
+    44.16845,
+    -107.11072
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-washburn-county-wisconsin",
    "region": "Washburn County, Wisconsin",
    "country": "United States",
@@ -183169,6 +183533,30 @@
    "sourceType": "the parent US state records already hold the mapped trails and official feeds (us-north-carolina, us-south-carolina, us-georgia, us-pennsylvania, us-massachusetts, us-connecticut, us-virginia, us-kentucky, us-tennessee, us-west-virginia) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "us-washington-county-wisconsin",
+   "region": "Washington County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    43.19212,
+    -88.41953,
+    43.54352,
+    -88.03988
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 0,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "us-washington-parish-parish-louisiana",
    "region": "Washington Parish Parish, Louisiana",
    "country": "United States",
@@ -183335,6 +183723,54 @@
    "areas": 0,
    "note": "no county-level official open-licensed MTB route-line feed was found for these 45 Minnesota counties; these counties sit inside the US state record already crawled in earlier batches, which holds the parent official feeds and mapped trails, and that parent record is not republished: us-minnesota (91 trails, all official) holds the parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state record) at the same name and point, so heavy overlap with the state record is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent US state record already holds the mapped trails and official feeds (us-minnesota) and is not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-waukesha-county-wisconsin",
+   "region": "Waukesha County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    42.84209,
+    -88.5423,
+    43.19602,
+    -88.06358
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 9,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "us-waupaca-county-wisconsin",
+   "region": "Waupaca County, Wisconsin",
+   "country": "United States",
+   "extract": "north-america/us/wisconsin/wisconsin",
+   "bbox": [
+    44.24263,
+    -89.22489,
+    44.6814,
+    -88.60515
+   ],
+   "batch": "2026-12-24",
+   "finished": "2026-12-24",
+   "access": "map-only",
+   "accessScope": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no county-level official open-licensed MTB route-line feed was found for these 23 entries (15 in Wisconsin, 8 in Wyoming); these entries sit inside the US state records already crawled or queued, which hold the parent official feeds and mapped trails where any exist, and those parent records are not republished: us-wisconsin holds the Wisconsin parent state record (0 trails), and us-wyoming (412 trails, 6 official) holds the Wyoming parent state record; the state trail layers mark bicycle permission only under custom terms or give no named open route-line dataset; county and city parks and tourism pages describe MTB trails in text, PDF maps or per-route pages without an open bulk route-line dataset, and no county open-data portal publishes a named open-licensed MTB route-line feed; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent US state records hold the mapped trails and official feeds (us-wyoming) or hold no trails (us-wisconsin) and are not republished; no county-level open MTB route-line feed was found; county and city park or tourism pages give text, PDF maps or per-route pages without an open bulk dataset; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "us-waushara-county-wisconsin",
