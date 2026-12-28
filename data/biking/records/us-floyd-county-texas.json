@@ -1,0 +1,81 @@
+{
+ "regionId": "us-floyd-county-texas",
+ "region": "Floyd County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  33.83044,
+  -101.56485,
+  34.31249,
+  -101.04115
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-floyd-county-texas-floyd-county-texas",
+   "slug": "us-floyd-county-texas-floyd-county-texas",
+   "name": "Floyd County, Texas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-floyd-county-texas-caprock-canyons-trailway",
+   "slug": "caprock-canyons-trailway",
+   "name": "Caprock Canyons Trailway",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Floyd County, Texas",
+   "parentAreaId": "us-floyd-county-texas-floyd-county-texas",
+   "routes": [
+    "Caprock Canyons Trailway"
+   ],
+   "trailType": "bridleway",
+   "difficulty": null,
+   "lengthKm": 20.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Bridleway in Floyd County, Texas, difficulty not published, 20.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Clarity Tunnel",
+   "parent": "Floyd County, Texas",
+   "lengthKm": 0.2,
+   "reason": "length"
+  }
+ ]
+}
