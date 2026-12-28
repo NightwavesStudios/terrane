@@ -1,0 +1,127 @@
+{
+ "regionId": "us-wayne-county-utah",
+ "region": "Wayne County, Utah",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  38.15008,
+  -111.84886,
+  38.51017,
+  -109.86962
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-wayne-county-utah-wayne-county-utah",
+   "slug": "us-wayne-county-utah-wayne-county-utah",
+   "name": "Wayne County, Utah",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-wayne-county-utah-great-western-trail",
+   "slug": "great-western-trail",
+   "name": "Great Western Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wayne County, Utah",
+   "parentAreaId": "us-wayne-county-utah-wayne-county-utah",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wayne County, Utah, difficulty not published, 3.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brey Road",
+   "parent": "Wayne County, Utah",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Great Western ATV Trail",
+   "parent": "Wayne County, Utah",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Old Highway Road",
+   "parent": "Wayne County, Utah",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Fremont River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Great Western ATV Trail - Utah",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Great Western Trail Alternate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Spur Camp Rd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Multi-Use Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Creek Reservoir Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spur Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teasdale TV Tower Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windy Peak Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
