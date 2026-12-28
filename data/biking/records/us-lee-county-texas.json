@@ -1,0 +1,123 @@
+{
+ "regionId": "us-lee-county-texas",
+ "region": "Lee County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  30.03199,
+  -97.33439,
+  30.5571,
+  -96.64088
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 11 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-lee-county-texas-lee-county-texas",
+   "slug": "us-lee-county-texas-lee-county-texas",
+   "name": "Lee County, Texas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-lee-county-texas-lake-somerville-trailway",
+   "slug": "lake-somerville-trailway",
+   "name": "Lake Somerville Trailway",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lee County, Texas",
+   "parentAreaId": "us-lee-county-texas-lee-county-texas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 10.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lee County, Texas, difficulty not published, 10.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Nails Creek Spur",
+   "parent": "Lee County, Texas",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Bent Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Creek Trail Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flag Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horseshoe Bend Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Shore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nails Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandhill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sehlke Thicket Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitetail Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

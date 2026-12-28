@@ -1,0 +1,119 @@
+{
+ "regionId": "us-blanco-county-texas",
+ "region": "Blanco County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  29.93755,
+  -98.59166,
+  30.50209,
+  -98.12555
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-blanco-county-texas-blanco-county-texas",
+   "slug": "us-blanco-county-texas-blanco-county-texas",
+   "name": "Blanco County, Texas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-blanco-county-texas-madrone-trail",
+   "slug": "madrone-trail",
+   "name": "Madrone Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Blanco County, Texas",
+   "parentAreaId": "us-blanco-county-texas-blanco-county-texas",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Blanco County, Texas, difficulty not published, 6.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Windmill Road",
+   "parent": "Blanco County, Texas",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Camping Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cave Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cypress Mill Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cypress Mill Spur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jones Spring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juniper Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedernales Falls Trail System",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranch Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wheatley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolf Mountain Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

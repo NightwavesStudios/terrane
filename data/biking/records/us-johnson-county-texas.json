@@ -1,0 +1,39 @@
+{
+ "regionId": "us-johnson-county-texas",
+ "region": "Johnson County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  32.14509,
+  -97.61713,
+  32.55548,
+  -97.08618
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bailey Lake Trail",
+   "parent": "Johnson County, Texas",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Buffalo Creek Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camp Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "regionId": "us-kerr-county-texas",
+ "region": "Kerr County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  29.78139,
+  -99.75761,
+  30.29069,
+  -98.91772
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "AR-2",
+   "parent": "Kerr County, Texas",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "AR-4",
+   "parent": "Kerr County, Texas",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "AR-5",
+   "parent": "Kerr County, Texas",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Galbraith/Culburson Trail",
+   "parent": "Kerr County, Texas",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "AR-1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "AR-6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "AR-7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

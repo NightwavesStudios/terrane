@@ -1,0 +1,346 @@
+{
+ "regionId": "us-mclennan-county-texas",
+ "region": "McLennan County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  31.24421,
+  -97.60522,
+  31.86307,
+  -96.80112
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 23 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-mclennan-county-texas-cameron-park",
+   "slug": "us-mclennan-county-texas-cameron-park",
+   "name": "Cameron Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-mclennan-county-texas-river-trail",
+   "slug": "river-trail",
+   "name": "River Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cameron Park",
+   "parentAreaId": "us-mclennan-county-texas-cameron-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cameron Park, IMBA 0, 3.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "us-mclennan-county-texas-sidewinder",
+   "slug": "sidewinder",
+   "name": "Sidewinder",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cameron Park",
+   "parentAreaId": "us-mclennan-county-texas-cameron-park",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cameron Park, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Arizona",
+   "parent": "Cameron Park",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Babbler",
+   "parent": "Cameron Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Baseball",
+   "parent": "Cameron Park",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Bat Cave",
+   "parent": "Cameron Park",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Buzzard",
+   "parent": "Cameron Park",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Cave of the Minotaur",
+   "parent": "Cameron Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Cedars",
+   "parent": "Cameron Park",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Colorado",
+   "parent": "Cameron Park",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Dead River",
+   "parent": "Cameron Park",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Drain Pipe",
+   "parent": "Cameron Park",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Edge",
+   "parent": "Cameron Park",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Erect",
+   "parent": "Cameron Park",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kidney",
+   "parent": "Cameron Park",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Lawson",
+   "parent": "Cameron Park",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lean To",
+   "parent": "Cameron Park",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "MCC",
+   "parent": "Cameron Park",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Powerline",
+   "parent": "Cameron Park",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rinky Dinky",
+   "parent": "Cameron Park",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rio Perdido",
+   "parent": "Cameron Park",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Root Canal",
+   "parent": "Cameron Park",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Shyst",
+   "parent": "Cameron Park",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Thor",
+   "parent": "Cameron Park",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Torquer",
+   "parent": "Cameron Park",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Vortex",
+   "parent": "Cameron Park",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Act of Faith",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "California 56",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hale Bopp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hang Ten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highlander",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnnie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phoenix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picnic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powder Monkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slinky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Speed Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tar Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twin Bridges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vermont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weber Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
