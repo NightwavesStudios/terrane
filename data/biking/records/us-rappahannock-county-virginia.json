@@ -1,0 +1,155 @@
+{
+ "regionId": "us-rappahannock-county-virginia",
+ "region": "Rappahannock County, Virginia",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  38.52386,
+  -78.33832,
+  38.86987,
+  -77.91959
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 16 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-rappahannock-county-virginia-rappahannock-county-virginia",
+   "slug": "us-rappahannock-county-virginia-rappahannock-county-virginia",
+   "name": "Rappahannock County, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-rappahannock-county-virginia-tuscarora-trail",
+   "slug": "tuscarora-trail",
+   "name": "Tuscarora Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rappahannock County, Virginia",
+   "parentAreaId": "us-rappahannock-county-virginia-rappahannock-county-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rappahannock County, Virginia, MTB scale 3, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "County Road 609",
+   "parent": "Rappahannock County, Virginia",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Turkey Roost Trail",
+   "parent": "Rappahannock County, Virginia",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Allen's Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Bottom Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Oak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluebell Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cabin Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campbell's Jump Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Campground Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cottonwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Culler's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hemlock Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Overlook Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redtail Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shale Barrens Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tulip Poplar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildcat Ledge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "regionId": "us-charlottesville-city-virginia",
+ "region": "Charlottesville City, Virginia",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  38.01082,
+  -78.52313,
+  38.06973,
+  -78.45246
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-charlottesville-city-virginia-charlottesville-city-virginia",
+   "slug": "us-charlottesville-city-virginia-charlottesville-city-virginia",
+   "name": "Charlottesville City, Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-charlottesville-city-virginia-reactor-trail",
+   "slug": "reactor-trail",
+   "name": "Reactor Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charlottesville City, Virginia",
+   "parentAreaId": "us-charlottesville-city-virginia-charlottesville-city-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.98,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charlottesville City, Virginia, IMBA 2, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "McKinney Trail",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Observatory",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Old Reservoir Road Connector",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Poplar Ridge",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Power Line",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rivanna Trail",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "cyan",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "green",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "pink",
+   "parent": "Charlottesville City, Virginia",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Coal Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kellogg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lewis Mountain Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Side Nellys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perimeter Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rivanna River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South O-Hill Fire Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Water Spout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "yellow",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
