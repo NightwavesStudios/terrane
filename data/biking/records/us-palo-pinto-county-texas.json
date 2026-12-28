@@ -1,0 +1,41 @@
+{
+ "regionId": "us-palo-pinto-county-texas",
+ "region": "Palo Pinto County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  32.51162,
+  -98.57625,
+  33.00791,
+  -98.05609
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Connecting Trail",
+   "parent": "Palo Pinto County, Texas",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Timbers Trail",
+   "parent": "Palo Pinto County, Texas",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Texas and Pacific Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
