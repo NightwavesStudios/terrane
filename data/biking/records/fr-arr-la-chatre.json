@@ -1,0 +1,77 @@
+{
+ "regionId": "fr-arr-la-chatre",
+ "region": "La Châtre",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  46.38466,
+  1.60833,
+  46.7652,
+  2.20456
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Impasse de la Vigne de l'Isle",
+   "parent": "La Châtre",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Place Bellevue",
+   "parent": "La Châtre",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Mairie",
+   "parent": "La Châtre",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Faubourg Saint-Abdon",
+   "parent": "La Châtre",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Moulin",
+   "parent": "La Châtre",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Maîtres Sonneurs",
+   "parent": "La Châtre",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Forestière de Boisay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Forestière du Cerf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Chemin Noir",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

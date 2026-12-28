@@ -1,0 +1,991 @@
+{
+ "regionId": "fr-arr-tours",
+ "region": "Tours",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  47.13445,
+  0.27226,
+  47.54585,
+  0.92772
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 75 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Allée Louis Armstrong",
+   "parent": "Tours",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Madame de Grignan",
+   "parent": "Tours",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Michel Serin",
+   "parent": "Tours",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Mélinée et Missak Manouchian",
+   "parent": "Tours",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Rosalind Frankin",
+   "parent": "Tours",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Impériale",
+   "parent": "Tours",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Cossons",
+   "parent": "Tours",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Quartes",
+   "parent": "Tours",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Belvédère",
+   "parent": "Tours",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Grand Ormeau",
+   "parent": "Tours",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Camille Chautemps",
+   "parent": "Tours",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Henri Adam",
+   "parent": "Tours",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Jacques Duclos",
+   "parent": "Tours",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Olympe de Gouges",
+   "parent": "Tours",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Stalingrad",
+   "parent": "Tours",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Beaugaillard",
+   "parent": "Tours",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Florence",
+   "parent": "Tours",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de l'Alouette",
+   "parent": "Tours",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de l'Europe",
+   "parent": "Tours",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Aubépines",
+   "parent": "Tours",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Abel Gance",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Alexandre Minkovski",
+   "parent": "Tours",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard André-Georges Voisin",
+   "parent": "Tours",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Jean Monnet",
+   "parent": "Tours",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Winston Churchill",
+   "parent": "Tours",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Carrefour de Verdun",
+   "parent": "Tours",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Baronne",
+   "parent": "Tours",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Perrochon",
+   "parent": "Tours",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Ariane",
+   "parent": "Tours",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Puyraton",
+   "parent": "Tours",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Île au Brillon",
+   "parent": "Tours",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Grande-Métairie aux Bauces",
+   "parent": "Tours",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Houdrillère",
+   "parent": "Tours",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Lampe",
+   "parent": "Tours",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Logette",
+   "parent": "Tours",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Blanches",
+   "parent": "Tours",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Caves des Hermites",
+   "parent": "Tours",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cher",
+   "parent": "Tours",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Puits à Savigné-sur-Lathan",
+   "parent": "Tours",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de Luynes à Port Bihaut",
+   "parent": "Tours",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural du Petit Port-Cordon",
+   "parent": "Tours",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Cours Manet",
+   "parent": "Tours",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Espace Jeannine Garrivet - Marie-Thérèse Voisin",
+   "parent": "Tours",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Carte",
+   "parent": "Tours",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Jardin de la Grenouillère",
+   "parent": "Tours",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Le Fil d'Ariane",
+   "parent": "Tours",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Les Pièces des Raies",
+   "parent": "Tours",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Mail Caroline Aigle",
+   "parent": "Tours",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mail Suzanne Valadon",
+   "parent": "Tours",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Nouvelle Levée de la Loire",
+   "parent": "Tours",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Passage 29 Rue de la Grand Cour",
+   "parent": "Tours",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Bel Air",
+   "parent": "Tours",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Paulette et René Mignot",
+   "parent": "Tours",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Trousseau",
+   "parent": "Tours",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Jacobins",
+   "parent": "Tours",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passage du Canal",
+   "parent": "Tours",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle d'Arcole",
+   "parent": "Tours",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Docteur Fournier",
+   "parent": "Tours",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Grand barrage de Rochepinard",
+   "parent": "Tours",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Petit Barrage de Rochepinard",
+   "parent": "Tours",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle ex-CFD",
+   "parent": "Tours",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Place Pierre Archambault",
+   "parent": "Tours",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Tranchée",
+   "parent": "Tours",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Place du Maréchal Leclerc",
+   "parent": "Tours",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Napoléon",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Suspendu de Saint-Symphorien",
+   "parent": "Tours",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de Ségovie",
+   "parent": "Tours",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Quai Portillon",
+   "parent": "Tours",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de Portillon",
+   "parent": "Tours",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point Charles de Gaulle",
+   "parent": "Tours",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point de Katrineholm",
+   "parent": "Tours",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point de la Gagnerie",
+   "parent": "Tours",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point du Maréchal de Lattre de Tassigny",
+   "parent": "Tours",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Anatole France",
+   "parent": "Tours",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Bernard Maris",
+   "parent": "Tours",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Elisa Rachel",
+   "parent": "Tours",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jacques Brel",
+   "parent": "Tours",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue James Watt",
+   "parent": "Tours",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Moulin",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Lavoisier",
+   "parent": "Tours",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Madame",
+   "parent": "Tours",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Marie et Pierre Curie",
+   "parent": "Tours",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Mireille Brochier",
+   "parent": "Tours",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Morane Saulnier",
+   "parent": "Tours",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Nicolas Dorbelles",
+   "parent": "Tours",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Thérèse et René Planiol",
+   "parent": "Tours",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Victor Hugo",
+   "parent": "Tours",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Fizes",
+   "parent": "Tours",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Larçay",
+   "parent": "Tours",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Narvik",
+   "parent": "Tours",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Poillé",
+   "parent": "Tours",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Rougemont",
+   "parent": "Tours",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Abbaye",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Oiselet",
+   "parent": "Tours",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Étain",
+   "parent": "Tours",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Buchetterie",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Fontaine de Mié",
+   "parent": "Tours",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Pinauderie",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Vallée aux Dames",
+   "parent": "Tours",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Acacias",
+   "parent": "Tours",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fontaines",
+   "parent": "Tours",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Grilles",
+   "parent": "Tours",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Écoles",
+   "parent": "Tours",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Épinettes",
+   "parent": "Tours",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Colombier",
+   "parent": "Tours",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Petit Locher",
+   "parent": "Tours",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Professeur Philippe Maupas",
+   "parent": "Tours",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel du Chêne Pendu",
+   "parent": "Tours",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle Diego Rivera",
+   "parent": "Tours",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Cinq-Mars",
+   "parent": "Tours",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Voie de la Petite-Vignellerie à la Grande-Vignellerie",
+   "parent": "Tours",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Allée André Besse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Camille Claudel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Chambray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Clairet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Prés Sillaults",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien CFD",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue André Malraux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Gabrielle d'Estrées",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Georges Pompidou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Nelson Mandela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Stendhal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de Grammont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Couvent des Minimes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Général Niessel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Général de Gaulle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Lac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard Charles de Gaulle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard Richard Wagner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard du Maréchal Juin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Blanc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Latéral Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bellevue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fossé à la Sourdière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Hommes au Gué-de-Gré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Chaume au Verger Cotineau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix Podevin à Turpenay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Prée par les Granges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Solidarité",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Sourdière à Fossé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Châtelliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fraichaures",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Réduits",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Louison",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Châtelier au Chêne du Poteau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fourneau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pas Naudin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Vauvert à la Planche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Fontenelle à Port Davy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Prairie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Grand Moulin au Petit Port Cordon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse des Aunais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mail Barbara Hendricks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mail George Sand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable Cinq Mars - Langeais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade du Cher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Georges Vallerey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Paul Bert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de Saint-Cyr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de la Guignière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de la Loire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai du Pont-Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière d'Olivier le Dain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Rabelais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Monts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Chaume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Alfred de Musset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Daniel Mayer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Dorothée de Dino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue François Rabelais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Henri Bergson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Pierre de Coubertin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Verdun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de l'Auberdière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de l'Église",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Chanterie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Pardonnerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Bordiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Chaussumiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Quartes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Vieux Bourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour du Lac de la Bergeonnerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte au Pays de Vouvray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Chinon à Richelieu",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

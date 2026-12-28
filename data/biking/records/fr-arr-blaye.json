@@ -1,0 +1,59 @@
+{
+ "regionId": "fr-arr-blaye",
+ "region": "Blaye",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  44.95324,
+  -0.75268,
+  45.34454,
+  -0.29448
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Allée de Peyjouant",
+   "parent": "Blaye",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Montbron",
+   "parent": "Blaye",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Fraisiers",
+   "parent": "Blaye",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Anguilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bodarde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Pommiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Parcours Sportif Saint-Vivien-de-Blaye",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

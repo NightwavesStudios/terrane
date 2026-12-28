@@ -1,0 +1,940 @@
+{
+ "regionId": "fr-arr-lons-le-saunier",
+ "region": "Lons-le-Saunier",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  46.26425,
+  5.29878,
+  46.91224,
+  6.20719
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 98 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-lons-le-saunier-lons-le-saunier",
+   "slug": "fr-arr-lons-le-saunier-lons-le-saunier",
+   "name": "Lons-le-Saunier",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-lons-le-saunier-la-voie-bressane",
+   "slug": "la-voie-bressane",
+   "name": "La Voie Bressane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lons-le-Saunier",
+   "parentAreaId": "fr-arr-lons-le-saunier-lons-le-saunier",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 14.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lons-le-Saunier, difficulty not published, 14.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-lons-le-saunier-voie-de-la-bresse-jurassienne",
+   "slug": "voie-de-la-bresse-jurassienne",
+   "name": "Voie de la Bresse Jurassienne",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lons-le-Saunier",
+   "parentAreaId": "fr-arr-lons-le-saunier-lons-le-saunier",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lons-le-Saunier, difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin En Nechat",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Latéral",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Latéral de Chantrans",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Lucie et Raymond Aubrac",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chambly",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fontaine Creuse",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Gravière",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Recrédoz",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Salins",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Sur Bullin",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Terre Grasse",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ancienne Gare",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Église",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Creuse",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix de la Bonde",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix des Monceaux",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Crucelle",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Franche Epaule",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Guiche",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Mouille",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Passerelle",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Peyrouse",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Anciennes Sablières",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Capucines",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Champs Cloz",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Combes",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Douanets",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Essertines",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Granges Bernard",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Guillemettes",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Maisons",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Nouvelles",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Ouaches",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Belvédère",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bief de Corne",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Coupe-Jarrets",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mont Pirot",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont-de-Grilly",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Puits",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rochat",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rucher",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Saut Girard",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Galerie des Cent Marches",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Recule",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Saugy",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Bugnon",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Rosay",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière du Milieu",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Route d'Ornex",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Vieille-Bâtie",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Montagnes",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Route forestière du Pas",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Alain Besançon",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Derrière le Moulin",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Beaumont",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Rogeland",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Creuse",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Bois",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Jargilliers",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Champ de Foire",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Château d'Eau",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Four",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Moulin",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Marchande",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Boucheries",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier botanique de l'Heute",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de Revigny",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de Verges",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de la Guillotine",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel des Tilleuls",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Vertancul",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc métallique de Revigny",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Voie de la Bressse Jurassienne",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Vy de l'Etraz",
+   "parent": "Lons-le-Saunier",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne Route Poligny - Arbois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie du Tram",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Champ Regaud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier de la Racine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bedin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Biolay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bugnon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bullin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Charnet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coldre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mollet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Noyselet et de Haute-Roche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sur le Nozeret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Essard Bassand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bascule",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Biche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carpendelière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Combe à l'Igue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Commanderie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Craie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fenière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fin de Charrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Guillotine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Massotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagne Ronde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Plaine à Versonnex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Versoix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vie d'Arbère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vierge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Abattais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bandes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Borrax",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bêtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Champs Montains",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cinq Filles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crossettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Granges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tourillons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Trevys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Trois Fontaines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fromaget",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Goulet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Remblai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lac d'Ilay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Milieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Bugnon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Raffourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Mont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vouez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin en Combe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chnalour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente La Petite Grand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jody Jumper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Buenas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Tourbières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montagnes Russes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Manchette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière Médiane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Syam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Forges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Facteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Bossy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Marcagnou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Maréchaude",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Lacs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Chemin Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Longevaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Margot Vezin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue au Gay Labiche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Voissières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'Âne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des 32 Contours",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Boraz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Bel. du Cuchet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier karstique des Malrochers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Source de Plaisir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TGV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tram'Jurassienne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel de la Diane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viaduc de Courlans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Bressane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale de Marigny à Mirebel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie PLM",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Gex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de l'ancienne voie ferrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte, Promenade de Faizin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie communale de la Chappelle d’Huin à la Rivière par les Planches Savary",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodies Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

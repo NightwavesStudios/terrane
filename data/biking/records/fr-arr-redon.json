@@ -1,0 +1,197 @@
+{
+ "regionId": "fr-arr-redon",
+ "region": "Redon",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  47.63164,
+  -2.13144,
+  48.04732,
+  -1.46361
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-redon-redon",
+   "slug": "fr-arr-redon-redon",
+   "name": "Redon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-redon-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Redon",
+   "parentAreaId": "fr-arr-redon-redon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Redon, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée du Presbytère",
+   "parent": "Redon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Verger",
+   "parent": "Redon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Grasses Noë",
+   "parent": "Redon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pléïade",
+   "parent": "Redon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Longues Hayes",
+   "parent": "Redon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "parent": "Redon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pâtis Fraux",
+   "parent": "Redon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Deboiserie",
+   "parent": "Redon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Chevelaie",
+   "parent": "Redon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Acacias",
+   "parent": "Redon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelles de la Vilaine",
+   "parent": "Redon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Georges Hochard",
+   "parent": "Redon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Redon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Pommiers",
+   "parent": "Redon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Guipry-Messac",
+   "parent": "Redon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte de Messac à Bain de Bretagne",
+   "parent": "Redon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Morihan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de halage du Canal de Nantes à Brest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Champ Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Cyclable Chartres Pont-Pean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Messac-Guer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Ploërmel - Guer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Bain de Bretagne à Châteaubriant",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

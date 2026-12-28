@@ -236,7 +236,9 @@ for (const c of COUNTRIES) {
   for (const [rawName, feats] of byName) {
     /* The build refuses two regions with the same name; Brest in France
        collides with Brest in Belarus, so the French one is qualified. */
-    const name = c.iso === "FRA" && rawName === "Brest" ? "Brest, France" : rawName;
+    const name = c.iso !== "FRA" ? rawName
+      : rawName === "Brest" ? "Brest, France"
+      : rawName === "Vienne" ? "Vienne, France" : rawName;
     const pts = [];
     for (const f of feats) pointsOf(f.geometry, pts);
     const b = bboxOf(pts);
