@@ -1,0 +1,127 @@
+{
+ "regionId": "us-rockwall-county-texas",
+ "region": "Rockwall County, Texas",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  32.81361,
+  -96.51896,
+  32.9823,
+  -96.29722
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-rockwall-county-texas-rockwall-county-texas",
+   "slug": "us-rockwall-county-texas-rockwall-county-texas",
+   "name": "Rockwall County, Texas",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-rockwall-county-texas-loop-2",
+   "slug": "loop-2",
+   "name": "Loop 2",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rockwall County, Texas",
+   "parentAreaId": "us-rockwall-county-texas-rockwall-county-texas",
+   "routes": [
+    "Squabble Creek Mountain Bike Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Rockwall County, Texas, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bypass Loop",
+   "parent": "Rockwall County, Texas",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Expert Loop",
+   "parent": "Rockwall County, Texas",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Loop 5 Bypass",
+   "parent": "Rockwall County, Texas",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Trail Exit",
+   "parent": "Rockwall County, Texas",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Lake Highland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop 5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travis Rhodes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -5552,3 +5552,23 @@ Withheld entries this batch, split by reason: **duplicates 13, under 0.35 km 3, 
 Totals after batch 212 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **135,110 published trails** (10,273 official, 124,837 map-only), **2,835 riding areas**, **285,982 withheld**, **7,783 sources**, **321,161.3 km**. Queue: **8,119 regions — 7,886 done, 0 failed, 233 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner; the build was not killed for memory. `free -m` before the build showed 15,988 MB total and 15,008 MB available. Peak RSS of the Vite process this round was 7,608,584 KB (about 7.26 GiB). The queue has 233 regions left, so it is above 30 and needs no refill. The next batch starts at `us-gray-county-texas`.
 
 The crawl ran 01:55–03:40 UTC (with the 02:29 UTC runner restart and resume) and the harvest and all three gates completed at 03:43 UTC. Remote `main` had last been pushed at 01:54 UTC, so the idle hour had opened at 02:54 UTC; the commit and the single push were made at 03:43 UTC, right after the gates.
+## Batch 213: the next 35 US admin-2 counties — Texas
+
+Before the crawl, each queued entry's extract path was checked against its box with the Geofabrik `.poly` file `texas`: 35 entries checked, 35 matched their box, 0 mismatches; no path changed.
+
+The crawl started at 03:44 UTC with 4 workers (`--concurrency 4`). No runner restart occurred and no download failed its MD5 check; the batch finished **35/35 with 0 failed** at 05:20 UTC and deleted 733 MB of extracts (Texas; cache 4.3 MB). The extract guard was not changed, nor was any other guard, gate or test. The round took about 1 hour 36 minutes for the crawl; with the harvest, gates and build it was about 1 hour 38 minutes (03:44–05:22 UTC). The batch was finished in full (no entries dropped).
+
+Batch 213 adds **3 published trails (all map-only), 3 riding areas and 35 official-check sources**, all in Texas; 32 entries had no new trail — their candidates were all withheld (duplicates or under 0.35 km) or the entry had no candidate:
+- Texas (35 counties): 3 map-only trails and 3 areas — Rusk 1 (1 area), Collin 1 (1), Rockwall 1 (1). The other 32 had none (Gray, Potter, Moore, Hutchinson, Castro, Hale, Smith, Cottle, Hockley, Coke, Tom Green, Sterling, Nolan, Runnels, Concho, Hunt, Dallas, Denton, Lavaca, Menard, Wise, King, Crane, Upton, Crockett, Ward, Reagan, Irion, Schleicher, Sutton, Crosby, Lubbock).
+No duplicate slug exists within any region. No official trail was added: the mapped state-level trails stay only in the parent state record `us-texas` (699 trails, map-only), which is not republished.
+
+The overlap filter withheld **78** candidates as duplicates (normalized name + first point rounded to 3 decimals, matching an existing record or a trail already kept in another entry in this batch): dallas-county-texas 27, denton-county-texas 25, collin-county-texas 17, rockwall-county-texas 7, smith-county-texas 1 and hunt-county-texas 1.
+
+Withheld entries this batch, split by reason: **duplicates 78, under 0.35 km 52, other reasons 0** (130 in total):
+- Duplicates (78): as listed above.
+- Under 0.35 km (52): denton-county-texas 21, dallas-county-texas 19, collin-county-texas 8 and rockwall-county-texas 4.
+- Other (0): none.
+
+Totals after batch 213 (taken from `data/biking/meta.json` and `npm run validate:biking`, not from the crawl ledger): **135,113 published trails** (10,273 official, 124,840 map-only), **2,838 riding areas**, **286,112 withheld**, **7,818 sources**, **321,166.0 km**. Queue: **8,119 regions — 7,921 done, 0 failed, 198 queued**. `npm run validate:biking` passed 41 checks, `npm run biking:build` passed, and `npm run build` passed (exit 0) with `NODE_OPTIONS=--max-old-space-size=3072` on the 16 GB runner; the build was not killed for memory. `free -m` before the build showed 15,988 MB total and 15,092 MB available. Peak RSS of the Vite process this round was 7,448,060 KB (about 7.10 GiB). The queue has 198 regions left, so it is above 30 and needs no refill. The next batch starts at `us-dickens-county-texas`.
+
+The crawl ran 03:44–05:20 UTC and the harvest and all three gates completed at 05:22 UTC. Remote `main` had last been pushed at 03:43 UTC, so the idle hour had opened at 04:43 UTC; the commit and the single push were made at 05:22 UTC, right after the gates.
