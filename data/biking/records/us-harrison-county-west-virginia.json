@@ -1,0 +1,87 @@
+{
+ "regionId": "us-harrison-county-west-virginia",
+ "region": "Harrison County, West Virginia",
+ "country": "United States",
+ "generated": "2026-12-28",
+ "bbox": [
+  39.1009,
+  -80.60412,
+  39.46968,
+  -80.16619
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "us-harrison-county-west-virginia-harrison-county-west-virginia",
+   "slug": "us-harrison-county-west-virginia-harrison-county-west-virginia",
+   "name": "Harrison County, West Virginia",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "us-harrison-county-west-virginia-north-bend-rail-trail",
+   "slug": "north-bend-rail-trail",
+   "name": "North Bend Rail Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Harrison County, West Virginia",
+   "parentAreaId": "us-harrison-county-west-virginia-harrison-county-west-virginia",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Harrison County, West Virginia, difficulty not published, 4.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brandy Gap Tunnel #2",
+   "parent": "Harrison County, West Virginia",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hickory Interloop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Southern Harrison County Hike and Bike Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
