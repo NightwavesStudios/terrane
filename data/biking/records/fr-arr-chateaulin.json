@@ -1,0 +1,734 @@
+{
+ "regionId": "fr-arr-chateaulin",
+ "region": "Châteaulin",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  48.03696,
+  -4.6447,
+  48.47505,
+  -3.51804
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 57 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-chateaulin-chateaulin",
+   "slug": "fr-arr-chateaulin-chateaulin",
+   "name": "Châteaulin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-chateaulin-ancienne-voie-ferree",
+   "slug": "ancienne-voie-ferree",
+   "name": "Ancienne Voie Ferrée",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Châteaulin",
+   "parentAreaId": "fr-arr-chateaulin-chateaulin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Châteaulin, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-chateaulin-chemin-de-halage-du-canal-de-nantes-a-brest",
+   "slug": "chemin-de-halage-du-canal-de-nantes-a-brest",
+   "name": "Chemin de Halage du Canal de Nantes à Brest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Châteaulin",
+   "parentAreaId": "fr-arr-chateaulin-chateaulin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 19.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Châteaulin, difficulty not published, 19.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Abandoned",
+   "parent": "Châteaulin",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Genêts",
+   "parent": "Châteaulin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Violettes",
+   "parent": "Châteaulin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Bois",
+   "parent": "Châteaulin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Chemin de Fer",
+   "parent": "Châteaulin",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "CR",
+   "parent": "Châteaulin",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Marie Lambert",
+   "parent": "Châteaulin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Kerboroné",
+   "parent": "Châteaulin",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Landerneau à La Forest",
+   "parent": "Châteaulin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lintan à Lescataouen",
+   "parent": "Châteaulin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pont Hascoët",
+   "parent": "Châteaulin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Ti Floc'h",
+   "parent": "Châteaulin",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cosquer-Lambezelec",
+   "parent": "Châteaulin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin Neuf",
+   "parent": "Châteaulin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Petit Bois",
+   "parent": "Châteaulin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Petit-Kervao",
+   "parent": "Châteaulin",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Torred-Saint-Adrien",
+   "parent": "Châteaulin",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Cicuit Fermier",
+   "parent": "Châteaulin",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Circuit de Lost ar Run",
+   "parent": "Châteaulin",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Circuit de Rostiviec",
+   "parent": "Châteaulin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Circuit des Roc'h",
+   "parent": "Châteaulin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Croix de la Libération",
+   "parent": "Châteaulin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Daou Kerdraoñ Vihan",
+   "parent": "Châteaulin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Garenn Rudenval",
+   "parent": "Châteaulin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Garn ar BleÏ",
+   "parent": "Châteaulin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Gwenojenn ar Stêr-Welc'hen",
+   "parent": "Châteaulin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hameau Tri Kerbrad",
+   "parent": "Châteaulin",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Trouz ar Mor",
+   "parent": "Châteaulin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Karront Gozh Bodengar",
+   "parent": "Châteaulin",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Karront Gozh Lann ar Marroù",
+   "parent": "Châteaulin",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Le Pédel",
+   "parent": "Châteaulin",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Le Squifiec",
+   "parent": "Châteaulin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Lestraouen",
+   "parent": "Châteaulin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mez ar Reunig",
+   "parent": "Châteaulin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Moulin Tridour",
+   "parent": "Châteaulin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Jean Bart",
+   "parent": "Châteaulin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passage du Véroury",
+   "parent": "Châteaulin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Moulin Neuf",
+   "parent": "Châteaulin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pen an Neac'h",
+   "parent": "Châteaulin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Recouvrance",
+   "parent": "Châteaulin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Porzh Meur",
+   "parent": "Châteaulin",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Prad Ledan",
+   "parent": "Châteaulin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Roudou_Croix-Cassée",
+   "parent": "Châteaulin",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Roz Simon",
+   "parent": "Châteaulin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Vergraon",
+   "parent": "Châteaulin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Fontaine Saint-Rivoual",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Arnaud Duthoya",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Bertrand d'Argentré",
+   "parent": "Châteaulin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Guellec",
+   "parent": "Châteaulin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Maria Chapdelaine",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Marie Cardinal",
+   "parent": "Châteaulin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Maurice Piquemal",
+   "parent": "Châteaulin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Roz Vian",
+   "parent": "Châteaulin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Traverse",
+   "parent": "Châteaulin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Farines",
+   "parent": "Châteaulin",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Marais",
+   "parent": "Châteaulin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Souvenir Français",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Runavel",
+   "parent": "Châteaulin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Résidence Les Glycines",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Cotier Toulbroc'h - Trégana",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Côtier",
+   "parent": "Châteaulin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Forestier",
+   "parent": "Châteaulin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Écoliers",
+   "parent": "Châteaulin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Traon-Bihan Izela Saint-Pierre",
+   "parent": "Châteaulin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle Saint-Nicolas",
+   "parent": "Châteaulin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle du Penker",
+   "parent": "Châteaulin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Écluse de Kozh Kastell",
+   "parent": "Châteaulin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Agricole Roudouderc'h",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Violette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien chemin de Hanvec à Brasparts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée Carhaix-Châteaulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée Douarnenez-Guengat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée de Plouescat à Rosporden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie ferrée Quimper-Douarnenez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodenna_Quilli Vihan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boucle des Maisons Anglaises",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Pouldu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage Canal Nantes à Brest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Kernéen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lann ar Groaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Stumenven à Bodenna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Toull-ar-Bleiz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Traverse de Saint-Rivoal à Saint-Cadou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Comte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Kervao",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin-Coupe-Feu1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de Croas Cruch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de Pont an Denved",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de Roc'h An Teuz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de la Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de la Roche Saint-Barnabé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit des Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit des Chevreuils de Kermorgant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cité des Genêts d'Or",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contre-Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente VTT 2014",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gwenojenn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hent an Traezh",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hent ar Gaoterien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hent-Kozh Stank-an-Hae",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hent-Kozh_Bodenna-Penn-ar-Gwaremmi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hent-Treuz-ar-Roc'h-Vras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ilien an Traon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karront Roc'h-ar-C'harr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keramenez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kergombou_Stumenven par le Garreg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kerizac Vian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kermerien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kervenal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kerzivez Izela",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Paul Édouard Paulet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Kergoat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Plomarc'h",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stank-an-Hae_Leure-Vihan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sur les Traces du Loup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vers Bodenna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vers Elorn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieux Chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Carhaix Plouguer - Concarneau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Morlaix-Carhaix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Pont-Croix Kermaléro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Roscoff - Concarneau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte de Lanvéoc",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

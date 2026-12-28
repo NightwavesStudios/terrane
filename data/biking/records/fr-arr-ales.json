@@ -1,0 +1,800 @@
+{
+ "regionId": "fr-arr-ales",
+ "region": "Alès",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  43.96401,
+  3.82022,
+  44.45966,
+  4.40729
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 105 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-ales-ales",
+   "slug": "fr-arr-ales-ales",
+   "name": "Alès",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-ales-chemin-de-la-plaine",
+   "slug": "chemin-de-la-plaine",
+   "name": "Chemin de la Plaine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alès",
+   "parentAreaId": "fr-arr-ales-ales",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Alès, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-ales-via-ardeche",
+   "slug": "via-ardeche",
+   "name": "Via Ardèche",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Alès",
+   "parentAreaId": "fr-arr-ales-ales",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 5.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Alès, MTB scale 0, 5.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Back door to Frigoulet",
+   "parent": "Alès",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Bleu / blanc court",
+   "parent": "Alès",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Blue / Red / Black",
+   "parent": "Alès",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Calade",
+   "parent": "Alès",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bellecoste",
+   "parent": "Alès",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Besses",
+   "parent": "Alès",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Maleterre",
+   "parent": "Alès",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Naves",
+   "parent": "Alès",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'École de Cessenades",
+   "parent": "Alès",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Bastide",
+   "parent": "Alès",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Calade",
+   "parent": "Alès",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Clède",
+   "parent": "Alès",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Jassette",
+   "parent": "Alès",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Montade",
+   "parent": "Alès",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Peirière",
+   "parent": "Alès",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Roque",
+   "parent": "Alès",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Tramontane",
+   "parent": "Alès",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Camps",
+   "parent": "Alès",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fontettes",
+   "parent": "Alès",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Château",
+   "parent": "Alès",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "FIROBIG",
+   "parent": "Alès",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Green",
+   "parent": "Alès",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Green / Red",
+   "parent": "Alès",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Soleyade",
+   "parent": "Alès",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "La Direct",
+   "parent": "Alès",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "La Julmp",
+   "parent": "Alès",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "La Matoune tech.",
+   "parent": "Alès",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "La Regordane",
+   "parent": "Alès",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "La Salamandre",
+   "parent": "Alès",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "La Sapin",
+   "parent": "Alès",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "La gentillette",
+   "parent": "Alès",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "La remontada",
+   "parent": "Alès",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Le Prieuré",
+   "parent": "Alès",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Maleterre2",
+   "parent": "Alès",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Pas des Lavandières",
+   "parent": "Alès",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Vérié",
+   "parent": "Alès",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Rieussec",
+   "parent": "Alès",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pumptrack",
+   "parent": "Alès",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Pialouzet de Ganière",
+   "parent": "Alès",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Rochers de la Selve",
+   "parent": "Alès",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Shortcut Black",
+   "parent": "Alès",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte de Vogüé à Gagnères",
+   "parent": "Alès",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wallride",
+   "parent": "Alès",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Zulus ( la fin )",
+   "parent": "Alès",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Zulus bis",
+   "parent": "Alès",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "ancien chemin de Saint-André-de-Valborgne",
+   "parent": "Alès",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne Voie Ferrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Atila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belbuis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bleu / blanc long",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruggli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chadenede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Exploitation Privé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gourgasset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pialouzet à Cessenades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pléjou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Randonnée Européen E4, Partie Française",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Chaptes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Eugène",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Privat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Valouse à Cessénades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Villefort à Vézoles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'eau vive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Baraque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Boriette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Gourgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Plage du Roy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Roche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Espaillards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des prés de Barre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Facteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mas Lafont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont d'Arc à Labastide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pradal à Malons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Salzet au Pradal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Salzet à Malons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin la Coste",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cours Lucien Clergue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DFCI",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DFCI 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DFCI J1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DFCI-L2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Devès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dead End",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Draille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Draille de Labeaume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Draille de la Chandelette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Valat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green / Red / Black",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse des Masses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ivrogne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Ecrevisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La BURN",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Cascade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Dragounette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Fabregue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Matoune",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Moskito",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Pastis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Rampe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Razal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La caillasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La confiné",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La connect",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La crête de garnide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La crêve coeur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La dalle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La petite Camargue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La roche Cut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Lac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Monastier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Reservoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Sanglier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le dolmen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le gué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le labyrinthe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les 4 chemins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Champs Elysées",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Sonas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les bénévoles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MOJO",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maria Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nougat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PGL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pour ânes et VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red / Black",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Chicken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotsocken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Rieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière du Pic Cassini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salsa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Samstig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Segries",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surprise party",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travers de font garnide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindungstrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodpecker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zulus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "la bucolique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "le Canadien",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

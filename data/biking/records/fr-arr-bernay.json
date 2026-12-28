@@ -1,0 +1,523 @@
+{
+ "regionId": "fr-arr-bernay",
+ "region": "Bernay",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  48.66643,
+  0.29674,
+  49.48529,
+  1.19528
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 43 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-bernay-bernay",
+   "slug": "fr-arr-bernay-bernay",
+   "name": "Bernay",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-bernay-route-forestiere-du-parc",
+   "slug": "route-forestiere-du-parc",
+   "name": "Route Forestière du Parc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bernay",
+   "parentAreaId": "fr-arr-bernay-bernay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0-",
+    "values": [
+     "0-"
+    ]
+   },
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bernay, MTB scale 0-, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-bernay-voie-verte",
+   "slug": "voie-verte",
+   "name": "Voie Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bernay",
+   "parentAreaId": "fr-arr-bernay-bernay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 13.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bernay, difficulty not published, 13.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-bernay-veloroute-du-val-de-seine",
+   "slug": "veloroute-du-val-de-seine",
+   "name": "Véloroute du Val de Seine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bernay",
+   "parentAreaId": "fr-arr-bernay-bernay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bernay, difficulty not published, 5.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Boulevard Jean de Béthencourt",
+   "parent": "Bernay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard de l'Europe",
+   "parent": "Bernay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Cavée du May",
+   "parent": "Bernay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chaussée du Vexin",
+   "parent": "Bernay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Gilles",
+   "parent": "Bernay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Messe",
+   "parent": "Bernay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Prés de Sauve-Qui-Peut",
+   "parent": "Bernay",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Sources",
+   "parent": "Bernay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Garde",
+   "parent": "Bernay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Corde des Bouleaux",
+   "parent": "Bernay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Corde des Landes",
+   "parent": "Bernay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Corde des Sauts de Loup",
+   "parent": "Bernay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Motellière",
+   "parent": "Bernay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Moulins",
+   "parent": "Bernay",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "La Voie Verte",
+   "parent": "Bernay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Parc Saint-Paul",
+   "parent": "Bernay",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Pont Corneille",
+   "parent": "Bernay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de l'Europe",
+   "parent": "Bernay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Michel Cozette",
+   "parent": "Bernay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Quai Bas Jacques Anquetil",
+   "parent": "Bernay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Quai François Mitterrand",
+   "parent": "Bernay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rond de Montmorency",
+   "parent": "Bernay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Augustin Guesnier",
+   "parent": "Bernay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Paul Foliot",
+   "parent": "Bernay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pierre de Coubertin",
+   "parent": "Bernay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Clérette",
+   "parent": "Bernay",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Petites Eaux de Robec",
+   "parent": "Bernay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Madrillet",
+   "parent": "Bernay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Val des Cottes",
+   "parent": "Bernay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Mantoue",
+   "parent": "Bernay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sente Foutel",
+   "parent": "Bernay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sente Sainte-Venise",
+   "parent": "Bernay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sente des Iris",
+   "parent": "Bernay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Musiciens",
+   "parent": "Bernay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Square Albert 1er",
+   "parent": "Bernay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle Mantoue",
+   "parent": "Bernay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Saint-Mauxe",
+   "parent": "Bernay",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Pintard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Saint-Louis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Bécasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Magdalénien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bayonne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beauvais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de La Croix au Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Duvallière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Roche Foulon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ronce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Soudière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Meuniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Roule",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val aux Daims",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corde des Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corde des Dynamiques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corde des Grandes Prairies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente des 16 Virages",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro76 DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fat Pat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Grande Diagonale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La vélo'ferrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les berges de Saint-Gaud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mail Carrington",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rillette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière Sente au Lapin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière au Loup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Trois Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Belbeuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Fond de l'Essart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Fond du Câtelier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Herbeuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Moulin Heulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sente de l'Aulnay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sente du Mont Ager",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sente du Mont Perreux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier aux Ifs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallée Perdue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Martot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de la Vallée de la Charentonne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Cailly",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

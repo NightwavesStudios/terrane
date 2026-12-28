@@ -1,0 +1,786 @@
+{
+ "regionId": "fr-arr-quimper",
+ "region": "Quimper",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  47.70128,
+  -4.87148,
+  48.16392,
+  -3.38661
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 58 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-quimper-quimper",
+   "slug": "fr-arr-quimper-quimper",
+   "name": "Quimper",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-quimper-ancienne-voie-ferree",
+   "slug": "ancienne-voie-ferree",
+   "name": "Ancienne Voie Ferrée",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Quimper",
+   "parentAreaId": "fr-arr-quimper-quimper",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Quimper, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-quimper-chemin-de-halage-du-canal-de-nantes-a-brest",
+   "slug": "chemin-de-halage-du-canal-de-nantes-a-brest",
+   "name": "Chemin de halage du Canal de Nantes à Brest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Quimper",
+   "parentAreaId": "fr-arr-quimper-quimper",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Quimper, difficulty not published, 3.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée François Kerbourc'h",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Jean-Baptiste Louvet",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Park-Lann",
+   "parent": "Quimper",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Pierre Dornic",
+   "parent": "Quimper",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Bréhat",
+   "parent": "Quimper",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Prat-ar-Rouz",
+   "parent": "Quimper",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Bonneterie",
+   "parent": "Quimper",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Loch",
+   "parent": "Quimper",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Manoir de Kerletu",
+   "parent": "Quimper",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Éric Tabarly",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin De Kerloc’h-Huella",
+   "parent": "Quimper",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'exploitation",
+   "parent": "Quimper",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Halage",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Kerambreton",
+   "parent": "Quimper",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Kerandaillet",
+   "parent": "Quimper",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lanadan",
+   "parent": "Quimper",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Denis",
+   "parent": "Quimper",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Urlô",
+   "parent": "Quimper",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Traon Moor",
+   "parent": "Quimper",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Ty Blomen",
+   "parent": "Quimper",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Étang de Kerguisquet",
+   "parent": "Quimper",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chapelle",
+   "parent": "Quimper",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Garenne",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vallon de Kermoguer",
+   "parent": "Quimper",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Coat Fao",
+   "parent": "Quimper",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Hent Mesclorennec",
+   "parent": "Quimper",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse St François",
+   "parent": "Quimper",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Trélivalaire",
+   "parent": "Quimper",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Santolines",
+   "parent": "Quimper",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Men Tan",
+   "parent": "Quimper",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Joseph Cardiet dit Lesanvet Jojo",
+   "parent": "Quimper",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kerdavid Izela",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lieu-dit Kerangallic",
+   "parent": "Quimper",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Lieu-dit Kerlotu-Bihan",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lieu-dit Penanros",
+   "parent": "Quimper",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lieu-dit Stang-Maoguen",
+   "parent": "Quimper",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Jean Bart",
+   "parent": "Quimper",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passage de Larenvoie",
+   "parent": "Quimper",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Passage du Véroury",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Max Jacob",
+   "parent": "Quimper",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de Meilh Poul",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passserelle du Bourgneuf",
+   "parent": "Quimper",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Place de l'Église",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Douar",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Moulin de Créménec",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont sur la Doured",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pontégan",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Jean L'Hours",
+   "parent": "Quimper",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de la Tourbière",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade du Manoir des Salles",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rocade Sud",
+   "parent": "Quimper",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Ty Nay",
+   "parent": "Quimper",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Pont de Lanadan",
+   "parent": "Quimper",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Albert Thomas",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Charcot",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Descartes",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Guellec",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Marie de Kerstrat",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Rosa Parks",
+   "parent": "Quimper",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Forêt",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Stade",
+   "parent": "Quimper",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Place de l'Église",
+   "parent": "Quimper",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Résidence Les Glycines",
+   "parent": "Quimper",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Saint-Trémeur",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Forestier",
+   "parent": "Quimper",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Piéton",
+   "parent": "Quimper",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Petite Garenne",
+   "parent": "Quimper",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Square Louis Cuzon",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Square de Kerélan",
+   "parent": "Quimper",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle Saint-David",
+   "parent": "Quimper",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle de Saint-Denis",
+   "parent": "Quimper",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle de la Laiterie",
+   "parent": "Quimper",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle de la Montagne Lovignon",
+   "parent": "Quimper",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Communale 22",
+   "parent": "Quimper",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte Roscoff - Concarneau",
+   "parent": "Quimper",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Jean Salaün",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Jean-Marie Le Bris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Mademoiselle Camille de la Villemarqué de Cornouaille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Saint-Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Lanriec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Penryn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Chapelle de Saint-Conogan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Sureaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Ligne de Chemin de Fer de Pont-l'Abbé à Saint-Guénolé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée Douarnenez-Guengat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée Douarnenez-Quimper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie de Chemin de Fer Quimper-Pont-l'Abbé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie de Chemin de Fer de Pont-l'Abbé à Saint-Guénolé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie ferrée Quimper-Douarnenez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Lysiane Herse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Claire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coat Forn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coat-Aven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Goarem-Huella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Kerloc'h Gwenn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Kerlou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Park Roz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Penfrat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pont-Kergrac'h",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Mathurin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ligne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Douaniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Quistinit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit des Asphodèles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente VTT 2014",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gwaremm Kerbodenn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keravel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Guerroue Vihan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Kerdonars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Kernaval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Loge-d'Ail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Penquer-Moal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Roz-Lodou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieu-dit Stéannou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pourmenadenn Pont ar Laer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Paul Édouard Paulet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de Kéraval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade du Corniguel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Jean Mermoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Lande Julien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Côtier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Lannénec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Kaolins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Plomarc'h",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Carhaix Plouguer - Concarneau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Pont-Croix Kermaléro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Youtar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte de Quimper à Pluguffan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin de randonné",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -233,7 +233,10 @@ for (const c of COUNTRIES) {
   const mergedCount = [...byName.values()].filter((v) => v.length > 1).length;
   const extraFeatures = geo.features.length - byName.size;
 
-  for (const [name, feats] of byName) {
+  for (const [rawName, feats] of byName) {
+    /* The build refuses two regions with the same name; Brest in France
+       collides with Brest in Belarus, so the French one is qualified. */
+    const name = c.iso === "FRA" && rawName === "Brest" ? "Brest, France" : rawName;
     const pts = [];
     for (const f of feats) pointsOf(f.geometry, pts);
     const b = bboxOf(pts);
