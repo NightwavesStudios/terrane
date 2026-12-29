@@ -1,0 +1,646 @@
+{
+ "regionId": "de-district-schaumburg",
+ "region": "Schaumburg",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  52.09428,
+  8.96354,
+  52.45474,
+  9.44831
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 44 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-schaumburg-schaumburg",
+   "slug": "de-district-schaumburg-schaumburg",
+   "name": "Schaumburg",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-schaumburg-kammweg",
+   "slug": "kammweg",
+   "name": "Kammweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Schaumburg",
+   "parentAreaId": "de-district-schaumburg-schaumburg",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Schaumburg, MTB scale 1, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-schaumburg-waldweg",
+   "slug": "waldweg",
+   "name": "Waldweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Schaumburg",
+   "parentAreaId": "de-district-schaumburg-schaumburg",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Schaumburg, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Agenda21-Allee",
+   "parent": "Schaumburg",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am Alten Hafen",
+   "parent": "Schaumburg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Am Anleger",
+   "parent": "Schaumburg",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Am Fuchsberg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Am Nordwall",
+   "parent": "Schaumburg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Am Schöt",
+   "parent": "Schaumburg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Am Stockhof",
+   "parent": "Schaumburg",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Am Wehlbach",
+   "parent": "Schaumburg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "An der Beeke",
+   "parent": "Schaumburg",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Auf dem Harze",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Azaleenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Birkenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Bohnenkampstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Breitenhast",
+   "parent": "Schaumburg",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Brückenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Diesterwegstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Egestorfer Birnenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Flemesstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gabriele-Münter-Weg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gespemsterbrücke",
+   "parent": "Schaumburg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Goethestraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gorch-Fock-Straße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Grothstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gutenbergstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Heckenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hermann-Weise-Weg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Hoffmann-von-Fallersleben-Straße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Händelweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hühnerborn",
+   "parent": "Schaumburg",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Idenser Weg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Jägerpfad",
+   "parent": "Schaumburg",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Kiebitzweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchplatz",
+   "parent": "Schaumburg",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Libellenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Löhner Eisenbahn",
+   "parent": "Schaumburg",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Lüerßendamm",
+   "parent": "Schaumburg",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Mollerstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Münchhausenstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Münster",
+   "parent": "Nahverkehr Hameln-Pyrmont",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Nachtigallenweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Nordbruch",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Nordrehr",
+   "parent": "Schaumburg",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Nordwall",
+   "parent": "Schaumburg",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rabenstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Reherweg",
+   "parent": "Nahverkehr Hameln-Pyrmont",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Schlachtpforte",
+   "parent": "Schaumburg",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schlüterskamp",
+   "parent": "Schaumburg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sophienweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Steinbrink",
+   "parent": "Schaumburg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Steinerne Treppe",
+   "parent": "Schaumburg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Steinweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Süd-Contrescarpe",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Theodor-Storm-Weg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Trail",
+   "parent": "Schaumburg",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Triftstraße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Triftweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesen-Fußpfad Nenndorfer Höhe",
+   "parent": "Schaumburg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Wilhelm-Raabe-Straße",
+   "parent": "Schaumburg",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Wilhelmsplatz",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Casino",
+   "parent": "Schaumburg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Öljemöhlenpadweg",
+   "parent": "Schaumburg",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Akazienallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Bohnenkamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Taubenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Amelungsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baumgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruchstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckhardtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dachtelfeldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dietzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchsbrückenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heims-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höllenmühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Haverkampsfeld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalberkamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kanonenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karl-Blume-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karl-Henke-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleybrink",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klusweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kommandeurallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langer Jammer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langer Wall",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meierbruch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münchhauser Berg - EastSide - Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nüllerholzstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Rottlandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paschenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Philosophenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ramsnackenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rentnerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rohen Feld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schneegrundstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schutzhüttenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spiegeleierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinwegtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Streekenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torbayufer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weserpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westerfeld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wichtelsteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wichtringhäuser Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wittekindbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
