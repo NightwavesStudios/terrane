@@ -1,0 +1,149 @@
+{
+ "regionId": "fr-arr-louhans",
+ "region": "Louhans",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  46.44541,
+  4.90883,
+  46.98907,
+  5.46529
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-louhans-louhans",
+   "slug": "fr-arr-louhans-louhans",
+   "name": "Louhans",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-louhans-ancienne-ligne-de-chalon-sur-saone-a-bourg-en-bresse",
+   "slug": "ancienne-ligne-de-chalon-sur-saone-a-bourg-en-bresse",
+   "name": "Ancienne ligne de Chalon-sur-Saône à Bourg-en-Bresse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Louhans",
+   "parentAreaId": "fr-arr-louhans-louhans",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Louhans, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin de Halage",
+   "parent": "Louhans",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Recule",
+   "parent": "Louhans",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de la Marine",
+   "parent": "Louhans",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Sentier",
+   "parent": "Louhans",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Rétet et Bernard",
+   "parent": "Louhans",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte",
+   "parent": "Louhans",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Gabriel Voisin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Favière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fin de Charrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Mare du Chêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse de Saint-Romain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voie Bressane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Voisset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Bressane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie de la Bresse Jurassienne",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -239,7 +239,8 @@ for (const c of COUNTRIES) {
     const name = c.iso !== "FRA" ? rawName
       : rawName === "Brest" ? "Brest, France"
       : rawName === "Vienne" ? "Vienne, France"
-      : rawName === "Mayenne" ? "Mayenne, France" : rawName;
+      : rawName === "Mayenne" ? "Mayenne, France"
+      : rawName === "Paris" ? "Paris, France" : rawName;
     const pts = [];
     for (const f of feats) pointsOf(f.geometry, pts);
     const b = bboxOf(pts);

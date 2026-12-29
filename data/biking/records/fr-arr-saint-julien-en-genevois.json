@@ -1,0 +1,1374 @@
+{
+ "regionId": "fr-arr-saint-julien-en-genevois",
+ "region": "Saint-Julien-en-Genevois",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  45.93201,
+  5.80502,
+  46.26686,
+  6.37777
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 160 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-saint-julien-en-genevois-saint-julien-en-genevois",
+   "slug": "fr-arr-saint-julien-en-genevois-saint-julien-en-genevois",
+   "name": "Saint-Julien-en-Genevois",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-saint-julien-en-genevois-chemin-des-marais",
+   "slug": "chemin-des-marais",
+   "name": "Chemin des Marais",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saint-Julien-en-Genevois",
+   "parentAreaId": "fr-arr-saint-julien-en-genevois-saint-julien-en-genevois",
+   "routes": [
+    "VTT FFC Albanais N° 21 - Montagne d'Âge (bleu)"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Saint-Julien-en-Genevois, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-saint-julien-en-genevois-route-de-vouan",
+   "slug": "route-de-vouan",
+   "name": "Route de Vouan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saint-Julien-en-Genevois",
+   "parentAreaId": "fr-arr-saint-julien-en-genevois-saint-julien-en-genevois",
+   "routes": [
+    "Descente de la Ménoge",
+    "Les Chemins du Soleil: Thonon-les-Bains–Grenoble"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Saint-Julien-en-Genevois, MTB scale 0, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-saint-julien-en-genevois-sentier-des-32-contours",
+   "slug": "sentier-des-32-contours",
+   "name": "Sentier des 32 Contours",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saint-Julien-en-Genevois",
+   "parentAreaId": "fr-arr-saint-julien-en-genevois-saint-julien-en-genevois",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Saint-Julien-en-Genevois, MTB scale 4, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée de la Bergerie",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Cimetière",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Boucle de Nant Trouble",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rive Nord",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural d'Armiaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural du Penaz aux Renards",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Huffin",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Orjobet",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Orlyé",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bellevue",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Charudenant",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chez Coty",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chez Le Meure",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chez les Roux à Bromines",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Guerlediaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lachaud",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lathoy",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pomier",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pré Volant",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Sales",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chaine au Bois",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chapelle",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chateneliaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Creusaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix des Raisses",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Crotte",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Moissière",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Montagne",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Moëtte",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Paraille",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pierre de Boëre",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Radio",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Ripette",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Terrasse",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Vy Féguet",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bisons",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Blaches",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Chênes",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Crottes",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Devins",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Etolles",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Harnaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Jargilières",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Marguettes",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Mulets",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Poules d'Eau",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Robatieres",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Teppes de Lathoy",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Terreaux",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Treize Arbres",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Trois Noyers",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois Mériguet",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bouissonet",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Chamenard",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Creux de l'Épine",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Crêt Cosset",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Granger",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mont des Princes",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Panorama",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Plâtet",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont du Loup",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Tram",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de Chez Hominal",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de Sur la Trappe",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de la Galère",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural des Cris",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural des Crottes",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural du Moulin",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural du Moulin à Marnaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin sous l'Oratoire",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ecopont d'Arenthon",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Hikari",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de Sous-Violland",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Eperviers",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Les Frêtes",
+   "parent": "PlateauGlieres",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Les Grands Champs d'en Haut",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Clus",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Vernand-Creuze",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Freeride n° 2",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de l'Annaz",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Loup",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Pissieu",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Louise Weiss",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bourdigny",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Route de La-Louvière",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Prêle",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Capitaine",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Fruitière",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Combes",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Quarts",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Stade",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Auguste Piccard",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Guglielmo Marconi",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Jaurès",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Robert-Adrien-Stierlin",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Courbe",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Chapelle",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Vi du Cri",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Voie verte Collège-RouteClermont",
+   "parent": "Saint-Julien-en-Genevois",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Chartreux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Balcon du Léman (variante)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boucle du Nant Trouble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Chavanne à la Ferme du Comte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de chez la Jode à la Métralière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de la Guérite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Viollet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Camin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chambeaufond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chatillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chez Bioni",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Corly aux Teppes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Crête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Dandian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fargout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Haute Combe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Juffly à Chez Pilloux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Menoux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montfort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Planchamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sornier à Clermont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sous-la-Feuillée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Voyageurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de chez Drevoux à Esery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de chez Gresat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Actana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ancien-Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Arve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bagasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Brenaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Checande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Donchère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ferme du Comte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fruitière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grande Teppe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grange Passey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Moniasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagnère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Piottière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Prêla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Thuile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Verne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vy Passée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Zone Franche Sarde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Andolly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Arales",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Baraques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bois Rouges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Champs Ponet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Charmilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chartets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Châtaigniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Communaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Côtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Côtes de Landecy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Demoiselles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Epetex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Espagnols",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Esserts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grands Prés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Granges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Granges de l'Orme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Loies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Lovatières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Molliets à Doucy et à Orange",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Naz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Petites Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés de la Cure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pâtres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sizes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tattes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin dit des Tattes de Lanovaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bas des Côtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bataillard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Blossinier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois des Milieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Châble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château de Magny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Col du Chasseur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Crêt Denier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Curial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Foron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mal Pertuis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont Sion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin Thomas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Fabry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Formant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de Grésin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vallon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Veuillet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vuache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin en Saladin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Châtillonnet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Marnaz à Crêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Sur la Rappe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Thorens à la Roche-sur-Foron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Vigny à Jurens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Combe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural des Fonds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural des Voirons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit de Grande Vie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit du Sel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Mont-Sion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Decouverte Botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente à Mermoud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grande Gorge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Corraterie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voie Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne de Collonges-Fort-l'Ecluse à Divonne-les-Bains",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parcours Santé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Freeride \"L'Entre Deux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Freeride \"La Longue-Courte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Freeride \"La Première",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Freeride \"La Raide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Freeride \"La Source",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste freeride La Longue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Gotaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Pays de Gex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Boisinges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Sous la ville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Vers-Vaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Vivelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Basse Arve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Affamés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Crys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Montauban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Combes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rural de Thorens à la Roche-sur-Foron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rural du Chalbrot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sente des Bûcherons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Nature",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier d'Orjobet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Grotte d'Archamps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Tourbière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Beudets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Gardes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Pertes de Valserine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des allumés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier dit de Menthières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Bioley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Facteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Pas du Roc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Petit Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Pont Romain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Pralère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Sauget",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via 5 lacs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale de la Balme de Sillingy a Vaulx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale dit des Vieilles Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale du Pont de la Menoge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie du Tram",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte Collège-Route Clermont",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

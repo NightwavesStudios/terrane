@@ -1,0 +1,287 @@
+{
+ "regionId": "fr-arr-charolles",
+ "region": "Charolles",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  46.15607,
+  3.62259,
+  46.78772,
+  4.51532
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 34 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-charolles-charolles",
+   "slug": "fr-arr-charolles-charolles",
+   "name": "Charolles",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-charolles-voie-verte-du-canal-du-centre",
+   "slug": "voie-verte-du-canal-du-centre",
+   "name": "Voie Verte du Canal du Centre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charolles",
+   "parentAreaId": "fr-arr-charolles-charolles",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charolles, difficulty not published, 3.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin de la Croix des Milliers",
+   "parent": "Charolles",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l’Écluse d’Artaix",
+   "parent": "Charolles",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Essarts",
+   "parent": "Charolles",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Thibes",
+   "parent": "Charolles",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin sur Chaume",
+   "parent": "Charolles",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "EuroVélo 6",
+   "parent": "Charolles",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle",
+   "parent": "Charolles",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de l'Embouchure",
+   "parent": "Charolles",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Blanzy",
+   "parent": "Charolles",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Prés",
+   "parent": "Charolles",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc du Châtelard",
+   "parent": "Charolles",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte",
+   "parent": "Charolles",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Voie verte Paray le Monial - Saint-Yan",
+   "parent": "Charolles",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Contresol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Grandchamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage dit Petite Levée du Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vesvres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Burtinière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix des Hauts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix du Jault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Maison Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Poterne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rue Basse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ruée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Sauveuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Terre Descus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Buis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Combes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Echenaux Blancs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Descus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Champ Moreau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lonjaret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Maupré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pré Milau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tailleret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse Saint-Siacre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse du Champ Brion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Véloire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronde du Lac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Casse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Digoin Cronat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Iguerande - Saint-Yan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Iguerande - Vindecy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Bourbon-Lancy à Gilly-sur-Loire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de Saint-Yan à Paray-le-Monial",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

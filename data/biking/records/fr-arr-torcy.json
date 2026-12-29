@@ -1,0 +1,793 @@
+{
+ "regionId": "fr-arr-torcy",
+ "region": "Torcy",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  48.66421,
+  2.5592,
+  48.93279,
+  2.87522
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 94 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-torcy-torcy",
+   "slug": "fr-arr-torcy-torcy",
+   "name": "Torcy",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-torcy-allee-de-villemenon",
+   "slug": "allee-de-villemenon",
+   "name": "Allée de Villemenon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Torcy",
+   "parentAreaId": "fr-arr-torcy-torcy",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Torcy, MTB scale 0, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-torcy-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Torcy",
+   "parentAreaId": "fr-arr-torcy-torcy",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Torcy, MTB scale 0, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-torcy-chemin-du-vieux-colombier",
+   "slug": "chemin-du-vieux-colombier",
+   "name": "Chemin du Vieux Colombier",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Torcy",
+   "parentAreaId": "fr-arr-torcy-torcy",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Torcy, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée des \"Justes parmi les Nations\"",
+   "parent": "Torcy",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Cinq Continents",
+   "parent": "Torcy",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Marronniers",
+   "parent": "Torcy",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Aubry",
+   "parent": "Torcy",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Brohant",
+   "parent": "Torcy",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Jean Jaurès",
+   "parent": "Torcy",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Ternaux",
+   "parent": "Torcy",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Strasbourg",
+   "parent": "Torcy",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Brugnotte",
+   "parent": "Torcy",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Commandant Komarov",
+   "parent": "Torcy",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Marie-Hélène",
+   "parent": "Torcy",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural de Claye-Souilly à Villevaudé",
+   "parent": "Torcy",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bellevue",
+   "parent": "Torcy",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Gournay",
+   "parent": "Torcy",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Servon",
+   "parent": "Torcy",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "parent": "Torcy",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Corneille",
+   "parent": "Torcy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "parent": "Torcy",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Marsange",
+   "parent": "Torcy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Tille",
+   "parent": "Torcy",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Obiers",
+   "parent": "Torcy",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Beauzet",
+   "parent": "Torcy",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grippet",
+   "parent": "Torcy",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Gros Chêne",
+   "parent": "Torcy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Milieu",
+   "parent": "Torcy",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du canal",
+   "parent": "Torcy",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de Cossigny à Presles-en-Brie",
+   "parent": "Torcy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemins des Grands Clos",
+   "parent": "Torcy",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Grande Allée des Bâtonnets",
+   "parent": "Torcy",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hameau des Acacias",
+   "parent": "Torcy",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mail des Coulons",
+   "parent": "Torcy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Dhuys",
+   "parent": "Torcy",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Chetivet",
+   "parent": "Torcy",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de la Chocolaterie",
+   "parent": "Torcy",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de Marne",
+   "parent": "Torcy",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Noisiel",
+   "parent": "Torcy",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Marguerites",
+   "parent": "Torcy",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Haut Soleil",
+   "parent": "Torcy",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Maréchal Juin",
+   "parent": "Torcy",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Bois",
+   "parent": "Torcy",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Sente de Montguichet",
+   "parent": "Torcy",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Sente sur les Champs",
+   "parent": "Torcy",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Maïs",
+   "parent": "Torcy",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Vignes",
+   "parent": "Torcy",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Tour du Fort",
+   "parent": "Torcy",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux Chemin de Meaux",
+   "parent": "Torcy",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux Chemin de Paris",
+   "parent": "Torcy",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Dauphine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Jacquette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Matou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Neuve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Vallier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Clotomont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Face du Château de Croissy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Fontainebleau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Madame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de l'Éole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Grande Sommière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Maronniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Écureuils",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Système Solaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Tour du Parc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Delion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Jolly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de la République",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Latéral des Merisiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Noir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Attily au Bervillier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chevry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Forest à la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gagny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Grattepeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jariel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Meaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mi-Pente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montauban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pontillaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Ronde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Maur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Yon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Surgé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vimont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bergame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Butte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cognette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix Blanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Division",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Hure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Planchette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Prairie de Villepatour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rivière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rucherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bonshommes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cochons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fougères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grands Clos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hérons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Piats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Quatre Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Roses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Clos-Roger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Val",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grimpet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont Guichet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Parc aux Bœufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Poteau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Serpent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sommet de la Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Pavé de Paris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grande Allée du Parc d'Émerainville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petite Route Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable Cours des Lacs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Dhuis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Neuve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Neuve de Santeny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Origny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Roissy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Barrière Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Canardière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Louvetière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Charbonniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Princes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Bois de Bussy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Collecteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Morbras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route à Noël",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Ferraille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Marnois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle aux Loups",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Monthéty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieux Chemin de Grégy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale de Brie-Comte-Robert à Presles-en-Brie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Intercommunale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie aux Vaches",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

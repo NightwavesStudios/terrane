@@ -1,0 +1,1109 @@
+{
+ "regionId": "fr-arr-meaux",
+ "region": "Meaux",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  48.69866,
+  2.53428,
+  49.1179,
+  3.31326
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 125 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-meaux-meaux",
+   "slug": "fr-arr-meaux-meaux",
+   "name": "Meaux",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-meaux-route-neuve",
+   "slug": "route-neuve",
+   "name": "Route Neuve",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meaux",
+   "parentAreaId": "fr-arr-meaux-meaux",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meaux, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-meaux-route-des-charbonniers",
+   "slug": "route-des-charbonniers",
+   "name": "Route des Charbonniers",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meaux",
+   "parentAreaId": "fr-arr-meaux-meaux",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meaux, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-meaux-voie-verte",
+   "slug": "voie-verte",
+   "name": "Voie Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meaux",
+   "parentAreaId": "fr-arr-meaux-meaux",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Meaux, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée René Dessert",
+   "parent": "Meaux",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Royale",
+   "parent": "Meaux",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Pépinière",
+   "parent": "Meaux",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des \"Justes parmi les Nations\"",
+   "parent": "Meaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Cinq Continents",
+   "parent": "Meaux",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Jonquilles-Jeanettes",
+   "parent": "Meaux",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Marronniers",
+   "parent": "Meaux",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Petits Jardins",
+   "parent": "Meaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Aqueduc de la Dhuys",
+   "parent": "Meaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Aubry",
+   "parent": "Meaux",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Brohant",
+   "parent": "Meaux",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Jean Jaurès",
+   "parent": "Meaux",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Ternaux",
+   "parent": "Meaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue de Strasbourg",
+   "parent": "Meaux",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Brugnotte",
+   "parent": "Meaux",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Commandant Komarov",
+   "parent": "Meaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Communal Ordinaire Numéro 4 de Senlis",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Marie-Hélène",
+   "parent": "Meaux",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural de Claye-Souilly à Villevaudé",
+   "parent": "Meaux",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Beauval",
+   "parent": "Meaux",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bellevue",
+   "parent": "Meaux",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Gournay",
+   "parent": "Meaux",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Servon",
+   "parent": "Meaux",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Auget",
+   "parent": "Meaux",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Église",
+   "parent": "Meaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Bruyère Cendrée",
+   "parent": "Meaux",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "parent": "Meaux",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Corneille",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "parent": "Meaux",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Haute Carrière",
+   "parent": "Meaux",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Marsange",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Solution",
+   "parent": "Meaux",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Tille",
+   "parent": "Meaux",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Favris",
+   "parent": "Meaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Obiers",
+   "parent": "Meaux",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Beauzet",
+   "parent": "Meaux",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bout de la Ville",
+   "parent": "Meaux",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grippet",
+   "parent": "Meaux",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Gros Chêne",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Milieu",
+   "parent": "Meaux",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural de Cossigny à Presles-en-Brie",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemins des Grands Clos",
+   "parent": "Meaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Grande Allée des Bâtonnets",
+   "parent": "Meaux",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hameau des Acacias",
+   "parent": "Meaux",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Le Petit Vallon",
+   "parent": "Meaux",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mail des Coulons",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Mail du Clos Saint-Vincent",
+   "parent": "Meaux",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Beauval",
+   "parent": "Meaux",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Florimont-Mazars",
+   "parent": "Meaux",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Dhuys",
+   "parent": "Meaux",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des Meuniers",
+   "parent": "Meaux",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Piste cyclable de l'Ourcq",
+   "parent": "Meaux",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Mairie",
+   "parent": "Meaux",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Chetivet",
+   "parent": "Meaux",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade François Mitterrand",
+   "parent": "Meaux",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de la Chocolaterie",
+   "parent": "Meaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Quai Jacques Prévert",
+   "parent": "Meaux",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de Marne",
+   "parent": "Meaux",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Noisiel",
+   "parent": "Meaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Marcel Clavier",
+   "parent": "Meaux",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Duchesse de Longueville",
+   "parent": "Meaux",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Marguerites",
+   "parent": "Meaux",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Meylets",
+   "parent": "Meaux",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Chemin Vert",
+   "parent": "Meaux",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Haut Soleil",
+   "parent": "Meaux",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Maréchal Juin",
+   "parent": "Meaux",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Ruisseau",
+   "parent": "Meaux",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Messire Jean l'Effraye",
+   "parent": "Meaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de l'Église",
+   "parent": "Meaux",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Bois",
+   "parent": "Meaux",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Sente de Montguichet",
+   "parent": "Meaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Sente de la Fosse au Diable",
+   "parent": "Meaux",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sente sur les Champs",
+   "parent": "Meaux",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Vignes",
+   "parent": "Meaux",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Écoliers",
+   "parent": "Meaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Test Single VTT",
+   "parent": "Meaux",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Tour du Fort",
+   "parent": "Meaux",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux Chemin de Meaux",
+   "parent": "Meaux",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux Chemin de Paris",
+   "parent": "Meaux",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Lamarque",
+   "parent": "Meaux",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Dauphine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Jacquette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Matou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Neuve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Vallier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Clotomont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Face du Château de Croissy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Fontainebleau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Madame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Villemenon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de l'Éole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Grande Sommière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Maronniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Écureuils",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Système Solaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Tour du Parc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Delion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Jolly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de Villiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de la République",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du 8 Mai 1945",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CR Dit de Chantereine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Blanc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Latéral",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Noir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Ordinaire Numéro 4 de Senlis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin au-dessus des Montagnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Attily au Bervillier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chevry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gagny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Grattepeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jariel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Meaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mi-Pente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montauban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pontillaut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Ronde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Maur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Yon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Surgé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vimont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de halage du Canal de l'Ourcq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Bergame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Butte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Chardonerette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cognette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cornée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix Blanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Division",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Friche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Garenne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Hure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Malmaison",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Porte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Prairie de Villepatour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rivière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rucherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Talmouze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bonshommes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chênes Rouges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cochons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fougères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grands Clos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hauts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Parcs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Piats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Quatre Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Roses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Brasset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cimetière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Clos-Roger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grimpet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mont Guichet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Parc aux Bœufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Patis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Poteau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Serpent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sommet de la Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Colombier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Pavé de Paris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Crégy à Trilport",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural des Hauts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente à la cabane des Chasseurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grande Allée du Parc d'Émerainville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Trace des Chasseurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Single de Seb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Longue Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petite Route Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable Cours des Lacs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Dhuis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Sadi Carnot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Neuve de Santeny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Origny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Roissy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Barrière Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Canardière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Louvetière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Princes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Bois de Bussy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Collecteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Mesnil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Morbras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route à Noël",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Ferraille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Marnois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle aux Loups",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sente du Moulin Nicole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Monthéty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single VTT de la Descente au Ru",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de la Bauderie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Pierrier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale de Brie-Comte-Robert à Presles-en-Brie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Lambert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Intercommunale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie aux Vaches",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
