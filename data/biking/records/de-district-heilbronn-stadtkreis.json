@@ -1,0 +1,799 @@
+{
+ "regionId": "de-district-heilbronn-stadtkreis",
+ "region": "Heilbronn, Stadtkreis",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  49.09299,
+  9.04451,
+  49.21054,
+  9.30054
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 24 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-heilbronn-stadtkreis-heilbronn-stadtkreis",
+   "slug": "de-district-heilbronn-stadtkreis-heilbronn-stadtkreis",
+   "name": "Heilbronn, Stadtkreis",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-heilbronn-stadtkreis-grafenhauweg",
+   "slug": "grafenhauweg",
+   "name": "Grafenhauweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Heilbronn, Stadtkreis",
+   "parentAreaId": "de-district-heilbronn-stadtkreis-heilbronn-stadtkreis",
+   "routes": [
+    "IVB MTB Tour 4 Burgen Tour"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Heilbronn, Stadtkreis, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-heilbronn-stadtkreis-salzweg",
+   "slug": "salzweg",
+   "name": "Salzweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Heilbronn, Stadtkreis",
+   "parentAreaId": "de-district-heilbronn-stadtkreis-heilbronn-stadtkreis",
+   "routes": [
+    "IVB MTB Tour 2 Salzweg"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Heilbronn, Stadtkreis, MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Adolf-Grimme-Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Advokatenstäffele",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Mühlweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Anna-Ziegler-Brücke",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Anni-Albers-Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "BUGA-Brücke",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Badstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Baronenweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Berliner Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Binswanger Sträßle",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Bornweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Brühlstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Burreiche",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Böckinger Backenweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Dahenfelder Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Danziger Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Eichbühlweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Eichgasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Einsteinstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Eulenweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Fellbacher Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Frankfurter Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Frühlingsweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Galgenberg-Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Gartachweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Gerechtigkeitsweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Götzenturmbrücke",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hagenbucherbrücke",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hans-Wolf-Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Hanselmannstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Happelstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Heideweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Heilbronner Keuperweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Heinrich-Senghaas-Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Heinrich-Stroh-Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hohentalstutzweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Holzstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Im Hospitalgrün",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Im Viehtrieb",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Jungenbergweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Jägersruhe",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Karl-Anspach-Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Karlsruher Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Keltergasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Kirschenallee",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Klingenweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Klostergasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Kranenstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Landwehrstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Lehrensteinsfelder Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Leipziger Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Lohtorstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mannheimer Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Maulrainweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Membrodsweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Metzgergasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlbachweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlgraben",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Neckarstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Nussäckerstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Neckarstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Schulgasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Oedheimer Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Otto-Linne-Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Panoramaweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Paulesweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ratgebstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Reisachmühlweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Reutlinger Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rhönstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Riedweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rollwagstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rote Steige",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Salzhafenbrücke",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Schulweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Schweinsbergweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnengasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Spörlesweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Stauchenstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Stedinger Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Steinhaldestraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Stuttgarter Straße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sulmstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Sumpf",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Talweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Taunusstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Schulgasse",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Waiblinger Weg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Walderlebnispfad",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Waldfreundeweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Welschstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Werderstraße",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Widmannstal",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Winterhaldenweg",
+   "parent": "Heilbronn, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am Neckaruferpark",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Sandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Südbahnhof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breiterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bronnenklingenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Böckinger Hangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eugen-Diez-Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuggerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Unterwasser",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirschenbacher Steige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kochswiesen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Militärweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neckarsulmer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schaefersklingenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schafweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schanzenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schweinshagweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seerainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steiler Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinbrennerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinsfelder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

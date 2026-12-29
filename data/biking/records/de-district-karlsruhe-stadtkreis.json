@@ -1,0 +1,923 @@
+{
+ "regionId": "de-district-karlsruhe-stadtkreis",
+ "region": "Karlsruhe, Stadtkreis",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  48.94036,
+  8.27735,
+  49.09156,
+  8.5429
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 44 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-karlsruhe-stadtkreis-karlsruhe-stadtkreis",
+   "slug": "de-district-karlsruhe-stadtkreis-karlsruhe-stadtkreis",
+   "name": "Karlsruhe, Stadtkreis",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-karlsruhe-stadtkreis-hangweg",
+   "slug": "hangweg",
+   "name": "Hangweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karlsruhe, Stadtkreis",
+   "parentAreaId": "de-district-karlsruhe-stadtkreis-karlsruhe-stadtkreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Karlsruhe, Stadtkreis, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-karlsruhe-stadtkreis-mauertalweg",
+   "slug": "mauertalweg",
+   "name": "Mauertalweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karlsruhe, Stadtkreis",
+   "parentAreaId": "de-district-karlsruhe-stadtkreis-karlsruhe-stadtkreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Karlsruhe, Stadtkreis, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-karlsruhe-stadtkreis-saumweg",
+   "slug": "saumweg",
+   "name": "Saumweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Karlsruhe, Stadtkreis",
+   "parentAreaId": "de-district-karlsruhe-stadtkreis-karlsruhe-stadtkreis",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Karlsruhe, Stadtkreis, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte-Hälden-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Am Viehweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Am Vogelpark",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Am Wehrgraben",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Amselweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Arnikaweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Augartenstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bachstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Battstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Beiertheimer Brücke",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Bettina-von-Arnim-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Blankenlocher Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Blankenlocher Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Douglasienweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Dr. Friedrich-Kappes-Brücke",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Drosselweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Durlacher Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Egon-Martin-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Elfenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Emil-Wachter-Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Emil-Wachter-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Engelbert-Arnold-Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Erlenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ernst-Heil-Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Esperantobrücke",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Finkenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Gedichtpfad",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Grabener Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Große Salzgasse",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Grüner Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Göllnitzer Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Hinter dem Stephanienbad",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Hoepfner-Passage",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Holderweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Horst-Winterberg-Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Im Bahnwinkel",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Im Eschwinkel",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Indianaring",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Josef-Winter-Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Junker-und-Ruh-Brücke",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kanalweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Kapellenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Karl-Pfizer-Anlage",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Kiefernweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Konzerthaus",
+   "parent": "Karlsruher Verkehrsverbund",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Kopernikusstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kreisstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Kremnitzer Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzenackerklamm",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Kuckucksweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kunigunde-Fischer-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Langenbruchweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Lerchenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Leutschauer Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Liegnitzer Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Linkenheimer Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Lokalbahnstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Magdeburger Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Martin-Schongauer-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mauertal",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Meisenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Meißener Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mittelweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mountainbike Trail",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Naumburger Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Neuensteinstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Neuer Zirkel",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Nussbaumweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pfarrer-Junker-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Preßburger Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Prinzenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Probststraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Reiherweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Resedenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Richard-Reiser-Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Richard-Willstätter-Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Richter Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ritterstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sanddornweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schafstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Schwalbenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Siedlersteg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Simon-Moser-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Spechtweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Spinnereiweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Starenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Steubenstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Stieglitzweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Söllinger Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Südliche Hildapromenade",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Teutschneureuter Allee",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Tiergartenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Traugott-Bender-Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Tulpenweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Töpferweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Vermontring",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Waldeckstraße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Weg 8",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Weg M",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Wendlingweg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Wilhelm-Röntgen-Straße",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Willi Meinzer Weg",
+   "parent": "Karlsruhe, Stadtkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ahaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albwinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Kuppelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Grollenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baro-Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berghauser Grenzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergzaberner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bockshäldenhohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Büchiger Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Christophlesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dürrbachhaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Effenstiel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friedrichstaler Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "From DACHS Till Dawn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchsbauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gockelsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Graf-von-Wiser-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grünwettersbacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hagsfelder Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Helmut-Kern-Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hopfenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jakob-Malsch-Anlage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägerhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karl-Wolf-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karlsruher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Käthenklamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lärchenallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monumenthausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringelberghohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rintheimer Querallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruinenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rustbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SMDH (Strommasten-Downhill)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlachthausstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzer Schlauchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwimmbadweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Storchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stutenseer Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vogelsruhweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weiße-Rose-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilhelms Richtstatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zündhütle Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
