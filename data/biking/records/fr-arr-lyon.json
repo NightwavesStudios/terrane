@@ -1,0 +1,3768 @@
+{
+ "regionId": "fr-arr-lyon",
+ "region": "Lyon",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  45.45412,
+  4.34798,
+  45.93918,
+  5.16011
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 393 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-lyon-lyon",
+   "slug": "fr-arr-lyon-lyon",
+   "name": "Lyon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-lyon-chemin-des-revolets",
+   "slug": "chemin-des-revolets",
+   "name": "Chemin des Revolets",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lyon",
+   "parentAreaId": "fr-arr-lyon-lyon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lyon, MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-lyon-chemin-du-charvanay",
+   "slug": "chemin-du-charvanay",
+   "name": "Chemin du Charvanay",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lyon",
+   "parentAreaId": "fr-arr-lyon-lyon",
+   "routes": [
+    "Le Grand Tour du Pays Mornantais",
+    "Le Vieux Bourg",
+    "Les Lônes du Rhône"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Lyon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Antoine Ferrier",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Beauséjour",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Condorcet",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Guy Huguet",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Jean Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Josette Maillon-Perrin",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Marcellin Champagnat",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Viroule",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Famille Blanc",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Basses Barolles",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Cascades",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Faisans",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Grives",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Hêtres",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Lauriers",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Marronniers",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Muriers",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Outils",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Érables",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Fort",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Père Chossonnière",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Soleil",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue B",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Jean Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue du Général de Gaulle",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Berge Marlène Dietrich",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Charles de Gaulle",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Maréchal Leclerc",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Niels Bohr",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard de la Porte des Alpes",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin 3 Bosses",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Ampère",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Arboréal",
+   "parent": "Lyon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Creux",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Minot",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Pagnon",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Pignard",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Yvette Bravant",
+   "parent": "Lyon",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Ecossieux",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Écossieux-le-Vieux",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bois Vert",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Brocatière",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Brossara",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chalinel",
+   "parent": "Lyon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chambon",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Champortier",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chatal aux Endiennes",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chatal à la Croix de Pierre",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chesnes",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Combe Goure",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Compostelle",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Cornentua",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Coupetan",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Cudon",
+   "parent": "Lyon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fontanille",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fort Jésus",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Gigneux",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Giverdy",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Gorgerat",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Grévillières",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Gâte Fer",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Lafoy",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Matioche",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Montagny",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Monthus",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pampailly",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Piragoy",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Plateron",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Presle",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pré Saint-Jean",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Avour",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Galmier",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Sainte-Consorce",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Truchis de Lays",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Trêve au Loup",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Verzier au Chatel",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Vienne-Chienson",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Vigne Mont-Gilou",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Aimant",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ancien Hippodrome",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Arvin",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Enclos",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ornière",
+   "parent": "Lyon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ozon",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Belette",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Blanchisserie",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Boirie",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Caillotte",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chapelle du Château",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chicane",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix Châtain",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Droite",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fonderie",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Gabelette",
+   "parent": "Lyon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Garde",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Gibertière",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Goutte",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Grande Faille",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Guise",
+   "parent": "Lyon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Halte de Grange Blanche",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Lône de Grella",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Merdarie",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Molière",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Passerelle",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pierre à Chaux",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pillote",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Poipe",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Poye",
+   "parent": "Lyon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Prairie",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Prise",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Préjacquière",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Revolière",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Rize",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Ronde",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Ruelle",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Selle",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Suatière",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Terre",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Touche",
+   "parent": "Lyon",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Travée",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Trillonnière",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Vallée",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Violette",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de randonnée",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Abricotiers",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Allues",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Alpines",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Armières",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Armonettes",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Barcel",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Barcelles",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Blanches",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bruyères",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Cartières",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Chasseurs",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Combes",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Combettes",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Epipactifs",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Essarts",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fonts",
+   "parent": "Lyon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Gorgerattes",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Hirondelles de Rivages",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Lapins",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Libellules",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Marches",
+   "parent": "Lyon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Mines",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Moutons",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Noisetiers",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Noisettes",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Palisses",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Petites Mauguettes",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Peupliers",
+   "parent": "Lyon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pierres à Ras",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Prés Blancs",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Quantines",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Revoultes",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Rivières En Haut",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Roches",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Roseaux",
+   "parent": "Lyon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Roses",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Rouettes",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Ruches",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Saules",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Taillis",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Talapins",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Terres",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Terres Glathoud",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Tourelles",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Trêves",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Tuileries",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bachassier",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Barbaron",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Barrot",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois Joli",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois de Nuelles",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bouchat",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Boulard",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Calois",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Charrat",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clos",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clos Bourbon",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clos Roux",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Colombier",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Coton",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Devey",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Domaine",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Flachat",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Fondaygues",
+   "parent": "Lyon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Freyssinet",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Furet",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Garézin",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Mathan",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Plomb",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Pré",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Gravier",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Gravier du Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Joanney",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Joly",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Lac d'Emprunt",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Levant",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Malval",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mas",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin Fulchiron",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moverin",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mûrier",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Penthod",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Petit Batârd",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pinatey",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Piochet",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont Neuf",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont de Meyzieu",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Puits de Buffetières",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rayament",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Repiel",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Replat du Mont Cindre",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rieux",
+   "parent": "Lyon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rivage",
+   "parent": "Lyon",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rizan",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Sourd",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Stade",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vieux Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vieux Nid",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vieux Puits",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural des Limites",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin sous le Fort",
+   "parent": "Lyon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin-de-Saint-Didier-sur-Riverie",
+   "parent": "Lyon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemine de la Chussière",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Cours d'Herbouville",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Coursière des Grands Fonds",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Coursière du Château",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Côte de l'Église",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Côte de la borne de Québec",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Côte des Vaches",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Descente Technique",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Descente de la Déchèterie (VTT)",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Esplanade François Mitterrand",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Esplanade Jacques Chirac",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Galerie Pierre Lescot",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Giratoire Cassin",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Charles Fourier",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Pierre Proudhon",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de Champblanc",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de Champivost",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de l'Henriette",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Chaumières",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Combettes",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Ruelles",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Tilleuls",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du But",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Canal",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Pigeonnier",
+   "parent": "Lyon",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Trouillat",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Itinéraire d'évacuation",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "L'Arzalie",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "La Vieille Route",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Lotissement la Bruyère",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mail des Basses Barolles",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Montée Saint Sébastien",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Montée de Bizy",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Montée du Château",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Parcours VTT DH",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Germaine Tillion",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Jean Beaufort",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Meynis",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Passage de la Grande Pavière",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Veloutiers",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passage du Bourg",
+   "parent": "Lyon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle José Rivera",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Lionel Terray",
+   "parent": "Lyon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de l'Amitié",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Paix",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des Artistes",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des Jardiniers",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des Noyers",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Déjeûner sur l'Herbe",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Petite Rue du Paillet",
+   "parent": "Lyon",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Place Gabriel Péri",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Place Pierre-Simon Ballanche",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Place Roger Salengro",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Capitainerie",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Place des Pavillons",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Place du Tertre",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Robert Schuman",
+   "parent": "Lyon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pont des Amoureux",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Porte de Croix-Luizet",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Joseph Muntz",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Maurice Thorez",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de l'Ondine",
+   "parent": "Lyon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade de la Decize",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade du Docteur Montagné",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade du Vieux Bourg",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Quai Frédéric Mistral",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rond-Point des Semailles",
+   "parent": "Lyon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Route d'Anse",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Paris",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Revoireau",
+   "parent": "Lyon",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Saint-Cyr à Poleymieux",
+   "parent": "Lyon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Bourg à Dargoire",
+   "parent": "Lyon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Vernay",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Anna Marly",
+   "parent": "Lyon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Chevreul",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Châtelain",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Ethel et Julius Rosenberg",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Fleury Salignat",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Chirat",
+   "parent": "Lyon",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Lionel Terray",
+   "parent": "Lyon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pierre Gay",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Suzanne Buisson",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Vincent d'Indy",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Viricel",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Industrie",
+   "parent": "Lyon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Cité de la Rive",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Rivière",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Source",
+   "parent": "Lyon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Contrebandiers",
+   "parent": "Lyon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Docks",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Murinières",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Sports",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Canal",
+   "parent": "Lyon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Dauphiné",
+   "parent": "Lyon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pavé",
+   "parent": "Lyon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Repos",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Édouard Branly",
+   "parent": "Lyon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Édouard Girerd",
+   "parent": "Lyon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de l'Obéance",
+   "parent": "Lyon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Terreaux",
+   "parent": "Lyon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Nature \" Les Cervettes\"",
+   "parent": "Lyon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Chantemerle",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Dardilly",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Fontlavis",
+   "parent": "Lyon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Roche",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Cèdres",
+   "parent": "Lyon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Garennes",
+   "parent": "Lyon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Combet",
+   "parent": "Lyon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du David",
+   "parent": "Lyon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Picalet",
+   "parent": "Lyon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Tour de l'Étang",
+   "parent": "Lyon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle du Moulin",
+   "parent": "Lyon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de la Boutonne",
+   "parent": "Lyon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte des Gaulnes",
+   "parent": "Lyon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Voie verte du 24 Mars 1852",
+   "parent": "Lyon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "montée du confinement",
+   "parent": "Lyon",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Accès Pipeline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Achille Lignon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée Marcel Bouvier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de Chavant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Belle Étoile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Garennes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Lônes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Orangères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Buissonnier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Morlet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Plat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Route Nationale 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée C.R.L.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne-Voie-Ferrée-de-la-F.O.L.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Henri Barbusse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue Jules Ferry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de l'Europe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Casino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Lémand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Axe de la Vallée du Garon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Balad'Azergues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berlandine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bike Park Courzieu - Piste Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard Eugène Réguillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard Jean Mermoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard Urbain Est",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard des Droits de l'Homme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Borgne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Dessous Chapulay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Fiancette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Fuchy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Henri IV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Martel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural 1 de Corbas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural Mollard et Morillière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural des Carres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural du Pin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Saint-Just",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Baleyzieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beaufroide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bellevue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Berbin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bernard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Berturand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Budiau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cambajolibert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Champ Rond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chappoly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Charpieu à Chassieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chatanay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chenevier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Châteauvieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Colombie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Combe Gibert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Contre-Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Contre-Halage (Via Rhôna - l'Anneau Bleu)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Contre-Halage (Via Rhôna)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coutroye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Creuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Dody",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Dommartin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Feyzin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Feyzin à Mions",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fontaine-Chatal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fontbourse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fontlavis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Germanie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Godefroy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Gorgerattes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Grands Fonds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Grange Berthière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage (Contournement de la fin du Formans)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Haut Plan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jalofy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de La Madone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lamure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lilian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Machy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Malacombe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Manigan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marchand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Marcieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mariesalva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Merlet à Monthion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montagny à Taluyers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mérode",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Narcel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pollionnay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pré Dinay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pétignos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Raze Bagnon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Roche Campagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Bonnet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Julien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Oblas à Diémoz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sainty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Salla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Salonique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sevas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Tournedieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Trachalard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Trosseaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vavre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Velin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vilette à Turigneux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Volpate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Volpatte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ancienne Voie Ferrée C.R.L.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Arzelier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Enfer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Orme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Écart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Évêque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Île Lalive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Île Tabard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Batie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Berthe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Blancherie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Brèche de Neyron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cagna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cascade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Chaize",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Champine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Collomb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Combe au But",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Creusette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix Vitaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Câle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Digue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Diligence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Flache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Gaillarde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Garenne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Genevaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Gerle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grande Borne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Herse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Larnuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ligne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Lône de la Forestière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Menue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Motte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pelouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Piscine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Plagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Plaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Plaine aux Pinattes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Plate",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Poyat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rivière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rivoire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Roche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Roche Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ronce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Réserve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Source",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Traversière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Tuilerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vaure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Voûte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la croix de fer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l’Isérable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Alouettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Arzelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Barottières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Barronnières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Brosses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Calèches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Colombières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crêts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cuissardes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Dames et de la Roue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Demoiselles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Dîmes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Esses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fayes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Flachisses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Flachères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fourches Vieilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fournieres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Garennes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gouttes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gouttes à la Ferrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grandes Terres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grands Maillères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grands Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hautes Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Landes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Liesses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Limites",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Moines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Morguières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mouilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Moussières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Paulières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pesses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Petits Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Picotières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pierres Blanches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pierres Folles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pinasses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Planches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Rivoires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Saignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sternes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sylphides",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Tebres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Terres Plates",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Treynassières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Verdaches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Violettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des vieilles mines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Écherolles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bac à Traille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Barrage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Berlay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Berthier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bessy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bief",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Blanchard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bocage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Carré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Garin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Pinou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois de Duerne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois de Pin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois des Vernes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois du Four",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois du Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bourret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Brichon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bussey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Butet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Chambon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Charbonnier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Chatelard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Châtaignier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Château d'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Chêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Coin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Creux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Crêt du Lac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fardet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gandillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Garon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Garras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gotet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Chêne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Gravier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Guichardet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Hérisson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lavoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Martinet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Milieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mincieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pelat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Perreton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Petit Mont Cindre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Petit Verpillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Peu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pinay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Piot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Planin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plat de l'Âne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plateau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Ponant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Mareau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Port",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pré Baron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pré Jacquin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pré du Lit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Puis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Renard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Revolet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Ruisseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Ruisseau Saint-André",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Ruisseau Thoron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Soleil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Terron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Trou Rond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Télégraphe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vayen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Verdy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vernay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux-Rhône",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin la Coursière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Vernegora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Fournière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Tontonière à Sainty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin sous le Mollard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Étang Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit de la Barollière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH du Mont Ministre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse des Esselards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse du Darcet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Anneau Bleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Promenade du Clos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voie du Tacot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le sentier des Écoliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Cervettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mont Thou Express - Pt1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée des Autrichiens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée du Grand Champ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montée du Martinet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passage Charles Aznavour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passage du Vent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petit chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de la Forêt des Blaches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste de la Sarra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Lénine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Parc de Miribel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Droite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Rize",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de la Vorla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade des Colverts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade des Iles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade des Tournesols",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade du Biézin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Eugène Souchon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Jean-Pierre Criner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Rambaud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de la Jonchère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai du Canada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rond-Point de la Feyssine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Départementale 307",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Lyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Sain-Bel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Côtes d'Arey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Chemin de Fer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Albert Ferrus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Jean-Sébastien Bach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Paul Valéry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Lyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Paris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Paix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la République",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Fontaines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Soeurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Bergeron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Jean-Jacques Rousseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Compostelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Feuilly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Fondorche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Perredière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Botte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Petite Plaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Supeil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Alagneraies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Echets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Moissons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Rapaces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Bas du Crêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Bois des Places",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Joinet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Logis Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Mont Thou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des Meillers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunnel bus-piétons-vélos de la Croix-Rousse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Lyonnaise 5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Raymond Poulidor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Docteur Schweitzer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Lionel Terray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de l'Ancien Chemin de Fer de l'Est de Lyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte des Berges du Rhône",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie de la Dombes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin de Lyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin de la Petite Rivoire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin de la Planche",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

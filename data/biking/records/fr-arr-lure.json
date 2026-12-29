@@ -1,0 +1,673 @@
+{
+ "regionId": "fr-arr-lure",
+ "region": "Lure",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  47.48701,
+  6.00227,
+  48.02414,
+  6.82494
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 81 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-lure-lure",
+   "slug": "fr-arr-lure-lure",
+   "name": "Lure",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-lure-chemin-godignon",
+   "slug": "chemin-godignon",
+   "name": "Chemin Godignon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lure",
+   "parentAreaId": "fr-arr-lure-lure",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lure, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée du Voeu du 19 Mars 1789",
+   "parent": "Lure",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Bleue",
+   "parent": "Lure",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Belchamp",
+   "parent": "Lure",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Etang de la Demoiselle",
+   "parent": "Lure",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Étang de Foillot",
+   "parent": "Lure",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "parent": "Lure",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontenatte",
+   "parent": "Lure",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Malaide au Freiteux",
+   "parent": "Lure",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Passerelle",
+   "parent": "Lure",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Barranges",
+   "parent": "Lure",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Blancheries",
+   "parent": "Lure",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Breuleux",
+   "parent": "Lure",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Charrières",
+   "parent": "Lure",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Gros Buissons",
+   "parent": "Lure",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Ormes",
+   "parent": "Lure",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bouchot",
+   "parent": "Lure",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Calvaire",
+   "parent": "Lure",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cramenus",
+   "parent": "Lure",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Fin Pré",
+   "parent": "Lure",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Fort",
+   "parent": "Lure",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut du Canton",
+   "parent": "Lure",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut du Roc",
+   "parent": "Lure",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Lavoir",
+   "parent": "Lure",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Relais",
+   "parent": "Lure",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Infranchissable juin 2024 Coupe ONF",
+   "parent": "Lure",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "La Besse de Audrimont",
+   "parent": "Lure",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "La Grande Croix",
+   "parent": "Lure",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Le Mur",
+   "parent": "Lure",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Liaison Cyclable du Malsaucy",
+   "parent": "Lure",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Magdelaine",
+   "parent": "Lure",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rouge",
+   "parent": "Lure",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Église",
+   "parent": "Lure",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Fontaine Moliton",
+   "parent": "Lure",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Bois la Dame",
+   "parent": "Lure",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Champ",
+   "parent": "Lure",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Docteur Pavillard",
+   "parent": "Lure",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Hangy",
+   "parent": "Lure",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Sous Lieutenant Cadinot",
+   "parent": "Lure",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Papillons",
+   "parent": "Lure",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Martinet",
+   "parent": "Lure",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Pontcelot",
+   "parent": "Lure",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Traje Magrey",
+   "parent": "Lure",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Traje de la Libération",
+   "parent": "Lure",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "VTT oubliée",
+   "parent": "Lure",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Verqueneux",
+   "parent": "Lure",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Roncier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Combe Fleurey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Godique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bussurel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cravanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Crête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Laire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montbeliard au Bois d'Oye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Envers d'Orimont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Colonie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Ferme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grange Jacquot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pierre Nicole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l’Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Baraques au Grurupt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Beurattes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Contances",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Epenottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Essieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Forts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fées Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gardes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grattery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Morts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Savoyards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Diniou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Coteau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plain Briseux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Péchin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tacot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tremblet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin tricolore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Combe dos de Lamont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coté Est très encombré arbre et chemin défoncé juin2023",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creux des Loups",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Du Grand Grochet au Magny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Four cross",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand-Vie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Granges d'Olichamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'école est finie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coulée Verte du Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Côte Ethevenon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Mollière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Randonnée des Forts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Super Planche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Trace du Courlis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Voie du Tacot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Champs Pory",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable Pierre Virot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade Charles David",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestiere du Viel Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Fougères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Réchentreux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Envers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Presles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Fort du Parmont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Fort du Parmont Variante 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'If",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Crête de Fraine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Ducs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Gardes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Poudingues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Ravines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Ravines par les Ravins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Conservateur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des Chauselles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour de la Goutte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trace de Courlis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT Piste Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT Piste Rouge, Variante dent de requin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte des Hautes-Vosges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie du Géhard aux Faignes Noires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vtt Piste Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vtt Piste Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vtt piste verte",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

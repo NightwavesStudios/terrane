@@ -1,0 +1,411 @@
+{
+ "regionId": "fr-arr-argeles-gazost",
+ "region": "Argelès-Gazost",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  42.68464,
+  -0.32718,
+  43.16442,
+  0.17431
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 45 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-argeles-gazost-argeles-gazost",
+   "slug": "fr-arr-argeles-gazost-argeles-gazost",
+   "name": "Argelès-Gazost",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-argeles-gazost-chemin-de-bordes",
+   "slug": "chemin-de-bordes",
+   "name": "Chemin de Bordes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Argelès-Gazost",
+   "parentAreaId": "fr-arr-argeles-gazost-argeles-gazost",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Argelès-Gazost, MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-argeles-gazost-chemin-du-bois",
+   "slug": "chemin-du-bois",
+   "name": "Chemin du Bois",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Argelès-Gazost",
+   "parentAreaId": "fr-arr-argeles-gazost-argeles-gazost",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Argelès-Gazost, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Camin Deras Negras",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Camin deth Bastorrà",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Camin deth Biscarmiau",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Bernicaze",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Loucrup",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Zorberet",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Arriou",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Métairie",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Ribère",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Acacias",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Cancèras",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Cerfs",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bourdalat",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pibeste",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Tuco",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Eas",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Gez - Les Gerbes",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de Pescadou",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont romain",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Vieux-Chemin",
+   "parent": "Argelès-Gazost",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Cami de Canlugas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cami deth Buala",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cami déra Coustète",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camin deth Cap deth Bosc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Artigue-Male",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Henri IV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Vieux de Bartrès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Artigalous",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Espiaou-dessus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bayemes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Castet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Miramont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Ouzous à Sere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pouey Arabe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Tastar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Cancia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Captère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Côte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Gare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Arrous",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Berges du Gave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Mulets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vallons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Col d'Ansan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lerc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Miramont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pouey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sarrat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tanturas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit de Lalanne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cheminde Barrouquèze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crête de la Serre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gez - Le Balandrau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste forestière de Mourle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Castillou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Sources",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Peyrabibe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Pinède",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Castagnères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Monné",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du lac du Tech",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via de Tarba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Pierrefitte-Nestalas/Cauterets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte des Gaves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie dite de la Basse de Peyrouat-Debat",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
