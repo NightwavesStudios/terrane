@@ -1,0 +1,827 @@
+{
+ "regionId": "fr-arr-belfort",
+ "region": "Belfort",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  47.43332,
+  6.75624,
+  47.8251,
+  7.14336
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 92 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-belfort-belfort",
+   "slug": "fr-arr-belfort-belfort",
+   "name": "Belfort",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-belfort-chemin-godignon",
+   "slug": "chemin-godignon",
+   "name": "Chemin Godignon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belfort",
+   "parentAreaId": "fr-arr-belfort-belfort",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Belfort, MTB scale 0, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-belfort-chemin-des-roches",
+   "slug": "chemin-des-roches",
+   "name": "Chemin des Roches",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belfort",
+   "parentAreaId": "fr-arr-belfort-belfort",
+   "routes": [
+    "GTJ à VTT"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "terre_battue",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Belfort, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-belfort-kraftweg",
+   "slug": "kraftweg",
+   "name": "Kraftweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Belfort",
+   "parentAreaId": "fr-arr-belfort-belfort",
+   "routes": [
+    "Le vallon de Steinbach",
+    "Le vignoble entre Cernay et Thann",
+    "Le vignoble entre Cernay et Thann grande boucle"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Belfort, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Marie-Alphonsine Loretti",
+   "parent": "Belfort",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Centenaire de la Réhabilitation du Capitaine Alfred Dreyfus",
+   "parent": "Belfort",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Colonel Arnaud Beltrame",
+   "parent": "Belfort",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chem. du Champ des Graviers",
+   "parent": "Belfort",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Forêt Villemont",
+   "parent": "Belfort",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural",
+   "parent": "Belfort",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Belchamp",
+   "parent": "Belfort",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Brévilliers",
+   "parent": "Belfort",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Halage",
+   "parent": "Belfort",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Sert Chevalier",
+   "parent": "Belfort",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Trépoux",
+   "parent": "Belfort",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Etang Broichot",
+   "parent": "Belfort",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'École Buissonnière",
+   "parent": "Belfort",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Combe de Curti",
+   "parent": "Belfort",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Concenterie",
+   "parent": "Belfort",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontenatte",
+   "parent": "Belfort",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Justice",
+   "parent": "Belfort",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Blancheries",
+   "parent": "Belfort",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Gouttes",
+   "parent": "Belfort",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Gros Buissons",
+   "parent": "Belfort",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pointes",
+   "parent": "Belfort",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Cramenus",
+   "parent": "Belfort",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Frise de la Vie sur Terre",
+   "parent": "Belfort",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Herrenweg",
+   "parent": "Belfort",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Hohlerbodenweg",
+   "parent": "Belfort",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "IC90 - Itinéraire cylable de la Largue",
+   "parent": "Belfort",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ifissgasse",
+   "parent": "Belfort",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Infranchissable juin 2024 Coupe ONF",
+   "parent": "Belfort",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Le Mur",
+   "parent": "Belfort",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Le Petit Chemin",
+   "parent": "Belfort",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle François Mitterrand",
+   "parent": "Belfort",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Léon Gambetta",
+   "parent": "Belfort",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont des Soupirs",
+   "parent": "Belfort",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Général de Gaulle",
+   "parent": "Belfort",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade Charles de Gaulle",
+   "parent": "Belfort",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade des Remparts",
+   "parent": "Belfort",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Renschelweg",
+   "parent": "Belfort",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Fennematt",
+   "parent": "Belfort",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Cravanche",
+   "parent": "Belfort",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Seloncourt",
+   "parent": "Belfort",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Adenaise",
+   "parent": "Belfort",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Église",
+   "parent": "Belfort",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Croix",
+   "parent": "Belfort",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Forêt",
+   "parent": "Belfort",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Vergers",
+   "parent": "Belfort",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Bois la Dame",
+   "parent": "Belfort",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Canal",
+   "parent": "Belfort",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Réservoir",
+   "parent": "Belfort",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Sous Lieutenant Cadinot",
+   "parent": "Belfort",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Bertrand Dantung",
+   "parent": "Belfort",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "VTT",
+   "parent": "Belfort",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "VTT oubliée",
+   "parent": "Belfort",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Zuhrenpfad",
+   "parent": "Belfort",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Altkirch Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Amselkopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Roncier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Baumann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Godique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Le Pré le Loup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Marcel Tassion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Amont l'Eau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Blanchard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Buchfeld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bussurel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cravanche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montbeliard au Bois d'Oye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Cosme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Combe Charbon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine des Champs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Forêt de Vuillemont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Petite Milandre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Traque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Abeilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Champs Lemme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Combottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Forts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Fouats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Gobes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Jonchères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bois Payen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Buchberg Bas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Fort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grammont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Kochswald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Montori",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pierrot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pâquis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Reval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Rothenbrand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sattelboden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sudel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tremblet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier Eselpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier Kaschelbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier Kohlerberg-Haut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier du Hochburg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier du Hundsruck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier du Kaltenbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier du Kohlerberg-Bas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier du Krast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier du Niederwyhl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin tricolore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EV6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gatterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grasweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hirsackerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Coulée Verte du Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Randonnée des Forts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Super Planche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lenzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Berges de la Doller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison Cyclable François Mitterrand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison Cyclable du Malsaucy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liaison Cyclable du Martinet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morschmattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niederer Kirchbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Schwertzer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Kirchbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Offemont-Roppe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable de la Largue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rangenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestiere du Viel Étang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Fougères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Fayé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière des Weierlés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière du Roi de Rome",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Montaigne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Grands Champs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Découverte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier d'Accès au Vieux Château",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Roselière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sooderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tranchée des Bêtes Noires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT - S-line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "VTT Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vtt piste verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldweg, z.T. historisch (Eisenbahnlinie)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zuhrenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

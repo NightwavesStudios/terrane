@@ -1,0 +1,658 @@
+{
+ "regionId": "fr-arr-montmorillon",
+ "region": "Montmorillon",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  46.04826,
+  0.10761,
+  46.72933,
+  1.21322
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 37 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-montmorillon-montmorillon",
+   "slug": "fr-arr-montmorillon-montmorillon",
+   "name": "Montmorillon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-montmorillon-ligne-de-saint-benoit-au-blanc",
+   "slug": "ligne-de-saint-benoit-au-blanc",
+   "name": "Ligne de Saint-Benoît au Blanc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Montmorillon",
+   "parentAreaId": "fr-arr-montmorillon-montmorillon",
+   "routes": [
+    "Voie Verte des Vallées"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 20.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Montmorillon, difficulty not published, 20.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-montmorillon-voie-verte",
+   "slug": "voie-verte",
+   "name": "Voie Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Montmorillon",
+   "parentAreaId": "fr-arr-montmorillon-montmorillon",
+   "routes": [
+    "Voie Verte des Vallées"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 9.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Montmorillon, difficulty not published, 9.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Mathilde Bonnin",
+   "parent": "Montmorillon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Gannerie",
+   "parent": "Montmorillon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la République",
+   "parent": "Montmorillon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Amoureux",
+   "parent": "Montmorillon",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Capucines",
+   "parent": "Montmorillon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Hirondelles",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Poiranges",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Puits",
+   "parent": "Montmorillon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Sapins",
+   "parent": "Montmorillon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Églantines",
+   "parent": "Montmorillon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Brun",
+   "parent": "Montmorillon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural de la D950 aux Loges",
+   "parent": "Montmorillon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Rural de la Prairie d'Ingrandes à la D951",
+   "parent": "Montmorillon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Embarcadère Sud Îlot Tison",
+   "parent": "Montmorillon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Boutauderie",
+   "parent": "Montmorillon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Brouette du Vinaigrier",
+   "parent": "Montmorillon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Lande",
+   "parent": "Montmorillon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Crêtes",
+   "parent": "Montmorillon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Deux Croix au Bourg",
+   "parent": "Montmorillon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Oreillères",
+   "parent": "Montmorillon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Pépinières",
+   "parent": "Montmorillon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des ’Églantiers",
+   "parent": "Montmorillon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Domaine",
+   "parent": "Montmorillon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin Neuf",
+   "parent": "Montmorillon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pigeonnier",
+   "parent": "Montmorillon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pré aux Dames",
+   "parent": "Montmorillon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin vers Marigny",
+   "parent": "Montmorillon",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Lisette",
+   "parent": "Montmorillon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Saint-Michel",
+   "parent": "Montmorillon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Grand Paradis",
+   "parent": "Montmorillon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "La Venelle",
+   "parent": "Montmorillon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lairaut",
+   "parent": "Montmorillon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Passage des Noisetiers",
+   "parent": "Montmorillon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passage du Feuvet",
+   "parent": "Montmorillon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Fradet",
+   "parent": "Montmorillon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de l'Îlot Tison",
+   "parent": "Montmorillon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Place de Montbernage",
+   "parent": "Montmorillon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Place du Champ Lambert",
+   "parent": "Montmorillon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Alexandre Tansman",
+   "parent": "Montmorillon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Francis Jourdain",
+   "parent": "Montmorillon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Saint-Sernin",
+   "parent": "Montmorillon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Théroigne de Méricourt",
+   "parent": "Montmorillon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Cerisaie",
+   "parent": "Montmorillon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Gartempe",
+   "parent": "Montmorillon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Haie Bocagère",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Touraine",
+   "parent": "Montmorillon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Ajassons",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Grillons",
+   "parent": "Montmorillon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Groseillers",
+   "parent": "Montmorillon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Minimes",
+   "parent": "Montmorillon",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Mésanges",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Noisetiers",
+   "parent": "Montmorillon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Pierrières",
+   "parent": "Montmorillon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Pommiers",
+   "parent": "Montmorillon",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Breuil Mingot",
+   "parent": "Montmorillon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Château",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Clos des Cavaliers",
+   "parent": "Montmorillon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Terrier des Violettes",
+   "parent": "Montmorillon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue d’Aunis",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Forge",
+   "parent": "Montmorillon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Roche",
+   "parent": "Montmorillon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Chènevières",
+   "parent": "Montmorillon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Marché",
+   "parent": "Montmorillon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Résidence Tutéla",
+   "parent": "Montmorillon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier d'Yversay",
+   "parent": "Montmorillon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Vers La Bussière",
+   "parent": "Montmorillon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc de Saint-Benoît",
+   "parent": "Montmorillon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte CHU de Poitiers - Mignaloux",
+   "parent": "Montmorillon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne Voie Ferrée de Lussac-les-Châteaux à Saint-Saviol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée de Poitiers à Lavausseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arboretum de Neuville-de-Poitou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Berdy 2 > Le Saulais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Berdy > Le Saulais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural d'Ingrandes à Concremiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Chaumont à Poitiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural des Pépinières à l’Orbras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coupé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fontaine-le-Comte à Poitiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Poitiers à Mignaloux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Salvert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sigon à Migné",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Garde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Ilettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Meuniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Roches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vallées Neuves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Carquois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Champ de la Caille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Sémaphore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin romain de Poitiers à Ligugé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Moulin à Smarves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural n°52 dit Chemin Vignaud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit des Besacières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gardour n° 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Vigne Aux Moines 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Vigne Aux Moines 7 - De Grottes En Châteaux 12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne de Port-de-Piles à Argenton-sur-Creuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Haute Lande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Planètes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de la Ferrandiere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Vélo Chamberland V94",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

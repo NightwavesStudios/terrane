@@ -1,0 +1,918 @@
+{
+ "regionId": "fr-arr-antony",
+ "region": "Antony",
+ "country": "France",
+ "trails": [
+  {
+   "id": "fr-arr-antony-parcours-sportif",
+   "slug": "parcours-sportif-fr-arr-antony",
+   "name": "Parcours Sportif",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Antony",
+   "parentAreaId": "fr-arr-antony-antony",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Antony, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm",
+   "regionId": "fr-arr-antony",
+   "region": "Antony",
+   "country": "France",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 2.22807,
+    "lat": 48.79888
+   },
+   "geometryFile": "fr-arr-antony.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "fr-arr-antony-antony",
+   "slug": "fr-arr-antony-antony",
+   "name": "Antony",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "fr-arr-antony",
+   "region": "Antony",
+   "country": "France"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Allée Ascoli Piceno",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.08,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée Circulaire",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.29,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée Colbert",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.29,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée François Peatrik",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.14,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de Biarritz",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.24,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de Bordeaux",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.2,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de Draguignan",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de Marathon",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de Monthléry",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.29,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de Nancy",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.19,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de la Faisanderie",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.09,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée de la Patte d'Oie",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.17,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée des Quatre Vents",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.25,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée du Bassin de l'Église",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée du Bel Orme",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.25,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée du Roussillon",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée du Tir",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.12,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée du Trésor",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.15,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Avenue Jean Jaurès",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Avenue Morane Saulnier",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.05,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Avenue de Villacoublay",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.17,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Avenue de l'Octogone",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Boulevard Louise Michel",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.24,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Chemin de la Garenne",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Chemin de la Malmaison",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.12,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Chemin des Carriers",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.26,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Chemin des Gardes",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.32,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Chemin des Hauts Graviers",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.07,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Chemin des Rinsolles",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.34,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Coulée Verte des Godets",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.33,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Parvis des Lumières",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.09,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Passerelle du Petit-Clamart à Villacoublay",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.08,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Petit Chemin de la Marinière",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.04,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Place des Cinq Cèdres",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.05,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Promenade des Violettes",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.14,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Quai de la Bataille de Stalingrad",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.21,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route Brigitte",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.16,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route Cavalière Tronchet",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route Forestière des Faisans",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.33,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de Bièvres",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.09,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de Chevreuse",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.12,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de Crouy",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.06,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de Villebon à Villacoublay",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de l'Abbaye",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.23,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de l'Orangerie",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route de la Princesse",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.16,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Route des Muguets",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.24,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Rue Brignole Galliera",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.26,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Rue de Valmy",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Rue du Petit Clamart",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.16,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentier Crèvecœur",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.1,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentier Louis Blanc",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentier de Paris",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.07,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sentier de Paron",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Square de Belfort",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.07,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Voie Verte",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Véloscénie (La Coulée Verte)",
+   "region": "Antony",
+   "parentArea": "Antony",
+   "lengthKm": 0.24,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Allée des Corbeaux",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Aqueduc de la Vanne",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Avenue de Verdun",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Avenue du Général de Gaulle",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Cavalière de la Plaine",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Cavalière du Fond de Bel-Ebat",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Cavalière du Réservoir",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Cavalière du Trou aux Loups",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Chemin de Verrières",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Chemin des Martyrs de la Résistance",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Chemin des Pins",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Chemin des Violettes",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Chemin du Parc",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Coulée Verte du Paradis",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "La Coulée Verte",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "La Grande Allée",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Perspective Hanovre Grenouillère",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Perspective Hanovre Pintades",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Piste Cavalière du Trou Aux Loups",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route Forestière de la Corneille",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route aux Vaches",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route d'Amblainvilliers",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de Lionne",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de Saint-Leu",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de Saint-Martin",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de l'Étang de Trivaux",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Boursidière",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Châtaigneraie",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Fontaine aux Lynx",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Genetrière",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Grande Ceinture",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Porte de Fleury",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route de la Sygrie",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Route du Carré aux Pièges",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Rue des Blains",
+   "region": "Antony",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

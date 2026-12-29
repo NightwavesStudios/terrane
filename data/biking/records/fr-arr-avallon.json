@@ -1,0 +1,585 @@
+{
+ "regionId": "fr-arr-avallon",
+ "region": "Avallon",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  47.31035,
+  3.57524,
+  48.00178,
+  4.3403
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 63 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-avallon-avallon",
+   "slug": "fr-arr-avallon-avallon",
+   "name": "Avallon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-avallon-chemin-du-val-du-bois",
+   "slug": "chemin-du-val-du-bois",
+   "name": "Chemin du Val du Bois",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Avallon",
+   "parentAreaId": "fr-arr-avallon-avallon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "10",
+    "values": [
+     "0",
+     "10"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Avallon, MTB scale 10, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-avallon-la-coulee-verte",
+   "slug": "la-coulee-verte",
+   "name": "La Coulée Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Avallon",
+   "parentAreaId": "fr-arr-avallon-avallon",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Avallon, difficulty not published, 2.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée George Sand",
+   "parent": "Avallon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Corroy",
+   "parent": "Avallon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Cry",
+   "parent": "Avallon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Dessus Vauviat",
+   "parent": "Avallon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fougère",
+   "parent": "Avallon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Noguet a Champ d'Ormont",
+   "parent": "Avallon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Valfy à Champ d'Ormont",
+   "parent": "Avallon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Vézelay à Foissy",
+   "parent": "Avallon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Envers du Crieux",
+   "parent": "Avallon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Maison-Eclusière",
+   "parent": "Avallon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fourches aux Rotures",
+   "parent": "Avallon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Naouets",
+   "parent": "Avallon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Niquets",
+   "parent": "Avallon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Plantes",
+   "parent": "Avallon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bas de Dagonnet",
+   "parent": "Avallon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Champ de la Dame",
+   "parent": "Avallon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Halage",
+   "parent": "Avallon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut de Nogent",
+   "parent": "Avallon",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin Montgaudier",
+   "parent": "Avallon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Poirier",
+   "parent": "Avallon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Terriau",
+   "parent": "Avallon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du haut de Dagonnet",
+   "parent": "Avallon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin entre les Deux Voies Romaines",
+   "parent": "Avallon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Lacet du Bel Air",
+   "parent": "Avallon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de Preuilly",
+   "parent": "Avallon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Crot de la Foudre",
+   "parent": "Avallon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Petit Chemin de Villon",
+   "parent": "Avallon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Place du 13 Mai 1944",
+   "parent": "Avallon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Gade",
+   "parent": "Avallon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont routier sur l'écluse 104 du versant Yonne",
+   "parent": "Avallon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Neuve",
+   "parent": "Avallon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Étang",
+   "parent": "Avallon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pont",
+   "parent": "Avallon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Val",
+   "parent": "Avallon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Fossés",
+   "parent": "Avallon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Rempart",
+   "parent": "Avallon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Messe",
+   "parent": "Avallon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Lavoir",
+   "parent": "Avallon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien Chemin de Maulnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Montaigne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beauvoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beurrier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chante-Merle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Courcelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Crottefou à Marigny-l'Église",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cruzy-le-Châtel à Gland",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Dodet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Foissy à Vézelay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Frébourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Molesme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Nogent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Germain-des-Champs à Vaupitre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Val de Laigne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Valfy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de halage - Véloroute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grande Côte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Mordre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Noue des Pernets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Vigne Berthelin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la cave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la loge aux loups",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Beulats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Bruyères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chalames",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chapouteaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Crecots Guillots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Eaux Bues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Foins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Lochères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Petites Chaumes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Prés Cannet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Queudres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bochot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Chalaux au Meix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Champ Pendu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Crot de la Foudre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gourd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Pougin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Meix à Ruissotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Frambeaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Masson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val d'Ormont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val de Beauvoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit VTT-FFC n°08",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goulot Fourcher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Chemin de Noyers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nouveau Chemin du Bois des Brûlés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petit Chemin de Panfol à Ricey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Botanique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière de la Jonction",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière de la Réserve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommière du Pavillon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tour du Lac de Saint-Agnan (Partie Nord)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallée de Guette Soleil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte du Canal du Nivernais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie douce de Nangis à Quenne",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
