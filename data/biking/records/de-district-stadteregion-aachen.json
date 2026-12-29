@@ -1,0 +1,1382 @@
+{
+ "regionId": "de-district-stadteregion-aachen",
+ "region": "Städteregion Aachen",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.49437,
+  5.97486,
+  50.95013,
+  6.4197
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 105 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-stadteregion-aachen-stadteregion-aachen",
+   "slug": "de-district-stadteregion-aachen-stadteregion-aachen",
+   "name": "Städteregion Aachen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-stadteregion-aachen-muhlenweg",
+   "slug": "muhlenweg",
+   "name": "Mühlenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Städteregion Aachen",
+   "parentAreaId": "de-district-stadteregion-aachen-stadteregion-aachen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "earth",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Städteregion Aachen, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-stadteregion-aachen-ruruferweg",
+   "slug": "ruruferweg",
+   "name": "Ruruferweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Städteregion Aachen",
+   "parentAreaId": "de-district-stadteregion-aachen-stadteregion-aachen",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Städteregion Aachen, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aachener Pfad",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Akazienstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Akerweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Dürener Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Steinweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Am Alten Kloster",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Am Alten Wasserwerk",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Am Berg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Am Erlenbruch",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Am Fliederbusch",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Am Fuchstal",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Am Guten Hirten",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hammerwerk",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Am Schiefen Eck",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Am Wisselsbach",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am alten Sportplatz",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Amstelbachbrücke",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "An der Rast",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "An der alten Waggonfabrik",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "An der alten Ziegelei",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bergerstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bikepark Flowtrail",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bikepark Freeride",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bikepark Jecker Jupp",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Birkenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Borsigstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Brauereistraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Breiterscheid",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Brunnenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Brücke am Hasenwinkel",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Burgstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bölschebich",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Dinkermichsweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Dürener Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "E.K. 2000 Pad",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Eckertweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Edith-Stein-Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Eichheckstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ellerchen",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ellerhofweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Entenpfuhler Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Erkensruhr",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Eschweilerstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Eurode-Park",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Fasanenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Fazichroett",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Fingert",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Fitnesspfad",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Fuchshecker Hof",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Fuchsloch",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Gallierstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Gansweid",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Gartenstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gassendresch",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Gelber Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Genossenschaftsweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Georgsweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Gracht",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Grosse Erf",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Grüner Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hamicher Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Hanbrucher Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hander Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Heerlener Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Heidweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Heinrich-Mußmann-Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hengstbrüchelchen",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Herrenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Hirzenrott",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hohlweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Holunderweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Huthmacherhof",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Höhenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ichenberg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Im Broichtal",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Im Steinfeld",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Jacques-Königstein-Promenade",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Jülicher Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Kaiser Allee",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kallbachstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Kastanienallee",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Killewittchen",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Kleinhardt",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Krautmühlenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzfelder Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Käuzchenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Landoltweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lange Patt",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Langendorfer Hof",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Langgasse",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Lintertweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Luise-Hensel-Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lutterbach",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Maarfeld",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Mariabrunnstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Matthiasweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Menzeraths Fahrt",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Michaelis Rundweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Mittelweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Neumarker Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Oelmühlens Gasse",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Oper Heed (Auf der Heide)",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Panoramaweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Patternhof",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Petershof",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Pfarrer-Krings-Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Quellenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rasostraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Reichensteiner Viadukt - Vennbahn (RAVeL Route 48)",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Reichensteiner Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Reutershagweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rindsbergweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ritzerfelder Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rottele Jaaß",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rundweg Weidenbachtal",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rurwiesenstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Salmanusstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Scheleberg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Schilderstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Schloßstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Schomet",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Seilgraben",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Siemensstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Simonsbrander Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Stoltenhoffstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Südweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Unkenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Von-Bongart-Straße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Waldstraße",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Wegscheider Pfad",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Weidenhövel",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Weidenweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Weimers Jaas",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Weißenbergweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Wierigspfad",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesental",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Wolfsweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Würselener Weg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Panoramaweg",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Scheidmühle",
+   "parent": "Städteregion Aachen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Adamsmühle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Bahndamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Heidberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Kiesschacht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Rurdamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Augustinerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benno-Levy-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bienenlehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bikepark Simonsflow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boltesch Kuhl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brombeereck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burgbergschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buschpfädchen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Büfferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadly Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dornbruchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dreitälerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dresbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Driesch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eduard-Kaczmarek-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elchenrather Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fackelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fingerts Jaas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freiwalder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fürtgesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gertrudisstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Großstück",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardtstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hasselbachgraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heppenböschel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hermann-Löns-Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herzogenrather Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heyder Feldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hindenburgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hundforter Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hülsenbergstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hürtgenhack Bikepark Downhill Rot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Igelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Städtchen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägersweiler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägersweiler Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jönstech Jaß",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "K(n)allfahrt Bikepark DH schwarz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaisersweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalltal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kierstraß",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchhardtstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kolmonderbosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Komericher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzertal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Krufslochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langscheider Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne 24 A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maischlackweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mameliser Mühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mariahof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merlepützweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Molenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulartshütter Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nievelsteiner Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Noppenberger Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Om Jellert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pastorenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Philippionsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pittere Päddschen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Püttchental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RAVeL L48 - Vennbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ritscheider Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rollbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rote Kreuz Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rothe Kreuz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rurauenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rurauenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römergasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüst",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmugglerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schrauffweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schroiffweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schroufer Damm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sebastianusweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Septfontainesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stachelkreuzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadionweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uersfelder Fußpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valkerhofstadt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vennbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vennbahnweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Venngasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldkehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg Vichttaler Eisenwerke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weg 65",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidenbachtal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wernair Bikepark Freeride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilhelm-Pitz-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woffelsbacher Kirchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wormoever",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zwei-Schlösser-Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zweifaller Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "op er Diejelsheck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "op er Jongeheck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Öm de Kihr",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
