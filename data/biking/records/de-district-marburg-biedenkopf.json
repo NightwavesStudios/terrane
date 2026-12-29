@@ -1,0 +1,630 @@
+{
+ "regionId": "de-district-marburg-biedenkopf",
+ "region": "Marburg-Biedenkopf",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.67377,
+  8.35463,
+  50.99671,
+  9.15159
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 41 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-marburg-biedenkopf-marburg-biedenkopf",
+   "slug": "de-district-marburg-biedenkopf-marburg-biedenkopf",
+   "name": "Marburg-Biedenkopf",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-marburg-biedenkopf-talstra-e",
+   "slug": "talstra-e",
+   "name": "Talstraße",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marburg-Biedenkopf",
+   "parentAreaId": "de-district-marburg-biedenkopf-marburg-biedenkopf",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Marburg-Biedenkopf, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-marburg-biedenkopf-waldstra-e",
+   "slug": "waldstra-e",
+   "name": "Waldstraße",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marburg-Biedenkopf",
+   "parentAreaId": "de-district-marburg-biedenkopf-marburg-biedenkopf",
+   "routes": [
+    "RSC Grünberg - CTF Permanente (Crosscountry TourenFahrt)"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Marburg-Biedenkopf, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ahornweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Am Festplatz",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hexenturm",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hohen Rain",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Am Steinbachsgraben",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Am Steines",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "An der Steinsmühle",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Au-Brücke",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bachgrundstraße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnhofstraße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Bei der Hirsenmühle",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Beinbruch Trail",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Buschhorn",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Daniel-und-Adam-Wagner-Brücke",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Dreckwegelchen",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Elisabeth-Blochmann-Platz",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Eulenweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Fuchsbau",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gartenweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Gut Plausdorf",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hermann-Cohen-Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Hermann-Löns-Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hirsefeldsteg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Hofstatt",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Hünstein Trail 1a",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Hünstein Trail 1b",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Hünstein Trail 2",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hünstein Trail 3b",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hünstein Trail 4",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Im Grund",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Inge-Buchheim-Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Jägertunnel",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Kaffweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Karlsbader Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Konrad-Baier-Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Löchels Gäßchen",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lücke",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "MTB 0",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Mardorfer Brücke",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Marie-Luise-Hensel-Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Marktgasse",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Maximilian-Kolbe-Straße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Niederrheinische Straße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Parkplatz-Trail",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Paul-Ehrlich-Weg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pirschpfad",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rollwiesenweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sandweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Scheldetalbahn",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Schützenstraße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Steinweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Switchback",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Teufelsbrücke",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Triebweg",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Uferstraße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Bienhecke",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Webersgäßchen",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Weimarer Straße",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Windgasse",
+   "parent": "Marburg-Biedenkopf",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Aartalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Niederkleiner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Schneeberger Landstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Hohlen Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ameisenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "An den Plänchen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bendorfer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berg- und Talweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blätterwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dükerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichenhardswand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldhuterhof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fledermausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail Bad Endbach Abfahrt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail Bad Endbach Fußweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gerhard-Zimmermann-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hellway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohe Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hünstein Trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hünstein Trail 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchenstumpfschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mansaley-Kobba-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlere Hauptschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nödelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pauschenberger Mühle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg Obere Edertalbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sézanne-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teichwiesengraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trojedamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vockeroth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weisser Stein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Werner-Karry-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wernersberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wild-Donkey",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

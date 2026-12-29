@@ -1,0 +1,952 @@
+{
+ "regionId": "de-district-vogelsbergkreis",
+ "region": "Vogelsbergkreis",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.38547,
+  8.90453,
+  50.83665,
+  9.65002
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 81 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-vogelsbergkreis-vogelsbergkreis",
+   "slug": "de-district-vogelsbergkreis-vogelsbergkreis",
+   "name": "Vogelsbergkreis",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-vogelsbergkreis-alte-frankfurter-stra-e",
+   "slug": "alte-frankfurter-stra-e",
+   "name": "Alte Frankfurter Straße",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vogelsbergkreis",
+   "parentAreaId": "de-district-vogelsbergkreis-vogelsbergkreis",
+   "routes": [
+    "Fuchs-Trail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Vogelsbergkreis, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-vogelsbergkreis-roter-weg",
+   "slug": "roter-weg",
+   "name": "Roter Weg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Vogelsbergkreis",
+   "parentAreaId": "de-district-vogelsbergkreis-vogelsbergkreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Vogelsbergkreis, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Agnes-Miegel-Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ahlmüllersweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Am Blankenauer",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Am Eselspfad",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Am Gerätehaus",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hallegraben",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hexenturm",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hohen Rain",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Am Karlshof",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Am Leuchtfaß",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Am Steinbachsgraben",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Am Steines",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Am Teichweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Am Weißen Berg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "An der Horloff",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "An der Steinsmühle",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Au-Brücke",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnhofstraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Berlinerweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Birkenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Borngasse",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Buschhorn",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Caprivastraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Drei-Linden-Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Drosselweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Dörrenbergweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Dürerstraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Engelshäuser Berg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Entenstallweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Eulenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Finkenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Fleckenbergsweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Gebrüder-Grimm-Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Geilshäuser Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gerbergasse",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Glashüttenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Grünes Meer",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gut Plausdorf",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Harlingsweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Heegweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hermann-Löns-Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hermannsdamm",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Hinter der Mauer",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hoherodskopfsteig",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Im Trieschgarten",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "In der Au",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jahnstraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Jahnweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Karlsbader Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Kefenröder Straße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Klostermauerweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Langgasse",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Laubacher-Wald-Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mardorfer Brücke",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Maximilian-Kolbe-Straße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Nelkenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Niederrheinische Straße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Oberer Pirschweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Oma Karin Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Opa Willy Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Oskar-Schlemmer-Straße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Otto-Hahn-Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pirschpfad",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rembrandtweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Riedweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rote Brücke",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rudingshainer Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Römheldstraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rückertstraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Schaubstraße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schlehenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Schmelzweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Schnepfenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Schottener Straße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Schwarze Ellergasse",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sielweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Steeggasse",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Steinheimer Weg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Stien",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Struthweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Waldhessen R18",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Weiherswiesenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Weimarer Straße",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesenweg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Wohnpark Gullringen",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Zu den Kronwiesen",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Hoppenberg",
+   "parent": "Vogelsbergkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Alsfelder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Niederkleiner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Bahndamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter-Abhängungsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Altenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Silbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Amtspfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auf dem Brückenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Basaltfelsen MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berg- und Talweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Betzenröder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisser-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breungeshainer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärenstrauchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drei Schneidenweg rot und blau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dunkelshohlsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Espighütte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fliedeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frankfurter Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchstrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gieselradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greifenhainer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Große-Wann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grünberger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haberkornstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hartmüller Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hebloser Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hedtwigsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heidstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Helpershainer-Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hirschtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Marglberstrauch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karlshof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kemmeteweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchenstumpfschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleine Wann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knechtbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuhrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Köllenbergschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lange Hohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lehnheimer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lingelbacher Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ludwigsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mathilden Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Melwiese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlere Hauptschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nieder-Ohmer-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberseener Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberwaldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ojenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ostroute Nieder-Moos nach Ober-Moos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pflanzgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planetenpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promilleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainröder Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redern Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rennwiese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringelshäuser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossbacher Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rübsamenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schuhgrundsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schöffenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spiralweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stangenröder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sängerberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teichschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teufelskaute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tiergartenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tümmelbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulfaer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldlehrpfad Bollheide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westroute Nieder-Moos nach Ober-Moos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfsbrunnenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Schönen Stein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Tiergärtner Teich",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

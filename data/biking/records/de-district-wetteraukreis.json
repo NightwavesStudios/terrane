@@ -1,0 +1,2033 @@
+{
+ "regionId": "de-district-wetteraukreis",
+ "region": "Wetteraukreis",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.16192,
+  8.51414,
+  50.50014,
+  9.29045
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 204 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-wetteraukreis-wetteraukreis",
+   "slug": "de-district-wetteraukreis-wetteraukreis",
+   "name": "Wetteraukreis",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-wetteraukreis-brunnenweg",
+   "slug": "brunnenweg",
+   "name": "Brunnenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wetteraukreis",
+   "parentAreaId": "de-district-wetteraukreis-wetteraukreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Wetteraukreis, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-wetteraukreis-elisabethenschneise",
+   "slug": "elisabethenschneise",
+   "name": "Elisabethenschneise",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wetteraukreis",
+   "parentAreaId": "de-district-wetteraukreis-wetteraukreis",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wetteraukreis, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-wetteraukreis-kohlerpfad",
+   "slug": "kohlerpfad",
+   "name": "Köhlerpfad",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wetteraukreis",
+   "parentAreaId": "de-district-wetteraukreis-wetteraukreis",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wetteraukreis, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Adam-Heinstadt-Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Adenauerallee",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allendörfer Passage",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Kleinbahnweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Am Heuchelbach",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Am Homburger Waldfriedhof",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Am Leihgraben",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Am Markstein",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am Rauchweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Am Schlittenberg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Am Seegrasen",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Am Zipfen",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ammernweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "An der Alten Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "An der Billwiese",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "An der Horloff",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "An der Kinzig",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Antoniusweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Arbeiterweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Arrabinpfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Asternweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Auf der Hub",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Auf der Mauer",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnhofsweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Berliner Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Birkenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bommersheimer Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Bornwiesenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Brandenburger Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Brückenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenhain",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Butzbach-Licher Eisenbahn",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Butzbacher Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Bärengrubenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Carl-Brod-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Cézanneweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Diebacher Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Dienheimer Pfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Distelstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Düllweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Dürichweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Edith-Stein-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Eichenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Erlenbachbrücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Erlenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Eschenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Felsenweg/Panoramaweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Fichtenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Flutgraben",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Forsthausstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Forstmeister-Valentin-Pfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Frankenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Friedrich-Stoltze-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Fuchslöcherweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Furthweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Fußgängerbrücke über die Horloff",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gemaa Gass",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Georg-Bauschmann-Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Gerbergasse",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gerhart-Hauptmann-Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gladiolenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Goldaper Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzhöfe",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Grüne Schneise",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Grüner Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gässchen",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Haardweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Haderweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Haingraben",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hans Engelfried Brücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hasenkopfweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Heinrich-Jacobi-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Heinrich-Nöll-Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Heinz-Erich-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Heinz-Herbert-Karry-Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Herrngartenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hessenring",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Hinterm Hain",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Homburger Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hunburgstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Höfer Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Im Gängelchen",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Im Kleinen Feld",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Im Klingenfeld",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Im Salzgrund",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Im Trieschgarten",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "In den Braumannswiesen",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "In der Wolfskaute",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ingrid-Meybohm-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Irisweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Jahnstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Jahnweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Johann-Philipp-Hinkel-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kanalstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kaskadenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kastanienweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Kefenröder Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Kiefernweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchgasse",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchplatz",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchplatz-Passage",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Kirdorfer Allee",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kleinbahnweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Krachbaumgasse",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Krebsmühlenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Krokusweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Kätcheslachweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Köpperner Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Landgrafenbrücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Langenselbolder Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Lärchenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Maibacher Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Margarethenstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Narzissenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Nassauer Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Nelkenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Römerhofstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Oberer Pirschweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Obstlehrpfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ortsstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Pfad durch Brombeergestüpp",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pfarrgäßchen",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Philipp-Marx-Pfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Philipp-Reis-Passage",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pijnackerweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Promenadenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rathausplatz",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Riedhalsstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Robert-Blum-Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Robert-Gernhardt-Brücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Robert-Sterl-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenkranzheckenbrücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenkranzheckenweg",
+   "parent": "lcn",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rote Brücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Roßkopfweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rundfahrt",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Römerhöfe",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Röte",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Schmerbacher Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Schottener Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Schulsteg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Schwarzer Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Schweigepfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Schützenhofsteg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Steinheimer Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Stien",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Stoltzestraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Säugassebrücke",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tabernaemontanus-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Tannenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tempelhofer Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Torgauer Straße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Trajansweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Triftweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Tullinger Höhenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Töpferweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Ulmenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Brendelstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Burggasse",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Maßbornweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Unterführung A5",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Unterführung Regionalbahn",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Viktoriaweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Vogelschutzpfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Waldteich-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Wehrheimer Bahn",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Weidengasse",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Weidenweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Willi-Maaß-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Wächtersgasse",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Zacharias-Rosbach-Weg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Zeppelinstraße",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ziegelofenpfad",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Zolloch",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Möhrenbach",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Bornfloßquelle",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Burg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Über dem Gäßchesweg",
+   "parent": "Wetteraukreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Agrar-Kultur-Achse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Frankfurter Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Riedbergstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Stellweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Usinger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter-Abhängungsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altkönigstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Homburger Berg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Menhir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Ringgraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Seefeld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Stocker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Tröppelborn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Amtspfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "An den Satteläckern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anemonenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auf der Steinern Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Außerhalb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baumgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beienheimer Höhe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bettenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisser-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dachsbau-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Der Viehtrieb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Der gräsichte Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dornheckenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drei Schneidenweg rot und blau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dreibornruthenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Einsiedelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Entroncamento-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ernst-Ludwig-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eselsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fauerbacher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldcheshohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ferngartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forbach-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forbach-Weg (Wiesental)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friedberger-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galgenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gebrannter Kopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geroldspfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gickelsburg Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grenzschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grimmelschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Große-Wann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grunderwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Görbelheimer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hainbuchenallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hans-Stephan-Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardbäumchesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauptweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hausener Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heuchelheimer Hohlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoffmannsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohe Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohemark",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hünerbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Kirschgrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Noll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In den Möhrenwiesen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Alten Wiese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Issel-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jagdhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jakob-Lengfelder-Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jenny-Baumstark-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johannesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaiserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalbacher Niddapfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalbacher Stadtpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalbacher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karbener Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karber Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kehlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kellerbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keltenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleine Wann",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kneibengraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuhkopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurze Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "König-Wilhelms-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lang-Gönser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lange Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lattwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochmühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lohweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ludwigsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Löschteich-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Trail Winterstein Handkääs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magreglioweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maibacher Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mariannenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mathesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mathilden Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mathkreuzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Metzgerpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mörler Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlbachskopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Müllerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münsterer Hohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münsterer Hohl Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nach dem Sahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neumühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nicolaiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niddaradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nieder-Erlenbacher-Grenzschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober-Wöllstädter-Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Hangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Maßbornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Rotlaufweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oppershofener Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pelagiuspfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pionierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planetenpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promilleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R6, Usatalradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedmühle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringelshäuser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosenkranzheckenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotkehlchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotlauf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumpfschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römerstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saalburgschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saustiegschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schieberweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schleifwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schnepfenkopf Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schöne Aussicht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seedammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seulberger Grenzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silberwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Solmsbach-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Springerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "St.-Elisabeth-Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinbruchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinerne Gasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steiniger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stellweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Storchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teichschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telegraphenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thomasweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tiergartenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trimmpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulfaer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Goldgrubenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Hangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterster Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Usatalradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Usinger Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verlauf Limes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voitweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldhohlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wartweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wasenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weberpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weedstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wehrheimer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidmühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weinbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weingartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weingärtenanlage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weinstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weiße Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weiße steinige Hohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wertshäuser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiesengasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilhelm-Schiebel-Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winkelschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfsbrunnenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zu den Schreiergärten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Kerlesgrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Schönen Stein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Taubenzehnten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zur Kläranlage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zur Weinstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zwanzig Morgen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "mittlerer Hangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "zu den Römerhöfen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "zur Steinfurther Hauptstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "zur Steinfurther Rosen-Union",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äppelwoiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

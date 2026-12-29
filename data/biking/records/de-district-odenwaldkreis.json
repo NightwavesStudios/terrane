@@ -1,0 +1,937 @@
+{
+ "regionId": "de-district-odenwaldkreis",
+ "region": "Odenwaldkreis",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  49.47064,
+  8.78445,
+  49.85571,
+  9.15081
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 110 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-odenwaldkreis-odenwaldkreis",
+   "slug": "de-district-odenwaldkreis-odenwaldkreis",
+   "name": "Odenwaldkreis",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-odenwaldkreis-itterberg-hauptweg",
+   "slug": "itterberg-hauptweg",
+   "name": "Itterberg-Hauptweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Odenwaldkreis",
+   "parentAreaId": "de-district-odenwaldkreis-odenwaldkreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Odenwaldkreis, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-odenwaldkreis-lange-schneise",
+   "slug": "lange-schneise",
+   "name": "Lange Schneise",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Odenwaldkreis",
+   "parentAreaId": "de-district-odenwaldkreis-odenwaldkreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Odenwaldkreis, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-odenwaldkreis-philosophenweg",
+   "slug": "philosophenweg",
+   "name": "Philosophenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Odenwaldkreis",
+   "parentAreaId": "de-district-odenwaldkreis-odenwaldkreis",
+   "routes": [
+    "Michelstadt 1"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Odenwaldkreis, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte Hohl",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Am Bienengarten",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Am Biet",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Am Volksbrunnen",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "An der Mainbrücke",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bauer-Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Brudergrundweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Das Enge Ding",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Dr.Ritter-Pfad",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dual Slalom",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Dörnelsweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Emigshöhenweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Etzelweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Fahrenbacher Kopf",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Forsthausstraße",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Frohnradweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Fuchsbauweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Fuhrshöfe",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Förster Eder Steg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Güttersbacher Weg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hainhauspfädchen",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Hanseweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Heidelbeertrail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Historisches Wasserwerk",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Inselrundweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Jockelweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kappesserweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Killians-Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Kleiner Tromm-Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Klinger Hohl",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kotten-Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Leichtwegbrücke",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Luisensträßle",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Lärchenweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "MTB Strecke",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "MTB-Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Margareta Steinmetz Brücke",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Neue Schneise",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Oberer Buchhellenweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Oberer Kreutzeichenweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Olympiasteige",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Provisorische Verbindung Radweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ritterstein-Trail 1",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ritterstein-Trail 3",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Schlangenpfädchen",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Schlauchwiesenweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Schwarzerweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Schwimmbad-Trail 3",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Single Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Spachbrücker Straße",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Stegmühle",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Tannenbergstraße",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Viehtrieb-Trail",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Waldstraße",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Wanderweg \"B6\"",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Wea-Weg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Weberbuchenschneise",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesenpädel",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Wurzelpfädchen 2",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Zum kleinen Wasserfall",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "alte Leichtweg",
+   "parent": "Odenwaldkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ablonetrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Adelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Kratzertweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Althausenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altmauerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Schloßberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arnsbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Außenliegend",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bahnweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bauriedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchbrunnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bürgermeister-Stück",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diebspfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dreibuben Kreuz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ebersberger Felsenmeer-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ebertsgraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eisenbacher Schleife",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eleonorenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Engelsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ernsbachtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eselsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eßlichtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frankfurter Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gaigelderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geopfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grasiger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grazert-Randweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grenzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Großer Adlersteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haak-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hainbuchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardtgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hessenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heubergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterer Spitzbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hirschschleife",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohe Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holmbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Imberg-Querweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Itterberg-Randweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jagdhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Josefsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägerspfadweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kehlbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kilsbacher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchberg-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Korsika Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzeichenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzeichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lenzenhoftannenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limespfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maintalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Buchhelleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Engelsbuckelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Eßlichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mösselbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlgrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nachtweideweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Eßlichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberpfadweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ohrnbach-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Philipp-Stöck-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pionierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pirschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Provisorischer Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rimdidimstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinkenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ritterstein-Trail 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rot-Karo-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rot-Kreuz-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Röhertswiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sattelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schimpf-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlangenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwimmbad Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwimmbad-Trail 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwimmbad-Trail 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schötzenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seehofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silvan-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spitzbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spitzer Stein Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinkopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Storrbuckelpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sändel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talgraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannhäuser Grund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tromm-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Engelsbuckelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Eßlichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldweg DH Tromm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walterbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weiten-Gesäßer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weißer Sandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wendelinushohl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzelpfädchen 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzeltrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wünschbacher Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zickzack Pädel",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
