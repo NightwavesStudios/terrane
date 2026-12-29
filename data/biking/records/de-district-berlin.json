@@ -1,0 +1,2042 @@
+{
+ "regionId": "de-district-berlin",
+ "region": "Berlin, Germany",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  52.33824,
+  13.08833,
+  52.67538,
+  13.76047
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 109 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-berlin-berlin",
+   "slug": "de-district-berlin-berlin",
+   "name": "Berlin",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-berlin-kastanienallee",
+   "slug": "kastanienallee",
+   "name": "Kastanienallee",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Berlin",
+   "parentAreaId": "de-district-berlin-berlin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Berlin, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-berlin-kirschallee",
+   "slug": "kirschallee",
+   "name": "Kirschallee",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Berlin",
+   "parentAreaId": "de-district-berlin-berlin",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Berlin, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-berlin-krampnitzer-weg",
+   "slug": "krampnitzer-weg",
+   "name": "Krampnitzer Weg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Berlin",
+   "parentAreaId": "de-district-berlin-berlin",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Berlin, difficulty not published, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-berlin-konigsgestell",
+   "slug": "konigsgestell",
+   "name": "Königsgestell",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Berlin",
+   "parentAreaId": "de-district-berlin-berlin",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Berlin, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aalemannkanalbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Achenbachpromenade",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Adolf-Kiepert-Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Agnes-Kraus-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ahornallee",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Albrechtstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Alexander-von-Humboldt-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Fasanerie",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Altlandsberger Platz",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Am Ernst-Grube-Park",
+   "parent": "Berlin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Am Gartenstadtweg",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Am Goldmannpark",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Am Schülerheim",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Am Wiesenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "An der Viehtrift",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "An der Wasserstadt",
+   "parent": "Berlin",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Annenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Augusta-Ufer",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Baltenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Baruther Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Benekendorffstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bergblick",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Blomberger Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Borussenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Kastanienallee",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Brandesstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Britzer Hafensteg",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Brook-Taylor-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Brücke Grabensprung",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Brücke „Pölnitzwiesen“",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenallee",
+   "parent": "Berlin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Buddestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bäkehang",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Büxensteinallee",
+   "parent": "Berlin",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Carl-Zuckmayer-Brücke",
+   "parent": "Berlin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Celsiusstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Charlotte-E.-Pauly-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Cosmarweg",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Crellestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Dachsweg",
+   "parent": "Berlin",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dahlemer Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Dahmeweg",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Dammweg",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Demminer Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dennewitzstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Die 3",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Die 7",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Domnauer Straße",
+   "parent": "Berlin",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "E.T.A.-Hoffmann-Promenade",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Edenkobener Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Edinburger Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Efeuweg",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Eichenallee",
+   "parent": "Berlin",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Eichenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Eichkampstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Eichkaterweg",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Elbestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Elfriede-Kuhr-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ella-Kay-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Erich-Anger-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Erich-Vehse-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Erna-Offeney-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Eva-Strittmatter-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Fahrländer Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Falkensteig",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Fanny-Hensel-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Fontanestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Franz-Grothe-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Friedrich-Stampfer-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Friedrichstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Fritz-Reuter-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Fritze-Müller-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "G-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Georgenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Goerdelersteg",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Goethesteig",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Gollanczstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Grabensprung",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Greenwichpromenade",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzweg",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Große Querallee",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Großgörschenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Großziethener Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Grünfließer Gang",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Gänseblümchenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Hafenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Harzungspfad",
+   "parent": "Berlin",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hauffstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Hauptweg",
+   "parent": "Berlin",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Hegemeisterweg",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Heidelberger Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Heinersdorfer Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Heinitzweg",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Helmstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Herbergerweg",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hermsdorfer Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hertha-Block-Promenade",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Hilde-Archenhold-Brücke",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hirzerweg",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hoffbauerpfad",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Hoher Bogen",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hohle Gasse",
+   "parent": "Berlin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Höhenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ibsenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ilse-Krause-Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Im Park",
+   "parent": "Berlin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Inselbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Jakob-Kaiser-Platz",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Jan-Hus-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Jägerstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Kaisersteg",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Kammweg",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kantinenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Karl-Schmidt-Rottluff-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Karlshorster Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kastanienstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Katersteig",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Katharina-Boll-Dornberger-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kaulbachstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Kettinger Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kieler Brücke",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Kindelweg",
+   "parent": "Berlin",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchgasse",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kirschenallee",
+   "parent": "Berlin",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Klappbrücke über den Amtsgraben",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Klarastraße",
+   "parent": "Berlin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kleine Erpebrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Knüppeldamm",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Kohlhasenbrücker Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Krahmersteg",
+   "parent": "Berlin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Krahmerstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Krontaler Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Königsteinbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lausanner Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Libboldallee",
+   "parent": "Berlin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Lieper Bucht",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lindensteg",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lion-Feuchtwanger-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lohrer Pfad",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Lortzingstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Lubminer Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lyonstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lübarser Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Mariendorfer-Hafen-Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Marienhöher Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mark-Twain-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mascha-Kaléko-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "McNair-Promenade",
+   "parent": "Berlin",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Mozartweg",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Mögeldorfer Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Möllentorsteg",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Mörchinger Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlenbergring",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Münsterberger Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Neanderstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Netphener Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Neubauernweg",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Nikolsburger Platz",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Nossener Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Orthstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Parkweg",
+   "parent": "Berlin",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Parkwegbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Persiusbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pettenkoferstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pfleidererstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Platanenallee",
+   "parent": "Berlin",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Plüschowstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Postplatz",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Prinzengasse",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Promenade am Berlin-Spandauer-Schifffahrtskanal",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Propst-Süßmilch-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Püttbergeweg",
+   "parent": "Berlin",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Raduhner Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rahel-Varnhagen-Promenade",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Regensburger Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Reitweg",
+   "parent": "Berlin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ringslebenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ringstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rosamundeweg",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rosina-Schindler-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ruhlsdorfer Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruhlsdorfer Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ruppiner Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Röntgentaler Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rübenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rüsternallee",
+   "parent": "Berlin",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rüsternstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Saatwinkler Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sachsendammsteg",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Schillersteig",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Schillerstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Schmiedigenpfad",
+   "parent": "Berlin",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Schuckertplatz",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sebastianstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Separationsweg",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Siemensstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sportallee",
+   "parent": "Berlin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Spreewaldplatz",
+   "parent": "Berlin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Staehleweg",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stralsunder Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Strandschloßweg",
+   "parent": "Berlin",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Straße 16",
+   "parent": "Berlin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Straße 160",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Stubenrauchbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Teerofenweg",
+   "parent": "Berlin",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Templerzeile",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Trabener Steg",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnelweg",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Uhlenhorst",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Utestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Verlängerte Wolziger Zeile",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Verlängerung Lilienthalstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Vicki-Baum-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Vinetaplatz",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Vionvillestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Virchowstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Waldschulallee",
+   "parent": "Berlin",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Waldweg",
+   "parent": "Berlin",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Walter-Nicklitz-Promenade",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Waltershauser Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Wasserwegbrücke",
+   "parent": "Berlin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Weg 1",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Welzower Steig",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Werdohler Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Werner-Sylten-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Wetzlarer Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesenpromenade",
+   "parent": "Berlin",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesenstraße",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Wilhelm-Hoff-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Wilhelm-Kuhr-Straße",
+   "parent": "Berlin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Willis-Brücke",
+   "parent": "Berlin",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Willmanndamm",
+   "parent": "Berlin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Wolfgang-Seifert-Weg",
+   "parent": "Berlin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Yorckbrücke 5",
+   "parent": "Berlin",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Zu den Heubergen",
+   "parent": "Berlin",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Ramsteinweg",
+   "parent": "Berlin",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Sportplatz",
+   "parent": "Berlin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Ontarioseestraße",
+   "parent": "Berlin",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "ehem. Görlitzer Bahn",
+   "parent": "Berlin",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Potsdamer Landstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Bernauer Heerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Postweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Radelander Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Feld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am alten Malchower Graben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "An der Heilandsweide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bellevueallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berghof Weiche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berliner Mauerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bernhard-Langwaldt-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birkholzer Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bremer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Colmarer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deilingeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dohnagestell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorfaue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dörferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eduard-Spranger-Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ehemaliger Güteraußenring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichgestell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elfriedestraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eschachstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischerhüttenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Franziskastraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freiheitsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friesenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gandenitzer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gerda-und-Wolfgang-Szepansky-Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gottfried-Funeck-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grillenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüner Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauptstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Havelhöhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Havelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Helga-Garduhn-Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heuweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hirschfelder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hochspannungsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horst-Caspar-Steig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hubertusweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hänsel-Gretel-Steig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höltermannsteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Idsteiner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Saatwinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jungferndamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägerstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Karower Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kiehnwerderallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klare-Pfuhl-Gestell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kniggeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kronprinzessinnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuhfort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurfürstenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Königsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Malchower Teichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mariendorfer-Hafen-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mehringplatz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mehrower Landweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mönchmühlenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlenbecker Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuer Schildhornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nußallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberjägerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pankeweg (Panke-Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paul-Schwarz-Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pechpfuhlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pücklerstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rabbit trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rauentaler Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rehweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reinfarnweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Richard-Kolkwitz-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roedenbecksteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotkäppchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schildhornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schildower Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schöneberger Schleife",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönefelder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seddinpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sieben-Raben-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siebenendenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sportpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stahnsdorfer Damm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Straße 270",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Straße 645",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swinemünder Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TV-Asahi-Kirschblütenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trappenfelder Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uferpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upstallweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verlängerter Sandbacher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wassernixenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wasserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waßmannsdorfer Grund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weg an der Panke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiesenufer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildmeisterdamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wuhlgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zehnrutenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zu den Luchgärten",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
