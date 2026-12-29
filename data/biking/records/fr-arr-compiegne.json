@@ -1,0 +1,609 @@
+{
+ "regionId": "fr-arr-compiegne",
+ "region": "Compiègne",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  49.30777,
+  2.59926,
+  49.71419,
+  3.16576
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 78 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-compiegne-compiegne",
+   "slug": "fr-arr-compiegne-compiegne",
+   "name": "Compiègne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-compiegne-route-neuve",
+   "slug": "route-neuve",
+   "name": "Route Neuve",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Compiègne",
+   "parentAreaId": "fr-arr-compiegne-compiegne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Compiègne, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-compiegne-route-de-morpigny",
+   "slug": "route-de-morpigny",
+   "name": "Route de Morpigny",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Compiègne",
+   "parentAreaId": "fr-arr-compiegne-compiegne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Compiègne, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-compiegne-single-raid-parmentier",
+   "slug": "single-raid-parmentier",
+   "name": "Single Raid Parmentier",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Compiègne",
+   "parentAreaId": "fr-arr-compiegne-compiegne",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Compiègne, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin Barbichon",
+   "parent": "Compiègne",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Noyers",
+   "parent": "Compiègne",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Planesses",
+   "parent": "Compiègne",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Puissards",
+   "parent": "Compiègne",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mont à Berny",
+   "parent": "Compiègne",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "La Chute du Binet",
+   "parent": "Compiègne",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Nouvelle Route Cavalière",
+   "parent": "Compiègne",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Piste cyclable Val Adam",
+   "parent": "Compiègne",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Petite Cour",
+   "parent": "Compiègne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Quai Fleurant Agricola",
+   "parent": "Compiègne",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Raid Parmentier",
+   "parent": "Compiègne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Pommeraye",
+   "parent": "Compiègne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Moines",
+   "parent": "Compiègne",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Étangs Varin",
+   "parent": "Compiègne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Bernard Palissy",
+   "parent": "Compiègne",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Godebert",
+   "parent": "Compiègne",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue La Vieille Montagne",
+   "parent": "Compiègne",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Verte",
+   "parent": "Compiègne",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Cosne",
+   "parent": "Compiègne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Lilas",
+   "parent": "Compiègne",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Lard",
+   "parent": "Compiègne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sente",
+   "parent": "Compiègne",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sente Rurale des Derceaudes",
+   "parent": "Compiègne",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sente du Four d'en Haut",
+   "parent": "Compiègne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Saint-Pierre en Chastres",
+   "parent": "Compiègne",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Lièvres",
+   "parent": "Compiègne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier découverte",
+   "parent": "Compiègne",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Single Ride Elec 1",
+   "parent": "Compiègne",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Allée George et Bernard Woimant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien Chemin de Noyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue des Beaux-Monts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue du Mail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Beaumont à la Neuville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural de Flavy le Martel à Campigny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Berneuil à Saint-Crépin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bitry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Coudun à Baugy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jaux à Compiegne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lignières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Corneille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vic Sur Aisne à Port Fontenoy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de contre Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine Maître Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grande Allée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pierre Jacquetin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Potière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pierrettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sablons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bosquet Coq D'Inde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Buriau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Moulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Roussignon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tour du Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Circuit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cours Guynemer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Descente Hugo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue de Protection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Lorrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Trait d'Union",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne d'Ormoy-Villers à Boves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Bellicard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Grand Octogone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Lambin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante du Mont du Tremble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante sous le Mont Collet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante sous le Mont Saint-Marc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante sur le Mont Collet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Tournante sur le Mont Saint-Marc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Épernon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Berne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Choisy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Montmacq au Carrefour de Montmacq",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Royallieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Saint-Corneille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Saint-Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Bourdelotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Brèche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Fontaine aux Porchers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Pierre qui Tourne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Beaux Monts à la rivière l'Aisne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Beaux-Monts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Larris Mathieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Prés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Ventes de Saint-Corneille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Carandeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Cheval Noir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Grand Veneur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Maréchal Foch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Mont Collet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Mont du Tremble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Pré des Citernes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Putois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Tréan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Port Varenne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle Quartier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle d'Autrêche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle de la Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle des Boeufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Ride Elec 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Photographe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Trans'Oise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de la Plaine d'Estrées",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

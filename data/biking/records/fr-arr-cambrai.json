@@ -1,0 +1,775 @@
+{
+ "regionId": "fr-arr-cambrai",
+ "region": "Cambrai",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.01131,
+  2.99359,
+  50.28014,
+  3.71033
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 98 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-cambrai-cambrai",
+   "slug": "fr-arr-cambrai-cambrai",
+   "name": "Cambrai",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-cambrai-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cambrai",
+   "parentAreaId": "fr-arr-cambrai-cambrai",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 6.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cambrai, MTB scale 0, 6.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-cambrai-chemin-des-morts",
+   "slug": "chemin-des-morts",
+   "name": "Chemin des Morts",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cambrai",
+   "parentAreaId": "fr-arr-cambrai-cambrai",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cambrai, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-cambrai-sentier-d-hecq-a-hachette",
+   "slug": "sentier-d-hecq-a-hachette",
+   "name": "Sentier d'Hecq à Hachette",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cambrai",
+   "parentAreaId": "fr-arr-cambrai-cambrai",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Cambrai, MTB scale 1, 1.0 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Au Chemin des Charbonniers",
+   "parent": "Cambrai",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Cache Potier",
+   "parent": "Cambrai",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Écourt-Saint-Quentin",
+   "parent": "Cambrai",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Cascade",
+   "parent": "Cambrai",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "parent": "Cambrai",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Gare",
+   "parent": "Cambrai",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Brebis",
+   "parent": "Cambrai",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Maquisards",
+   "parent": "Cambrai",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Boulant au Point d'Arrêt",
+   "parent": "Cambrai",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Château",
+   "parent": "Cambrai",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Marais",
+   "parent": "Cambrai",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Tordoir",
+   "parent": "Cambrai",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin le Long des Blés",
+   "parent": "Cambrai",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ecluses de Noyelles",
+   "parent": "Cambrai",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "La Grimpette",
+   "parent": "Cambrai",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Laie Buffon",
+   "parent": "Cambrai",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Laie Draines",
+   "parent": "Cambrai",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Laie de la Comtesse Jeanne",
+   "parent": "Cambrai",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Laie du Coq Héron",
+   "parent": "Cambrai",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lotissement l'Orée d'Hamel",
+   "parent": "Cambrai",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Place du 8 Mai 1945",
+   "parent": "Cambrai",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Brichembraut",
+   "parent": "Cambrai",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route Regnaudin",
+   "parent": "Cambrai",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Route Saint-Hubert",
+   "parent": "Cambrai",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Fontaine",
+   "parent": "Cambrai",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Route de l'Écaillon",
+   "parent": "Cambrai",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Vivreuil",
+   "parent": "Cambrai",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Escaut",
+   "parent": "Cambrai",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Fontaine",
+   "parent": "Cambrai",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Faubourg",
+   "parent": "Cambrai",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Lys",
+   "parent": "Cambrai",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pont de Vinchy",
+   "parent": "Cambrai",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Regnaudin",
+   "parent": "Cambrai",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de l'Église",
+   "parent": "Cambrai",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Bascule",
+   "parent": "Cambrai",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Passerelle",
+   "parent": "Cambrai",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Soupirs",
+   "parent": "Cambrai",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Tonneau Tonnette",
+   "parent": "Cambrai",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Single Riot Chantrain",
+   "parent": "Cambrai",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Single du marais",
+   "parent": "Cambrai",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Vallée des Coeurs",
+   "parent": "Cambrai",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne Ligne Ferroviaire Busigny à Hirson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne Voie Ferrée Masnières-Marcoing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bel Aise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural le Corbeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Angin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Awoingt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Equancourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Estourmel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Honecourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Ors au Cateau par le Vieux Rivage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beaumont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cattenières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Contre-Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fontaine-au-Pire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Graincourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage Canal de Saint-Quentin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Rumilly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Franchette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Source",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Taille de l'Église",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Boeufs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Charbonniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Jardins des Mauviards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cateau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Catelet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont de Naves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pré Gauthier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural d'en dessous du Bois Gramont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Piece",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit de la Fosse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural du Bois Gramont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coulée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue du Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fontaine des Coeurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Halage Canal de Saint-Quentin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Ombre de la Cascade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Clé des Champs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Dupleix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Jean Bronze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Lorentine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Margueritte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Saint-Hubert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie Varenne de Fenille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de Renard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de l'Eclusette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Carrière du Vivier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Maîtrise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Musique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Pépinière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie de la Voie l'Abbé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie des Brûlés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie des Pâtures d'Haisne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Sanglier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laie du Vert Donjon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade des Amoureux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Coulon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Raucourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Flaquette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Mont Carmel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Pinson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Edison",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Henri Méresse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Marie-Anne Cattiaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue d'Oisy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Prière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Fours à Chaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Bois de la Gourdine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Calvaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Passe-Temps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Tour de Ville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Landrecies à la Touraille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'Hirondelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Fontaine du Buttiau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Sorcière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Gardes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Pont-à-Vaches à la Chênaie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Pont-à-Vaches à la Noire-Tête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Abbaye de Vaucelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Chantrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Dupleix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Fb Saint-Martin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Grenouilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Ors - Pommereuil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Track Pinson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Vert Donjon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des FFI",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Pont des Voleurs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terre des Pots",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Communale de Vendegies-sur-Écaillon à Vertain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie d'Oisy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie de la Miette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Écluse de Cantigneul",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

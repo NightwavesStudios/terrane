@@ -1,0 +1,419 @@
+{
+ "regionId": "fr-arr-clermont",
+ "region": "Clermont",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  49.28089,
+  2.14683,
+  49.70305,
+  2.66319
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 26 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-clermont-clermont",
+   "slug": "fr-arr-clermont-clermont",
+   "name": "Clermont",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-clermont-chemin-du-cheval-blanc",
+   "slug": "chemin-du-cheval-blanc",
+   "name": "Chemin du Cheval Blanc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clermont",
+   "parentAreaId": "fr-arr-clermont-clermont",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clermont, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-clermont-trans-oise",
+   "slug": "trans-oise",
+   "name": "Trans'Oise",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clermont",
+   "parentAreaId": "fr-arr-clermont-clermont",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clermont, difficulty not published, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-clermont-voie-verte-de-la-plaine-d-estrees",
+   "slug": "voie-verte-de-la-plaine-d-estrees",
+   "name": "Voie Verte de la Plaine d'Estrées",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Clermont",
+   "parentAreaId": "fr-arr-clermont-clermont",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Clermont, difficulty not published, 3.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée de Saulcy",
+   "parent": "Clermont",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Étang",
+   "parent": "Clermont",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Breuil-Le-Sec <-> Nointel",
+   "parent": "lcn",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Rosoy",
+   "parent": "Clermont",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ordibée",
+   "parent": "Clermont",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Vignes de Fay",
+   "parent": "Clermont",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin dit du Marais de Béthencourt",
+   "parent": "Clermont",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clos",
+   "parent": "Clermont",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Clos Gaignage",
+   "parent": "Clermont",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Prieuré",
+   "parent": "Clermont",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Stade",
+   "parent": "Clermont",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin rural dit des Carrières",
+   "parent": "Clermont",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de Ramecourt",
+   "parent": "Clermont",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Bernard Palissy",
+   "parent": "Clermont",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Bineuse",
+   "parent": "Clermont",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Carrefour",
+   "parent": "Clermont",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Marais",
+   "parent": "Clermont",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Tourniquet",
+   "parent": "Clermont",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Boucher",
+   "parent": "Clermont",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Lenette",
+   "parent": "Clermont",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Fontaine",
+   "parent": "Clermont",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Buttes",
+   "parent": "Clermont",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Vignes",
+   "parent": "Clermont",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sente du Tour de Ville",
+   "parent": "Clermont",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Communal dit des Rayons",
+   "parent": "Clermont",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier aux Merles",
+   "parent": "Clermont",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Pics Verts",
+   "parent": "Clermont",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Rieux",
+   "parent": "Clermont",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Écureuils",
+   "parent": "Clermont",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Trans'Oise",
+   "parent": "lcn",
+   "lengthKm": 1.56,
+   "reason": "same name as Clermont"
+  },
+  {
+   "name": "Voie Communale de Remecourt",
+   "parent": "Clermont",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Breuil-le-Vert >< Canettecourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier de Froidmont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Mont d'Hermes à la Neuville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Derrière le Prieuré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lignières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Monchy Saint-Eloi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Remembrement",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Montagne de Boncourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Blamont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Marais de Soutraine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coulée Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ferme de la Cuarde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laversines <-> Bresles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Plessier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raid Parmentier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière Bourbon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Garde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Verrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Chemin Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single Raid Parmentier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Photographe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Douce La Béronnelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte Trans'Oise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voirie de La Petite Montagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voirie du Pont de Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

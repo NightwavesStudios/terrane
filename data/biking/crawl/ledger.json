@@ -3,197 +3,22 @@
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue-admin3.json",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "regions": 721
  },
  "counts": {
   "regions": 8840,
-  "done": 8294,
+  "done": 8329,
   "failed": 0,
-  "queued": 546,
-  "trails": 137010,
+  "queued": 511,
+  "trails": 137074,
   "official": 10164,
-  "mapOnly": 126846,
-  "withheld": 308606,
-  "areas": 2991,
-  "empty": 6023
+  "mapOnly": 126910,
+  "withheld": 311951,
+  "areas": 3016,
+  "empty": 6033
  },
  "queued": [
-  {
-   "id": "fr-arr-chateau-gontier-sur-mayenne",
-   "region": "Château-Gontier-sur-Mayenne",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-laval",
-   "region": "Laval",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-mayenne",
-   "region": "Mayenne",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-val-de-briey",
-   "region": "Val de Briey",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-luneville",
-   "region": "Lunéville",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-nancy",
-   "region": "Nancy",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-toul",
-   "region": "Toul",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-bar-le-duc",
-   "region": "Bar-le-Duc",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-commercy",
-   "region": "Commercy",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-verdun",
-   "region": "Verdun",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-lorient",
-   "region": "Lorient",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-pontivy",
-   "region": "Pontivy",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-vannes",
-   "region": "Vannes",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-forbach",
-   "region": "Forbach",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-sarrebourg",
-   "region": "Sarrebourg",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-sarreguemines",
-   "region": "Sarreguemines",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-thionville",
-   "region": "Thionville",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-metz",
-   "region": "Metz",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-chateau-chinon-ville",
-   "region": "Château-Chinon (Ville)",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-clamecy",
-   "region": "Clamecy",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-nevers",
-   "region": "Nevers",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-cosne-cours-sur-loire",
-   "region": "Cosne-Cours-sur-Loire",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-avesnes-sur-helpe",
-   "region": "Avesnes-sur-Helpe",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-cambrai",
-   "region": "Cambrai",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-douai",
-   "region": "Douai",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-dunkerque",
-   "region": "Dunkerque",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-lille",
-   "region": "Lille",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-valenciennes",
-   "region": "Valenciennes",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-beauvais",
-   "region": "Beauvais",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-clermont",
-   "region": "Clermont",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-compiegne",
-   "region": "Compiègne",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-senlis",
-   "region": "Senlis",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-alencon",
-   "region": "Alençon",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-argentan",
-   "region": "Argentan",
-   "country": "France"
-  },
-  {
-   "id": "fr-arr-mortagne-au-perche",
-   "region": "Mortagne-au-Perche",
-   "country": "France"
-  },
   {
    "id": "fr-arr-arras",
    "region": "Arras",
@@ -30178,6 +30003,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-alencon",
+   "region": "Alençon",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.37522,
+    -0.86057,
+    48.71952,
+    0.45281
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 69,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-ales",
    "region": "Alès",
    "country": "France",
@@ -30271,6 +30120,30 @@
    "withheld": 37,
    "areas": 0,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-argentan",
+   "region": "Argentan",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.5139,
+    -0.85225,
+    48.91928,
+    0.25671
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 86,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -30370,6 +30243,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-avesnes-sur-helpe",
+   "region": "Avesnes-sur-Helpe",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.96906,
+    3.53336,
+    50.35918,
+    4.23127
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 204,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-avranches",
    "region": "Avranches",
    "country": "France",
@@ -30391,6 +30288,30 @@
    "withheld": 61,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-bar-le-duc",
+   "region": "Bar-le-Duc",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.47059,
+    4.88839,
+    49.07407,
+    5.4314
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 23,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -30511,6 +30432,30 @@
    "withheld": 79,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-beauvais",
+   "region": "Beauvais",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.16258,
+    1.68885,
+    49.76386,
+    2.28126
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 41,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -30922,6 +30867,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-cambrai",
+   "region": "Cambrai",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    50.01131,
+    2.99359,
+    50.28014,
+    3.71033
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 139,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-carcassonne",
    "region": "Carcassonne",
    "country": "France",
@@ -31039,6 +31008,54 @@
    "withheld": 62,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-chateau-chinon-ville",
+   "region": "Château-Chinon (Ville)",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    46.7015,
+    3.53409,
+    47.43558,
+    4.23191
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 74,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-chateau-gontier-sur-mayenne",
+   "region": "Château-Gontier-sur-Mayenne",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.7334,
+    -1.23878,
+    48.05799,
+    -0.27654
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 13,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -31258,6 +31275,54 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-clamecy",
+   "region": "Clamecy",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.12768,
+    3.20005,
+    47.56087,
+    3.9283
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 31,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-clermont",
+   "region": "Clermont",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.28089,
+    2.14683,
+    49.70305,
+    2.66319
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 57,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-cognac",
    "region": "Cognac",
    "country": "France",
@@ -31279,6 +31344,54 @@
    "withheld": 53,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-commercy",
+   "region": "Commercy",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.40897,
+    5.26744,
+    49.08365,
+    5.85421
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 39,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-compiegne",
+   "region": "Compiègne",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.30777,
+    2.59926,
+    49.71419,
+    3.16576
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 106,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -31349,6 +31462,30 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 19,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-cosne-cours-sur-loire",
+   "region": "Cosne-Cours-sur-Loire",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.08924,
+    2.84489,
+    47.58828,
+    3.48223
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 21,
    "areas": 0,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
@@ -31522,6 +31659,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-douai",
+   "region": "Douai",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    50.25699,
+    2.97945,
+    50.52429,
+    3.36207
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 113,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-dreux",
    "region": "Dreux",
    "country": "France",
@@ -31543,6 +31704,30 @@
    "withheld": 49,
    "areas": 0,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-dunkerque",
+   "region": "Dunkerque",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    50.60475,
+    2.08932,
+    51.08899,
+    2.8697
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 215,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -31663,6 +31848,30 @@
    "withheld": 51,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-forbach",
+   "region": "Forbach",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.89996,
+    6.36768,
+    49.39473,
+    7.01985
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 44,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -32146,6 +32355,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-laval",
+   "region": "Laval",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.94835,
+    -1.08075,
+    48.19939,
+    -0.50932
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 28,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-le-blanc",
    "region": "Le Blanc",
    "country": "France",
@@ -32290,6 +32523,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-lille",
+   "region": "Lille",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    50.44165,
+    2.78913,
+    50.79458,
+    3.32884
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 342,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-limoux",
    "region": "Limoux",
    "country": "France",
@@ -32410,6 +32667,54 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-lorient",
+   "region": "Lorient",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.27789,
+    -3.5411,
+    48.0349,
+    -2.83467
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 103,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-luneville",
+   "region": "Lunéville",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.38923,
+    6.2616,
+    48.77034,
+    7.1232
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 44,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-marmande",
    "region": "Marmande",
    "country": "France",
@@ -32482,6 +32787,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-mayenne",
+   "region": "Mayenne, France",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.9353,
+    -1.10203,
+    48.56799,
+    -0.04913
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 76,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-mende",
    "region": "Mende",
    "country": "France",
@@ -32503,6 +32832,30 @@
    "withheld": 67,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-metz",
+   "region": "Metz",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.90487,
+    5.92487,
+    49.27258,
+    6.50069
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 86,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -32746,6 +33099,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-mortagne-au-perche",
+   "region": "Mortagne-au-Perche",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.17989,
+    0.06359,
+    48.97254,
+    0.97659
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 71,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-moulins",
    "region": "Moulins",
    "country": "France",
@@ -32791,6 +33168,30 @@
    "withheld": 119,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-nancy",
+   "region": "Nancy",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.35404,
+    5.91081,
+    49.00168,
+    6.45428
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 238,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -32887,6 +33288,30 @@
    "withheld": 5,
    "areas": 0,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-nevers",
+   "region": "Nevers",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    46.65102,
+    3.01872,
+    47.18796,
+    3.64797
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 21,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -33151,6 +33576,30 @@
    "withheld": 182,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-pontivy",
+   "region": "Pontivy",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.78137,
+    -3.7349,
+    48.21092,
+    -2.16848
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 56,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -33754,6 +34203,54 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-sarrebourg",
+   "region": "Sarrebourg",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.5267,
+    6.28412,
+    48.99314,
+    7.3135
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 104,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-sarreguemines",
+   "region": "Sarreguemines",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.93237,
+    6.82499,
+    49.19321,
+    7.64003
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 233,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-sartene",
    "region": "Sartène",
    "country": "France",
@@ -33850,6 +34347,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-senlis",
+   "region": "Senlis",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.06053,
+    2.17609,
+    49.34387,
+    3.14835
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 225,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-soissons",
    "region": "Soissons",
    "country": "France",
@@ -33871,6 +34392,54 @@
    "withheld": 88,
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-thionville",
+   "region": "Thionville",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    49.22477,
+    5.89187,
+    49.51494,
+    6.55721
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 46,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-toul",
+   "region": "Toul",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.34897,
+    5.71275,
+    49.04394,
+    6.11516
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 110,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -34018,6 +34587,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-val-de-briey",
+   "region": "Val de Briey",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.97431,
+    5.42613,
+    49.5633,
+    6.03295
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 44,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-valence",
    "region": "Valence",
    "country": "France",
@@ -34042,6 +34635,54 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "fr-arr-valenciennes",
+   "region": "Valenciennes",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    50.22481,
+    3.22738,
+    50.53368,
+    3.67741
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 86,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-vannes",
+   "region": "Vannes",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    47.43932,
+    -2.96189,
+    47.99502,
+    -2.03534
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 108,
+   "areas": 1,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "fr-arr-vendome",
    "region": "Vendôme",
    "country": "France",
@@ -34061,6 +34702,30 @@
    "official": 0,
    "mapOnly": 0,
    "withheld": 36,
+   "areas": 0,
+   "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "fr-arr-verdun",
+   "region": "Verdun",
+   "country": "France",
+   "extract": "europe/france/france",
+   "bbox": [
+    48.96016,
+    4.9397,
+    49.61683,
+    5.82683
+   ],
+   "batch": "2026-12-28",
+   "finished": "2026-12-28",
+   "access": "map-only",
+   "accessScope": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 49,
    "areas": 0,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"

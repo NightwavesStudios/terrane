@@ -1,0 +1,702 @@
+{
+ "regionId": "fr-arr-toul",
+ "region": "Toul",
+ "country": "France",
+ "generated": "2026-12-28",
+ "bbox": [
+  48.34897,
+  5.71275,
+  49.04394,
+  6.11516
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 53 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-28"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-toul-toul",
+   "slug": "fr-arr-toul-toul",
+   "name": "Toul",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-toul-chemin-strategique",
+   "slug": "chemin-strategique",
+   "name": "Chemin Stratégique",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toul",
+   "parentAreaId": "fr-arr-toul-toul",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Toul, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-toul-chemin-de-metz",
+   "slug": "chemin-de-metz",
+   "name": "Chemin de Metz",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toul",
+   "parentAreaId": "fr-arr-toul-toul",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Toul, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-toul-chemin-de-la-petite-cote",
+   "slug": "chemin-de-la-petite-cote",
+   "name": "Chemin de la Petite Cote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toul",
+   "parentAreaId": "fr-arr-toul-toul",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Toul, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-toul-chemin-du-coucou",
+   "slug": "chemin-du-coucou",
+   "name": "Chemin du Coucou",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toul",
+   "parentAreaId": "fr-arr-toul-toul",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Toul, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin Bois Communal Gézoncourt",
+   "parent": "Toul",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Bois de Cuite",
+   "parent": "Toul",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Vaux du Pressoir",
+   "parent": "Toul",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Entre les Bois",
+   "parent": "Toul",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Cuite",
+   "parent": "Toul",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Giraumont",
+   "parent": "Toul",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Naillemont",
+   "parent": "Toul",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Raye Cul",
+   "parent": "Toul",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Rogéville",
+   "parent": "Toul",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de ZAC de Saizerais",
+   "parent": "Toul",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Boucle Roche Barbotte",
+   "parent": "Toul",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Carrière",
+   "parent": "Toul",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Croix Mulot",
+   "parent": "Toul",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Ferme du Haras",
+   "parent": "Toul",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "parent": "Toul",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Montagne",
+   "parent": "Toul",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Planchotte",
+   "parent": "Toul",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois de L'Epine",
+   "parent": "Toul",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois de la Chèvre",
+   "parent": "Toul",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Caroir",
+   "parent": "Toul",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Corot",
+   "parent": "Toul",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Pré de Pierrefort à Rogéville",
+   "parent": "Toul",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grois Bois - Croix des Carmes",
+   "parent": "Toul",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut du Cru",
+   "parent": "Toul",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut du Village",
+   "parent": "Toul",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Juré",
+   "parent": "Toul",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin de Saint-Jean",
+   "parent": "Toul",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mulet",
+   "parent": "Toul",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Ruisseau",
+   "parent": "Toul",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Tunnel de la Pinsotte (Traveron)",
+   "parent": "Toul",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Côte du Fond de la Vaux",
+   "parent": "Toul",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Descente du Bois de Giveau",
+   "parent": "Toul",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Passage Grandeau",
+   "parent": "Toul",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passage de la Demi Lune",
+   "parent": "Toul",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de Corny",
+   "parent": "Toul",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Boucle de l'Avant Garde",
+   "parent": "Toul",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Pompey - Saizerais",
+   "parent": "Toul",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Saizerais - Notre Dame de Belleville",
+   "parent": "Toul",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Tranchée de la Justice",
+   "parent": "Toul",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Piste Vilcey - Memorial 356 Régiment Infanterie",
+   "parent": "Toul",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Piste de Mamey",
+   "parent": "Toul",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Piste les Rapailles",
+   "parent": "Toul",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Croix des Carmes",
+   "parent": "Toul",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Cressonnière",
+   "parent": "Toul",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Pont de Vaux",
+   "parent": "Toul",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier d'Espagne",
+   "parent": "Toul",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Taye vers Mamey",
+   "parent": "Toul",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Carrières",
+   "parent": "Toul",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Marchandes",
+   "parent": "Toul",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Single de la Côte Brulée vers Fond des 4 Vaux",
+   "parent": "Toul",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Single des Tilleuls",
+   "parent": "Toul",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Single du Bois Val Dieu",
+   "parent": "Toul",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tranchée des Carrières",
+   "parent": "Toul",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Tranchée du 356 RI",
+   "parent": "Toul",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Tranchée du Stade",
+   "parent": "Toul",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnel de la Pinsotte",
+   "parent": "Toul",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Île d'Esch",
+   "parent": "Toul",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Brulé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin au dessus du Chasel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin contournant Dieulouard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Beau Son",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Chez le Curé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Julian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Jézainville à Dieulouard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Longebeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Lorry-Mardigny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Maxey à la Tuilerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Paradis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Rogéville à Gézoncourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Villévaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Comange",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Crédence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Côte de Vermaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grande Tranchée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Mère Guerre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Procession",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rape",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Source",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Voie Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carrières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Foins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Longues Raies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Quatres Vaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Buisson Larron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Pré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Gras Lieux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Haut Corrois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Haut de Rieupt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Paquis du Briot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Poulailler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin flanc des Vignottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de la Combe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Tranchée de Hacourt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Tranchée de Villers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Jean Lebrun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Martinvaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Neuve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière de la Meuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Nord de la Grande Tranchée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Sud Grande Tranchée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Saint-Jacques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Mestes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Vignottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single de Notre Dame des Airs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single des Pintances",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tranchée d'Aroffe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

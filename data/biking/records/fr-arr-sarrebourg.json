@@ -1,0 +1,561 @@
+{
+ "regionId": "fr-arr-sarrebourg",
+ "region": "Sarrebourg",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  48.5267,
+  6.28412,
+  48.99314,
+  7.3135
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 82 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-sarrebourg-sarrebourg",
+   "slug": "fr-arr-sarrebourg-sarrebourg",
+   "name": "Sarrebourg",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-sarrebourg-chemin-forestier-du-narion",
+   "slug": "chemin-forestier-du-narion",
+   "name": "Chemin Forestier du Narion",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sarrebourg",
+   "parentAreaId": "fr-arr-sarrebourg-sarrebourg",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sarrebourg, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-sarrebourg-chemin-du-kappelbronn",
+   "slug": "chemin-du-kappelbronn",
+   "name": "Chemin du Kappelbronn",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sarrebourg",
+   "parentAreaId": "fr-arr-sarrebourg-sarrebourg",
+   "routes": [
+    "Autour du Rocher de Mutzig",
+    "Sur les hauteurs de Wisches"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sarrebourg, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée Marcel Cardot",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ancien chemin de Schneckenbusch",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Forestier du Rosspfad",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Oberland",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Sarre",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "La Route des Russes",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle",
+   "parent": "Sarrebourg",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Sarre",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière de Linange",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière de la Croix de Haspach",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Route Forestière du Nassenwald",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Route Wann du Bas",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Bonne-Fontaine",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Route forestière du Sickert",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Weislingen",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'Écluse",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Tonneliers",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Tuileries",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Soeurs",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier vers Rocher",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte Sarrebourg-Abreschviller",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Voie Verte du Canal de la Marne au Rhin",
+   "parent": "Sarrebourg",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Marguerite Wibrotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bas Katzenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier Communal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier de la Pierre Pointue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier des Pandours",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier des Sources",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Bannholz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Buchwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Luxenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Mittelbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Neumatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Oberhoellenloch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Petit Mittelberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Sattelfels",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Scheidt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Spessweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Spiegelthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Sternthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Thal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin creux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Halage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Nicolas de Port à Sommerviller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Gare de Rosières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Pauluskapelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Trou du Cochon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural de Ratzwiller à Meisenthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin rural dit des Trois Chevaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kohlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parcours de Santé de Montbronn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable Le Chemin Noir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Cyclable Sarrebourg-Abreschviller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste cyclable Sarrebourg - Haut-Clocher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forest. de la Hasel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière Spenglerloch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Bonne-Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Brunnenmatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Garrebourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de La Croix-Guillaume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Nollenbourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Baraque aux Juifs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Belle Poule",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Carrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Croix de Beimbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Hardt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Hasel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Langfurich",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Schleif",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Pionniers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Col de Wildberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Ertzberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Haut de la Faîte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Holzacker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Kappelbronn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Katzenkopf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Kleinthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Kohlkopf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Kreitzerkopf I",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Kreuzkopf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Kuhberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Pré du Narion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Rehbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Sanatorium",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Tiergarten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Wildberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Zollstock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Schieferthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Russes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Kappelbronn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Noll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière de la Saffygsthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière du Hengsthal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route forestière du Langwand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Vallée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Schaffeneck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schleiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des roches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte d'Eselbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie verte des Deux Sarre",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

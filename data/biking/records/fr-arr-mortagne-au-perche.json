@@ -1,0 +1,469 @@
+{
+ "regionId": "fr-arr-mortagne-au-perche",
+ "region": "Mortagne-au-Perche",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  48.17989,
+  0.06359,
+  48.97254,
+  0.97659
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 43 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-mortagne-au-perche-mortagne-au-perche",
+   "slug": "fr-arr-mortagne-au-perche-mortagne-au-perche",
+   "name": "Mortagne-au-Perche",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-mortagne-au-perche-chemin-de-la-messe",
+   "slug": "chemin-de-la-messe",
+   "name": "Chemin de la Messe",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mortagne-au-Perche",
+   "parentAreaId": "fr-arr-mortagne-au-perche-mortagne-au-perche",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mortagne-au-Perche, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-mortagne-au-perche-route-forestiere",
+   "slug": "route-forestiere",
+   "name": "Route Forestière",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mortagne-au-Perche",
+   "parentAreaId": "fr-arr-mortagne-au-perche-mortagne-au-perche",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mortagne-au-Perche, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-mortagne-au-perche-voie-verte",
+   "slug": "voie-verte",
+   "name": "Voie Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mortagne-au-Perche",
+   "parentAreaId": "fr-arr-mortagne-au-perche-mortagne-au-perche",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mortagne-au-Perche, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin Pierre Morencé",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Pierre Étienne Samin",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Potel",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Château-Gaillard",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Église",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Giffardière",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Moinnerie",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l’Epinay",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Calanges",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Lièvres",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Prés de Sauve-Qui-Peut",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Château d'Eau",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Bos",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont-Percé",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rigolet",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Val Hélant",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Brûlerie",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Motellière",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse des Monceaux",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Champ de Mambert",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Pont-Percé",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse l'Abbé C J Bonvoust",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "La Fosse au Lavoir",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "La Haute Fouillerie",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Le Chateauroux",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Genêts",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Champ Beaumont",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "chemin rural",
+   "parent": "Mortagne-au-Perche",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Hermine David",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Boitron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bouillant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Campigny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de La Croix au Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Montecouplet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Butte du Tertre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Duvallière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grippe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Maison Forestière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carex",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Domaines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Londes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Montreveaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Sablons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bas Manoir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bedot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Marché de Survie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Milieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Val Bourdon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse de la Ferrière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse des Cailloux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Grouas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne Forestière de Livet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne Forestière de la Verrerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne Forestière du Chêne Gaillard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne de La Hutte-Coulombiers à Mamers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne des 4 Gardes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne des Rocherets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne des Terres Rouges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Foresitère de Haute Pierre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Saint-Victor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de Valdieu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière de la Vallée Létrie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière des Trois Croix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Pâtis Gendarme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Madame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Carrière au Sable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Augustin Fresnel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Lonray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tranchée de Perseigne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tranchée des Hantelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "V40 - La Véloscénie",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

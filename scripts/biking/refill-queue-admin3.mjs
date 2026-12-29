@@ -238,7 +238,8 @@ for (const c of COUNTRIES) {
        collides with Brest in Belarus, so the French one is qualified. */
     const name = c.iso !== "FRA" ? rawName
       : rawName === "Brest" ? "Brest, France"
-      : rawName === "Vienne" ? "Vienne, France" : rawName;
+      : rawName === "Vienne" ? "Vienne, France"
+      : rawName === "Mayenne" ? "Mayenne, France" : rawName;
     const pts = [];
     for (const f of feats) pointsOf(f.geometry, pts);
     const b = bboxOf(pts);

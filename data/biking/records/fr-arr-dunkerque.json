@@ -1,0 +1,1236 @@
+{
+ "regionId": "fr-arr-dunkerque",
+ "region": "Dunkerque",
+ "country": "France",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.60475,
+  2.08932,
+  51.08899,
+  2.8697
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 102 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "fr-arr-dunkerque-dunkerque",
+   "slug": "fr-arr-dunkerque-dunkerque",
+   "name": "Dunkerque",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "fr-arr-dunkerque-chemin-de-halage",
+   "slug": "chemin-de-halage",
+   "name": "Chemin de Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dunkerque",
+   "parentAreaId": "fr-arr-dunkerque-dunkerque",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dunkerque, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-dunkerque-chemin-du-halage",
+   "slug": "chemin-du-halage",
+   "name": "Chemin du Halage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dunkerque",
+   "parentAreaId": "fr-arr-dunkerque-dunkerque",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dunkerque, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-dunkerque-chemin-du-moulin",
+   "slug": "chemin-du-moulin",
+   "name": "Chemin du Moulin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dunkerque",
+   "parentAreaId": "fr-arr-dunkerque-dunkerque",
+   "routes": [
+    "MTB route 5602867"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dunkerque, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "fr-arr-dunkerque-veloroute-de-la-lys",
+   "slug": "veloroute-de-la-lys",
+   "name": "Véloroute de la Lys",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dunkerque",
+   "parentAreaId": "fr-arr-dunkerque-dunkerque",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Dunkerque, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Abeledreef",
+   "parent": "Dunkerque",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Abelestationsplein",
+   "parent": "Dunkerque",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Barbara",
+   "parent": "Dunkerque",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Allée Célestin Freinet",
+   "parent": "Dunkerque",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Allée François Mitterrand",
+   "parent": "Dunkerque",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de Belgique",
+   "parent": "Dunkerque",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Avenir",
+   "parent": "Dunkerque",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de l'Espoir",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Allée de la Réconciliation",
+   "parent": "Dunkerque",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Argousiers",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Frênes",
+   "parent": "Dunkerque",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Pays-Bas",
+   "parent": "Dunkerque",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Pionniers",
+   "parent": "Dunkerque",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Remparts",
+   "parent": "Dunkerque",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Écoles",
+   "parent": "Dunkerque",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Éperviers",
+   "parent": "Dunkerque",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Bénélux",
+   "parent": "Dunkerque",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Allée du Pré de l'Abbé",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Bosquillon",
+   "parent": "Dunkerque",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Drève Duriez",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Tayal",
+   "parent": "Dunkerque",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Berthen",
+   "parent": "Dunkerque",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Merckeghem",
+   "parent": "Dunkerque",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Mombreux",
+   "parent": "Dunkerque",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Saint-Antoine",
+   "parent": "Dunkerque",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Becque",
+   "parent": "Dunkerque",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Boulangerie",
+   "parent": "Dunkerque",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Nekerstor",
+   "parent": "Dunkerque",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Passerelle",
+   "parent": "Dunkerque",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Roome",
+   "parent": "Dunkerque",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Fortifications",
+   "parent": "Dunkerque",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Haras",
+   "parent": "Dunkerque",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Remparts",
+   "parent": "Dunkerque",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Écoliers",
+   "parent": "Dunkerque",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bois des Sources",
+   "parent": "Dunkerque",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Fort",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Grand Beauregue",
+   "parent": "Dunkerque",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Haut-Coin",
+   "parent": "Dunkerque",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Moulin à Huile",
+   "parent": "Dunkerque",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Muet",
+   "parent": "Dunkerque",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pressart",
+   "parent": "Dunkerque",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pélican Noir",
+   "parent": "Dunkerque",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Rihoult",
+   "parent": "Dunkerque",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Servoir",
+   "parent": "Dunkerque",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Tonkin",
+   "parent": "Dunkerque",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vierhemskenders",
+   "parent": "Dunkerque",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Vivier Saint-Éloi",
+   "parent": "Dunkerque",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Circuit du Fort-Louis",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Digue Europlage",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Digue de Mer",
+   "parent": "Dunkerque",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Gemenestraat",
+   "parent": "Dunkerque",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse Marcel Chaput",
+   "parent": "Dunkerque",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Route de Watten",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du Bierendyck",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ingelaers Straete",
+   "parent": "Dunkerque",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Longues Royes",
+   "parent": "Dunkerque",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Mullenweegel",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Nandt Houck Straete",
+   "parent": "Dunkerque",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Nouveaux Enclos",
+   "parent": "Dunkerque",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Oude-Poperingestraat",
+   "parent": "Dunkerque",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Georges Vermeulen",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle Saint-Martin",
+   "parent": "Dunkerque",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Lys",
+   "parent": "Dunkerque",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle des 2 Synthes",
+   "parent": "Dunkerque",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Grand Large",
+   "parent": "Dunkerque",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle du Schelf Vliet",
+   "parent": "Dunkerque",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Place du Jeu de Mail",
+   "parent": "Dunkerque",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Saint-Charles",
+   "parent": "Dunkerque",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Gare",
+   "parent": "Dunkerque",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Curé",
+   "parent": "Dunkerque",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de 55m",
+   "parent": "Dunkerque",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Quai de Goole",
+   "parent": "Dunkerque",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Quai des Salines",
+   "parent": "Dunkerque",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Quai du Rivage",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Craywick",
+   "parent": "Dunkerque",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Pastoor Veld",
+   "parent": "Dunkerque",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Route du Quai Freycinet 3",
+   "parent": "Dunkerque",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Gavrelle",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Gravelle",
+   "parent": "Dunkerque",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Hippolyte Carnot",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Jean Moulin",
+   "parent": "Dunkerque",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Lady Rosebery",
+   "parent": "Dunkerque",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Louis Blériot",
+   "parent": "Dunkerque",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Pierre Édouard Plucket",
+   "parent": "Dunkerque",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rue aux Loups",
+   "parent": "Dunkerque",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Graverweghe",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Kerkeweghe",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Saint-Pol",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'An XIII",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Belle Vue",
+   "parent": "Dunkerque",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Mairie",
+   "parent": "Dunkerque",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Cap Horniers",
+   "parent": "Dunkerque",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Little Ships",
+   "parent": "Dunkerque",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Manoirs",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Poètes",
+   "parent": "Dunkerque",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Goutoir",
+   "parent": "Dunkerque",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Kruysbellaert",
+   "parent": "Dunkerque",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Milieu",
+   "parent": "Dunkerque",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pantgat",
+   "parent": "Dunkerque",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pont Rouge",
+   "parent": "Dunkerque",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pont de Fer",
+   "parent": "Dunkerque",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pont du Curé",
+   "parent": "Dunkerque",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Tornegat",
+   "parent": "Dunkerque",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Jardins",
+   "parent": "Dunkerque",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Cimetière",
+   "parent": "Dunkerque",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Résidence José Samyn",
+   "parent": "Dunkerque",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Leisele",
+   "parent": "Dunkerque",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de l'Église",
+   "parent": "Dunkerque",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Liette",
+   "parent": "Dunkerque",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Laenbergue",
+   "parent": "Dunkerque",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Lieutenant",
+   "parent": "Dunkerque",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Square des Jonquilles",
+   "parent": "Dunkerque",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Taerte Straete",
+   "parent": "Dunkerque",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Abbedie Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée de la Pépinière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Mésanges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée des Pics Verts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allée du Fort Vallières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard Simone Veil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bous Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brouck Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin \"Une Vie, Un Arbre\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Blanc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Champêtre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Forestier du Soldat Tué",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Gravé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Rural",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Straeken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Sébastien Beaucamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Ablay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Avroult",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Ypres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Boneghem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Laby",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Middelweghe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Piebrouck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Gilles Est",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Saint-Omer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sainte-Mulders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Tilques",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Warande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ouverdick",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Écluse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Confiscation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Nouvelle Hollande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Anglais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Carrières de France",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chartreux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Courts Payeux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hems de Saint-Pol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Huttes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Ruelles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Berdick",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Cerisier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Couckut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Nord Banc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Polder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pré Fleuri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Tilleul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Col-Hof Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue de la Lys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drève du Train de Loos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grensstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoge Voutestraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse des Pépinières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse du Ravel Put",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Haute Voie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Levrette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Wissesses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynck Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meulen Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Gracht Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pooters Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de Berguette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenade de l'Eyerstraete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai Freycinet 5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de Wadgassen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravin de Pihem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Forestière du Bourg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Buysscheure",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Ronsberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Chenal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Krom Becke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Bulot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Piétonnière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Saint-Lambert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Contredique",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Saint-Omer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Bergerie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Croisettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Bois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Bois d'Elnes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Boudick",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Coutre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Petit Pont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Tays",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle des Souris",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sansens Cappelle Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Communes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Single du Grand Meulen Gracht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smekaertpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vlaemynck Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vleninkhofstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Verte de la Lys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vélomaritime",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Véloroute de la Lys / Véloroute des Flandres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Welt Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wipperhoekdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woesten Straete",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
