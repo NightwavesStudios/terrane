@@ -1,0 +1,1169 @@
+{
+ "regionId": "de-district-sigmaringen",
+ "region": "Sigmaringen",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  47.81721,
+  8.93422,
+  48.28906,
+  9.60491
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 107 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-sigmaringen-sigmaringen",
+   "slug": "de-district-sigmaringen-sigmaringen",
+   "name": "Sigmaringen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 6,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "de-district-sigmaringen-lcn",
+   "slug": "de-district-sigmaringen-lcn",
+   "name": "lcn",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-sigmaringen-alte-steige",
+   "slug": "alte-steige",
+   "name": "Alte Steige",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sigmaringen",
+   "parentAreaId": "de-district-sigmaringen-sigmaringen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sigmaringen, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-dachsbauweg",
+   "slug": "dachsbauweg",
+   "name": "Dachsbauweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sigmaringen",
+   "parentAreaId": "de-district-sigmaringen-sigmaringen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sigmaringen, MTB scale 0, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-forstweg",
+   "slug": "forstweg",
+   "name": "Forstweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sigmaringen",
+   "parentAreaId": "de-district-sigmaringen-sigmaringen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.14,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sigmaringen, MTB scale 0, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-franzosenweg",
+   "slug": "franzosenweg",
+   "name": "Franzosenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sigmaringen",
+   "parentAreaId": "de-district-sigmaringen-sigmaringen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sigmaringen, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-hohenweg",
+   "slug": "hohenweg",
+   "name": "Höhenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sigmaringen",
+   "parentAreaId": "de-district-sigmaringen-sigmaringen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sigmaringen, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-lange-steige",
+   "slug": "lange-steige",
+   "name": "Lange Steige",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Sigmaringen",
+   "parentAreaId": "de-district-sigmaringen-sigmaringen",
+   "routes": [
+    "Alb-Crossing",
+    "Albstadt Bike Marathon 2008",
+    "GONSO Trail"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Sigmaringen, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-oberhomberg-trail",
+   "slug": "oberhomberg-trail",
+   "name": "Oberhomberg Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lcn",
+   "parentAreaId": "de-district-sigmaringen-lcn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in lcn, MTB scale 0, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-sigmaringen-unterhomberg-trail",
+   "slug": "unterhomberg-trail",
+   "name": "Unterhomberg Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lcn",
+   "parentAreaId": "de-district-sigmaringen-lcn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in lcn, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Am Bächle",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ambrosweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Andertal",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Annenesch",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Anton-Hiller-Straße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "B-Line Teufelswellen",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnhofstraße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bannholzer Weg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bastes Fichtenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Baumschulenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Berlingerstraße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bernsteinweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Bikezone Albstadt Drop",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Boxmeerdijkie",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Brechetsteigeweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Brühlweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Charles-De-Gaulle-Weg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Deep Hole",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Degernau",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Donau-Überquerung Jägerhaus",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Dorenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Dual Climb",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Eichhausgasse",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Einhalden Trail",
+   "parent": "lcn",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Fehlhaldensteige",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Felseleweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Flachsstraße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Gansnest",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Griesenhäldeleweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Guckenbühl",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Haitachweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hardthof",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Hardtwaldweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Hauptweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Hebsackweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Himmelsleiter",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Historische Nepomukbrücke",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hochbergstraße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Hochgericht",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hofäcker",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Holunderweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Hukelturensteige",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Häldeleweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Im Teich",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Kaltnerweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Kapellenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Kohlplattenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Korbstichweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzgässle",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lichthäusleweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Methodistenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Muliweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Obentalweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Walkestraße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ohne Brücke durch das Bächlein",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Postweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Schlachthausstraße",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Schloßfelsenweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Schloßweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Schwäbisch-alemannischer Mundartweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Setze-Weg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sumpfpfad (nicht empfohlen)",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Testparcours",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Teufelsgäßle",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Teufelswellen",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Weiher Weg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Walderlebnispfad",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Waldsportweg Kleiner Rundweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ziegelsteg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Zubringerweg Lift",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "rot",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "schwarz",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Östlicher Niemandsbohlweg",
+   "parent": "Sigmaringen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "ALB-Gold Wadenbeißer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albert-Einstein-Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Bahndamm Torffabrik",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Westlichen Stadtgraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beim Schafhaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beurenerlochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bierendorfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brechetsteige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenbühlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bräukellerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burgfelder Steige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cube Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorfhaldeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eselmühle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eseltal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eyachquellweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eytel Steige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feuerswinkelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fohlensteigweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freudenweiler Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frickinger Tobel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glastal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Großer Fleckenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hasenwäldleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauptplanie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hebsackstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heidenschloßweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heinlochsträßchen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heubelsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heutalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinter den Höfen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinter der Scheerer Mühle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hossinger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hölzle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalvarienberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klepperteil",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kopfzipfelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzhäuleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurzwünschtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Käsentalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kühbuchen Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langhardtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mastenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mehlbaumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Weintalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Setze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Haubenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Holmershornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Stetthaldeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Weintalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberifflingerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pfaffenhueleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Putscherhausgraben Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rad und Gehweg Sigmaringen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reutlinger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risselenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Russensteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schafstallweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schalkshülenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheiterwaldrundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlossteige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schloßbühlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schnabelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwantelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönhaldeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siebental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sießener Fußweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spielplatzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtkopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinenlöchleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stetthaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ströhleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Südlicher Bühlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Süßer Grund Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tailfinger Teich",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannenwaldrundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tigerfeldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trautenhardtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turmweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Täleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Haubenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Heersbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Holmershornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Kehlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uphill Jausenteich",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veringenstädter Sträßle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Dembachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldsportweg / Trimm-Dich-Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldsportweg Großer Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weißgässle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wendenbühl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Westlicher Niemandsbohlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfsbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wünschtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Felsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Kiesweiher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Leisen Steg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "blau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äpfelteichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

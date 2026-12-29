@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
   "file": "data/biking/crawl/queue-admin3.json",
@@ -8,192 +8,17 @@
  },
  "counts": {
   "regions": 8840,
-  "done": 8469,
+  "done": 8504,
   "failed": 0,
-  "queued": 371,
-  "trails": 137902,
+  "queued": 336,
+  "trails": 139009,
   "official": 10164,
-  "mapOnly": 127738,
-  "withheld": 341881,
-  "areas": 3124,
-  "empty": 6066
+  "mapOnly": 128845,
+  "withheld": 348372,
+  "areas": 3159,
+  "empty": 6067
  },
  "queued": [
-  {
-   "id": "de-district-schwarzwald-baar-kreis",
-   "region": "Schwarzwald-Baar-Kreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-tuttlingen",
-   "region": "Tuttlingen",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-konstanz",
-   "region": "Konstanz",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-lorrach",
-   "region": "Lörrach",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-waldshut",
-   "region": "Waldshut",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-reutlingen",
-   "region": "Reutlingen",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-tubingen-landkreis",
-   "region": "Tübingen, Landkreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-zollernalbkreis",
-   "region": "Zollernalbkreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-ulm-stadtkreis",
-   "region": "Ulm, Stadtkreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-alb-donau-kreis",
-   "region": "Alb-Donau-Kreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-biberach",
-   "region": "Biberach",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-bodenseekreis",
-   "region": "Bodenseekreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-ravensburg",
-   "region": "Ravensburg",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-sigmaringen",
-   "region": "Sigmaringen",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-ingolstadt-kreisfreie-stadt",
-   "region": "Ingolstadt, Kreisfreie Stadt",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-munchen-kreisfreie-stadt",
-   "region": "München, Kreisfreie Stadt",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-rosenheim-kreisfreie-stadt",
-   "region": "Rosenheim, Kreisfreie Stadt",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-altotting",
-   "region": "Altötting",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-berchtesgadener-land",
-   "region": "Berchtesgadener Land",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-bad-tolz-wolfratshausen",
-   "region": "Bad Tölz-Wolfratshausen",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-dachau",
-   "region": "Dachau",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-ebersberg",
-   "region": "Ebersberg",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-eichstatt",
-   "region": "Eichstätt",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-erding",
-   "region": "Erding",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-freising",
-   "region": "Freising",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-furstenfeldbruck",
-   "region": "Fürstenfeldbruck",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-garmisch-partenkirchen",
-   "region": "Garmisch-Partenkirchen",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-landsberg-am-lech",
-   "region": "Landsberg am Lech",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-miesbach",
-   "region": "Miesbach",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-muhldorf-a-inn",
-   "region": "Mühldorf a. Inn",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-munchen-landkreis",
-   "region": "München, Landkreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-neuburg-schrobenhausen",
-   "region": "Neuburg-Schrobenhausen",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-pfaffenhofen-a-d-ilm",
-   "region": "Pfaffenhofen a.d. Ilm",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-rosenheim-landkreis",
-   "region": "Rosenheim, Landkreis",
-   "country": "Germany"
-  },
-  {
-   "id": "de-district-starnberg",
-   "region": "Starnberg",
-   "country": "Germany"
-  },
   {
    "id": "de-district-traunstein",
    "region": "Traunstein",
@@ -22130,6 +21955,78 @@
    "sourceType": "The Niedersachsen Hub is a tourism tour database with open-licensed bike tours, not a trail inventory, mixes ordinary bike tours and needs a licence key for bulk API export; Niedersachsen and Brandenburg state geoportals hold base, forest, cadastral and transport layers with no MTB trail layer; Brandenburg TMB GPX routes are road/touring routes; community GPX sites are not official; HDX layers are OSM roads; existing niedersachsen and brandenburg records are not changed; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-alb-donau-kreis",
+   "region": "Alb-Donau-Kreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.14229,
+    9.48916,
+    48.63176,
+    10.24141
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "source": null,
+   "trails": 20,
+   "official": 0,
+   "mapOnly": 20,
+   "withheld": 281,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-altotting",
+   "region": "Altötting",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.04443,
+    12.54255,
+    48.35843,
+    12.94468
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 41 mapped trails stay map-only.",
+   "source": null,
+   "trails": 41,
+   "official": 0,
+   "mapOnly": 41,
+   "withheld": 20,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 41 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-bad-tolz-wolfratshausen",
+   "region": "Bad Tölz-Wolfratshausen",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.49529,
+    11.2627,
+    47.98022,
+    11.68006
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 67 mapped trails stay map-only.",
+   "source": null,
+   "trails": 67,
+   "official": 0,
+   "mapOnly": 67,
+   "withheld": 60,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 67 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-baden-baden-stadtkreis",
    "region": "Baden-Baden, Stadtkreis",
    "country": "Germany",
@@ -22154,6 +22051,54 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-berchtesgadener-land",
+   "region": "Berchtesgadener Land",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.46337,
+    12.69591,
+    47.96261,
+    13.09866
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 67 mapped trails stay map-only.",
+   "source": null,
+   "trails": 67,
+   "official": 0,
+   "mapOnly": 67,
+   "withheld": 52,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 67 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-biberach",
+   "region": "Biberach",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.94575,
+    9.2603,
+    48.29404,
+    10.14395
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "source": null,
+   "trails": 7,
+   "official": 0,
+   "mapOnly": 7,
+   "withheld": 109,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-boblingen",
    "region": "Böblingen",
    "country": "Germany",
@@ -22176,6 +22121,30 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 42 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-bodenseekreis",
+   "region": "Bodenseekreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.58115,
+    9.06563,
+    47.88225,
+    9.74434
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 14 mapped trails stay map-only.",
+   "source": null,
+   "trails": 14,
+   "official": 0,
+   "mapOnly": 14,
+   "withheld": 220,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 14 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-district-breisgau-hochschwarzwald",
@@ -22226,6 +22195,78 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-dachau",
+   "region": "Dachau",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.20164,
+    11.11031,
+    48.45554,
+    11.58206
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 39 mapped trails stay map-only.",
+   "source": null,
+   "trails": 39,
+   "official": 0,
+   "mapOnly": 39,
+   "withheld": 77,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 39 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-ebersberg",
+   "region": "Ebersberg",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.93123,
+    11.74778,
+    48.22686,
+    12.10028
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 46 mapped trails stay map-only.",
+   "source": null,
+   "trails": 46,
+   "official": 0,
+   "mapOnly": 46,
+   "withheld": 57,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 46 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-eichstatt",
+   "region": "Eichstätt",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.73276,
+    10.93684,
+    49.0877,
+    11.74412
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 82 mapped trails stay map-only.",
+   "source": null,
+   "trails": 82,
+   "official": 0,
+   "mapOnly": 82,
+   "withheld": 86,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 82 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-emmendingen",
    "region": "Emmendingen",
    "country": "Germany",
@@ -22272,6 +22313,30 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 39 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-erding",
+   "region": "Erding",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.14037,
+    11.73139,
+    48.45481,
+    12.25506
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 16 mapped trails stay map-only.",
+   "source": null,
+   "trails": 16,
+   "official": 0,
+   "mapOnly": 16,
+   "withheld": 69,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 16 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-district-esslingen",
@@ -22322,6 +22387,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-freising",
+   "region": "Freising",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.26589,
+    11.49251,
+    48.61665,
+    12.01934
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "source": null,
+   "trails": 9,
+   "official": 0,
+   "mapOnly": 9,
+   "withheld": 96,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-freudenstadt",
    "region": "Freudenstadt",
    "country": "Germany",
@@ -22344,6 +22433,54 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 30 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-furstenfeldbruck",
+   "region": "Fürstenfeldbruck",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.0878,
+    10.99287,
+    48.29668,
+    11.41245
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 45 mapped trails stay map-only.",
+   "source": null,
+   "trails": 45,
+   "official": 0,
+   "mapOnly": 45,
+   "withheld": 82,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 45 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-garmisch-partenkirchen",
+   "region": "Garmisch-Partenkirchen",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.39339,
+    10.86948,
+    47.73703,
+    11.42145
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 48 mapped trails stay map-only.",
+   "source": null,
+   "trails": 48,
+   "official": 0,
+   "mapOnly": 48,
+   "withheld": 95,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 48 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-district-goppingen",
@@ -22490,6 +22627,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-ingolstadt-kreisfreie-stadt",
+   "region": "Ingolstadt, Kreisfreie Stadt",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.68427,
+    11.25592,
+    48.82312,
+    11.50334
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 54,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-karlsruhe-landkreis",
    "region": "Karlsruhe, Landkreis",
    "country": "Germany",
@@ -22536,6 +22697,78 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-konstanz",
+   "region": "Konstanz",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.65209,
+    8.61387,
+    47.94224,
+    9.21784
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 157,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-landsberg-am-lech",
+   "region": "Landsberg am Lech",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.84231,
+    10.74833,
+    48.23668,
+    11.17024
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 43 mapped trails stay map-only.",
+   "source": null,
+   "trails": 43,
+   "official": 0,
+   "mapOnly": 43,
+   "withheld": 77,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 43 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-lorrach",
+   "region": "Lörrach",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.53236,
+    7.51187,
+    47.88031,
+    8.02234
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 14 mapped trails stay map-only.",
+   "source": null,
+   "trails": 14,
+   "official": 0,
+   "mapOnly": 14,
+   "withheld": 309,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 14 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-district-ludwigsburg",
@@ -22610,6 +22843,102 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-miesbach",
+   "region": "Miesbach",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.58121,
+    11.59797,
+    47.94259,
+    12.0624
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 54 mapped trails stay map-only.",
+   "source": null,
+   "trails": 54,
+   "official": 0,
+   "mapOnly": 54,
+   "withheld": 62,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 54 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-muhldorf-a-inn",
+   "region": "Mühldorf a. Inn",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.08308,
+    12.03214,
+    48.42968,
+    12.60947
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 21,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-munchen-kreisfreie-stadt",
+   "region": "München, Kreisfreie Stadt",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.06155,
+    11.36088,
+    48.24815,
+    11.72308
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 254 mapped trails stay map-only.",
+   "source": null,
+   "trails": 254,
+   "official": 0,
+   "mapOnly": 254,
+   "withheld": 607,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 254 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-munchen-landkreis",
+   "region": "München, Landkreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.91701,
+    11.38519,
+    48.29955,
+    11.85208
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 65 mapped trails stay map-only.",
+   "source": null,
+   "trails": 65,
+   "official": 0,
+   "mapOnly": 65,
+   "withheld": 996,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 65 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-neckar-odenwald-kreis",
    "region": "Neckar-Odenwald-Kreis",
    "country": "Germany",
@@ -22632,6 +22961,30 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 13 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-neuburg-schrobenhausen",
+   "region": "Neuburg-Schrobenhausen",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.46368,
+    10.94743,
+    48.82293,
+    11.45742
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 71,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-district-ortenaukreis",
@@ -22682,6 +23035,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-pfaffenhofen-a-d-ilm",
+   "region": "Pfaffenhofen a.d. Ilm",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.40617,
+    11.29511,
+    48.81434,
+    11.72
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 93,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-pforzheim-stadtkreis",
    "region": "Pforzheim, Stadtkreis",
    "country": "Germany",
@@ -22730,6 +23107,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-ravensburg",
+   "region": "Ravensburg",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.60177,
+    9.37601,
+    48.00555,
+    10.13967
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 195,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-rems-murr-kreis",
    "region": "Rems-Murr-Kreis",
    "country": "Germany",
@@ -22754,6 +23155,30 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-reutlingen",
+   "region": "Reutlingen",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.19488,
+    9.1146,
+    48.60565,
+    9.6388
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 17 mapped trails stay map-only.",
+   "source": null,
+   "trails": 17,
+   "official": 0,
+   "mapOnly": 17,
+   "withheld": 257,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 17 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-rhein-neckar-kreis",
    "region": "Rhein-Neckar-Kreis",
    "country": "Germany",
@@ -22776,6 +23201,54 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-rosenheim-kreisfreie-stadt",
+   "region": "Rosenheim, Kreisfreie Stadt",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.81046,
+    12.05431,
+    47.88711,
+    12.15313
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 23,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-rosenheim-landkreis",
+   "region": "Rosenheim, Landkreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.60087,
+    11.80184,
+    48.14318,
+    12.44403
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 45 mapped trails stay map-only.",
+   "source": null,
+   "trails": 45,
+   "official": 0,
+   "mapOnly": 45,
+   "withheld": 206,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 45 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-district-rottweil",
@@ -22826,6 +23299,78 @@
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "de-district-schwarzwald-baar-kreis",
+   "region": "Schwarzwald-Baar-Kreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.77049,
+    8.10959,
+    48.18695,
+    8.66306
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 412,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-sigmaringen",
+   "region": "Sigmaringen",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.81721,
+    8.93422,
+    48.28906,
+    9.60491
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 180,
+   "areas": 2,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-starnberg",
+   "region": "Starnberg",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.82075,
+    11.12923,
+    48.13622,
+    11.43407
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 28 mapped trails stay map-only.",
+   "source": null,
+   "trails": 28,
+   "official": 0,
+   "mapOnly": 28,
+   "withheld": 153,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 28 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "de-district-stuttgart-stadtkreis",
    "region": "Stuttgart, Stadtkreis",
    "country": "Germany",
@@ -22848,6 +23393,126 @@
    "areas": 1,
    "note": "no national or regional open-licensed bulk feed of named mountain-bike route lines was found for these 35 French arrondissements; the FFC Sites VTT route pages and partner apps are not an open bulk dataset, IGN and ONF publish maps and forest data rather than a named MTB route-line feed with an open licence, regional open-data sets found (for example Grand Est 'Circuits VTT') give no licence or no route lines, and one local city dataset exists (Nice Métropole open data: 30 VTT sentiers as GeoJSON/GPX under Licence Ouverte) but is not imported in this batch; the parent French department records (admin1) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent department records) at the same name and point, so heavy overlap with the department records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent French department records (admin1) already hold the mapped trails and are not republished; no per-arrondissement open-licensed MTB route-line feed was found; one local Nice Métropole dataset was not imported; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-tubingen-landkreis",
+   "region": "Tübingen, Landkreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.36277,
+    8.75571,
+    48.62281,
+    9.17566
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 332,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-tuttlingen",
+   "region": "Tuttlingen",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.84625,
+    8.58675,
+    48.18462,
+    9.02137
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "source": null,
+   "trails": 7,
+   "official": 0,
+   "mapOnly": 7,
+   "withheld": 267,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-ulm-stadtkreis",
+   "region": "Ulm, Stadtkreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.30688,
+    9.84309,
+    48.4685,
+    10.04241
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 99,
+   "areas": 0,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-waldshut",
+   "region": "Waldshut",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    47.54379,
+    7.87106,
+    47.85849,
+    8.62898
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 11 mapped trails stay map-only.",
+   "source": null,
+   "trails": 11,
+   "official": 0,
+   "mapOnly": 11,
+   "withheld": 354,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 11 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "de-district-zollernalbkreis",
+   "region": "Zollernalbkreis",
+   "country": "Germany",
+   "extract": "europe/germany/germany",
+   "bbox": [
+    48.10357,
+    8.64775,
+    48.41751,
+    9.22177
+   ],
+   "batch": "2026-12-29",
+   "finished": "2026-12-29",
+   "access": "map-only",
+   "accessScope": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "source": null,
+   "trails": 12,
+   "official": 0,
+   "mapOnly": 12,
+   "withheld": 262,
+   "areas": 1,
+   "note": "no national, regional or Land open-licensed bulk feed of named mountain-bike route lines was found for these 35 German districts; OpenData portals and state geoportals publish base maps, terrain and forest data rather than a named MTB route-line feed with an open licence, regional tourism route pages are not an open bulk dataset, and the parent state records (admin1: Baden-Wuerttemberg, Bayern) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "sourceType": "the parent state records (admin1) already hold the mapped trails and are not republished; no per-district open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "de-niedersachsen",
