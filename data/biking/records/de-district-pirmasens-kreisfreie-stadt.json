@@ -1,0 +1,122 @@
+{
+ "regionId": "de-district-pirmasens-kreisfreie-stadt",
+ "region": "Pirmasens, Kreisfreie Stadt",
+ "country": "Germany",
+ "generated": "2026-12-30",
+ "bbox": [
+  49.14134,
+  7.51425,
+  49.23474,
+  7.67335
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-30"
+ },
+ "areas": [
+  {
+   "id": "de-district-pirmasens-kreisfreie-stadt-pirmasens-kreisfreie-stadt",
+   "slug": "de-district-pirmasens-kreisfreie-stadt-pirmasens-kreisfreie-stadt",
+   "name": "Pirmasens, Kreisfreie Stadt",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-pirmasens-kreisfreie-stadt-jakobsteige",
+   "slug": "jakobsteige",
+   "name": "Jakobsteige",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pirmasens, Kreisfreie Stadt",
+   "parentAreaId": "de-district-pirmasens-kreisfreie-stadt-pirmasens-kreisfreie-stadt",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pirmasens, Kreisfreie Stadt, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-pirmasens-kreisfreie-stadt-vogelschutz-lehrpfad-lemberg",
+   "slug": "vogelschutz-lehrpfad-lemberg",
+   "name": "Vogelschutz-Lehrpfad Lemberg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Pirmasens, Kreisfreie Stadt",
+   "parentAreaId": "de-district-pirmasens-kreisfreie-stadt-pirmasens-kreisfreie-stadt",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Pirmasens, Kreisfreie Stadt, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Felsenwanderweg",
+   "parent": "Pirmasens, Kreisfreie Stadt",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "In der L\u00fctzlang",
+   "parent": "Pirmasens, Kreisfreie Stadt",
+   "lengthKm": 0.14,
+   "reason": "length"
+  }
+ ]
+}

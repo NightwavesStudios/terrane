@@ -1,0 +1,594 @@
+{
+ "regionId": "de-district-kusel",
+ "region": "Kusel",
+ "country": "Germany",
+ "generated": "2026-12-30",
+ "bbox": [
+  49.36341,
+  7.24644,
+  49.71399,
+  7.72818
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 21 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-30"
+ },
+ "areas": [
+  {
+   "id": "de-district-kusel-kusel",
+   "slug": "de-district-kusel-kusel",
+   "name": "Kusel",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-kusel-bahnradweg-sankt-wendeler-land",
+   "slug": "bahnradweg-sankt-wendeler-land",
+   "name": "Bahnradweg Sankt Wendeler Land",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kusel",
+   "parentAreaId": "de-district-kusel-kusel",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kusel, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-kusel-ehemalige-glantalbahn",
+   "slug": "ehemalige-glantalbahn",
+   "name": "Ehemalige Glantalbahn",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kusel",
+   "parentAreaId": "de-district-kusel-kusel",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kusel, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-kusel-fritz-wunderlich-weg",
+   "slug": "fritz-wunderlich-weg",
+   "name": "Fritz-Wunderlich-Weg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kusel",
+   "parentAreaId": "de-district-kusel-kusel",
+   "routes": [
+    "Sankt Wendeler Land MTB 9"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kusel, difficulty not published, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-kusel-wolfsborner-hof",
+   "slug": "wolfsborner-hof",
+   "name": "Wolfsborner Hof",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kusel",
+   "parentAreaId": "de-district-kusel-kusel",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kusel, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Achat-Weg Aussichtspunkt",
+   "parent": "Kusel",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Am Fahrenbühl",
+   "parent": "Kusel",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Am Petersgraben",
+   "parent": "Kusel",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Am Weiherdamm",
+   "parent": "Kusel",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "An der Hub",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Antoniusstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Auf den Birken",
+   "parent": "Kusel",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Blaubacher Straße",
+   "parent": "Kusel",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Breslauer Straße",
+   "parent": "Kusel",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bruchwiesenhof",
+   "parent": "Kusel",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Burgstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Eckweg",
+   "parent": "Kusel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Feuerwehrplatz",
+   "parent": "Kusel",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Fliederweg",
+   "parent": "Kusel",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Frankenholzer Straße",
+   "parent": "Kusel",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Freisener Kreuz",
+   "parent": "Kusel",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Freizeitanlage",
+   "parent": "Kusel",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Friedhofstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Gartenstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Gemeinschaftsschule Freisen",
+   "parent": "Kusel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Haschbacher Pfad",
+   "parent": "Kusel",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Haselrech",
+   "parent": "Kusel",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Herbstwiesen",
+   "parent": "Kusel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Höcherbergstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Johanneshof",
+   "parent": "Kusel",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "John-F.-Kennedy-Platz",
+   "parent": "Kusel",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchweg",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Klopper Weg",
+   "parent": "Kusel",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlpfad",
+   "parent": "Kusel",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Münchenhäuslweg",
+   "parent": "Kusel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Niederberg-Tunnel",
+   "parent": "Kusel",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Oberkirchener Tunnel",
+   "parent": "Kusel",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Olenkorb",
+   "parent": "Kusel",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Paulengrunder Straße",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pfad des Jägers",
+   "parent": "Kusel",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Pfad des Wilderers",
+   "parent": "Kusel",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Pfarrer-Bresky-Weg",
+   "parent": "Kusel",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rasthütte Achat-Weg",
+   "parent": "Kusel",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Reichenbacher Weg",
+   "parent": "Kusel",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Reichenbachtal-Radweg",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Saar-Pfalz-Straße",
+   "parent": "Kusel",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Schanzerhof-Schanzermühle",
+   "parent": "Kusel",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Schellweiler Straße Überquerungshilfe",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Schloßstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schneckenweg",
+   "parent": "Kusel",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Schwarzer Weg",
+   "parent": "Kusel",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Trierer Straße",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tuchfabriken",
+   "parent": "Kusel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Tuchrahmstraße",
+   "parent": "Kusel",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Füsselbergtrail Nico Reuter",
+   "parent": "Kusel",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Kalkofen",
+   "parent": "Kusel",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Teil Füsselbergtrail",
+   "parent": "Kusel",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wackepicker Platz",
+   "parent": "Kusel",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Werkstraße",
+   "parent": "Kusel",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Ziegelgasse",
+   "parent": "Kusel",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Zuckergasse",
+   "parent": "Kusel",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Metternachshof",
+   "parent": "Kusel",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "ehem. Westrichbahn",
+   "parent": "Kusel",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "´s Briggelsche",
+   "parent": "Kusel",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Am Alten Zoll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Ramsteiner Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärenbusch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Engelhardtspädche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fritz-Wunderlich-Weg / B 420",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glan-Blies Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glantalbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grubenpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hesse Wäldche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Krummer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurt-Woll-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ludwig-Neureuther-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nahe-Felsen-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rudi Altig Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rund um die Kama",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail der MTB 9",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walter-Boßlet-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildsauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zickzackpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zuweg Nahesteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ehem. Bachbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
