@@ -1,0 +1,641 @@
+{
+ "regionId": "de-district-olpe",
+ "region": "Olpe",
+ "country": "Germany",
+ "generated": "2026-12-29",
+ "bbox": [
+  50.92464,
+  7.70163,
+  51.24821,
+  8.24591
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 41 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-29"
+ },
+ "areas": [
+  {
+   "id": "de-district-olpe-olpe",
+   "slug": "de-district-olpe-olpe",
+   "name": "Olpe",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-olpe-kreuzweg",
+   "slug": "kreuzweg",
+   "name": "Kreuzweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Olpe",
+   "parentAreaId": "de-district-olpe-olpe",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Olpe, MTB scale 0, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-olpe-maerzenbecherweg",
+   "slug": "maerzenbecherweg",
+   "name": "Maerzenbecherweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Olpe",
+   "parentAreaId": "de-district-olpe-olpe",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0+",
+    "values": [
+     "0+"
+    ]
+   },
+   "lengthKm": 1.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Olpe, MTB scale 0+, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-olpe-wiesenweg",
+   "slug": "wiesenweg",
+   "name": "Wiesenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Olpe",
+   "parentAreaId": "de-district-olpe-olpe",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Olpe, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alter Kirchweg",
+   "parent": "Olpe",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hammergraben",
+   "parent": "Olpe",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Am Hüttenwald",
+   "parent": "Olpe",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am Knapp",
+   "parent": "Olpe",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Am Potterloh",
+   "parent": "Olpe",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "An der Sange",
+   "parent": "Olpe",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Berlinghausen",
+   "parent": "Olpe",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Bürgerradweg",
+   "parent": "Olpe",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Dammstraße",
+   "parent": "Olpe",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dirtline",
+   "parent": "Olpe",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Drift",
+   "parent": "Olpe",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Dörnschlade Trail",
+   "parent": "Olpe",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ebbekammloipe",
+   "parent": "Olpe",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Elsebrücke",
+   "parent": "Olpe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Eselspfad",
+   "parent": "Olpe",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Flowline",
+   "parent": "Olpe",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Franz Hitze Pfad",
+   "parent": "Olpe",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Franziskusweg",
+   "parent": "Olpe",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Friedhofsweg",
+   "parent": "Olpe",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Gruben-Erlebnispfad",
+   "parent": "Olpe",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Heesstraße",
+   "parent": "Olpe",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Heugraben",
+   "parent": "Olpe",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Hof Siele",
+   "parent": "Olpe",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hof-Stöcken-Weg",
+   "parent": "Olpe",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Hohlweg",
+   "parent": "Olpe",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Höher Schule",
+   "parent": "Olpe",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hüttenweg",
+   "parent": "Olpe",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Im Brauck",
+   "parent": "Olpe",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Im Höfchen",
+   "parent": "Olpe",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Im Weierhohl",
+   "parent": "Olpe",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "In der Stesse",
+   "parent": "Olpe",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Katerlöher Weg",
+   "parent": "Olpe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kilian-Kirchhoff-Damm",
+   "parent": "Olpe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kurtchen-Brücke",
+   "parent": "Olpe",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lennebalkon",
+   "parent": "Olpe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lichtblick Lenneschiene",
+   "parent": "Olpe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Linkermicke",
+   "parent": "Olpe",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Listersperrmauer",
+   "parent": "Olpe",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Obergrabenbrücke",
+   "parent": "Olpe",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Olper Weg",
+   "parent": "Olpe",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Osterloh Em. Franzosenweg",
+   "parent": "Olpe",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ostheldener Schlag Trail",
+   "parent": "Olpe",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rippenweg",
+   "parent": "Olpe",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rärin",
+   "parent": "Olpe",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Römmler Wiese",
+   "parent": "Olpe",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "SauerlandRadring",
+   "parent": "Olpe",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Schafsbrücke",
+   "parent": "Olpe",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Schlüsen Lehrpfad",
+   "parent": "Olpe",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Schmiedeweg",
+   "parent": "Olpe",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Soen",
+   "parent": "Olpe",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Talstraße",
+   "parent": "Olpe",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Trail by MJ",
+   "parent": "Olpe",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Twiene",
+   "parent": "Olpe",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Klappeiche",
+   "parent": "Olpe",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Werksweg",
+   "parent": "Olpe",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Zinsetal",
+   "parent": "Olpe",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Ehrenmal",
+   "parent": "Olpe",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Alleenradweg Aggertalbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Biggedamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auerhahnbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beerenberg-Pfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Besmicke Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birkenhof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burgholdinghausen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CC-Runde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dreiländereck-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ebbeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichenhof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gasmert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grabweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grattrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grubenbahntrasse Burgholdinghausen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gugguggsdänn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hasennackentrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hesewinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kessenhammerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kindelsbergstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kohlberg-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kohlenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langer Wald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lenscheid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marmecke Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Märzenbecherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NATO Tanklager-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Numbacher Hof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reckhammer Auenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rhoder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronnewinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schafswegelchen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Totenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterhalb der Landwehr Kölsches Heck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valentinsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wigrow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
