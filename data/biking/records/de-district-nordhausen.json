@@ -1,0 +1,579 @@
+{
+ "regionId": "de-district-nordhausen",
+ "region": "Nordhausen",
+ "country": "Germany",
+ "generated": "2026-12-30",
+ "bbox": [
+  51.36447,
+  10.47058,
+  51.64901,
+  10.97968
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 85 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-30"
+ },
+ "areas": [
+  {
+   "id": "de-district-nordhausen-nordhausen",
+   "slug": "de-district-nordhausen-nordhausen",
+   "name": "Nordhausen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-nordhausen-grenzweg",
+   "slug": "grenzweg",
+   "name": "Grenzweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nordhausen",
+   "parentAreaId": "de-district-nordhausen-nordhausen",
+   "routes": [
+    "BL3 Fünf-Kluge-Köpfe-Tour",
+    "Steinaer Bachtour BS2"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nordhausen, MTB scale 1, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-nordhausen-kaiserweg",
+   "slug": "kaiserweg",
+   "name": "Kaiserweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nordhausen",
+   "parentAreaId": "de-district-nordhausen-nordhausen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Nordhausen, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "11-Kilometerweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Am Sportplatz",
+   "parent": "Nordhausen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Auf dem Tippel",
+   "parent": "Nordhausen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Aumühle",
+   "parent": "Nordhausen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Burgweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Domstraße",
+   "parent": "Nordhausen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Friedrich-Naumann-Straße",
+   "parent": "Nordhausen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Goetheweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Hauptweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hesseröder Landstraße",
+   "parent": "Nordhausen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hohler Weg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Hoppserweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Klosterweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Lochtalweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Mitternachtsweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Nordhäuser Weg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Otto-Landmann-Weg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Phillippsweg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rundweg Frauenbergteich",
+   "parent": "Nordhausen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Schelmensgrund",
+   "parent": "Nordhausen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Schützenstraße",
+   "parent": "Nordhausen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sophienhofer Stieg",
+   "parent": "Nordhausen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "1. Ölweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahn Bleicherode-Herzberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Heerstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Leipziger Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Poststraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "An der Wieda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benneckensteiner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bismarckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bocktalstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bohlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandesbachtal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandtrift",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Branntweinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitensteiner Chaussee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruchtal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunepromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burhaiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäckers Gäßchen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Düstertalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ede-Baller-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichelsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eierkornstalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eseltreiberweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frankental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glashüttenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gottestal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grubenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haiplatzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hasenwinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heringer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hermannsacker-Chausee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Himbeerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinter den Gärten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hochwaldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohe Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ilfelder Steig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Ziegental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Judenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katzsohlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kelleweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleines Helltal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleines Heutal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kloppgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuztal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuckanstal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kunzenbachsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kurze Trift",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Königsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langes Tal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lieselstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liethweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mosebergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nesselweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nonnenforst",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Bandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Scholbenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Postweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg Sondershausen-Bahnhof–Sondershausen-Zentrum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg Sondershausen-Zentrum–Sondershausen-Jecha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rehunger Stieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reinhardsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Richtstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riethweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandlünz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schießhüttenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlangenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinatalstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tettenborner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tiefes Tal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Totemannstal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uftrunger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Bandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walkenrieder Trift",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Webersweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ehemaliger Kolonnenweg - innerdeutsche Grenze",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

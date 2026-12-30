@@ -1,0 +1,603 @@
+{
+ "regionId": "de-district-weimarer-land",
+ "region": "Weimarer Land",
+ "country": "Germany",
+ "generated": "2026-12-30",
+ "bbox": [
+  50.79355,
+  11.10597,
+  51.11937,
+  11.69722
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 50 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-30"
+ },
+ "areas": [
+  {
+   "id": "de-district-weimarer-land-weimarer-land",
+   "slug": "de-district-weimarer-land-weimarer-land",
+   "name": "Weimarer Land",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-weimarer-land-steingraben",
+   "slug": "steingraben",
+   "name": "Steingraben",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Weimarer Land",
+   "parentAreaId": "de-district-weimarer-land-weimarer-land",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Weimarer Land, MTB scale 0, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Albstädter Straße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Allee der Brunnenmeister",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Am Friedensberg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Am Oberanger",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Am Steiger",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Am Steinberg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Am Teich",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Am Viadukt",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "An der Bahn",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "An der Windmühle",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Auf den Rödern",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Borngarten",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Dorfstraße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Eichicht",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Eiserne Brücke",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Florian-Geyer-Straße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hausbergstraße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hausbrücke",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Heuhausallee",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Hohlstedter Weg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Im Dorfe",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Im Langetal",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Im Lerchenfeld",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Karolinenpromenade",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kastanienweg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchgraben",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Kleinheringen",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kniebreche",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Kohlgrund",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Kunitzer Straße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Lichtenhainer Saalebrücke",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Luftschiff",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Meckfelder Weg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Oberaue",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Orlaweg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Paradiesstraße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rathenaustraße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ringpromenade",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Saulauf",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Schulzieg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Schönefeld",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Siedlung nach Oberroßla",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sportplatzsteg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stedtener Straße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Tanzplatz",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Teichgasse",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Tonndorfer Straße",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Troistedter Weg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Trüperweg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Tunnelweg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Turmgasse",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Witterodaer Weg",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Wolfsgalgenallee",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "ehem. Schmalspurbahn Weimar–Rastenberg/Großrudestedt",
+   "parent": "Weimarer Land",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Achelstädter Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Kirschallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Erlkönig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Stausee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Wege nach Ballstedt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "An der Waldbühne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Armin-Funke-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auf dem Katzenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "August-Ludwig-Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bungalowsiedlung",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corona-Schröter-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Die Große Nummer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emsenbachradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erfurter-Tal-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Franz Liszt Promenadenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fürst-von-Hohenlohe-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grenzallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harthallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hebammenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hildebert-Kunze-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinter der Kirche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hopfgartener Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ilmtal-Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Preuschig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In den Erlen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In den Hofgärten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Mühle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katzental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirschenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleine Kirschallee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klettbacher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langer Grund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lichttalsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lommerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlere Horizontale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Kernberghorizontale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Botenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberes Pennickental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pennickental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prinzenschneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Päßler-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R. Kirchheim-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruthaer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schöndorfer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schötener Grund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Töpferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieselbacher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vogelherdweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wenig Steig",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

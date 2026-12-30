@@ -1,0 +1,761 @@
+{
+ "regionId": "de-district-wartburgkreis",
+ "region": "Wartburgkreis",
+ "country": "Germany",
+ "generated": "2026-12-30",
+ "bbox": [
+  50.62683,
+  9.87698,
+  51.15327,
+  10.61722
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 81 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-30"
+ },
+ "areas": [
+  {
+   "id": "de-district-wartburgkreis-wartburgkreis",
+   "slug": "de-district-wartburgkreis-wartburgkreis",
+   "name": "Wartburgkreis",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-wartburgkreis-langulaer-tal",
+   "slug": "langulaer-tal",
+   "name": "Langulaer Tal",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wartburgkreis",
+   "parentAreaId": "de-district-wartburgkreis-wartburgkreis",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.25,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Wartburgkreis, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-wartburgkreis-rennsteig",
+   "slug": "rennsteig",
+   "name": "Rennsteig",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wartburgkreis",
+   "parentAreaId": "de-district-wartburgkreis-wartburgkreis",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 9.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Wartburgkreis, MTB scale 0, 9.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte Weinstraße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Altersbacher Weg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Am Graben",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Am Haad",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Am Mommelstein",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Am Schwimmbad",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Am Stadtgraben",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Am neuen Gretenbrunnen",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "An den Gradierhäusern",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "An der Ulster",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Auf dem Wehr",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Baumlehrpfad",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bei der Kirche",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bohrmühlenweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Borngasse",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Bornwiese",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Der Steinweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Die Nellsgasse",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Eichendorffstraße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Eichhornpfad",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Feldmühle",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Futterwiese",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Gässchen",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Haderkopf",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Holzweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hörselgauer Straße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "In der Spitze",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Jahnweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Jahresbaum-Allee",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Kegelspielradweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Lauchaer Straße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lengsfelder Straße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Muschin Trail",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Mönchsgasse",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlgasse",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlgrabenweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Otterbachstraße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Pfad der Begegnung",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Probsteizella",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Purzel-Pfad",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rhädenweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Sallmannshäuser Rennsteig",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Schloßgartenweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Schloßplatz",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schäferbrücke",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenleite",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Steinbergweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Stolzestraße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sängerwiese",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Talweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Teichgasse",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Weidig",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Weststraße",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Wurzelweg",
+   "parent": "Wartburgkreis",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Altbergbaupfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altenhäuser Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am langen Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arno-Wiemann-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Atterode",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitunger Rennsteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brotteroder Fußweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dachskopf-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Die Drei",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dornheckenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eckardsbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichhornpfadc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emberg-Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldatalradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frosch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gelber Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gipfelpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grauer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grisselborner Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Habichtstal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herdaer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herzogsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heuweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohe Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hopfenbergpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hörselstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Zwissel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaiserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kammerforster Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keilspromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleiner Heuberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knappenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kroatengrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Königsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Körnbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kühles Tal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langes Tal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langula-Kammerforst",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lauchagrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luthergrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Napoleonsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuröder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Wiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberschönauerstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Philosophenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Postweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prinzessenchausee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radloff-Schneise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raufengraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Regenbergpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rennstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rhäden-Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundweg-Heidelberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlotweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schloßgarten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schöne Aussicht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spitzbubenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinbacher Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steingraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Truse-Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trusetal - Nüßles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ulstertalradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Umweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ungeheurer Grund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unter den Klippen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Möstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Wiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wallstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weinstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Werratal-Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wichmannpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfsschlucht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zehnminutenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ehem. Werratalbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

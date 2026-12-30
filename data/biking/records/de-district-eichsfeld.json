@@ -1,0 +1,806 @@
+{
+ "regionId": "de-district-eichsfeld",
+ "region": "Eichsfeld",
+ "country": "Germany",
+ "generated": "2026-12-30",
+ "bbox": [
+  51.19065,
+  9.92329,
+  51.59253,
+  10.53975
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 73 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2026-12-30"
+ },
+ "areas": [
+  {
+   "id": "de-district-eichsfeld-eichsfeld",
+   "slug": "de-district-eichsfeld-eichsfeld",
+   "name": "Eichsfeld",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "de-district-eichsfeld-bismarckweg",
+   "slug": "bismarckweg",
+   "name": "Bismarckweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eichsfeld",
+   "parentAreaId": "de-district-eichsfeld-eichsfeld",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Eichsfeld, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-eichsfeld-helleweg",
+   "slug": "helleweg",
+   "name": "Helleweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eichsfeld",
+   "parentAreaId": "de-district-eichsfeld-eichsfeld",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Eichsfeld, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-eichsfeld-radweg-pohlde-rhumspringe",
+   "slug": "radweg-pohlde-rhumspringe",
+   "name": "Radweg Pöhlde-Rhumspringe",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eichsfeld",
+   "parentAreaId": "de-district-eichsfeld-eichsfeld",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paving_stones",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Eichsfeld, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "de-district-eichsfeld-thomasteichweg",
+   "slug": "thomasteichweg",
+   "name": "Thomasteichweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eichsfeld",
+   "parentAreaId": "de-district-eichsfeld-eichsfeld",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Eichsfeld, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Adolph-Kolping-Weg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Alte-Wollenweber-Weg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Am Bahndamm",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Am Bruch",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Am Görmarschen Kreuz",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Am Heiligen Damm",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Am Leinesportpark",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Am Wehr",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Angerweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Anlaufweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Auf der Hofestadt",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "August-Bebel-Straße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnhofstraße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bethlehem",
+   "parent": "Eichsfeld",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Bismarckturmweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Brückenstraße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Christian-Gottlob-Heyne-Ufer",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Dingelstädter Straße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Dreckgasse",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Eselsstieg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Franzosenpfad",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Gelliehäuser Weg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Gösselstieg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Hermannsbrücke am Anspann",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hindenburgplatz",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Im Büh",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Im Eilse",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Im Schmalzholz",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kleehof",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kleperstieg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Kristanplatz",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Leineradweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlrasen",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Neun Brunnen",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Panzerstraße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Promenadenweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rennstieg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Rika-Fraeulin-Weg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rottlandsweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Schelmensgrund",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Schwanenteichallee",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Speckgasse",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Spickenweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Springstraße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Stadtgraben",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stationsweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Steinsmühle",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Strutweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Uhlenhorst",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Unstrutradweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Vockerodtweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Von-Zwehl-Weg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Walkmühlenstraße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wanderweg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Wanfrieder Landstraße",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Weendelsbreite",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Weiße-Haus-Chaussee",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Werner-Martin-Weg",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Über den Kohlhöfen",
+   "parent": "Eichsfeld",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Bahn Bleicherode-Herzberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Neueroder Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Bismarckstein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ammern-Großgrabscher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beinröder Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bohlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Borheckstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Braunschweiger Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitenworbiser Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bütemeisterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diedorfer Stieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dokorweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Düsteres Loch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Düstergrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ebertal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eigenrieder Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eigenröder Landstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eschengrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eselsgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Esplingeröder Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friedatal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galgenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Georg-Niege-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glasehäuser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hengstberg-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohe Leuchte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoher Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hühnstollen-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägerstieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kanstein Wanderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klosterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kolonnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langes Tal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindigsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mackenröder Stieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mackenröder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mollengrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pfafferöder Höhle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Philosophenweg [K1] [K2] [K6]",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pollexweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg Hilkerode-Zwinge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg Rhumspringe-Hilkerode",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg Zwinge - Weißenborn-Lüderode",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ramesbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rehunger Stieg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reintalstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rondelstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scharfer Uferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schützenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silbergrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sonnenscheinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stephanweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stollen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Struhtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teichweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tellergrund",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tettenborner Straße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unstrut-Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg Hase/Wildschwein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warteweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wasserfurche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wattenbergsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weg zum \"Westhäuser Stein\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wehnder Chaussee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilhelm-Schulze-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wöllmarshäuser Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zaubersbrücke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zellaer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ehem. Nürnberger Heer- und Frachtstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Über dem Klee",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
