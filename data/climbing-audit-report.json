@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 58094,
-    "published": 57835,
+    "checked": 58134,
+    "published": 57875,
     "blocked": 259,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 25,
     "accessWordingReview": 8,
-    "activityUnresolved": 8404,
+    "activityUnresolved": 8444,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 8379,
+      "source_only_no_activity": 8419,
       "facility_like_name_without_activity": 25
     },
     "samples": {
@@ -350,9 +350,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 8409,
+        "count": 8449,
         "byReason": {
-          "source_only_no_activity": 8379,
+          "source_only_no_activity": 8419,
           "facility_like_name_without_activity": 25
         },
         "samples": [
@@ -387,9 +387,33 @@
             "reason": "source_only_no_activity"
           },
           {
+            "key": "105906019",
+            "name": "Mini Super Wall",
+            "country": "Mexico",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105910764",
+            "name": "El Potrero Chico",
+            "country": "Mexico",
+            "reason": "source_only_no_activity"
+          },
+          {
             "key": "105910912",
             "name": "Ronin's Corner",
             "country": "Canada",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105914134",
+            "name": "Las Agujas (The Spires)",
+            "country": "Mexico",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105914219",
+            "name": "El Toro (The Front Side)",
+            "country": "Mexico",
             "reason": "source_only_no_activity"
           },
           {
@@ -451,30 +475,6 @@
             "name": "Split Beaver",
             "country": "Canada",
             "reason": "source_only_no_activity"
-          },
-          {
-            "key": "105957136",
-            "name": "Graceland Area",
-            "country": "Canada",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "105967163",
-            "name": "Dolomites",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "105967407",
-            "name": "First Sella Tower",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
-          },
-          {
-            "key": "105967415",
-            "name": "Second Sella Tower",
-            "country": "Italy",
-            "reason": "source_only_no_activity"
           }
         ],
         "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
@@ -488,15 +488,15 @@
     ]
   },
   "counts": {
-    "total": 58094,
-    "published": 57835,
+    "total": 58134,
+    "published": 57875,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 8404,
+    "sourceOnly": 8444,
     "suppressed": 259,
     "evidenceBlocked": 4,
     "admissionBlocked": 141,
@@ -506,21 +506,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 114,
-    "activityUnresolved": 8404,
+    "activityUnresolved": 8444,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 25,
     "accessWordingReview": 8,
-    "roots": 9156,
-    "mountainProjectLinked": 38069,
+    "roots": 9160,
+    "mountainProjectLinked": 38109,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 44347,
+    "tier1": 44387,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 50111,
-    "mappedCoordinates": 57755,
+    "withRegion": 50151,
+    "mappedCoordinates": 57795,
     "coarseCoordinates": 80,
     "missingCoordinates": 0,
     "countries": 79
@@ -540,7 +540,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 8404,
+      "activityUnresolvedPublished": 8444,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -565,8 +565,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 8404,
-    "activityUnresolved": 8404,
+    "sourceOnly": 8444,
+    "activityUnresolved": 8444,
     "blocked": 259,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
@@ -1548,16 +1548,16 @@
         "parentKey": "106357717"
       },
       {
+        "key": "106360256",
+        "name": "Cerro Blanco",
+        "country": "Mexico",
+        "parentKey": "113641179"
+      },
+      {
         "key": "106400256",
         "name": "The Cave Area",
         "country": "United Kingdom",
         "parentKey": "106400228"
-      },
-      {
-        "key": "106427840",
-        "name": "Funarama",
-        "country": "Canada",
-        "parentKey": null
       }
     ],
     "quarantinedWithoutDirectoryIdentity": [

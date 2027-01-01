@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57835,
-    "mapPointsBefore": 12545,
-    "mapPointsAfter": 12518,
-    "drawnBefore": 12545,
-    "drawnAfter": 12518,
-    "sectionsBefore": 44634,
-    "sectionsAfter": 44661,
-    "regions": 656,
-    "familiesChanged": 5,
-    "movedToSection": 27,
+    "publishedRows": 57875,
+    "mapPointsBefore": 12554,
+    "mapPointsAfter": 12533,
+    "drawnBefore": 12554,
+    "drawnAfter": 12533,
+    "sectionsBefore": 44661,
+    "sectionsAfter": 44682,
+    "regions": 660,
+    "familiesChanged": 4,
+    "movedToSection": 21,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 27
+    "exactCoordinateSiblings": 10,
+    "distinctCoordinateSections": 11
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,229 +57,180 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "114411273",
-      "name": "Centro Ecológico Boulders",
-      "beforeMapPoints": 11,
+      "key": "201943980",
+      "name": "Cementera Boulders",
+      "beforeMapPoints": 8,
       "afterMapPoints": 1,
-      "changedRows": 10
+      "changedRows": 7
     },
     {
-      "key": "111759996",
-      "name": "El Reliz / Cerro de las Viboras",
-      "beforeMapPoints": 9,
+      "key": "107372600",
+      "name": "La Presa Francisco Zarco",
+      "beforeMapPoints": 8,
       "afterMapPoints": 1,
-      "changedRows": 8
+      "changedRows": 7
     },
     {
-      "key": "122384408",
-      "name": "Tetakawi",
+      "key": "112498596",
+      "name": "Cañon de San Lorenzo",
       "beforeMapPoints": 5,
       "afterMapPoints": 1,
       "changedRows": 4
     },
     {
-      "key": "122093801",
-      "name": "Choya Bay",
+      "key": "105910764",
+      "name": "El Potrero Chico",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
-    },
-    {
-      "key": "123815418",
-      "name": "Pasada Nuñez",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Av. Xolotl",
-      "key": "117764497",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Bat Cave",
-      "key": "114204498",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Behelit",
-      "key": "123580779",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Bonsai del Desierto",
-      "key": "125612340",
-      "cragKey": "122384408",
-      "cragName": "Tetakawi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Carretera Federal",
-      "key": "117764480",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Crimpsonia",
-      "key": "123350091",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
-      "exactCoordinateSibling": false
+      "name": "Cabeza de Buitre",
+      "key": "201944400",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
     },
     {
       "name": "East Side",
-      "key": "118143384",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
+      "key": "107373070",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ecocidio",
-      "key": "122944369",
-      "cragKey": "122384408",
-      "cragName": "Tetakawi",
+      "name": "El Cañón del Castor",
+      "key": "108375245",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El comal",
-      "key": "122348276",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
+      "name": "El Juancito",
+      "key": "201944392",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "El Reliz de los Venados",
+      "key": "107372606",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Cubo",
-      "key": "118053697",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
+      "name": "El Sacacorcho",
+      "key": "119725919",
+      "cragKey": "112498596",
+      "cragName": "Cañon de San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Sugar",
-      "key": "118054163",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
+      "name": "El Toro (The Front Side)",
+      "key": "105914219",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "El Torote",
+      "key": "201944614",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "El Triángulo",
+      "key": "114061585",
+      "cragKey": "112498596",
+      "cragName": "Cañon de San Lorenzo",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "La Enredadera",
+      "key": "119436648",
+      "cragKey": "112498596",
+      "cragName": "Cañon de San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Escuelita",
-      "key": "112137165",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
+      "name": "La Sinagoga",
+      "key": "108375073",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Half Eaten Hamburger",
-      "key": "122093813",
-      "cragKey": "122093801",
-      "cragName": "Choya Bay",
+      "name": "Las Agujas (The Spires)",
+      "key": "105914134",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La hojuela",
-      "key": "122348233",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
+      "name": "Las Cascadas",
+      "key": "121532002",
+      "cragKey": "112498596",
+      "cragName": "Cañon de San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Lengua",
-      "key": "117764501",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
+      "name": "Los Sabinos",
+      "key": "107372612",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La pala",
-      "key": "118054130",
-      "cragKey": "114411273",
-      "cragName": "Centro Ecológico Boulders",
+      "name": "Mini Super Wall",
+      "key": "105906019",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La plantita",
-      "key": "124273493",
-      "cragKey": "122384408",
-      "cragName": "Tetakawi",
-      "exactCoordinateSibling": false
+      "name": "Nido de Buitres",
+      "key": "201944367",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
     },
     {
-      "name": "La Puerta",
-      "key": "114377299",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
-      "exactCoordinateSibling": false
+      "name": "Parvada Estelar",
+      "key": "202161818",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
     },
     {
-      "name": "La Rótula",
-      "key": "123815443",
-      "cragKey": "123815418",
-      "cragName": "Pasada Nuñez",
-      "exactCoordinateSibling": false
+      "name": "Roadside Fin",
+      "key": "106366185",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
+      "exactCoordinateSibling": true
     },
     {
-      "name": "Los Mosqueteros",
-      "key": "112516813",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
-      "exactCoordinateSibling": false
+      "name": "Roedores Nocturnos",
+      "key": "201944535",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
     },
     {
-      "name": "Los Pulmones",
-      "key": "123815568",
-      "cragKey": "123815418",
-      "cragName": "Pasada Nuñez",
-      "exactCoordinateSibling": false
+      "name": "Saberes del Monte",
+      "key": "201944527",
+      "cragKey": "201943980",
+      "cragName": "Cementera Boulders",
+      "exactCoordinateSibling": true
     },
     {
-      "name": "Magno",
-      "key": "122384426",
-      "cragKey": "122384408",
-      "cragName": "Tetakawi",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Monasterio",
-      "key": "112136929",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pared Principal",
-      "key": "112136938",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Trail Side",
-      "key": "122094037",
-      "cragKey": "122093801",
-      "cragName": "Choya Bay",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "W Side",
-      "key": "112136947",
-      "cragKey": "111759996",
-      "cragName": "El Reliz / Cerro de las Viboras",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Water Tower",
-      "key": "122093990",
-      "cragKey": "122093801",
-      "cragName": "Choya Bay",
+      "name": "West Side",
+      "key": "107373074",
+      "cragKey": "107372600",
+      "cragName": "La Presa Francisco Zarco",
       "exactCoordinateSibling": false
     }
   ],
