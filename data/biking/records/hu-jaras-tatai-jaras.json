@@ -1,0 +1,61 @@
+{
+ "regionId": "hu-jaras-tatai-jaras",
+ "region": "Tatai járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.55881,
+  18.13087,
+  47.7523,
+  18.49044
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Keresztút",
+   "parent": "Tatai járás",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Vöröshíd mészkemence rakodóvágány",
+   "parent": "Tatai járás",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eszterházy Bricska-út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranzinger Vince sétány",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Római kőhordó út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Süttői Állami Erdei Vasút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vadak útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ádámmajor",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

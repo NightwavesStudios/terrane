@@ -1,0 +1,39 @@
+{
+ "regionId": "hu-jaras-pasztoi-jaras",
+ "region": "Pásztói járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.68778,
+  19.41497,
+  47.99903,
+  19.85525
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Csincsa sétány",
+   "parent": "Pásztói járás",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Szálláska-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ágasvári út",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

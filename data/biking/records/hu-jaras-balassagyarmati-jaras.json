@@ -1,0 +1,171 @@
+{
+ "regionId": "hu-jaras-balassagyarmati-jaras",
+ "region": "Balassagyarmati járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.81581,
+  18.9279,
+  48.10143,
+  19.54812
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "hu-jaras-balassagyarmati-jaras-balassagyarmati-jaras",
+   "slug": "hu-jaras-balassagyarmati-jaras-balassagyarmati-jaras",
+   "name": "Balassagyarmati járás",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-jaras-balassagyarmati-jaras-nagyhideghegyi-szervizut",
+   "slug": "nagyhideghegyi-szervizut",
+   "name": "Nagyhideghegyi szervizút",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Balassagyarmati járás",
+   "parentAreaId": "hu-jaras-balassagyarmati-jaras-balassagyarmati-jaras",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Balassagyarmati járás, MTB scale 0, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bajdázói tanösvény",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Csehvár",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dombalja utca",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Grófi út",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hadiút (Síút)",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kálvária",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Páfrány út",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Régi vasút",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Springa-domb",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Szarkaláb utca",
+   "parent": "Balassagyarmati járás",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Diófás utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hadiút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hangyásbérci makadámút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ilovszky Ármin utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magastaxi erdészeti út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Síút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tótok útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vízkelety László útja",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

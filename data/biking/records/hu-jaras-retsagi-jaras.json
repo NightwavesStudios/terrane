@@ -1,0 +1,135 @@
+{
+ "regionId": "hu-jaras-retsagi-jaras",
+ "region": "Rétsági járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.8185,
+  18.94084,
+  48.04352,
+  19.38074
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "hu-jaras-retsagi-jaras-retsagi-jaras",
+   "slug": "hu-jaras-retsagi-jaras-retsagi-jaras",
+   "name": "Rétsági járás",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-jaras-retsagi-jaras-siut",
+   "slug": "siut",
+   "name": "Síút",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rétsági járás",
+   "parentAreaId": "hu-jaras-retsagi-jaras-retsagi-jaras",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 3.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Rétsági járás, MTB scale 0, 3.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bajdázói tanösvény",
+   "parent": "Rétsági járás",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Csehvár",
+   "parent": "Rétsági járás",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dombalja utca",
+   "parent": "Rétsági járás",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Hadiút (Síút)",
+   "parent": "Rétsági járás",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kálvária",
+   "parent": "Rétsági járás",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Szarkaláb utca",
+   "parent": "Rétsági járás",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Diófás utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hadiút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hangyásbérci makadámút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tótok útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vízkelety László útja",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
