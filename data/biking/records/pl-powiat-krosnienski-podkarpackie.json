@@ -1,0 +1,41 @@
+{
+ "regionId": "pl-powiat-krosnienski-podkarpackie",
+ "region": "powiat krośnieński, Podkarpackie",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.3461,
+  21.56957,
+  49.84379,
+  21.97248
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Michała Drzymały",
+   "parent": "powiat krośnieński, Podkarpackie",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ścieżka Edukacyjna",
+   "parent": "powiat krośnieński, Podkarpackie",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Lesnícka cyklotrasa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

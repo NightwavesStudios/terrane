@@ -1,0 +1,71 @@
+{
+ "regionId": "pl-powiat-namyslowski",
+ "region": "powiat namysłowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.83767,
+  17.51428,
+  51.19461,
+  18.01171
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Szkolna",
+   "parent": "powiat namysłowski",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Biała droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 50",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 51",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 73",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 76A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 88",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 90",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 91",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podleśna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podporucznika Stanisława Sworowskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

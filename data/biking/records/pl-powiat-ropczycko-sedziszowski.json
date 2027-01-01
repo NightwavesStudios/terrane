@@ -1,0 +1,63 @@
+{
+ "regionId": "pl-powiat-ropczycko-sedziszowski",
+ "region": "powiat ropczycko-sędziszowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.8872,
+  21.46418,
+  50.20913,
+  21.82288
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "3 Maja",
+   "parent": "powiat ropczycko-sędziszowski",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Marii Konopnickiej",
+   "parent": "powiat ropczycko-sędziszowski",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zatorze",
+   "parent": "powiat ropczycko-sędziszowski",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Borki Chechelskie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB Mamidło",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porąbany Highway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ring I",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "regionId": "pl-powiat-kluczborski",
+ "region": "powiat kluczborski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.79683,
+  17.92421,
+  51.17471,
+  18.38146
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Leśna",
+   "parent": "powiat kluczborski",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Pokoju",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Wodna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja dębowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 50",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 51",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 14c",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 19a",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linia C (dojazd pożarowy 103)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linia C / Dojazd pożarowy 102",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

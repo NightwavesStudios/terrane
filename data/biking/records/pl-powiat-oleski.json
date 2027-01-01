@@ -1,0 +1,167 @@
+{
+ "regionId": "pl-powiat-oleski",
+ "region": "powiat oleski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.61646,
+  18.22522,
+  51.14121,
+  18.69549
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-oleski-powiat-oleski",
+   "slug": "pl-powiat-oleski-powiat-oleski",
+   "name": "powiat oleski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-oleski-droga-zedowska",
+   "slug": "droga-zedowska",
+   "name": "Droga Żędowska",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat oleski",
+   "parentAreaId": "pl-powiat-oleski-powiat-oleski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat oleski, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Dojazd pożarowy nr 41",
+   "parent": "powiat oleski",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Józefa Lompy",
+   "parent": "powiat oleski",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Kolejowa",
+   "parent": "powiat oleski",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Koszwicka",
+   "parent": "powiat oleski",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Leśna",
+   "parent": "powiat oleski",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Ogrodowa",
+   "parent": "powiat oleski",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Piła",
+   "parent": "powiat oleski",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Strażacka",
+   "parent": "powiat oleski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa rowerowa ciągiem historycznej Wieluńskiej Kolei Dojazdowej",
+   "parent": "powiat oleski",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja dębowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 14c",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 19a",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy nr 11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Graniczna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Górna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kierocie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spóracka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa rowerowa ciągiem historycznej linii kolejowej nr 196",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

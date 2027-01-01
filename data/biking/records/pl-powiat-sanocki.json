@@ -1,0 +1,67 @@
+{
+ "regionId": "pl-powiat-sanocki",
+ "region": "powiat sanocki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.17388,
+  21.90671,
+  49.68573,
+  22.42806
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Droga miłości",
+   "parent": "powiat sanocki",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Ogrody",
+   "parent": "powiat sanocki",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Zamkowa",
+   "parent": "powiat sanocki",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Brzozowska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jurowska Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sanocka Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serafinowa Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack pod Honem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zielona",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

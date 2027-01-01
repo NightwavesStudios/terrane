@@ -1,0 +1,47 @@
+{
+ "regionId": "pl-powiat-rzeszowski",
+ "region": "powiat rzeszowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.74458,
+  21.7467,
+  50.37046,
+  22.33641
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Słonecznikowa",
+   "parent": "powiat rzeszowski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd Pożarowy 28",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jesionowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "MTB",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szósta",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
