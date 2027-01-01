@@ -1,0 +1,39 @@
+{
+ "regionId": "ar-departamento-la-plata",
+ "region": "La Plata",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -35.23555,
+  -58.28857,
+  -34.17494,
+  -57.75273
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Acceso al Complejo Naturaleza Viva",
+   "parent": "La Plata",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de las quintas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ex Ruta Provincial 6",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
