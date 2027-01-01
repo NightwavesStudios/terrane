@@ -7,9 +7,9 @@
  */
 export const CLIMBING_CATALOGUE_COUNTS = {
   generated: "2027-01-01",
-  publishedRows: 57470,
-  listed: 12364,
-  mapPoints: 12364,
+  publishedRows: 57512,
+  listed: 12392,
+  mapPoints: 12392,
   blocked: 258,
   activities: {
     "bouldering": 3064,

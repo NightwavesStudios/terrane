@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57461,
-    "mapPointsBefore": 12369,
-    "mapPointsAfter": 12355,
-    "drawnBefore": 12369,
-    "drawnAfter": 12355,
-    "sectionsBefore": 44462,
-    "sectionsAfter": 44476,
-    "regions": 630,
+    "publishedRows": 57512,
+    "mapPointsBefore": 12397,
+    "mapPointsAfter": 12392,
+    "drawnBefore": 12397,
+    "drawnAfter": 12392,
+    "sectionsBefore": 44480,
+    "sectionsAfter": 44485,
+    "regions": 635,
     "familiesChanged": 2,
-    "movedToSection": 14,
+    "movedToSection": 5,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 13
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 5
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,15 +57,15 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "106798156",
-      "name": "Cochrane Lane Cliffs",
-      "beforeMapPoints": 14,
+      "key": "201444256",
+      "name": "Eagle's Nest",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 13
+      "changedRows": 4
     },
     {
-      "key": "107239856",
-      "name": "Welsford Bouldering",
+      "key": "109434027",
+      "name": "Paint Mountain/Tsí Dhǟl (Haines Junction)",
       "beforeMapPoints": 2,
       "afterMapPoints": 1,
       "changedRows": 1
@@ -73,101 +73,38 @@
   ],
   "moved": [
     {
-      "name": "Amphitheatre",
-      "key": "107866036",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
+      "name": "Below Crevice",
+      "key": "201803150",
+      "cragKey": "201444256",
+      "cragName": "Eagle's Nest",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Chunky Chunky Area",
-      "key": "124721029",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
+      "name": "Crevice",
+      "key": "201803128",
+      "cragKey": "201444256",
+      "cragName": "Eagle's Nest",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cochrane Lane",
-      "key": "107239859",
-      "cragKey": "107239856",
-      "cragName": "Welsford Bouldering",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Exfoliated",
-      "key": "116742085",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
+      "name": "Left of Crevice",
+      "key": "201803122",
+      "cragKey": "201444256",
+      "cragName": "Eagle's Nest",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gollum's Cave",
-      "key": "106948858",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
+      "name": "Right of Crevice",
+      "key": "201803137",
+      "cragKey": "201444256",
+      "cragName": "Eagle's Nest",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Grunge Wall",
-      "key": "124705905",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Joe's Garage",
-      "key": "107676952",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lower Minkey",
-      "key": "117238201",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Minkey Wall",
-      "key": "116695512",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Striated",
-      "key": "116749527",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Dawn Walls",
-      "key": "116690954",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Loft",
-      "key": "200887403",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Stairway",
-      "key": "201009185",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Waterfall Wall",
-      "key": "117818799",
-      "cragKey": "106798156",
-      "cragName": "Cochrane Lane Cliffs",
+      "name": "Swiss Wall",
+      "key": "109434888",
+      "cragKey": "109434027",
+      "cragName": "Paint Mountain/Tsí Dhǟl (Haines Junction)",
       "exactCoordinateSibling": false
     }
   ],
