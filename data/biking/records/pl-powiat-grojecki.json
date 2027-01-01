@@ -1,0 +1,73 @@
+{
+ "regionId": "pl-powiat-grojecki",
+ "region": "powiat grójecki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.55634,
+  20.38503,
+  51.95845,
+  21.28823
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Jeżynowa",
+   "parent": "powiat grójecki",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Leśna",
+   "parent": "powiat grójecki",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Most w Gostomii",
+   "parent": "powiat grójecki",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Pasaż im. Rotmistrza Witolda Pileckiego",
+   "parent": "powiat grójecki",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Wareckich Morsów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy nr 34",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kubusia Puchatka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wczasowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wspólna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zarzeczna",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

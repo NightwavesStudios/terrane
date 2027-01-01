@@ -1,0 +1,51 @@
+{
+ "regionId": "pl-powiat-myslenicki",
+ "region": "powiat myślenicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.61796,
+  19.74305,
+  49.93214,
+  20.24755
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Spacerowa",
+   "parent": "powiat myślenicki",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Różańcowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perć Borkowskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rodzinny Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snajper Sekcja 1",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

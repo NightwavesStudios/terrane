@@ -1,0 +1,79 @@
+{
+ "regionId": "pl-powiat-garwolinski",
+ "region": "powiat garwoli\u0144ski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.61205,
+  21.2758,
+  52.04109,
+  21.95651
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-garwolinski-powiat-garwolinski",
+   "slug": "pl-powiat-garwolinski-powiat-garwolinski",
+   "name": "powiat garwoli\u0144ski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-garwolinski-aleja-jelenich-rogow",
+   "slug": "aleja-jelenich-rogow",
+   "name": "Aleja Jelenich Rog\u00f3w",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat garwoli\u0144ski",
+   "parentAreaId": "pl-powiat-garwolinski-powiat-garwolinski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat garwoli\u0144ski, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Czerwonego Kapturka",
+   "parent": "powiat garwoli\u0144ski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  }
+ ]
+}

@@ -6421,3 +6421,23 @@ Withheld entries for this batch, split by reason: **duplicates 133, under 0.35 k
 Totals after batch 244 (from `data/biking/meta.json` and `npm run validate:biking`): **142643 published trails** (10273 official, 132370 map-only), **3509 riding areas**, **407802 withheld**, **8857 sources**, **331107.8 km**. The batch adds 6 trails, 6 areas, 30 sources. Queue: **380 regions — 120 done, 0 failed, 260 queued**; the ledger records **8960 done regions in total**, and the next queued region is `pl-powiat-krakowski` (powiat krakowski, Małopolskie).
 
 **Build.** `free -m` before the build showed 15,988 MB total and 15124 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 30 s and was **not killed** for memory; the peak node memory seen by the monitor was **8620124 KB (about 8.22 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+## Batch 245: next 30 Polish powiats (queue-admin2)
+
+**Box check and names.** Before the crawl, all 30 entries (`pl-powiat-krakowski` through `pl-powiat-mlawski`) were checked against Geofabrik `poland.poly`: all 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region.
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2.json`: 30 powiats in Małopolskie, Mazowieckie, from `pl-powiat-krakowski` to `pl-powiat-mlawski`. It started at 04:44 UTC on 2027-01-01 with 3 workers; the extracts (europe/poland/malopolskie, europe/poland/mazowieckie) passed their MD5 checks and were deleted at the end. **30 of 30 done, 0 failed**; no runner restart was needed. The crawl finished at 04:44 UTC; the round from the first check to the last gate took about 04:34 to 04:46 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails), same check as batch 241: no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found; the parent voivodeship state records (`malopolskie`, 121 trails, official; `mazowieckie`, 0 trails, official) already hold the mapped trails from the same extracts and are not republished. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 8887).
+
+**Overlap filter and results.** The overlap filter withheld **242** candidates as duplicates of an existing region record (mostly the parent voivodeship records), and **202** candidates were under the 0.35 km minimum. That left **10 new published trails (all map-only) and 7 riding areas**; **7 of the 30 entries published at least one trail and 23 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 7 entries with trails: miński 4 (1 area), garwoliński 1 (1 area), grodziski, Mazowieckie 1 (1 area), legionowski 1 (1 area), limanowski 1 (1 area), nowosądecki 1 (1 area), nowotarski 1 (1 area) — 10 trails and 7 areas in total.
+- 23 entries with none: białobrzeski, ciechanowski, gostyniński, grójecki, kozienicki, Kraków, krakowski, lipski, łosicki, makowski, miechowski, mławski, myślenicki, Nowy Sącz, olkuski, oświęcimski, proszowicki, suski, Tarnów, tarnowski, tatrzański, wadowicki, wielicki.
+- Existing trail slugs changed: **0** (checked with `git status` on `data/biking/trails`; only `index.json` changed among existing files).
+
+Withheld entries for this batch, split by reason: **duplicates 242, under 0.35 km 202, over 60 km 0, other 0** (444 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 245 (from `data/biking/meta.json` and `npm run validate:biking`): **142653 published trails** (10273 official, 132380 map-only), **3516 riding areas**, **408246 withheld**, **8887 sources**, **331121.6 km**. The batch adds 10 trails, 7 areas, 30 sources. Queue: **380 regions — 150 done, 0 failed, 230 queued**; the ledger records **8990 done regions in total**, and the next queued region is `pl-powiat-nowodworski-mazowieckie` (powiat nowodworski, Mazowieckie, Mazowieckie).
+
+**Build.** `free -m` before the build showed 15,988 MB total and 15058 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 29 s and was **not killed** for memory; the peak node memory seen by the monitor was **8603636 KB (about 8.21 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.

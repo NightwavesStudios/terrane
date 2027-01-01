@@ -1,0 +1,103 @@
+{
+ "regionId": "pl-powiat-wielicki",
+ "region": "powiat wielicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.86345,
+  19.96288,
+  50.10017,
+  20.38757
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Róż",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Bagrowa",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bolesława Wstydliwego",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Karasiówka",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Kawowa",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Magnoliowa",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mostek Marek",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Przylasek",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Stara trasa MTB",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Środkowa",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Żaglowa",
+   "parent": "powiat wielicki",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Generała Michała Karaszewicza-Tokarzewskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szparagowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Solny",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
