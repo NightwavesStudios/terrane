@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57716,
-    "mapPointsBefore": 12498,
-    "mapPointsAfter": 12483,
-    "drawnBefore": 12498,
-    "drawnAfter": 12483,
-    "sectionsBefore": 44569,
-    "sectionsAfter": 44584,
-    "regions": 649,
-    "familiesChanged": 4,
-    "movedToSection": 15,
+    "publishedRows": 57756,
+    "mapPointsBefore": 12519,
+    "mapPointsAfter": 12496,
+    "drawnBefore": 12519,
+    "drawnAfter": 12496,
+    "sectionsBefore": 44584,
+    "sectionsAfter": 44607,
+    "regions": 653,
+    "familiesChanged": 7,
+    "movedToSection": 23,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 15
+    "distinctCoordinateSections": 23
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,138 +57,215 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "202703438",
-      "name": "Autopista Mexicali-Tecate(La rumorosa)",
-      "beforeMapPoints": 7,
+      "key": "106061836",
+      "name": "Rancho San Lorenzo",
+      "beforeMapPoints": 13,
       "afterMapPoints": 1,
-      "changedRows": 6
+      "changedRows": 12
     },
     {
-      "key": "112465485",
-      "name": "Playa Pedregal y Fin de Tierras",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
-      "key": "126221866",
-      "name": "Cabo Frailes",
-      "beforeMapPoints": 4,
-      "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "107102906",
-      "name": "Todos Santos",
+      "key": "106366137",
+      "name": "Barranca del Cobre",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
+    },
+    {
+      "key": "111995913",
+      "name": "Cueva de la Olla",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "114344877",
+      "name": "El Willy",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "113989063",
+      "name": "Peñoles",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "119961699",
+      "name": "Sierra de Conan",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
+    },
+    {
+      "key": "112354822",
+      "name": "El Solito",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Aquarium of the World Area",
-      "key": "126234044",
-      "cragKey": "126221866",
-      "cragName": "Cabo Frailes",
+      "name": "Amanita",
+      "key": "116536255",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Bad Omen",
-      "key": "202893522",
-      "cragKey": "202703438",
-      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
+      "name": "Calabera",
+      "key": "116548018",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Beach Boulders",
-      "key": "107102927",
-      "cragKey": "107102906",
-      "cragName": "Todos Santos",
+      "name": "Callejon de las Tribus",
+      "key": "116544616",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Bishop Beach Area",
-      "key": "126232831",
-      "cragKey": "126221866",
-      "cragName": "Cabo Frailes",
+      "name": "Callejon del Pino",
+      "key": "116544731",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cheaters Cove (aka Hidden Cove)",
-      "key": "112470427",
-      "cragKey": "112465485",
-      "cragName": "Playa Pedregal y Fin de Tierras",
+      "name": "Cerro Peñascudo",
+      "key": "113989083",
+      "cragKey": "113989063",
+      "cragName": "Peñoles",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cove of Black Spotted Granite",
-      "key": "123855156",
-      "cragKey": "112465485",
-      "cragName": "Playa Pedregal y Fin de Tierras",
+      "name": "Chachamuri",
+      "key": "116547988",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Coyotes area",
-      "key": "202703741",
-      "cragKey": "202703438",
-      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
+      "name": "Chachamuri Derecha",
+      "key": "116548001",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El comerciante",
-      "key": "202911161",
-      "cragKey": "202703438",
-      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
+      "name": "Creel Crag",
+      "key": "106366151",
+      "cragKey": "106366137",
+      "cragName": "Barranca del Cobre",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El sarcófago area",
-      "key": "202703718",
-      "cragKey": "202703438",
-      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
+      "name": "Cueva del Puma",
+      "key": "116536176",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Poza",
-      "key": "107102914",
-      "cragKey": "107102906",
-      "cragName": "Todos Santos",
+      "name": "El Mammut",
+      "key": "112422934",
+      "cragKey": "112354822",
+      "cragName": "El Solito",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Los tres reyes magos",
-      "key": "202911138",
-      "cragKey": "202703438",
-      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
+      "name": "El Puente",
+      "key": "114391030",
+      "cragKey": "114344877",
+      "cragName": "El Willy",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Playa Pedregal",
-      "key": "112470578",
-      "cragKey": "112465485",
-      "cragName": "Playa Pedregal y Fin de Tierras",
+      "name": "Las de la vuelta",
+      "key": "119961989",
+      "cragKey": "119961699",
+      "cragName": "Sierra de Conan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Siren area",
-      "key": "126233151",
-      "cragKey": "126221866",
-      "cragName": "Cabo Frailes",
+      "name": "Las Piedras de Conan",
+      "key": "119961760",
+      "cragKey": "119961699",
+      "cragName": "Sierra de Conan",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Solmar Beach",
-      "key": "112470561",
-      "cragKey": "112465485",
-      "cragName": "Playa Pedregal y Fin de Tierras",
+      "name": "Los Arcos",
+      "key": "114393196",
+      "cragKey": "114344877",
+      "cragName": "El Willy",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The turtle",
-      "key": "202893647",
-      "cragKey": "202703438",
-      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
+      "name": "Olla",
+      "key": "116535629",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pachanga",
+      "key": "113882208",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pinole",
+      "key": "116534695",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector Camping",
+      "key": "111995925",
+      "cragKey": "111995913",
+      "cragName": "Cueva de la Olla",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sector El Tarin",
+      "key": "111999613",
+      "cragKey": "111995913",
+      "cragName": "Cueva de la Olla",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tascate",
+      "key": "116548009",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tete",
+      "key": "116544690",
+      "cragKey": "106061836",
+      "cragName": "Rancho San Lorenzo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Unknown prominent summit",
+      "key": "112392749",
+      "cragKey": "106366137",
+      "cragName": "Barranca del Cobre",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Valle de Villa",
+      "key": "123101917",
+      "cragKey": "113989063",
+      "cragName": "Peñoles",
       "exactCoordinateSibling": false
     }
   ],
