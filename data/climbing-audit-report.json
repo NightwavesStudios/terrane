@@ -5,8 +5,8 @@
   "admission": {
     "version": 2,
     "rules": "A published climbing record is admitted only when it is a real climbing place with a numeric Mountain Project directory id, a recorded climb, or a hierarchy container with a published climbing child; it must have no known closure/private-land/no-access rule, must not be an obvious test/placeholder source row, and must not be a lodging, restaurant, rental desk, parking area, trailhead, campground, visitor centre or tour/guide product. A self-guided place does not need a booking, guide, operator, fee or recorded climb. Ambiguous synthetic source rows without directory or activity evidence are quarantined rather than silently admitted or deleted.",
-    "checked": 58174,
-    "published": 57915,
+    "checked": 58214,
+    "published": 57955,
     "blocked": 259,
     "blockedByReason": {
       "duplicate_identity": 110,
@@ -28,9 +28,9 @@
     "reparentedChildren": 0,
     "unresolvedFacilityNames": 25,
     "accessWordingReview": 8,
-    "activityUnresolved": 8484,
+    "activityUnresolved": 8524,
     "activityUnresolvedByReason": {
-      "source_only_no_activity": 8459,
+      "source_only_no_activity": 8499,
       "facility_like_name_without_activity": 25
     },
     "samples": {
@@ -350,9 +350,9 @@
         }
       ],
       "activityUnresolved": {
-        "count": 8489,
+        "count": 8529,
         "byReason": {
-          "source_only_no_activity": 8459,
+          "source_only_no_activity": 8499,
           "facility_like_name_without_activity": 25
         },
         "samples": [
@@ -384,6 +384,12 @@
             "key": "105894734",
             "name": "Cape Clear",
             "country": "Canada",
+            "reason": "source_only_no_activity"
+          },
+          {
+            "key": "105906011",
+            "name": "Los Lobos Wall",
+            "country": "Mexico",
             "reason": "source_only_no_activity"
           },
           {
@@ -469,12 +475,6 @@
             "name": "La Selva (Jungle Wall)",
             "country": "Mexico",
             "reason": "source_only_no_activity"
-          },
-          {
-            "key": "105920232",
-            "name": "Central Scrutinizer",
-            "country": "Mexico",
-            "reason": "source_only_no_activity"
           }
         ],
         "note": "These rows remain published as source-only with their activity gap stated. They are not counted as activity-verified."
@@ -488,15 +488,15 @@
     ]
   },
   "counts": {
-    "total": 58174,
-    "published": 57915,
+    "total": 58214,
+    "published": 57955,
     "duplicateSuppressed": 110,
     "verified": 451,
     "verificationIdentities": 451,
     "verifiedDuplicateSuppressed": 0,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 8484,
+    "sourceOnly": 8524,
     "suppressed": 259,
     "evidenceBlocked": 4,
     "admissionBlocked": 141,
@@ -506,21 +506,21 @@
     "reparentedFromNoSource": 0,
     "noSourceUrl": 0,
     "closureBlocked": 114,
-    "activityUnresolved": 8484,
+    "activityUnresolved": 8524,
     "facilityContainersRetained": 118,
     "facilityContainersWithoutActivity": 0,
     "unresolvedFacilityNames": 25,
     "accessWordingReview": 8,
     "roots": 9160,
-    "mountainProjectLinked": 38149,
+    "mountainProjectLinked": 38189,
     "openBetaLinked": 41137,
     "osmELEMENTLinked": 8294,
-    "tier1": 44427,
+    "tier1": 44467,
     "tier2": 8294,
     "tier3": 5194,
     "withDisciplines": 49431,
-    "withRegion": 50191,
-    "mappedCoordinates": 57835,
+    "withRegion": 50231,
+    "mappedCoordinates": 57875,
     "coarseCoordinates": 80,
     "missingCoordinates": 0,
     "countries": 79
@@ -540,7 +540,7 @@
       "suppressedWithActivity": 0,
       "facilityOrTourPublished": 0,
       "knownClosureOrNoAccessPublished": 0,
-      "activityUnresolvedPublished": 8484,
+      "activityUnresolvedPublished": 8524,
       "facilityContainersRetained": 118,
       "facilityContainersWithoutActivity": 0,
       "facilityContainersBlocked": 5,
@@ -565,8 +565,8 @@
     "verified": 451,
     "recorded": 49431,
     "activityContainers": 0,
-    "sourceOnly": 8484,
-    "activityUnresolved": 8484,
+    "sourceOnly": 8524,
+    "activityUnresolved": 8524,
     "blocked": 259,
     "evidenceBlocked": 4,
     "note": "Recorded climbs are OpenBeta's aggregate, not a route count for the row itself. Source-only records with a numeric Mountain Project directory id stay listed with the gap stated. Blocked records, including synthetic-UUID rows with no activity evidence or no per-record page, stay in the shards with code 0 and have no public page."
