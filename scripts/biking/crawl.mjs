@@ -2,7 +2,7 @@
 /**
  * Work the world queue for the mountain-biking crawl.
  *
- * The crawl is a queue, not a one-off. `data/biking/crawl/queue-admin2-world.json`
+ * The crawl is a queue, not a one-off. `data/biking/crawl/queue-admin2-europe.json`
  * lists the current riding regions (the district layer for European countries
  * that had only admin1/state/country records), each one a bbox inside a
  * Geofabrik OpenStreetMap extract. The drained world queue stays in
@@ -59,8 +59,8 @@ import path from "node:path";
 import process from "node:process";
 
 const ROOT = process.cwd();
-const QUEUE_FILE = path.join(ROOT, "data", "biking", "crawl", "queue-admin2-world.json");
-const QUEUE_REL = "data/biking/crawl/queue-admin2-world.json";
+const QUEUE_FILE = path.join(ROOT, "data", "biking", "crawl", "queue-admin2-europe.json");
+const QUEUE_REL = "data/biking/crawl/queue-admin2-europe.json";
 const LEDGER_FILE = path.join(ROOT, "data", "biking", "crawl", "ledger.json");
 const ACCESS_FILE = path.join(ROOT, "data", "biking", "crawl", "access.json");
 const CACHE_DIR = path.join(ROOT, ".cache", "biking", "crawl");

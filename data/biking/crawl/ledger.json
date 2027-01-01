@@ -8,163 +8,17 @@
  },
  "counts": {
   "regions": 9879,
-  "done": 9850,
+  "done": 9879,
   "failed": 0,
-  "queued": 29,
-  "trails": 146055,
+  "queued": 0,
+  "trails": 146059,
   "official": 10164,
-  "mapOnly": 135891,
-  "withheld": 438706,
-  "areas": 3759,
-  "empty": 6820
+  "mapOnly": 135895,
+  "withheld": 438826,
+  "areas": 3763,
+  "empty": 6845
  },
- "queued": [
-  {
-   "id": "ie-municipal-district-gorey-kilmuckridge",
-   "region": "Gorey—Kilmuckridge",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-athenry",
-   "region": "Athenry",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-tuam",
-   "region": "Tuam",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-ballymahon",
-   "region": "Ballymahon",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-greystones",
-   "region": "Greystones",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-boyle",
-   "region": "Boyle",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-arklow",
-   "region": "Arklow",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-sligo-drumcliff",
-   "region": "Sligo—Drumcliff",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-enniscorthy",
-   "region": "Enniscorthy",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-baltinglass",
-   "region": "Baltinglass",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-adare-rathkeale",
-   "region": "Adare—Rathkeale",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-lifford-stranorlar",
-   "region": "Lifford-Stranorlar",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-cobh",
-   "region": "Cobh",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-bandon-kinsale",
-   "region": "Bandon—Kinsale",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-glenties",
-   "region": "Glenties",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-navan",
-   "region": "Navan",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-castlebar",
-   "region": "Castlebar",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-carrickmacross-castleblayney",
-   "region": "Carrickmacross—Castleblayney",
-   "country": "Ireland"
-  },
-  {
-   "id": "ie-municipal-district-laytown-bettystown",
-   "region": "Laytown—Bettystown",
-   "country": "Ireland"
-  },
-  {
-   "id": "gb-district-kingston-upon-hull-city-of",
-   "region": "Kingston upon Hull, City of",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-southampton",
-   "region": "Southampton, England",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-bournemouth-christchurch-and-poole",
-   "region": "Bournemouth, Christchurch and Poole",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-city-of-london",
-   "region": "City of London",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-armagh-city-banbridge-and-craigavon",
-   "region": "Armagh City, Banbridge and Craigavon",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-causeway-coast-and-glens",
-   "region": "Causeway Coast and Glens",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-mid-and-east-antrim",
-   "region": "Mid and East Antrim",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-newry-mourne-and-down",
-   "region": "Newry, Mourne and Down",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-na-h-eileanan-siar",
-   "region": "Na h-Eileanan Siar",
-   "country": "United Kingdom"
-  },
-  {
-   "id": "gb-district-north-ayrshire",
-   "region": "North Ayrshire",
-   "country": "United Kingdom"
-  }
- ],
+ "queued": [],
  "done": [
   {
    "id": "act",
@@ -55658,6 +55512,246 @@
    "sourceType": "Forestry England Recreation Routes (OGL-UK-3.0) and Forestry and Land Scotland National Forest Estate Recreation Routes (OGL-3.0) were already harvested into the parent state records `england` and `scotland`, and Natural Resources Wales pages into `wales`; their official trails are not republished for the admin-1 regions; no separate official route-line feed was found for local areas; OSM map-only trails stay map-only unless the overlap filter finds a parent-record duplicate"
   },
   {
+   "id": "gb-district-armagh-city-banbridge-and-craigavon",
+   "region": "Armagh City, Banbridge and Craigavon",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    54.17987,
+    -6.87892,
+    54.59135,
+    -6.01955
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 8,
+   "areas": 1,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-bournemouth-christchurch-and-poole",
+   "region": "Bournemouth, Christchurch and Poole",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    50.68266,
+    -2.04075,
+    50.80962,
+    -1.68183
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 18,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-causeway-coast-and-glens",
+   "region": "Causeway Coast and Glens",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    54.82041,
+    -7.16677,
+    55.31206,
+    -5.97796
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-city-of-london",
+   "region": "City of London",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    51.50781,
+    -0.11161,
+    51.52151,
+    -0.07847
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-kingston-upon-hull-city-of",
+   "region": "Kingston upon Hull, City of",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    53.71956,
+    -0.42234,
+    53.81325,
+    -0.2414
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 2,
+   "areas": 1,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-mid-and-east-antrim",
+   "region": "Mid and East Antrim",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    54.68893,
+    -6.50726,
+    55.05631,
+    -5.68911
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-na-h-eileanan-siar",
+   "region": "Na h-Eileanan Siar",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    56.77818,
+    -8.65001,
+    59.13385,
+    -5.81295
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 9,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-newry-mourne-and-down",
+   "region": "Newry, Mourne and Down",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    54.02287,
+    -6.6699,
+    54.49549,
+    -5.51704
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 20,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-north-ayrshire",
+   "region": "North Ayrshire",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    55.43383,
+    -5.3953,
+    55.89261,
+    -4.49264
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 15,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "gb-district-southampton",
+   "region": "Southampton, England",
+   "country": "United Kingdom",
+   "extract": "europe/united-kingdom/united-kingdom",
+   "bbox": [
+    50.88004,
+    -1.47709,
+    50.95614,
+    -1.32199
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 3,
+   "areas": 1,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "gb-doncaster",
    "region": "Doncaster",
    "country": "United Kingdom",
@@ -72659,6 +72753,30 @@
    "sourceType": "Sport Ireland GetIrelandActive_TrailRoutes (CC BY 4.0) has 20 official MTB routes, but all are already in the parent ireland-and-northern-ireland record and are not republished; its other trails in these counties are family cycles and greenways, not MTB; Coillte Recreation Information has conflicting licence terms (CC BY 4.0 on data.gov.ie, restrictive ArcGIS item/portal terms) and is not used; Failte Ireland holds no route geometry; local authority and NTA cycle datasets are urban/on-road; trails.ie is a derivative; community GPX and OSM are not official; the parent record is not changed; OSM map-only trails stay map-only unless a parent or existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-adare-rathkeale",
+   "region": "Adare—Rathkeale",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.43506,
+    -9.26253,
+    52.68046,
+    -8.4929
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-an-daingean-castleisland",
    "region": "An Daingean—Castleisland",
    "country": "Ireland",
@@ -72707,6 +72825,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-arklow",
+   "region": "Arklow",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.73772,
+    -6.48066,
+    53.02426,
+    -6.05688
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-ashbourne",
    "region": "Ashbourne",
    "country": "Ireland",
@@ -72728,6 +72870,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Hungary; kozadat.hu, Lechner Knowledge Center and state forestry/tourism portals publish base data and destination pages rather than named MTB route lines; Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Vas (0 trails, map-only); Veszprém (2 trails, map-only); Zala (2 trails, map-only); Galway (3 trails, map-only); Cork (1 trails, map-only); Westmeath (0 trails, map-only); Tipperary (? trails, map-only); Mayo (0 trails, map-only); Meath (2 trails, map-only); Wexford (0 trails, map-only); Kilkenny (0 trails, map-only); Laois (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-athenry",
+   "region": "Athenry",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.24418,
+    -9.10525,
+    53.44737,
+    -8.51357
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -72947,6 +73113,78 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-ballymahon",
+   "region": "Ballymahon",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.52173,
+    -8.03599,
+    53.72505,
+    -7.5286
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-baltinglass",
+   "region": "Baltinglass",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.68196,
+    -6.79218,
+    53.2344,
+    -6.31384
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 4,
+   "areas": 1,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-bandon-kinsale",
+   "region": "Bandon—Kinsale",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    51.56927,
+    -8.93021,
+    51.8435,
+    -8.3371
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-birr",
    "region": "Birr",
    "country": "Ireland",
@@ -72968,6 +73206,30 @@
    "withheld": 9,
    "areas": 0,
    "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent records (Wicklow (0 trails, map-only); Louth (0 trails, map-only); Offaly (0 trails, map-only); Clare (0 trails, map-only); Galway (3 trails, map-only); Kerry (0 trails, map-only); Cork (1 trails, map-only); Limerick (0 trails, map-only); Carlow (0 trails, map-only); Kilkenny (0 trails, map-only); Cavan (0 trails, map-only); Tipperary (? trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); Donegal (0 trails, map-only); Roscommon (0 trails, map-only); Leitrim (0 trails, map-only); Meath (2 trails, map-only); Laois (? trails, map-only); Waterford (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-boyle",
+   "region": "Boyle",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.73312,
+    -8.69168,
+    54.12511,
+    -7.87585
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -73091,6 +73353,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-carrickmacross-castleblayney",
+   "region": "Carrickmacross—Castleblayney",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.90068,
+    -6.86184,
+    54.20038,
+    -6.54973
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-carrigaline",
    "region": "Carrigaline",
    "country": "Ireland",
@@ -73112,6 +73398,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Carlow (0 trails, map-only); Kerry (0 trails, map-only); Longford (0 trails, map-only); Kildare (0 trails, map-only); Kilkenny (0 trails, map-only); Westmeath (0 trails, map-only); Tipperary (? trails, map-only); Galway (3 trails, map-only); Limerick (0 trails, map-only); Cork (1 trails, map-only); Waterford (0 trails, map-only); Wexford (0 trails, map-only); Louth (0 trails, map-only); Leitrim (0 trails, map-only); Cavan (0 trails, map-only); Offaly (0 trails, map-only); Mayo (0 trails, map-only); Clare (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-castlebar",
+   "region": "Castlebar",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.56231,
+    -9.56478,
+    54.05775,
+    -9.05982
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -73256,6 +73566,30 @@
    "withheld": 2,
    "areas": 0,
    "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Carlow (0 trails, map-only); Kerry (0 trails, map-only); Longford (0 trails, map-only); Kildare (0 trails, map-only); Kilkenny (0 trails, map-only); Westmeath (0 trails, map-only); Tipperary (? trails, map-only); Galway (3 trails, map-only); Limerick (0 trails, map-only); Cork (1 trails, map-only); Waterford (0 trails, map-only); Wexford (0 trails, map-only); Louth (0 trails, map-only); Leitrim (0 trails, map-only); Cavan (0 trails, map-only); Offaly (0 trails, map-only); Mayo (0 trails, map-only); Clare (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-cobh",
+   "region": "Cobh",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    51.83084,
+    -8.56685,
+    52.06328,
+    -8.18942
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -73475,6 +73809,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-enniscorthy",
+   "region": "Enniscorthy",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.38901,
+    -6.7901,
+    52.71393,
+    -6.43725
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-fermoy",
    "region": "Fermoy",
    "country": "Ireland",
@@ -73523,6 +73881,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-glenties",
+   "region": "Glenties",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    54.68881,
+    -8.62102,
+    55.27521,
+    -7.83491
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-gorey-kilmuckridge",
+   "region": "Gorey—Kilmuckridge",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    52.39066,
+    -6.56592,
+    52.79747,
+    -6.14066
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-graiguecullen-portarlington",
    "region": "Graiguecullen—Portarlington",
    "country": "Ireland",
@@ -73568,6 +73974,30 @@
    "withheld": 2,
    "areas": 0,
    "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Carlow (0 trails, map-only); Kerry (0 trails, map-only); Longford (0 trails, map-only); Kildare (0 trails, map-only); Kilkenny (0 trails, map-only); Westmeath (0 trails, map-only); Tipperary (? trails, map-only); Galway (3 trails, map-only); Limerick (0 trails, map-only); Cork (1 trails, map-only); Waterford (0 trails, map-only); Wexford (0 trails, map-only); Louth (0 trails, map-only); Leitrim (0 trails, map-only); Cavan (0 trails, map-only); Offaly (0 trails, map-only); Mayo (0 trails, map-only); Clare (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-greystones",
+   "region": "Greystones",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.02538,
+    -6.15695,
+    53.18274,
+    -6.03441
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -73763,6 +74193,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-laytown-bettystown",
+   "region": "Laytown—Bettystown",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.62153,
+    -6.68413,
+    53.83462,
+    -6.21812
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-letterkenny-milford",
    "region": "Letterkenny—Milford",
    "country": "Ireland",
@@ -73784,6 +74238,30 @@
    "withheld": 1,
    "areas": 0,
    "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent records (Wicklow (0 trails, map-only); Louth (0 trails, map-only); Offaly (0 trails, map-only); Clare (0 trails, map-only); Galway (3 trails, map-only); Kerry (0 trails, map-only); Cork (1 trails, map-only); Limerick (0 trails, map-only); Carlow (0 trails, map-only); Kilkenny (0 trails, map-only); Cavan (0 trails, map-only); Tipperary (? trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); Donegal (0 trails, map-only); Roscommon (0 trails, map-only); Leitrim (0 trails, map-only); Meath (2 trails, map-only); Laois (? trails, map-only); Waterford (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-lifford-stranorlar",
+   "region": "Lifford-Stranorlar",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    54.70047,
+    -8.0869,
+    54.97191,
+    -7.44183
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -73979,6 +74457,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-navan",
+   "region": "Navan",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.57842,
+    -6.80897,
+    53.70096,
+    -6.59857
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-nenagh",
    "region": "Nenagh",
    "country": "Ireland",
@@ -74171,6 +74673,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ie-municipal-district-sligo-drumcliff",
+   "region": "Sligo—Drumcliff",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    54.15744,
+    -8.69423,
+    54.47299,
+    -8.33158
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 10,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ie-municipal-district-thurles",
    "region": "Thurles",
    "country": "Ireland",
@@ -74264,6 +74790,30 @@
    "withheld": 0,
    "areas": 0,
    "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; private trail sites with GPX are not official; the parent records (Wicklow (0 trails, map-only); Louth (0 trails, map-only); Offaly (0 trails, map-only); Clare (0 trails, map-only); Galway (3 trails, map-only); Kerry (0 trails, map-only); Cork (1 trails, map-only); Limerick (0 trails, map-only); Carlow (0 trails, map-only); Kilkenny (0 trails, map-only); Cavan (0 trails, map-only); Tipperary (? trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); Donegal (0 trails, map-only); Roscommon (0 trails, map-only); Leitrim (0 trails, map-only); Meath (2 trails, map-only); Laois (? trails, map-only); Waterford (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ie-municipal-district-tuam",
+   "region": "Tuam",
+   "country": "Ireland",
+   "extract": "europe/ireland-and-northern-ireland/ireland-and-northern-ireland",
+   "bbox": [
+    53.38694,
+    -9.2663,
+    53.6712,
+    -8.62969
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "Ireland has an official open-licensed feed, Sport Ireland Get Ireland Active National Trails Register, but those official trails are already held in the parent ireland-and-northern-ireland record and are not republished at district level; official Forestry England Recreation Routes, Forestry and Land Scotland National Forest Estate Recreation Routes and Natural Resources Wales routes are already held in the parent england, scotland and wales records and are not republished at district level; private trail sites with GPX are not official; the parent records (Wexford (0 trails, map-only); Galway (3 trails, map-only); Longford (0 trails, map-only); Wicklow (0 trails, map-only); Roscommon (0 trails, map-only); Sligo (0 trails, map-only); Limerick (0 trails, map-only); Donegal (0 trails, map-only); Cork (1 trails, map-only); Meath (2 trails, map-only); Mayo (0 trails, map-only); Monaghan (0 trails, map-only); England (162 trails, official); Northern Ireland (? trails, map-only); Scotland (94 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
