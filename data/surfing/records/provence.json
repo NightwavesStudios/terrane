@@ -1,88 +1,134 @@
 {
- "region": "Provence-Alpes-Côte d'Azur",
- "regionId": "provence",
- "country": "France",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-latest.osm.pbf. Region from the geoBoundaries FRA ADM2 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-latest.osm.pbf",
- "audit": {
-  "osmNodes": 5,
-  "inRegion": 5,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {
-   "business tag shop=clothes": 1,
-   "business name Surf spot - Les Sablettes": 1,
-   "placeholder name Surf spot": 1,
-   "business tag club=sport": 1
+  "region": "Provence-Alpes-Côte d'Azur",
+  "regionId": "provence",
+  "country": "France",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Provence-Alpes-Côte d'Azur Tourisme page for the Spot de surf de l'Arquet describes a spot good in heavy swell, with west-south-west waves, rocky bottom and expert level; its map link gives 43.330167,5.040680 and Mentions légales load over HTTPS. The pass-1 Nicki Surf break is kept. Publish Spot de surf de l'Arquet. Region is thin with 2 breaks.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/europe/france/provence-alpes-cote-d-azur-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 5,
+    "inRegion": 5,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {
+      "business tag shop=clothes": 1,
+      "business name Surf spot - Les Sablettes": 1,
+      "placeholder name Surf spot": 1,
+      "business tag club=sport": 1
+    },
+    "duplicates": 0,
+    "published": 2
   },
-  "duplicates": 0,
-  "published": 1
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-fra-adm2",
-   "name": "geoBoundaries FRA ADM2",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
-   "tier": "map-data",
-   "licence": "Etalab Open Licence 2.0",
-   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": [
-  {
-   "id": "fr-pac-nicki-surf",
-   "slug": "nicki-surf",
-   "name": "Nicki Surf",
-   "country": "France",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "regionSource": {
-    "id": "geoboundaries-fra-adm2",
-    "name": "geoBoundaries FRA ADM2",
-    "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
-    "tier": "map-data",
-    "licence": "Etalab Open Licence 2.0",
-    "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-    "retrieved": "2026-12-14"
-   },
-   "osm": {
-    "type": "node",
-    "id": 13595825665
-   },
-   "coordinates": {
-    "lat": 43.42998,
-    "lon": 5.40177,
-    "basis": "mapped surf spot point (OpenStreetMap)"
-   },
-   "breakType": null,
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "hazards": [],
-   "accessNote": null,
-   "retrieved": "2026-12-14"
-  }
- ]
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-fra-adm2",
+      "name": "geoBoundaries FRA ADM2",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "tier": "map-data",
+      "licence": "Etalab Open Licence 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "provence-alpes-cotedazur-arquet",
+      "name": "Provence-Alpes-Côte d'Azur Tourisme — Spot de surf de l'Arquet, Martigues",
+      "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/spot-de-surf-de-larquet-martigues-fr-3016272",
+      "tier": "authority",
+      "licence": "Official Comité Régional de Tourisme Provence-Alpes-Côte d'Azur page; Mentions légales linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://provence-alpes-cotedazur.com/mentions-legales/",
+      "attribution": "Comité Régional de Tourisme Provence-Alpes-Côte d'Azur",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "fr-pac-nicki-surf",
+      "slug": "nicki-surf",
+      "name": "Nicki Surf",
+      "country": "France",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "regionSource": {
+        "id": "geoboundaries-fra-adm2",
+        "name": "geoBoundaries FRA ADM2",
+        "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+        "tier": "map-data",
+        "licence": "Etalab Open Licence 2.0",
+        "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+        "retrieved": "2026-12-14"
+      },
+      "osm": {
+        "type": "node",
+        "id": 13595825665
+      },
+      "coordinates": {
+        "lat": 43.42998,
+        "lon": 5.40177,
+        "basis": "mapped surf spot point (OpenStreetMap)"
+      },
+      "breakType": null,
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "hazards": [],
+      "accessNote": null,
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "fr-pac-arquet",
+      "slug": "spot-de-surf-de-l-arquet",
+      "name": "Spot de surf de l'Arquet",
+      "country": "France",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "official": {
+        "id": "provence-alpes-cotedazur-arquet",
+        "name": "Provence-Alpes-Côte d'Azur Tourisme — Spot de surf de l'Arquet, Martigues",
+        "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/spot-de-surf-de-larquet-martigues-fr-3016272",
+        "tier": "authority",
+        "licence": "Official Comité Régional de Tourisme Provence-Alpes-Côte d'Azur page; Mentions légales linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://provence-alpes-cotedazur.com/mentions-legales/",
+        "attribution": "Comité Régional de Tourisme Provence-Alpes-Côte d'Azur",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 43.330167,
+        "lon": 5.04068,
+        "basis": "Google Maps directions link on the official Provence-Alpes-Côte d'Azur Tourisme page (destination=43.330167,5.040680), pin for Spot de surf de l'Arquet, Martigues"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

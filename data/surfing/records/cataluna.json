@@ -1,50 +1,97 @@
 {
- "region": "Cataluña",
- "regionId": "cataluna",
- "country": "Spain",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf. Region from the geoBoundaries ESP ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
- "audit": {
-  "osmNodes": 51,
-  "inRegion": 1,
-  "outsideRegion": 50,
-  "ways": 14,
-  "relations": 0,
-  "culled": {
-   "business tag shop=sports": 1
+  "region": "Cataluña",
+  "regionId": "cataluna",
+  "country": "Spain",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Terres de l'Ebre (Diputació de Tarragona) page for Platja de Riumar says the area's gentle winds \"form waves that delight surfers and windsurfers\", prints coordinates 40º 43' 46,857\" N 0º 51' 2,882\" E, and links an English Legal notice that loads over HTTPS. Other official pages checked gave no qualifying new break. Publish Platja de Riumar. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 51,
+    "inRegion": 1,
+    "outsideRegion": 50,
+    "ways": 14,
+    "relations": 0,
+    "culled": {
+      "business tag shop=sports": 1
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-esp-adm1",
-   "name": "geoBoundaries ESP ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-esp-adm1",
+      "name": "geoBoundaries ESP ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "terresdelebre-riumar",
+      "name": "Terres de l'Ebre (Diputació de Tarragona) — Platja de Riumar",
+      "url": "https://terresdelebre.travel/en/activities-what-to-do/the-coastline/beaches-and-coves/playa-riumar",
+      "tier": "authority",
+      "licence": "Official Terres de l'Ebre tourism board page (Patronat de Turisme de la Diputació de Tarragona); English Legal notice linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://terresdelebre.travel/en/legal-notice",
+      "attribution": "Patronat de Turisme de la Diputació de Tarragona / Terres de l'Ebre",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "es-ct-riumar",
+      "slug": "platja-de-riumar",
+      "name": "Platja de Riumar",
+      "country": "Spain",
+      "region": "Cataluña",
+      "official": {
+        "id": "terresdelebre-riumar",
+        "name": "Terres de l'Ebre (Diputació de Tarragona) — Platja de Riumar",
+        "url": "https://terresdelebre.travel/en/activities-what-to-do/the-coastline/beaches-and-coves/playa-riumar",
+        "tier": "authority",
+        "licence": "Official Terres de l'Ebre tourism board page (Patronat de Turisme de la Diputació de Tarragona); English Legal notice linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://terresdelebre.travel/en/legal-notice",
+        "attribution": "Patronat de Turisme de la Diputació de Tarragona / Terres de l'Ebre",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 40.729683,
+        "lon": 0.850801,
+        "basis": "Printed coordinates on the official Terres de l'Ebre page (40º 43' 46,857\" N 0º 51' 2,882\" E), converted to decimal degrees; the page's Geolocation button is a shortened goo.gl link and was not used."
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

@@ -1,50 +1,97 @@
 {
- "region": "Victoria",
- "regionId": "victoria",
- "country": "Australia",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf. Region from the geoBoundaries AUS ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
- "audit": {
-  "osmNodes": 35,
-  "inRegion": 2,
-  "outsideRegion": 33,
-  "ways": 32,
-  "relations": 0,
-  "culled": {
-   "business tag shop=sports": 2
+  "region": "Victoria",
+  "regionId": "victoria",
+  "country": "Australia",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Visit Victoria page for Portsea Surf Beach says its consistent breaks make it one of the best surf spots on the Mornington Peninsula and describes summer surfing over bars and reefs; its directions link gives -38.3328651,144.7048457 and Legal notices load over HTTPS. Publish Portsea Surf Beach. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 35,
+    "inRegion": 2,
+    "outsideRegion": 33,
+    "ways": 32,
+    "relations": 0,
+    "culled": {
+      "business tag shop=sports": 2
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-aus-adm1",
-   "name": "geoBoundaries AUS ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
-   "obligation": "Attribution. No share-alike.",
-   "role": "State boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-aus-adm1",
+      "name": "geoBoundaries AUS ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
+      "obligation": "Attribution. No share-alike.",
+      "role": "State boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "visitvictoria-portsea-surf-beach",
+      "name": "Visit Victoria (Victorian Government) — Portsea Surf Beach",
+      "url": "https://www.visitvictoria.com/regions/mornington-peninsula/see-and-do/nature-and-wildlife/beaches-and-coastlines/portsea-surf-beach",
+      "tier": "authority",
+      "licence": "Official Visit Victoria page; Legal notices and Privacy Policy linked and load over HTTPS; listing copy is credited on-page to Mornington Peninsula Regional Tourism and served on the official Visit Victoria site; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.visitvictoria.com/legal-notices",
+      "attribution": "Visit Victoria / State Government of Victoria",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "au-vic-portsea-surf-beach",
+      "slug": "portsea-surf-beach",
+      "name": "Portsea Surf Beach",
+      "country": "Australia",
+      "region": "Victoria",
+      "official": {
+        "id": "visitvictoria-portsea-surf-beach",
+        "name": "Visit Victoria (Victorian Government) — Portsea Surf Beach",
+        "url": "https://www.visitvictoria.com/regions/mornington-peninsula/see-and-do/nature-and-wildlife/beaches-and-coastlines/portsea-surf-beach",
+        "tier": "authority",
+        "licence": "Official Visit Victoria page; Legal notices and Privacy Policy linked and load over HTTPS; listing copy is credited on-page to Mornington Peninsula Regional Tourism and served on the official Visit Victoria site; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.visitvictoria.com/legal-notices",
+        "attribution": "Visit Victoria / State Government of Victoria",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -38.3328651,
+        "lon": 144.7048457,
+        "basis": "Google Maps directions link on the official Visit Victoria page (destination=-38.3328651,144.7048457), pin for Portsea Surf Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

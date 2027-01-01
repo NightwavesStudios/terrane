@@ -1,91 +1,137 @@
 {
- "region": "New South Wales",
- "regionId": "new-south-wales",
- "country": "Australia",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf. Region from the geoBoundaries AUS ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
- "audit": {
-  "osmNodes": 35,
-  "inRegion": 24,
-  "outsideRegion": 11,
-  "ways": 32,
-  "relations": 0,
-  "culled": {
-   "business tag tourism=attraction": 2,
-   "business tag club=sport": 3,
-   "business tag shop=sports": 14,
-   "no name": 1,
-   "business tag shop=yes": 1,
-   "business name Port Stephens Surf School": 1,
-   "business name Ripcurl": 1
+  "region": "New South Wales",
+  "regionId": "new-south-wales",
+  "country": "Australia",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official NSW Government page for Freshwater Beach states that waves are consistent along the beach, that surfboard riding was popularised there in 1915 and that it is part of the Manly-Freshwater National and World Surfing Reserve; its Google Maps link gives -33.781537232,151.290857791 and the Privacy Statement loads over HTTPS. The pass-1 Bower break is kept. Publish Freshwater Beach. Region is thin with 2 breaks.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 35,
+    "inRegion": 24,
+    "outsideRegion": 11,
+    "ways": 32,
+    "relations": 0,
+    "culled": {
+      "business tag tourism=attraction": 2,
+      "business tag club=sport": 3,
+      "business tag shop=sports": 14,
+      "no name": 1,
+      "business tag shop=yes": 1,
+      "business name Port Stephens Surf School": 1,
+      "business name Ripcurl": 1
+    },
+    "duplicates": 0,
+    "published": 2
   },
-  "duplicates": 0,
-  "published": 1
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-aus-adm1",
-   "name": "geoBoundaries AUS ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
-   "obligation": "Attribution. No share-alike.",
-   "role": "State boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": [
-  {
-   "id": "au-nsw-bower",
-   "slug": "bower",
-   "name": "Bower",
-   "country": "Australia",
-   "region": "New South Wales",
-   "regionSource": {
-    "id": "geoboundaries-aus-adm1",
-    "name": "geoBoundaries AUS ADM1",
-    "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
-    "tier": "map-data",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "retrieved": "2026-12-14"
-   },
-   "osm": {
-    "type": "node",
-    "id": 6388539078
-   },
-   "coordinates": {
-    "lat": -33.79889,
-    "lon": 151.29655,
-    "basis": "mapped surf spot point (OpenStreetMap)"
-   },
-   "breakType": null,
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "hazards": [],
-   "accessNote": null,
-   "retrieved": "2026-12-14"
-  }
- ]
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-aus-adm1",
+      "name": "geoBoundaries AUS ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "geoBoundaries, boundaries from the Australian Bureau of Statistics",
+      "obligation": "Attribution. No share-alike.",
+      "role": "State boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "nswgov-freshwater-beach",
+      "name": "NSW Government — Freshwater Beach",
+      "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/freshwater-beach",
+      "tier": "authority",
+      "licence": "Official New South Wales Government page; Privacy Statement linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/privacy-statement",
+      "attribution": "State of New South Wales (NSW Government)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "au-nsw-bower",
+      "slug": "bower",
+      "name": "Bower",
+      "country": "Australia",
+      "region": "New South Wales",
+      "regionSource": {
+        "id": "geoboundaries-aus-adm1",
+        "name": "geoBoundaries AUS ADM1",
+        "url": "https://www.geoboundaries.org/api/current/gbOpen/AUS/ADM1/",
+        "tier": "map-data",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "retrieved": "2026-12-14"
+      },
+      "osm": {
+        "type": "node",
+        "id": 6388539078
+      },
+      "coordinates": {
+        "lat": -33.79889,
+        "lon": 151.29655,
+        "basis": "mapped surf spot point (OpenStreetMap)"
+      },
+      "breakType": null,
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "hazards": [],
+      "accessNote": null,
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "au-nsw-freshwater-beach",
+      "slug": "freshwater-beach",
+      "name": "Freshwater Beach",
+      "country": "Australia",
+      "region": "New South Wales",
+      "official": {
+        "id": "nswgov-freshwater-beach",
+        "name": "NSW Government — Freshwater Beach",
+        "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/freshwater-beach",
+        "tier": "authority",
+        "licence": "Official New South Wales Government page; Privacy Statement linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.nsw.gov.au/nsw-government/about-website/privacy-statement",
+        "attribution": "State of New South Wales (NSW Government)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -33.781537232,
+        "lon": 151.290857791,
+        "basis": "Google Maps search link on the official NSW Government page (query=-33.781537232,151.290857791), pin for Freshwater Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

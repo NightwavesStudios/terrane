@@ -1,50 +1,97 @@
 {
- "region": "Región de Murcia",
- "regionId": "murcia",
- "country": "Spain",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf. Region from the geoBoundaries ESP ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
- "audit": {
-  "osmNodes": 51,
-  "inRegion": 1,
-  "outsideRegion": 50,
-  "ways": 14,
-  "relations": 0,
-  "culled": {
-   "business tag shop=sports": 1
+  "region": "Región de Murcia",
+  "regionId": "murcia",
+  "country": "Spain",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Visit Mazarrón beach record for Playa de La Reya lists \"Actividades playa náutico deportiva: Surf\", its Google Maps directions link gives 37.559659,-1.276805, and Aviso Legal and Política de Privacidad load over HTTPS. Other official pages checked gave no qualifying new break. Publish Playa de La Reya. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 51,
+    "inRegion": 1,
+    "outsideRegion": 50,
+    "ways": 14,
+    "relations": 0,
+    "culled": {
+      "business tag shop=sports": 1
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-esp-adm1",
-   "name": "geoBoundaries ESP ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-esp-adm1",
+      "name": "geoBoundaries ESP ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "geoBoundaries, boundaries from Instituto de Geografico Nacional",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "visitamazarron-la-reya",
+      "name": "Visit Mazarrón (Ayuntamiento de Mazarrón) — Playa de La Reya",
+      "url": "https://visitamazarron.com/beaches/2",
+      "tier": "authority",
+      "licence": "Official Ayuntamiento de Mazarrón tourism page; Aviso Legal and Política de Privacidad linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://visitamazarron.com/page/show/aviso-legal",
+      "attribution": "Ayuntamiento de Mazarrón / Visit Mazarrón",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "es-mc-la-reya",
+      "slug": "playa-de-la-reya",
+      "name": "Playa de La Reya",
+      "country": "Spain",
+      "region": "Región de Murcia",
+      "official": {
+        "id": "visitamazarron-la-reya",
+        "name": "Visit Mazarrón (Ayuntamiento de Mazarrón) — Playa de La Reya",
+        "url": "https://visitamazarron.com/beaches/2",
+        "tier": "authority",
+        "licence": "Official Ayuntamiento de Mazarrón tourism page; Aviso Legal and Política de Privacidad linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://visitamazarron.com/page/show/aviso-legal",
+        "attribution": "Ayuntamiento de Mazarrón / Visit Mazarrón",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 37.559659,
+        "lon": -1.276805,
+        "basis": "Google Maps directions link on the official Visit Mazarrón beach page (destination=37.559659,-1.276805), pin for Playa de La Reya"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

@@ -1,51 +1,282 @@
 {
- "region": "North Island",
- "regionId": "north-island",
- "country": "New Zealand",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf. Region from the geoBoundaries NZL ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
- "audit": {
-  "osmNodes": 7,
-  "inRegion": 5,
-  "outsideRegion": 2,
-  "ways": 0,
-  "relations": 0,
-  "culled": {
-   "business tag shop=sports": 4,
-   "no name": 1
+  "region": "North Island",
+  "regionId": "north-island",
+  "country": "New Zealand",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): Destination Hauraki Coromandel official pages give surfing statements and Google Maps directions coordinates for Whangamatā Beach (-37.2072795,175.8711518), Pāuanui Beach (-37.0278301,175.87249), Waihi Beach (-37.41169,175.9432364), Otama Beach (-36.7077783,175.7564431) and Waikawau Bay Beach (-36.5969935,175.5161398); their Privacy Policy page loads over HTTPS. Publish all five beaches. Region now has 5 breaks.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 7,
+    "inRegion": 5,
+    "outsideRegion": 2,
+    "ways": 0,
+    "relations": 0,
+    "culled": {
+      "business tag shop=sports": 4,
+      "no name": 1
+    },
+    "duplicates": 0,
+    "published": 5
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-nzl-adm1",
-   "name": "geoBoundaries NZL ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/NZL/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 4.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "geoBoundaries, boundaries from NZ Stats",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Regional-council boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-nzl-adm1",
+      "name": "geoBoundaries NZL ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/NZL/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "geoBoundaries, boundaries from NZ Stats",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Regional-council boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "thecoromandel-whangamata-beach",
+      "name": "Destination Hauraki Coromandel — Whangamatā Beach",
+      "url": "https://thecoromandel.nz/explore/whangamata-beach",
+      "tier": "authority",
+      "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+      "attribution": "Destination Hauraki Coromandel",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "thecoromandel-pauanui-beach",
+      "name": "Destination Hauraki Coromandel — Pāuanui Beach",
+      "url": "https://thecoromandel.nz/explore/pauanui-beach",
+      "tier": "authority",
+      "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+      "attribution": "Destination Hauraki Coromandel",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "thecoromandel-waihi-beach",
+      "name": "Destination Hauraki Coromandel — Waihi Beach",
+      "url": "https://thecoromandel.nz/explore/waihi-beach",
+      "tier": "authority",
+      "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+      "attribution": "Destination Hauraki Coromandel",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "thecoromandel-otama-beach",
+      "name": "Destination Hauraki Coromandel — Otama Beach",
+      "url": "https://thecoromandel.nz/explore/otama-beach",
+      "tier": "authority",
+      "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+      "attribution": "Destination Hauraki Coromandel",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "thecoromandel-waikawau-beach",
+      "name": "Destination Hauraki Coromandel — Waikawau Bay Beach",
+      "url": "https://thecoromandel.nz/explore/waikawau-beach",
+      "tier": "authority",
+      "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+      "attribution": "Destination Hauraki Coromandel",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "nz-ni-whangamata-beach",
+      "slug": "whangamata-beach",
+      "name": "Whangamatā Beach",
+      "country": "New Zealand",
+      "region": "North Island",
+      "official": {
+        "id": "thecoromandel-whangamata-beach",
+        "name": "Destination Hauraki Coromandel — Whangamatā Beach",
+        "url": "https://thecoromandel.nz/explore/whangamata-beach",
+        "tier": "authority",
+        "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+        "attribution": "Destination Hauraki Coromandel",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -37.2072795,
+        "lon": 175.8711518,
+        "basis": "Google Maps directions link on the official Destination Hauraki Coromandel page (daddr=-37.2072795,175.8711518), pin for Whangamatā Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    },
+    {
+      "id": "nz-ni-pauanui-beach",
+      "slug": "pauanui-beach",
+      "name": "Pāuanui Beach",
+      "country": "New Zealand",
+      "region": "North Island",
+      "official": {
+        "id": "thecoromandel-pauanui-beach",
+        "name": "Destination Hauraki Coromandel — Pāuanui Beach",
+        "url": "https://thecoromandel.nz/explore/pauanui-beach",
+        "tier": "authority",
+        "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+        "attribution": "Destination Hauraki Coromandel",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -37.0278301,
+        "lon": 175.87249,
+        "basis": "Google Maps directions link on the official Destination Hauraki Coromandel page (daddr=-37.0278301,175.87249), pin for Pāuanui Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    },
+    {
+      "id": "nz-ni-waihi-beach",
+      "slug": "waihi-beach",
+      "name": "Waihi Beach",
+      "country": "New Zealand",
+      "region": "North Island",
+      "official": {
+        "id": "thecoromandel-waihi-beach",
+        "name": "Destination Hauraki Coromandel — Waihi Beach",
+        "url": "https://thecoromandel.nz/explore/waihi-beach",
+        "tier": "authority",
+        "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+        "attribution": "Destination Hauraki Coromandel",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -37.41169,
+        "lon": 175.9432364,
+        "basis": "Google Maps directions link on the official Destination Hauraki Coromandel page (daddr=-37.41169,175.9432364), pin for Waihi Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    },
+    {
+      "id": "nz-ni-otama-beach",
+      "slug": "otama-beach",
+      "name": "Otama Beach",
+      "country": "New Zealand",
+      "region": "North Island",
+      "official": {
+        "id": "thecoromandel-otama-beach",
+        "name": "Destination Hauraki Coromandel — Otama Beach",
+        "url": "https://thecoromandel.nz/explore/otama-beach",
+        "tier": "authority",
+        "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+        "attribution": "Destination Hauraki Coromandel",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -36.7077783,
+        "lon": 175.7564431,
+        "basis": "Google Maps directions link on the official Destination Hauraki Coromandel page (daddr=-36.7077783,175.7564431), pin for Otama Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    },
+    {
+      "id": "nz-ni-waikawau-bay-beach",
+      "slug": "waikawau-bay-beach",
+      "name": "Waikawau Bay Beach",
+      "country": "New Zealand",
+      "region": "North Island",
+      "official": {
+        "id": "thecoromandel-waikawau-beach",
+        "name": "Destination Hauraki Coromandel — Waikawau Bay Beach",
+        "url": "https://thecoromandel.nz/explore/waikawau-beach",
+        "tier": "authority",
+        "licence": "Official Destination Hauraki Coromandel regional tourism page; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://thecoromandel.nz/industry/about-us/policy",
+        "attribution": "Destination Hauraki Coromandel",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": -36.5969935,
+        "lon": 175.5161398,
+        "basis": "Google Maps directions link on the official Destination Hauraki Coromandel page (daddr=-36.5969935,175.5161398), pin for Waikawau Bay Beach"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

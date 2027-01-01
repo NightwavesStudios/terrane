@@ -1,51 +1,98 @@
 {
- "region": "Occitanie",
- "regionId": "occitanie",
- "country": "France",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf. Region from the geoBoundaries FRA ADM2 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf",
- "audit": {
-  "osmNodes": 2,
-  "inRegion": 2,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {
-   "business tag shop=sports": 1,
-   "no name": 1
+  "region": "Occitanie",
+  "regionId": "occitanie",
+  "country": "France",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Tourisme Occitanie page for Plage du Rouet lists Surf among the beach activities, describes the wild beach and its dominant winds, gives 42.970905,2.987557 in its Google Maps directions link, and links Mentions légales that load over HTTPS. Other official pages checked gave no qualifying new break. Publish Plage du Rouet. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/europe/france/languedoc-roussillon-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 2,
+    "inRegion": 2,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {
+      "business tag shop=sports": 1,
+      "no name": 1
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-fra-adm2",
-   "name": "geoBoundaries FRA ADM2",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
-   "tier": "map-data",
-   "licence": "Etalab Open Licence 2.0",
-   "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
-   "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-fra-adm2",
+      "name": "geoBoundaries FRA ADM2",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM2/",
+      "tier": "map-data",
+      "licence": "Etalab Open Licence 2.0",
+      "licenceUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+      "attribution": "geoBoundaries, boundaries from Institut national de l'information géographique et forestière (IGN-F)",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "tourisme-occitanie-rouet",
+      "name": "Tourisme Occitanie (CRTL Occitanie) — Plage du Rouet, La Palme",
+      "url": "https://www.tourisme-occitanie.com/fr/fiche/equipement/plage-du-rouet-de-la-palme-la-palme_TFOLOILAR011V50T3AN",
+      "tier": "authority",
+      "licence": "Official Comité Régional du Tourisme et des Loisirs d'Occitanie page; Mentions légales linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.tourisme-occitanie.com/mentions/",
+      "attribution": "Comité Régional du Tourisme et des Loisirs d'Occitanie / Tourisme Occitanie",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "fr-occ-rouet",
+      "slug": "plage-du-rouet",
+      "name": "Plage du Rouet",
+      "country": "France",
+      "region": "Occitanie",
+      "official": {
+        "id": "tourisme-occitanie-rouet",
+        "name": "Tourisme Occitanie (CRTL Occitanie) — Plage du Rouet, La Palme",
+        "url": "https://www.tourisme-occitanie.com/fr/fiche/equipement/plage-du-rouet-de-la-palme-la-palme_TFOLOILAR011V50T3AN",
+        "tier": "authority",
+        "licence": "Official Comité Régional du Tourisme et des Loisirs d'Occitanie page; Mentions légales linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.tourisme-occitanie.com/mentions/",
+        "attribution": "Comité Régional du Tourisme et des Loisirs d'Occitanie / Tourisme Occitanie",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 42.970905,
+        "lon": 2.987557,
+        "basis": "Google Maps directions link on the official Tourisme Occitanie page (42.970905,2.987557), pin for Plage du Rouet, La Palme"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

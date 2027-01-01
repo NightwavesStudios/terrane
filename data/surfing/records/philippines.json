@@ -1,86 +1,132 @@
 {
- "region": "Philippines",
- "regionId": "philippines",
- "country": "Philippines",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf. Region from the geoBoundaries PHL ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
- "audit": {
-  "osmNodes": 10,
-  "inRegion": 10,
-  "outsideRegion": 0,
-  "ways": 1,
-  "relations": 0,
-  "culled": {
-   "no name": 8,
-   "business tag shop=sports": 1
+  "region": "Philippines",
+  "regionId": "philippines",
+  "country": "Philippines",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Department of Tourism page for Puraran Beach calls it a popular surfing spot with powerful and consistent waves and the long right-hand 'majestic' break; its Get Directions link gives 13.691951,124.398989 and the Data Privacy Notice loads over HTTPS. The pass-1 break is kept. Publish Puraran Beach. Region is thin with 2 breaks.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/asia/philippines-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 10,
+    "inRegion": 10,
+    "outsideRegion": 0,
+    "ways": 1,
+    "relations": 0,
+    "culled": {
+      "no name": 8,
+      "business tag shop=sports": 1
+    },
+    "duplicates": 0,
+    "published": 2
   },
-  "duplicates": 0,
-  "published": 1
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-phl-adm1",
-   "name": "geoBoundaries PHL ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 3.0 IGO",
-   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
-   "attribution": "geoBoundaries, boundaries from National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": [
-  {
-   "id": "ph-surfing-spot",
-   "slug": "surfing-spot",
-   "name": "Surfing spot",
-   "country": "Philippines",
-   "region": "Philippines",
-   "regionSource": {
-    "id": "geoboundaries-phl-adm1",
-    "name": "geoBoundaries PHL ADM1",
-    "url": "https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM1/",
-    "tier": "map-data",
-    "licence": "CC BY 3.0 IGO",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
-    "retrieved": "2026-12-14"
-   },
-   "osm": {
-    "type": "node",
-    "id": 5495149521
-   },
-   "coordinates": {
-    "lat": 6.32234,
-    "lon": 125.65379,
-    "basis": "mapped surf spot point (OpenStreetMap)"
-   },
-   "breakType": null,
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "hazards": [],
-   "accessNote": null,
-   "retrieved": "2026-12-14"
-  }
- ]
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-phl-adm1",
+      "name": "geoBoundaries PHL ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 3.0 IGO",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+      "attribution": "geoBoundaries, boundaries from National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "dot-ph-puraran-beach",
+      "name": "Department of Tourism, Republic of the Philippines — Puraran Beach and Surf Camp",
+      "url": "https://www.tourism.gov.ph/explore/puraran-beach-and-surf-camp",
+      "tier": "authority",
+      "licence": "Official Department of Tourism page; Data Privacy Notice linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy/",
+      "attribution": "Department of Tourism, Republic of the Philippines",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "ph-surfing-spot",
+      "slug": "surfing-spot",
+      "name": "Surfing spot",
+      "country": "Philippines",
+      "region": "Philippines",
+      "regionSource": {
+        "id": "geoboundaries-phl-adm1",
+        "name": "geoBoundaries PHL ADM1",
+        "url": "https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM1/",
+        "tier": "map-data",
+        "licence": "CC BY 3.0 IGO",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+        "retrieved": "2026-12-14"
+      },
+      "osm": {
+        "type": "node",
+        "id": 5495149521
+      },
+      "coordinates": {
+        "lat": 6.32234,
+        "lon": 125.65379,
+        "basis": "mapped surf spot point (OpenStreetMap)"
+      },
+      "breakType": null,
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "hazards": [],
+      "accessNote": null,
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "ph-puraran-beach",
+      "slug": "puraran-beach",
+      "name": "Puraran Beach",
+      "country": "Philippines",
+      "region": "Philippines",
+      "official": {
+        "id": "dot-ph-puraran-beach",
+        "name": "Department of Tourism, Republic of the Philippines — Puraran Beach and Surf Camp",
+        "url": "https://www.tourism.gov.ph/explore/puraran-beach-and-surf-camp",
+        "tier": "authority",
+        "licence": "Official Department of Tourism page; Data Privacy Notice linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.tourism.gov.ph/dot/privacy-policy/",
+        "attribution": "Department of Tourism, Republic of the Philippines",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 13.691951,
+        "lon": 124.398989,
+        "basis": "Google Maps directions link on the official Department of Tourism (Philippines) page (destination=13.691951,124.398989), pin for Puraran Beach, Catanduanes"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }
