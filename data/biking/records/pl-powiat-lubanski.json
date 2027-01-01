@@ -1,0 +1,292 @@
+{
+ "regionId": "pl-powiat-lubanski",
+ "region": "powiat lubański",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.89061,
+  15.11862,
+  51.19956,
+  15.43637
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 30 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-lubanski-powiat-lubanski",
+   "slug": "pl-powiat-lubanski-powiat-lubanski",
+   "name": "powiat lubański",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-lubanski-blauer-radweg",
+   "slug": "blauer-radweg",
+   "name": "Blauer Radweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat lubański",
+   "parentAreaId": "pl-powiat-lubanski-powiat-lubanski",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in powiat lubański, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pl-powiat-lubanski-nowa-droga-izerska",
+   "slug": "nowa-droga-izerska",
+   "name": "Nowa Droga Izerska",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat lubański",
+   "parentAreaId": "pl-powiat-lubanski-powiat-lubanski",
+   "routes": [
+    "Świeradowiec"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.31,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat lubański, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aleja Kombatantów",
+   "parent": "powiat lubański",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Blaue Radroute",
+   "parent": "powiat lubański",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Tartaczna",
+   "parent": "powiat lubański",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Drtírna",
+   "parent": "powiat lubański",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Iglica",
+   "parent": "powiat lubański",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "parent": "powiat lubański",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lipo Droga",
+   "parent": "powiat lubański",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Lupkowa Droga",
+   "parent": "powiat lubański",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Przestawiony kamień",
+   "parent": "powiat lubański",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Skałka",
+   "parent": "powiat lubański",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Starolubańska",
+   "parent": "powiat lubański",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bohatá útěcha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cesarskie żródło",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pozarowy 12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Domówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dziurawa Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Długa Góra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gierałtówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grota",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Koliba",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kolonia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kopalniana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lipowa droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Na Gruntě",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Opalienec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilařská",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pod Czerniawską Kopą",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pod Małą Górą",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pod Młynicą",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podgórze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Posílací serpentýny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RunTrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rückert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schebicht",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serpentyny Cesarza Wilhelma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stara Droga Izerska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stara Leśniczówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stare kopalnie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strużyna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tewa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Łupkowa Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

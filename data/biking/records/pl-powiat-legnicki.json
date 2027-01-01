@@ -1,0 +1,81 @@
+{
+ "regionId": "pl-powiat-legnicki",
+ "region": "powiat legnicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.09896,
+  15.7422,
+  51.38363,
+  16.47324
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Platanowa",
+   "parent": "powiat legnicki",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bielańska",
+   "parent": "powiat legnicki",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bolesława Prusa",
+   "parent": "powiat legnicki",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hetmańska",
+   "parent": "powiat legnicki",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Skośna",
+   "parent": "powiat legnicki",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Wodna",
+   "parent": "powiat legnicki",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Zwycięstwa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 16A",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orła Białego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wały",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

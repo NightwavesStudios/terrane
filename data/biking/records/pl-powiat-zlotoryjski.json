@@ -1,0 +1,166 @@
+{
+ "regionId": "pl-powiat-zlotoryjski",
+ "region": "powiat złotoryjski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.92032,
+  15.69646,
+  51.26239,
+  16.06309
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 15 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-zlotoryjski-powiat-z-otoryjski",
+   "slug": "pl-powiat-zlotoryjski-powiat-z-otoryjski",
+   "name": "powiat złotoryjski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-zlotoryjski-szlak-pieszo-rowerowy-imienia-mariana-po-udkiewicza",
+   "slug": "szlak-pieszo-rowerowy-imienia-mariana-po-udkiewicza",
+   "name": "Szlak pieszo-rowerowy imienia Mariana Połudkiewicza",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat złotoryjski",
+   "parentAreaId": "pl-powiat-zlotoryjski-powiat-z-otoryjski",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in powiat złotoryjski, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pl-powiat-zlotoryjski-dojazd-pozarowy-13",
+   "slug": "dojazd-pozarowy-13",
+   "name": "dojazd pożarowy 13",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat złotoryjski",
+   "parentAreaId": "pl-powiat-zlotoryjski-powiat-z-otoryjski",
+   "routes": [
+    "Kaczawskie Ścieżki - Pod Grzybkami"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat złotoryjski, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Singie track (Niebieska Trasa) 7",
+   "parent": "powiat złotoryjski",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Biała Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dwa Wąwozy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dłużek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gozdno 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gozdno 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Okole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Okole zjazd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ostrzyca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pod Grzybkami",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pod Ostrzycą",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singie track (Zielona Trasa) 5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilcza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zielonki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 14",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "zarosnieta sciezka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

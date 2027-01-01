@@ -1,0 +1,77 @@
+{
+ "regionId": "pl-powiat-legnica",
+ "region": "powiat Legnica",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.16053,
+  16.08325,
+  51.24885,
+  16.23321
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Platanowa",
+   "parent": "powiat Legnica",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bielańska",
+   "parent": "powiat Legnica",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bolesława Prusa",
+   "parent": "powiat Legnica",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hetmańska",
+   "parent": "powiat Legnica",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Skośna",
+   "parent": "powiat Legnica",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Wodna",
+   "parent": "powiat Legnica",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Zwycięstwa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orła Białego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wały",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zygmunta Krasińskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

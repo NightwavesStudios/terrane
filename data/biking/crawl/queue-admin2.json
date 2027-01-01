@@ -1,0 +1,6191 @@
+{
+ "updated": "2027-01-01",
+ "note": "The next biking crawl queue: district-level (ADM2) regions for Italy, Spain and Poland. One entry is one region: its bbox inside a Geofabrik extract. Bbox is south,west,north,east. Boundaries come from geoBoundaries gbOpen (ITA ADM2 provinces, ESP ADM2 provinces, POL ADM2 powiats) and are used only to set each region's bbox; no boundary geometry is stored or published. Italy (107 provinces) and Spain (52 provinces and autonomous cities) already have region records from the previous world queue (the province-level admin1 entries and the single-province state entries), so they add no new region here; Poland was crawled only at voivodeship level, so its 380 powiats are new. Each Polish powiat uses the Geofabrik extract of its parent voivodeship (europe/poland/<voivodeship>). This file is separate from the drained world queue in queue.json and the drained France/Germany queue in queue-admin3.json, which are kept as they are. The crawl runner (scripts/biking/crawl.mjs) points at this file and writes results to ledger.json.",
+ "world": {
+  "source": "https://www.geoboundaries.org/",
+  "retrieved": "2027-01-01",
+  "levels": [
+   "admin2"
+  ],
+  "regions": 380,
+  "byCountry": {
+   "Poland": 380
+  },
+  "extracts": {
+   "europe/poland/dolnoslaskie": 30,
+   "europe/poland/kujawsko-pomorskie": 23,
+   "europe/poland/lubelskie": 24,
+   "europe/poland/lubuskie": 14,
+   "europe/poland/lodzkie": 24,
+   "europe/poland/malopolskie": 23,
+   "europe/poland/mazowieckie": 42,
+   "europe/poland/opolskie": 12,
+   "europe/poland/podkarpackie": 25,
+   "europe/poland/podlaskie": 17,
+   "europe/poland/pomorskie": 20,
+   "europe/poland/slaskie": 36,
+   "europe/poland/swietokrzyskie": 13,
+   "europe/poland/warminsko-mazurskie": 21,
+   "europe/poland/wielkopolskie": 35,
+   "europe/poland/zachodniopomorskie": 21
+  },
+  "coverageNote": "An ADM2 feature counts as covered when an existing region record has a matching bbox (overlap over union above 0.6) or the same name. Italy: 107 of 107 provinces covered by existing admin1/state records. Spain: 52 of 52 provinces and autonomous cities covered by existing admin1/state records. Poland: 0 of 380 powiats covered; only the 16 voivodeships were crawled before.",
+  "polandNote": "Poland ADM2 has 380 features for 380 powiats (314 land powiats and 66 city powiats named \"powiat <City>\"). Ten powiat names appear twice; both entries of each pair are qualified with the parent voivodeship name, for example \"powiat średzki, Dolnośląskie\": powiat średzki, powiat świdnicki, powiat opolski, powiat tomaszowski, powiat krośnieński, powiat brzeski, powiat grodziski, powiat nowodworski, powiat ostrowski, powiat bielski.",
+  "boundaryNote": "geoBoundaries geometry is used only to compute each region's bbox. No boundary geometry is stored in this repository or published.",
+  "countries": [
+   {
+    "country": "Italy",
+    "iso": "ITA",
+    "level": "admin2",
+    "sourceFeatures": 107,
+    "adm2Units": 107,
+    "alreadyCovered": 107,
+    "newRegions": 0,
+    "duplicateNamesQualified": [],
+    "extract": "europe/italy",
+    "boundaryCanonical": "",
+    "admUnitCount": "107",
+    "boundaryYear": "2023",
+    "licence": "Creative Commons Attribution 3.0 License",
+    "licenceUrl": "https://www.istat.it/it/note-legali",
+    "source": "ISTAT, National Institute of Statistics",
+    "sourceUrl": "http//www.istat.it/it/archivio/222527",
+    "datasetUrl": "https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/ITA/ADM2/geoBoundaries-ITA-ADM2.geojson",
+    "date": "2027-01-01"
+   },
+   {
+    "country": "Spain",
+    "iso": "ESP",
+    "level": "admin2",
+    "sourceFeatures": 52,
+    "adm2Units": 52,
+    "alreadyCovered": 52,
+    "newRegions": 0,
+    "duplicateNamesQualified": [],
+    "extract": "europe/spain",
+    "boundaryCanonical": "Province",
+    "admUnitCount": "52",
+    "boundaryYear": "2018",
+    "licence": "National Institute of Statistics (INE) Data License",
+    "licenceUrl": "http:s://www.ine.es/ss/Satellite?L=0&c=Page&cid=1254735849170&p=1254735849170&pagename=Ayuda%2FINELayout",
+    "source": "El Instituto Nacional de Estadstica",
+    "sourceUrl": "https://opendata.esri.es/datasets/inmigraci%C3%B3n-por-provincias-?geometry=-117.728%2C22.781%2C105.778%2C47.535",
+    "datasetUrl": "https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/ESP/ADM2/geoBoundaries-ESP-ADM2.geojson",
+    "date": "2027-01-01"
+   },
+   {
+    "country": "Poland",
+    "iso": "POL",
+    "level": "admin2",
+    "sourceFeatures": 380,
+    "adm2Units": 380,
+    "alreadyCovered": 0,
+    "newRegions": 380,
+    "duplicateNamesQualified": [
+     "powiat średzki",
+     "powiat świdnicki",
+     "powiat opolski",
+     "powiat tomaszowski",
+     "powiat krośnieński",
+     "powiat brzeski",
+     "powiat grodziski",
+     "powiat nowodworski",
+     "powiat ostrowski",
+     "powiat bielski"
+    ],
+    "extract": "europe/poland/<voivodeship>",
+    "boundaryCanonical": "Powiat",
+    "admUnitCount": "380",
+    "boundaryYear": "2026",
+    "licence": "Other - Direct Permission",
+    "licenceUrl": "http:s://www.gov.pl/web/gugik/aktualizacja-danych-prg-na-1-stycznia-2026-r",
+    "source": "Główny Urząd Geodezji i Kartografii (GUGiK), Państwowy Rejestr Granic (PRG), county layer A02_Granice_powiatow, from the 15 December 2026 GIS Support mirror.",
+    "sourceUrl": "https://gis-support.pl/downloads/2026/powiaty.zip",
+    "datasetUrl": "https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/POL/ADM2/geoBoundaries-POL-ADM2.geojson",
+    "date": "2027-01-01"
+   }
+  ]
+ },
+ "regions": [
+  {
+   "id": "pl-powiat-boleslawiecki",
+   "region": "powiat bolesławiecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.1122,
+    15.20596,
+    51.53106,
+    15.85835
+   ]
+  },
+  {
+   "id": "pl-powiat-dzierzoniowski",
+   "region": "powiat dzierżoniowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.62497,
+    16.47958,
+    50.84516,
+    16.90418
+   ]
+  },
+  {
+   "id": "pl-powiat-glogowski",
+   "region": "powiat głogowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.53781,
+    15.83426,
+    51.80475,
+    16.35545
+   ]
+  },
+  {
+   "id": "pl-powiat-gorowski",
+   "region": "powiat górowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.48531,
+    16.2678,
+    51.78801,
+    16.82877
+   ]
+  },
+  {
+   "id": "pl-powiat-jaworski",
+   "region": "powiat jaworski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.85274,
+    15.92965,
+    51.14953,
+    16.48038
+   ]
+  },
+  {
+   "id": "pl-powiat-karkonoski",
+   "region": "powiat karkonoski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.73594,
+    15.36618,
+    51.01318,
+    15.96198
+   ]
+  },
+  {
+   "id": "pl-powiat-kamiennogorski",
+   "region": "powiat kamiennogórski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.59862,
+    15.82991,
+    50.91346,
+    16.17956
+   ]
+  },
+  {
+   "id": "pl-powiat-klodzki",
+   "region": "powiat kłodzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.09633,
+    16.19558,
+    50.6811,
+    17.02831
+   ]
+  },
+  {
+   "id": "pl-powiat-legnicki",
+   "region": "powiat legnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.09896,
+    15.7422,
+    51.38363,
+    16.47324
+   ]
+  },
+  {
+   "id": "pl-powiat-lubanski",
+   "region": "powiat lubański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.89061,
+    15.11862,
+    51.19956,
+    15.43637
+   ]
+  },
+  {
+   "id": "pl-powiat-lubinski",
+   "region": "powiat lubiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.27059,
+    16.00414,
+    51.61286,
+    16.48221
+   ]
+  },
+  {
+   "id": "pl-powiat-lwowecki",
+   "region": "powiat lwówecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.83189,
+    15.277,
+    51.19925,
+    15.76641
+   ]
+  },
+  {
+   "id": "pl-powiat-milicki",
+   "region": "powiat milicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.36744,
+    16.98945,
+    51.64801,
+    17.57629
+   ]
+  },
+  {
+   "id": "pl-powiat-olesnicki",
+   "region": "powiat oleśnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.05153,
+    17.2384,
+    51.45766,
+    17.79526
+   ]
+  },
+  {
+   "id": "pl-powiat-olawski",
+   "region": "powiat oławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.81728,
+    17.06824,
+    51.1037,
+    17.54366
+   ]
+  },
+  {
+   "id": "pl-powiat-polkowicki",
+   "region": "powiat polkowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.32629,
+    15.70277,
+    51.67336,
+    16.32772
+   ]
+  },
+  {
+   "id": "pl-powiat-strzelinski",
+   "region": "powiat strzeliński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.61322,
+    16.85789,
+    50.92054,
+    17.35466
+   ]
+  },
+  {
+   "id": "pl-powiat-sredzki-dolnoslaskie",
+   "region": "powiat średzki, Dolnośląskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.99103,
+    16.33166,
+    51.26134,
+    16.90643
+   ]
+  },
+  {
+   "id": "pl-powiat-swidnicki-dolnoslaskie",
+   "region": "powiat świdnicki, Dolnośląskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.71123,
+    16.1594,
+    51.02972,
+    16.70165
+   ]
+  },
+  {
+   "id": "pl-powiat-trzebnicki",
+   "region": "powiat trzebnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.16279,
+    16.75914,
+    51.58101,
+    17.34063
+   ]
+  },
+  {
+   "id": "pl-powiat-walbrzyski",
+   "region": "powiat wałbrzyski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.6272,
+    16.06757,
+    50.88744,
+    16.49348
+   ]
+  },
+  {
+   "id": "pl-powiat-wolowski",
+   "region": "powiat wołowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.22613,
+    16.41566,
+    51.51785,
+    16.81233
+   ]
+  },
+  {
+   "id": "pl-powiat-wroclawski",
+   "region": "powiat wrocławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.80965,
+    16.56608,
+    51.27637,
+    17.37602
+   ]
+  },
+  {
+   "id": "pl-powiat-zabkowicki",
+   "region": "powiat ząbkowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.39736,
+    16.57926,
+    50.71604,
+    17.1649
+   ]
+  },
+  {
+   "id": "pl-powiat-zgorzelecki",
+   "region": "powiat zgorzelecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.86193,
+    14.81738,
+    51.46404,
+    15.3399
+   ]
+  },
+  {
+   "id": "pl-powiat-zlotoryjski",
+   "region": "powiat złotoryjski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.92032,
+    15.69646,
+    51.26239,
+    16.06309
+   ]
+  },
+  {
+   "id": "pl-powiat-jelenia-gora",
+   "region": "powiat Jelenia Góra",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.76777,
+    15.57787,
+    50.93256,
+    15.87716
+   ]
+  },
+  {
+   "id": "pl-powiat-legnica",
+   "region": "powiat Legnica",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.16053,
+    16.08325,
+    51.24885,
+    16.23321
+   ]
+  },
+  {
+   "id": "pl-powiat-wroclaw",
+   "region": "powiat Wrocław",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    51.04268,
+    16.80734,
+    51.21006,
+    17.17622
+   ]
+  },
+  {
+   "id": "pl-powiat-walbrzych",
+   "region": "powiat Wałbrzych",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Dolnośląskie",
+   "parentId": "dolnoslaskie",
+   "extract": "europe/poland/dolnoslaskie",
+   "bbox": [
+    50.71609,
+    16.22718,
+    50.85413,
+    16.35527
+   ]
+  },
+  {
+   "id": "pl-powiat-aleksandrowski",
+   "region": "powiat aleksandrowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.63555,
+    18.50004,
+    52.93341,
+    18.93863
+   ]
+  },
+  {
+   "id": "pl-powiat-brodnicki",
+   "region": "powiat brodnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.08031,
+    19.08397,
+    53.45925,
+    19.7616
+   ]
+  },
+  {
+   "id": "pl-powiat-bydgoski",
+   "region": "powiat bydgoski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.9402,
+    17.669,
+    53.4441,
+    18.40741
+   ]
+  },
+  {
+   "id": "pl-powiat-chelminski",
+   "region": "powiat chełmiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.16978,
+    18.26716,
+    53.43135,
+    18.74079
+   ]
+  },
+  {
+   "id": "pl-powiat-golubsko-dobrzynski",
+   "region": "powiat golubsko-dobrzyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.96072,
+    18.7274,
+    53.23771,
+    19.25683
+   ]
+  },
+  {
+   "id": "pl-powiat-grudziadzki",
+   "region": "powiat grudziądzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.33204,
+    18.59669,
+    53.61091,
+    19.23664
+   ]
+  },
+  {
+   "id": "pl-powiat-inowroclawski",
+   "region": "powiat inowrocławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.5372,
+    17.96779,
+    52.99178,
+    18.62537
+   ]
+  },
+  {
+   "id": "pl-powiat-lipnowski",
+   "region": "powiat lipnowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.62484,
+    18.90726,
+    53.00404,
+    19.52712
+   ]
+  },
+  {
+   "id": "pl-powiat-mogilenski",
+   "region": "powiat mogileński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.48117,
+    17.78547,
+    52.84209,
+    18.36192
+   ]
+  },
+  {
+   "id": "pl-powiat-nakielski",
+   "region": "powiat nakielski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.89487,
+    17.30156,
+    53.2949,
+    17.87838
+   ]
+  },
+  {
+   "id": "pl-powiat-radziejowski",
+   "region": "powiat radziejowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.42153,
+    18.37588,
+    52.72587,
+    18.82855
+   ]
+  },
+  {
+   "id": "pl-powiat-rypinski",
+   "region": "powiat rypiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.9278,
+    19.18,
+    53.2173,
+    19.69039
+   ]
+  },
+  {
+   "id": "pl-powiat-sepolenski",
+   "region": "powiat sępoleński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.26751,
+    17.24712,
+    53.61779,
+    17.77073
+   ]
+  },
+  {
+   "id": "pl-powiat-swiecki",
+   "region": "powiat świecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.25309,
+    18.03366,
+    53.70947,
+    18.78897
+   ]
+  },
+  {
+   "id": "pl-powiat-torunski",
+   "region": "powiat toruński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.83046,
+    18.1463,
+    53.26295,
+    19.09483
+   ]
+  },
+  {
+   "id": "pl-powiat-tucholski",
+   "region": "powiat tucholski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.38188,
+    17.60217,
+    53.78108,
+    18.27668
+   ]
+  },
+  {
+   "id": "pl-powiat-wabrzeski",
+   "region": "powiat wąbrzeski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.17212,
+    18.69474,
+    53.3927,
+    19.15824
+   ]
+  },
+  {
+   "id": "pl-powiat-wloclawski",
+   "region": "powiat włocławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.33064,
+    18.67706,
+    52.78262,
+    19.42501
+   ]
+  },
+  {
+   "id": "pl-powiat-zninski",
+   "region": "powiat żniński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.60166,
+    17.40437,
+    53.04299,
+    18.07049
+   ]
+  },
+  {
+   "id": "pl-powiat-bydgoszcz",
+   "region": "powiat Bydgoszcz",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.05011,
+    17.87417,
+    53.20934,
+    18.2026
+   ]
+  },
+  {
+   "id": "pl-powiat-grudziadz",
+   "region": "powiat Grudziądz",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    53.42077,
+    18.68607,
+    53.52415,
+    18.87091
+   ]
+  },
+  {
+   "id": "pl-powiat-torun",
+   "region": "powiat Toruń",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.96307,
+    18.46067,
+    53.0659,
+    18.74223
+   ]
+  },
+  {
+   "id": "pl-powiat-wloclawek",
+   "region": "powiat Włocławek",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Kujawsko-Pomorskie",
+   "parentId": "kujawsko-pomorskie",
+   "extract": "europe/poland/kujawsko-pomorskie",
+   "bbox": [
+    52.59479,
+    18.93905,
+    52.73597,
+    19.18261
+   ]
+  },
+  {
+   "id": "pl-powiat-bialski",
+   "region": "powiat bialski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.65625,
+    22.61752,
+    52.28784,
+    23.68885
+   ]
+  },
+  {
+   "id": "pl-powiat-bilgorajski",
+   "region": "powiat biłgorajski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.28694,
+    22.40294,
+    50.88443,
+    23.18796
+   ]
+  },
+  {
+   "id": "pl-powiat-chelmski",
+   "region": "powiat chełmski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.86982,
+    23.03748,
+    51.3741,
+    23.94397
+   ]
+  },
+  {
+   "id": "pl-powiat-hrubieszowski",
+   "region": "powiat hrubieszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.41214,
+    23.58042,
+    51.00339,
+    24.14578
+   ]
+  },
+  {
+   "id": "pl-powiat-janowski",
+   "region": "powiat janowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.57529,
+    22.1414,
+    50.91565,
+    22.68117
+   ]
+  },
+  {
+   "id": "pl-powiat-krasnostawski",
+   "region": "powiat krasnostawski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.80402,
+    22.75712,
+    51.12281,
+    23.47951
+   ]
+  },
+  {
+   "id": "pl-powiat-krasnicki",
+   "region": "powiat kraśnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.77142,
+    21.81185,
+    51.0593,
+    22.47988
+   ]
+  },
+  {
+   "id": "pl-powiat-lubartowski",
+   "region": "powiat lubartowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.35612,
+    22.18727,
+    51.71381,
+    23.02436
+   ]
+  },
+  {
+   "id": "pl-powiat-lubelski",
+   "region": "powiat lubelski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.83838,
+    22.11958,
+    51.42997,
+    22.8136
+   ]
+  },
+  {
+   "id": "pl-powiat-leczynski",
+   "region": "powiat łęczyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.17403,
+    22.66481,
+    51.43525,
+    23.2692
+   ]
+  },
+  {
+   "id": "pl-powiat-lukowski",
+   "region": "powiat łukowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.63726,
+    21.8448,
+    52.06993,
+    22.63584
+   ]
+  },
+  {
+   "id": "pl-powiat-opolski-lubelskie",
+   "region": "powiat opolski, Lubelskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.94934,
+    21.78323,
+    51.30873,
+    22.23557
+   ]
+  },
+  {
+   "id": "pl-powiat-parczewski",
+   "region": "powiat parczewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.40894,
+    22.66906,
+    51.7907,
+    23.32315
+   ]
+  },
+  {
+   "id": "pl-powiat-pulawski",
+   "region": "powiat puławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.25212,
+    21.76096,
+    51.5849,
+    22.31408
+   ]
+  },
+  {
+   "id": "pl-powiat-radzynski",
+   "region": "powiat radzyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.59109,
+    22.35252,
+    51.97402,
+    23.06258
+   ]
+  },
+  {
+   "id": "pl-powiat-rycki",
+   "region": "powiat rycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.52918,
+    21.61554,
+    51.79505,
+    22.24305
+   ]
+  },
+  {
+   "id": "pl-powiat-swidnicki-lubelskie",
+   "region": "powiat świdnicki, Lubelskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.96465,
+    22.6388,
+    51.28474,
+    23.06917
+   ]
+  },
+  {
+   "id": "pl-powiat-tomaszowski-lubelskie",
+   "region": "powiat tomaszowski, Lubelskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.25181,
+    23.04803,
+    50.70449,
+    23.99364
+   ]
+  },
+  {
+   "id": "pl-powiat-wlodawski",
+   "region": "powiat włodawski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.26476,
+    23.05626,
+    51.78058,
+    23.70931
+   ]
+  },
+  {
+   "id": "pl-powiat-zamojski",
+   "region": "powiat zamojski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.47417,
+    22.75356,
+    50.90921,
+    23.67135
+   ]
+  },
+  {
+   "id": "pl-powiat-biala-podlaska",
+   "region": "powiat Biała Podlaska",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.99639,
+    23.06511,
+    52.06168,
+    23.2115
+   ]
+  },
+  {
+   "id": "pl-powiat-chelm",
+   "region": "powiat Chełm",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.10327,
+    23.42003,
+    51.1679,
+    23.57237
+   ]
+  },
+  {
+   "id": "pl-powiat-lublin",
+   "region": "powiat Lublin",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    51.13981,
+    22.45379,
+    51.29656,
+    22.67354
+   ]
+  },
+  {
+   "id": "pl-powiat-zamosc",
+   "region": "powiat Zamość",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubelskie",
+   "parentId": "lubelskie",
+   "extract": "europe/poland/lubelskie",
+   "bbox": [
+    50.69242,
+    23.19024,
+    50.75038,
+    23.3068
+   ]
+  },
+  {
+   "id": "pl-powiat-gorzowski",
+   "region": "powiat gorzowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.57215,
+    14.56392,
+    52.9051,
+    15.60619
+   ]
+  },
+  {
+   "id": "pl-powiat-krosnienski-lubuskie",
+   "region": "powiat krośnieński, Lubuskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.78506,
+    14.58959,
+    52.23486,
+    15.31439
+   ]
+  },
+  {
+   "id": "pl-powiat-miedzyrzecki",
+   "region": "powiat międzyrzecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.28327,
+    15.26507,
+    52.71412,
+    15.90086
+   ]
+  },
+  {
+   "id": "pl-powiat-nowosolski",
+   "region": "powiat nowosolski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.64501,
+    15.44223,
+    52.03945,
+    16.01175
+   ]
+  },
+  {
+   "id": "pl-powiat-slubicki",
+   "region": "powiat słubicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.06964,
+    14.53407,
+    52.57586,
+    15.04405
+   ]
+  },
+  {
+   "id": "pl-powiat-strzelecko-drezdenecki",
+   "region": "powiat strzelecko-drezdenecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.7004,
+    15.28286,
+    53.12395,
+    15.99825
+   ]
+  },
+  {
+   "id": "pl-powiat-sulecinski",
+   "region": "powiat sulęciński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.20461,
+    14.64738,
+    52.65208,
+    15.4506
+   ]
+  },
+  {
+   "id": "pl-powiat-swiebodzinski",
+   "region": "powiat świebodziński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.09502,
+    15.08901,
+    52.37969,
+    15.88142
+   ]
+  },
+  {
+   "id": "pl-powiat-zielonogorski",
+   "region": "powiat zielonogórski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.73638,
+    15.07736,
+    52.21512,
+    16.00553
+   ]
+  },
+  {
+   "id": "pl-powiat-zaganski",
+   "region": "powiat żagański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.40762,
+    14.98747,
+    51.78167,
+    15.85724
+   ]
+  },
+  {
+   "id": "pl-powiat-zarski",
+   "region": "powiat żarski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.36319,
+    14.64979,
+    51.89374,
+    15.27346
+   ]
+  },
+  {
+   "id": "pl-powiat-wschowski",
+   "region": "powiat wschowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.66354,
+    15.8251,
+    51.99683,
+    16.41684
+   ]
+  },
+  {
+   "id": "pl-powiat-gorzow-wielkopolski",
+   "region": "powiat Gorzów Wielkopolski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    52.68416,
+    15.12339,
+    52.77695,
+    15.31092
+   ]
+  },
+  {
+   "id": "pl-powiat-zielona-gora",
+   "region": "powiat Zielona Góra",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Lubuskie",
+   "parentId": "lubuskie",
+   "extract": "europe/poland/lubuskie",
+   "bbox": [
+    51.82014,
+    15.40595,
+    52.0351,
+    15.65242
+   ]
+  },
+  {
+   "id": "pl-powiat-belchatowski",
+   "region": "powiat bełchatowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.18192,
+    18.85579,
+    51.55561,
+    19.50004
+   ]
+  },
+  {
+   "id": "pl-powiat-kutnowski",
+   "region": "powiat kutnowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    52.1087,
+    19.03015,
+    52.39406,
+    19.76398
+   ]
+  },
+  {
+   "id": "pl-powiat-laski",
+   "region": "powiat łaski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.33958,
+    18.80295,
+    51.7781,
+    19.27341
+   ]
+  },
+  {
+   "id": "pl-powiat-leczycki",
+   "region": "powiat łęczycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.99658,
+    18.82781,
+    52.21536,
+    19.56216
+   ]
+  },
+  {
+   "id": "pl-powiat-lowicki",
+   "region": "powiat łowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.90947,
+    19.51277,
+    52.31126,
+    20.12871
+   ]
+  },
+  {
+   "id": "pl-powiat-lodzki-wschodni",
+   "region": "powiat łódzki wschodni",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.50771,
+    19.41893,
+    51.86459,
+    19.98302
+   ]
+  },
+  {
+   "id": "pl-powiat-opoczynski",
+   "region": "powiat opoczyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.18395,
+    19.8546,
+    51.60123,
+    20.534
+   ]
+  },
+  {
+   "id": "pl-powiat-pabianicki",
+   "region": "powiat pabianicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.5221,
+    18.99888,
+    51.83279,
+    19.47616
+   ]
+  },
+  {
+   "id": "pl-powiat-pajeczanski",
+   "region": "powiat pajęczański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    50.98242,
+    18.73998,
+    51.29991,
+    19.31252
+   ]
+  },
+  {
+   "id": "pl-powiat-piotrkowski",
+   "region": "powiat piotrkowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.107,
+    19.41175,
+    51.64954,
+    20.06744
+   ]
+  },
+  {
+   "id": "pl-powiat-poddebicki",
+   "region": "powiat poddębicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.72006,
+    18.65143,
+    52.07651,
+    19.1912
+   ]
+  },
+  {
+   "id": "pl-powiat-radomszczanski",
+   "region": "powiat radomszczański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    50.84328,
+    19.20453,
+    51.28607,
+    20.05624
+   ]
+  },
+  {
+   "id": "pl-powiat-rawski",
+   "region": "powiat rawski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.63206,
+    20.11147,
+    51.89235,
+    20.65926
+   ]
+  },
+  {
+   "id": "pl-powiat-sieradzki",
+   "region": "powiat sieradzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.35166,
+    18.32631,
+    51.85428,
+    18.87989
+   ]
+  },
+  {
+   "id": "pl-powiat-skierniewicki",
+   "region": "powiat skierniewicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.73859,
+    19.86853,
+    52.1513,
+    20.51883
+   ]
+  },
+  {
+   "id": "pl-powiat-tomaszowski-lodzkie",
+   "region": "powiat tomaszowski, Łódzkie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.41988,
+    19.70805,
+    51.77347,
+    20.42525
+   ]
+  },
+  {
+   "id": "pl-powiat-wielunski",
+   "region": "powiat wieluński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.05448,
+    18.34749,
+    51.41081,
+    18.91316
+   ]
+  },
+  {
+   "id": "pl-powiat-wieruszowski",
+   "region": "powiat wieruszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.13396,
+    18.07452,
+    51.45434,
+    18.56255
+   ]
+  },
+  {
+   "id": "pl-powiat-zdunskowolski",
+   "region": "powiat zduńskowolski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.46734,
+    18.79392,
+    51.7734,
+    19.1079
+   ]
+  },
+  {
+   "id": "pl-powiat-zgierski",
+   "region": "powiat zgierski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.77122,
+    19.12045,
+    52.03698,
+    19.84003
+   ]
+  },
+  {
+   "id": "pl-powiat-brzezinski",
+   "region": "powiat brzeziński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.72948,
+    19.64451,
+    51.95198,
+    20.01623
+   ]
+  },
+  {
+   "id": "pl-powiat-lodz",
+   "region": "powiat Łódź",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.68614,
+    19.32086,
+    51.85992,
+    19.63994
+   ]
+  },
+  {
+   "id": "pl-powiat-piotrkow-trybunalski",
+   "region": "powiat Piotrków Trybunalski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.37297,
+    19.62288,
+    51.45294,
+    19.81036
+   ]
+  },
+  {
+   "id": "pl-powiat-skierniewice",
+   "region": "powiat Skierniewice",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Łódzkie",
+   "parentId": "lodzkie",
+   "extract": "europe/poland/lodzkie",
+   "bbox": [
+    51.92247,
+    20.1049,
+    51.99367,
+    20.23334
+   ]
+  },
+  {
+   "id": "pl-powiat-bochenski",
+   "region": "powiat bocheński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.77726,
+    20.2325,
+    50.14351,
+    20.63208
+   ]
+  },
+  {
+   "id": "pl-powiat-brzeski-malopolskie",
+   "region": "powiat brzeski, Małopolskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.76187,
+    20.50037,
+    50.2008,
+    20.79835
+   ]
+  },
+  {
+   "id": "pl-powiat-chrzanowski",
+   "region": "powiat chrzanowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    50.01205,
+    19.25918,
+    50.22913,
+    19.62903
+   ]
+  },
+  {
+   "id": "pl-powiat-dabrowski",
+   "region": "powiat dąbrowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    50.10664,
+    20.72718,
+    50.35486,
+    21.22264
+   ]
+  },
+  {
+   "id": "pl-powiat-gorlicki",
+   "region": "powiat gorlicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.40099,
+    20.88256,
+    49.78173,
+    21.42173
+   ]
+  },
+  {
+   "id": "pl-powiat-krakowski",
+   "region": "powiat krakowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.88519,
+    19.52039,
+    50.31465,
+    20.35377
+   ]
+  },
+  {
+   "id": "pl-powiat-limanowski",
+   "region": "powiat limanowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.53414,
+    19.99083,
+    49.83118,
+    20.59562
+   ]
+  },
+  {
+   "id": "pl-powiat-miechowski",
+   "region": "powiat miechowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    50.25894,
+    19.82528,
+    50.5205,
+    20.33925
+   ]
+  },
+  {
+   "id": "pl-powiat-myslenicki",
+   "region": "powiat myślenicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.61796,
+    19.74305,
+    49.93214,
+    20.24755
+   ]
+  },
+  {
+   "id": "pl-powiat-nowosadecki",
+   "region": "powiat nowosądecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.29597,
+    20.35592,
+    49.80685,
+    21.1041
+   ]
+  },
+  {
+   "id": "pl-powiat-nowotarski",
+   "region": "powiat nowotarski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.32641,
+    19.52741,
+    49.66112,
+    20.6171
+   ]
+  },
+  {
+   "id": "pl-powiat-olkuski",
+   "region": "powiat olkuski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    50.189,
+    19.32342,
+    50.44972,
+    19.92095
+   ]
+  },
+  {
+   "id": "pl-powiat-oswiecimski",
+   "region": "powiat oświęcimski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.85051,
+    19.08312,
+    50.13419,
+    19.51029
+   ]
+  },
+  {
+   "id": "pl-powiat-proszowicki",
+   "region": "powiat proszowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    50.11099,
+    20.1262,
+    50.32292,
+    20.68173
+   ]
+  },
+  {
+   "id": "pl-powiat-suski",
+   "region": "powiat suski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.57155,
+    19.37014,
+    49.83175,
+    19.91212
+   ]
+  },
+  {
+   "id": "pl-powiat-tarnowski",
+   "region": "powiat tarnowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.72826,
+    20.67938,
+    50.24275,
+    21.34895
+   ]
+  },
+  {
+   "id": "pl-powiat-tatrzanski",
+   "region": "powiat tatrzański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.17848,
+    19.75841,
+    49.42841,
+    20.19028
+   ]
+  },
+  {
+   "id": "pl-powiat-wadowicki",
+   "region": "powiat wadowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.76167,
+    19.28585,
+    50.0271,
+    19.8116
+   ]
+  },
+  {
+   "id": "pl-powiat-wielicki",
+   "region": "powiat wielicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.86345,
+    19.96288,
+    50.10017,
+    20.38757
+   ]
+  },
+  {
+   "id": "pl-powiat-krakow",
+   "region": "powiat Kraków",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.96767,
+    19.79224,
+    50.12613,
+    20.21735
+   ]
+  },
+  {
+   "id": "pl-powiat-nowy-sacz",
+   "region": "powiat Nowy Sącz",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.55492,
+    20.64841,
+    49.66556,
+    20.76487
+   ]
+  },
+  {
+   "id": "pl-powiat-tarnow",
+   "region": "powiat Tarnów",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    49.98554,
+    20.89362,
+    50.06658,
+    21.06234
+   ]
+  },
+  {
+   "id": "pl-powiat-bialobrzeski",
+   "region": "powiat białobrzeski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.48816,
+    20.64373,
+    51.7538,
+    21.24296
+   ]
+  },
+  {
+   "id": "pl-powiat-ciechanowski",
+   "region": "powiat ciechanowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.69936,
+    20.21194,
+    53.1048,
+    20.94068
+   ]
+  },
+  {
+   "id": "pl-powiat-garwolinski",
+   "region": "powiat garwoliński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.61205,
+    21.2758,
+    52.04109,
+    21.95651
+   ]
+  },
+  {
+   "id": "pl-powiat-gostyninski",
+   "region": "powiat gostyniński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.25368,
+    19.25916,
+    52.52611,
+    19.98457
+   ]
+  },
+  {
+   "id": "pl-powiat-grodziski-mazowieckie",
+   "region": "powiat grodziski, Mazowieckie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.92458,
+    20.39449,
+    52.20323,
+    20.79368
+   ]
+  },
+  {
+   "id": "pl-powiat-grojecki",
+   "region": "powiat grójecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.55634,
+    20.38503,
+    51.95845,
+    21.28823
+   ]
+  },
+  {
+   "id": "pl-powiat-kozienicki",
+   "region": "powiat kozienicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.41719,
+    21.11747,
+    51.86167,
+    21.87399
+   ]
+  },
+  {
+   "id": "pl-powiat-legionowski",
+   "region": "powiat legionowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.33735,
+    20.73702,
+    52.56622,
+    21.15011
+   ]
+  },
+  {
+   "id": "pl-powiat-lipski",
+   "region": "powiat lipski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.01311,
+    21.31109,
+    51.3047,
+    21.82233
+   ]
+  },
+  {
+   "id": "pl-powiat-losicki",
+   "region": "powiat łosicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.06353,
+    22.56179,
+    52.38398,
+    23.12841
+   ]
+  },
+  {
+   "id": "pl-powiat-makowski",
+   "region": "powiat makowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.75628,
+    20.86173,
+    53.13889,
+    21.49728
+   ]
+  },
+  {
+   "id": "pl-powiat-minski",
+   "region": "powiat miński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.97357,
+    21.23795,
+    52.39502,
+    21.97975
+   ]
+  },
+  {
+   "id": "pl-powiat-mlawski",
+   "region": "powiat mławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.84039,
+    20.02552,
+    53.26953,
+    20.72866
+   ]
+  },
+  {
+   "id": "pl-powiat-nowodworski-mazowieckie",
+   "region": "powiat nowodworski, Mazowieckie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.28508,
+    20.39759,
+    52.64657,
+    20.93047
+   ]
+  },
+  {
+   "id": "pl-powiat-ostrolecki",
+   "region": "powiat ostrołęcki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.79822,
+    21.05389,
+    53.48181,
+    21.9606
+   ]
+  },
+  {
+   "id": "pl-powiat-ostrowski-mazowieckie",
+   "region": "powiat ostrowski, Mazowieckie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.60938,
+    21.5904,
+    52.98057,
+    22.47393
+   ]
+  },
+  {
+   "id": "pl-powiat-otwocki",
+   "region": "powiat otwocki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.86974,
+    21.16495,
+    52.22823,
+    21.58008
+   ]
+  },
+  {
+   "id": "pl-powiat-piaseczynski",
+   "region": "powiat piaseczyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.88795,
+    20.68512,
+    52.14473,
+    21.28126
+   ]
+  },
+  {
+   "id": "pl-powiat-plocki",
+   "region": "powiat płocki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.32732,
+    19.31957,
+    52.78198,
+    20.25182
+   ]
+  },
+  {
+   "id": "pl-powiat-plonski",
+   "region": "powiat płoński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.38114,
+    19.96275,
+    52.89675,
+    20.73146
+   ]
+  },
+  {
+   "id": "pl-powiat-pruszkowski",
+   "region": "powiat pruszkowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.00058,
+    20.63079,
+    52.20115,
+    20.98904
+   ]
+  },
+  {
+   "id": "pl-powiat-przasnyski",
+   "region": "powiat przasnyski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.86412,
+    20.66453,
+    53.36309,
+    21.21428
+   ]
+  },
+  {
+   "id": "pl-powiat-przysuski",
+   "region": "powiat przysuski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.23024,
+    20.41506,
+    51.61707,
+    20.88689
+   ]
+  },
+  {
+   "id": "pl-powiat-pultuski",
+   "region": "powiat pułtuski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.53423,
+    20.69458,
+    52.80991,
+    21.35338
+   ]
+  },
+  {
+   "id": "pl-powiat-radomski",
+   "region": "powiat radomski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.08029,
+    20.75718,
+    51.59137,
+    21.5666
+   ]
+  },
+  {
+   "id": "pl-powiat-siedlecki",
+   "region": "powiat siedlecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.97315,
+    21.86782,
+    52.41053,
+    22.74066
+   ]
+  },
+  {
+   "id": "pl-powiat-sierpecki",
+   "region": "powiat sierpecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.67678,
+    19.42298,
+    52.99028,
+    20.001
+   ]
+  },
+  {
+   "id": "pl-powiat-sochaczewski",
+   "region": "powiat sochaczewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.11465,
+    19.9361,
+    52.41909,
+    20.49063
+   ]
+  },
+  {
+   "id": "pl-powiat-sokolowski",
+   "region": "powiat sokołowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.28822,
+    21.97407,
+    52.70253,
+    22.56464
+   ]
+  },
+  {
+   "id": "pl-powiat-szydlowiecki",
+   "region": "powiat szydłowiecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.14445,
+    20.61035,
+    51.36755,
+    21.07508
+   ]
+  },
+  {
+   "id": "pl-powiat-warszawski-zachodni",
+   "region": "powiat warszawski zachodni",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.1573,
+    20.31232,
+    52.37932,
+    20.92583
+   ]
+  },
+  {
+   "id": "pl-powiat-wegrowski",
+   "region": "powiat węgrowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.20945,
+    21.56458,
+    52.70304,
+    22.18224
+   ]
+  },
+  {
+   "id": "pl-powiat-wolominski",
+   "region": "powiat wołomiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.25618,
+    21.06456,
+    52.55613,
+    21.73797
+   ]
+  },
+  {
+   "id": "pl-powiat-wyszkowski",
+   "region": "powiat wyszkowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.46288,
+    21.11762,
+    52.83981,
+    21.77302
+   ]
+  },
+  {
+   "id": "pl-powiat-zwolenski",
+   "region": "powiat zwoleński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.22072,
+    21.32547,
+    51.50084,
+    21.86011
+   ]
+  },
+  {
+   "id": "pl-powiat-zurominski",
+   "region": "powiat żuromiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.81988,
+    19.63423,
+    53.21316,
+    20.14779
+   ]
+  },
+  {
+   "id": "pl-powiat-zyrardowski",
+   "region": "powiat żyrardowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.84428,
+    20.1985,
+    52.15634,
+    20.6671
+   ]
+  },
+  {
+   "id": "pl-powiat-ostroleka",
+   "region": "powiat Ostrołęka",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    53.04333,
+    21.53562,
+    53.11237,
+    21.66604
+   ]
+  },
+  {
+   "id": "pl-powiat-plock",
+   "region": "powiat Płock",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.47374,
+    19.62408,
+    52.59709,
+    19.80586
+   ]
+  },
+  {
+   "id": "pl-powiat-radom",
+   "region": "powiat Radom",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    51.34735,
+    21.05319,
+    51.48585,
+    21.25907
+   ]
+  },
+  {
+   "id": "pl-powiat-siedlce",
+   "region": "powiat Siedlce",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.12755,
+    22.22055,
+    52.19595,
+    22.33096
+   ]
+  },
+  {
+   "id": "pl-powiat-warszawa",
+   "region": "powiat Warszawa",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Mazowieckie",
+   "parentId": "mazowieckie",
+   "extract": "europe/poland/mazowieckie",
+   "bbox": [
+    52.09785,
+    20.85169,
+    52.36815,
+    21.27115
+   ]
+  },
+  {
+   "id": "pl-powiat-brzeski-opolskie",
+   "region": "powiat brzeski, Opolskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.57882,
+    17.20647,
+    50.99979,
+    17.76356
+   ]
+  },
+  {
+   "id": "pl-powiat-glubczycki",
+   "region": "powiat głubczycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    49.97249,
+    17.59269,
+    50.32443,
+    18.07261
+   ]
+  },
+  {
+   "id": "pl-powiat-kedzierzynsko-kozielski",
+   "region": "powiat kędzierzyńsko-kozielski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.16732,
+    17.91133,
+    50.4205,
+    18.42786
+   ]
+  },
+  {
+   "id": "pl-powiat-kluczborski",
+   "region": "powiat kluczborski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.79683,
+    17.92421,
+    51.17471,
+    18.38146
+   ]
+  },
+  {
+   "id": "pl-powiat-krapkowicki",
+   "region": "powiat krapkowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.34294,
+    17.75152,
+    50.56226,
+    18.16337
+   ]
+  },
+  {
+   "id": "pl-powiat-namyslowski",
+   "region": "powiat namysłowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.83767,
+    17.51428,
+    51.19461,
+    18.01171
+   ]
+  },
+  {
+   "id": "pl-powiat-nyski",
+   "region": "powiat nyski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.25162,
+    16.9079,
+    50.66946,
+    17.76303
+   ]
+  },
+  {
+   "id": "pl-powiat-oleski",
+   "region": "powiat oleski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.61646,
+    18.22522,
+    51.14121,
+    18.69549
+   ]
+  },
+  {
+   "id": "pl-powiat-opolski-opolskie",
+   "region": "powiat opolski, Opolskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.50169,
+    17.46624,
+    50.96816,
+    18.35439
+   ]
+  },
+  {
+   "id": "pl-powiat-prudnicki",
+   "region": "powiat prudnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.26509,
+    17.44739,
+    50.5546,
+    18.03226
+   ]
+  },
+  {
+   "id": "pl-powiat-strzelecki",
+   "region": "powiat strzelecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.35657,
+    18.07576,
+    50.70446,
+    18.61619
+   ]
+  },
+  {
+   "id": "pl-powiat-opole",
+   "region": "powiat Opole",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Opolskie",
+   "parentId": "opolskie",
+   "extract": "europe/poland/opolskie",
+   "bbox": [
+    50.58765,
+    17.77993,
+    50.76999,
+    18.0327
+   ]
+  },
+  {
+   "id": "pl-powiat-bieszczadzki",
+   "region": "powiat bieszczadzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.00204,
+    22.39505,
+    49.67124,
+    22.89409
+   ]
+  },
+  {
+   "id": "pl-powiat-brzozowski",
+   "region": "powiat brzozowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.61776,
+    21.85054,
+    49.8376,
+    22.33024
+   ]
+  },
+  {
+   "id": "pl-powiat-debicki",
+   "region": "powiat dębicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.82861,
+    21.14462,
+    50.16962,
+    21.56796
+   ]
+  },
+  {
+   "id": "pl-powiat-jaroslawski",
+   "region": "powiat jarosławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.83739,
+    22.41047,
+    50.21298,
+    23.15384
+   ]
+  },
+  {
+   "id": "pl-powiat-jasielski",
+   "region": "powiat jasielski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.41225,
+    21.24177,
+    49.87303,
+    21.65094
+   ]
+  },
+  {
+   "id": "pl-powiat-kolbuszowski",
+   "region": "powiat kolbuszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.15039,
+    21.52972,
+    50.48224,
+    22.09659
+   ]
+  },
+  {
+   "id": "pl-powiat-krosnienski-podkarpackie",
+   "region": "powiat krośnieński, Podkarpackie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.3461,
+    21.56957,
+    49.84379,
+    21.97248
+   ]
+  },
+  {
+   "id": "pl-powiat-lezajski",
+   "region": "powiat leżajski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.12302,
+    22.1886,
+    50.40017,
+    22.68796
+   ]
+  },
+  {
+   "id": "pl-powiat-lubaczowski",
+   "region": "powiat lubaczowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.98079,
+    22.79777,
+    50.41054,
+    23.54791
+   ]
+  },
+  {
+   "id": "pl-powiat-lancucki",
+   "region": "powiat łańcucki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.92648,
+    22.08572,
+    50.24677,
+    22.45211
+   ]
+  },
+  {
+   "id": "pl-powiat-mielecki",
+   "region": "powiat mielecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.13112,
+    21.14211,
+    50.49645,
+    21.64058
+   ]
+  },
+  {
+   "id": "pl-powiat-nizanski",
+   "region": "powiat niżański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.3031,
+    21.96675,
+    50.62513,
+    22.58725
+   ]
+  },
+  {
+   "id": "pl-powiat-przemyski",
+   "region": "powiat przemyski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.57306,
+    22.25362,
+    49.94949,
+    23.09285
+   ]
+  },
+  {
+   "id": "pl-powiat-przeworski",
+   "region": "powiat przeworski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.87237,
+    22.23234,
+    50.30593,
+    22.8413
+   ]
+  },
+  {
+   "id": "pl-powiat-ropczycko-sedziszowski",
+   "region": "powiat ropczycko-sędziszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.8872,
+    21.46418,
+    50.20913,
+    21.82288
+   ]
+  },
+  {
+   "id": "pl-powiat-rzeszowski",
+   "region": "powiat rzeszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.74458,
+    21.7467,
+    50.37046,
+    22.33641
+   ]
+  },
+  {
+   "id": "pl-powiat-sanocki",
+   "region": "powiat sanocki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.17388,
+    21.90671,
+    49.68573,
+    22.42806
+   ]
+  },
+  {
+   "id": "pl-powiat-stalowowolski",
+   "region": "powiat stalowowolski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.36151,
+    21.83999,
+    50.82055,
+    22.26399
+   ]
+  },
+  {
+   "id": "pl-powiat-strzyzowski",
+   "region": "powiat strzyżowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.78109,
+    21.47662,
+    49.97286,
+    22.02191
+   ]
+  },
+  {
+   "id": "pl-powiat-tarnobrzeski",
+   "region": "powiat tarnobrzeski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.38607,
+    21.48211,
+    50.73924,
+    21.99046
+   ]
+  },
+  {
+   "id": "pl-powiat-leski",
+   "region": "powiat leski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.08579,
+    22.18713,
+    49.55358,
+    22.55306
+   ]
+  },
+  {
+   "id": "pl-powiat-krosno",
+   "region": "powiat Krosno",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.64655,
+    21.69469,
+    49.732,
+    21.82804
+   ]
+  },
+  {
+   "id": "pl-powiat-przemysl",
+   "region": "powiat Przemyśl",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.74635,
+    22.71305,
+    49.82065,
+    22.85542
+   ]
+  },
+  {
+   "id": "pl-powiat-rzeszow",
+   "region": "powiat Rzeszów",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    49.93258,
+    21.8587,
+    50.09419,
+    22.09415
+   ]
+  },
+  {
+   "id": "pl-powiat-tarnobrzeg",
+   "region": "powiat Tarnobrzeg",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podkarpackie",
+   "parentId": "podkarpackie",
+   "extract": "europe/poland/podkarpackie",
+   "bbox": [
+    50.51227,
+    21.6012,
+    50.65525,
+    21.79628
+   ]
+  },
+  {
+   "id": "pl-powiat-augustowski",
+   "region": "powiat augustowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.57006,
+    22.6968,
+    54.02477,
+    23.58868
+   ]
+  },
+  {
+   "id": "pl-powiat-bialostocki",
+   "region": "powiat białostocki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.8499,
+    22.46907,
+    53.38475,
+    23.94626
+   ]
+  },
+  {
+   "id": "pl-powiat-bielski-podlaskie",
+   "region": "powiat bielski, Podlaskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.5659,
+    22.61147,
+    52.92669,
+    23.40248
+   ]
+  },
+  {
+   "id": "pl-powiat-grajewski",
+   "region": "powiat grajewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.34859,
+    22.13573,
+    53.76159,
+    22.84427
+   ]
+  },
+  {
+   "id": "pl-powiat-hajnowski",
+   "region": "powiat hajnowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.42668,
+    23.17481,
+    52.99021,
+    23.93955
+   ]
+  },
+  {
+   "id": "pl-powiat-kolnenski",
+   "region": "powiat kolneński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.23913,
+    21.59284,
+    53.54454,
+    22.27978
+   ]
+  },
+  {
+   "id": "pl-powiat-lomzynski",
+   "region": "powiat łomżyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.97873,
+    21.62257,
+    53.43785,
+    22.49838
+   ]
+  },
+  {
+   "id": "pl-powiat-moniecki",
+   "region": "powiat moniecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.20136,
+    22.43034,
+    53.69008,
+    23.13253
+   ]
+  },
+  {
+   "id": "pl-powiat-sejnenski",
+   "region": "powiat sejneński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.89421,
+    23.0799,
+    54.297,
+    23.5286
+   ]
+  },
+  {
+   "id": "pl-powiat-siemiatycki",
+   "region": "powiat siemiatycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.27994,
+    22.45772,
+    52.69687,
+    23.31499
+   ]
+  },
+  {
+   "id": "pl-powiat-sokolski",
+   "region": "powiat sokólski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.14827,
+    22.92782,
+    53.72196,
+    23.91002
+   ]
+  },
+  {
+   "id": "pl-powiat-suwalski",
+   "region": "powiat suwalski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.92269,
+    22.47656,
+    54.4104,
+    23.15976
+   ]
+  },
+  {
+   "id": "pl-powiat-wysokomazowiecki",
+   "region": "powiat wysokomazowiecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.58536,
+    22.24245,
+    53.14372,
+    22.8684
+   ]
+  },
+  {
+   "id": "pl-powiat-zambrowski",
+   "region": "powiat zambrowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    52.84176,
+    21.9761,
+    53.20337,
+    22.59401
+   ]
+  },
+  {
+   "id": "pl-powiat-bialystok",
+   "region": "powiat Białystok",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.0666,
+    23.06579,
+    53.1886,
+    23.24719
+   ]
+  },
+  {
+   "id": "pl-powiat-lomza",
+   "region": "powiat Łomża",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    53.1429,
+    22.01116,
+    53.22224,
+    22.1066
+   ]
+  },
+  {
+   "id": "pl-powiat-suwalki",
+   "region": "powiat Suwałki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Podlaskie",
+   "parentId": "podlaskie",
+   "extract": "europe/poland/podlaskie",
+   "bbox": [
+    54.04042,
+    22.86376,
+    54.16502,
+    22.99467
+   ]
+  },
+  {
+   "id": "pl-powiat-bytowski",
+   "region": "powiat bytowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.87113,
+    16.78277,
+    54.4431,
+    17.80019
+   ]
+  },
+  {
+   "id": "pl-powiat-chojnicki",
+   "region": "powiat chojnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.57019,
+    17.29794,
+    54.03188,
+    18.14021
+   ]
+  },
+  {
+   "id": "pl-powiat-czluchowski",
+   "region": "powiat człuchowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.49097,
+    16.85765,
+    54.01135,
+    17.52108
+   ]
+  },
+  {
+   "id": "pl-powiat-gdanski",
+   "region": "powiat gdański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.10332,
+    18.21509,
+    54.34654,
+    18.94811
+   ]
+  },
+  {
+   "id": "pl-powiat-kartuski",
+   "region": "powiat kartuski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.17413,
+    17.67999,
+    54.4796,
+    18.49244
+   ]
+  },
+  {
+   "id": "pl-powiat-koscierski",
+   "region": "powiat kościerski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.83492,
+    17.6463,
+    54.20387,
+    18.36126
+   ]
+  },
+  {
+   "id": "pl-powiat-kwidzynski",
+   "region": "powiat kwidzyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.57754,
+    18.73897,
+    53.91621,
+    19.32298
+   ]
+  },
+  {
+   "id": "pl-powiat-leborski",
+   "region": "powiat lęborski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.35336,
+    17.41675,
+    54.78334,
+    17.88682
+   ]
+  },
+  {
+   "id": "pl-powiat-malborski",
+   "region": "powiat malborski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.94308,
+    18.80595,
+    54.18308,
+    19.28222
+   ]
+  },
+  {
+   "id": "pl-powiat-nowodworski-pomorskie",
+   "region": "powiat nowodworski, Pomorskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.11612,
+    18.83658,
+    54.50502,
+    19.64874
+   ]
+  },
+  {
+   "id": "pl-powiat-pucki",
+   "region": "powiat pucki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.55738,
+    17.9114,
+    54.83642,
+    18.86722
+   ]
+  },
+  {
+   "id": "pl-powiat-slupski",
+   "region": "powiat słupski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.08455,
+    16.69852,
+    54.76059,
+    17.61927
+   ]
+  },
+  {
+   "id": "pl-powiat-starogardzki",
+   "region": "powiat starogardzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.65509,
+    18.06351,
+    54.1432,
+    18.73468
+   ]
+  },
+  {
+   "id": "pl-powiat-tczewski",
+   "region": "powiat tczewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.68377,
+    18.54989,
+    54.1541,
+    18.88877
+   ]
+  },
+  {
+   "id": "pl-powiat-wejherowski",
+   "region": "powiat wejherowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.4082,
+    17.66653,
+    54.82742,
+    18.43116
+   ]
+  },
+  {
+   "id": "pl-powiat-sztumski",
+   "region": "powiat sztumski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    53.77511,
+    18.85778,
+    54.02744,
+    19.58245
+   ]
+  },
+  {
+   "id": "pl-powiat-gdansk",
+   "region": "powiat Gdańsk",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.27498,
+    18.4295,
+    54.58288,
+    19.07096
+   ]
+  },
+  {
+   "id": "pl-powiat-gdynia",
+   "region": "powiat Gdynia",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.42275,
+    18.35798,
+    54.62416,
+    18.91005
+   ]
+  },
+  {
+   "id": "pl-powiat-slupsk",
+   "region": "powiat Słupsk",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.42278,
+    16.91776,
+    54.50437,
+    17.10509
+   ]
+  },
+  {
+   "id": "pl-powiat-sopot",
+   "region": "powiat Sopot",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Pomorskie",
+   "parentId": "pomorskie",
+   "extract": "europe/poland/pomorskie",
+   "bbox": [
+    54.41973,
+    18.50448,
+    54.46635,
+    18.61654
+   ]
+  },
+  {
+   "id": "pl-powiat-bedzinski",
+   "region": "powiat będziński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.25764,
+    18.9576,
+    50.53636,
+    19.41434
+   ]
+  },
+  {
+   "id": "pl-powiat-bielski-slaskie",
+   "region": "powiat bielski, Śląskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.6528,
+    18.82671,
+    49.95892,
+    19.31678
+   ]
+  },
+  {
+   "id": "pl-powiat-cieszynski",
+   "region": "powiat cieszyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.51442,
+    18.56567,
+    49.93814,
+    19.01747
+   ]
+  },
+  {
+   "id": "pl-powiat-czestochowski",
+   "region": "powiat częstochowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.63464,
+    18.84837,
+    51.04772,
+    19.83211
+   ]
+  },
+  {
+   "id": "pl-powiat-gliwicki",
+   "region": "powiat gliwicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.17265,
+    18.35774,
+    50.55271,
+    18.8044
+   ]
+  },
+  {
+   "id": "pl-powiat-klobucki",
+   "region": "powiat kłobucki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.76606,
+    18.61239,
+    51.09943,
+    19.12773
+   ]
+  },
+  {
+   "id": "pl-powiat-lubliniecki",
+   "region": "powiat lubliniecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.49328,
+    18.47826,
+    50.85414,
+    19.10929
+   ]
+  },
+  {
+   "id": "pl-powiat-mikolowski",
+   "region": "powiat mikołowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.05387,
+    18.71977,
+    50.24844,
+    18.95585
+   ]
+  },
+  {
+   "id": "pl-powiat-myszkowski",
+   "region": "powiat myszkowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.50661,
+    19.07336,
+    50.70442,
+    19.62915
+   ]
+  },
+  {
+   "id": "pl-powiat-pszczynski",
+   "region": "powiat pszczyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.87888,
+    18.61804,
+    50.10085,
+    19.1461
+   ]
+  },
+  {
+   "id": "pl-powiat-raciborski",
+   "region": "powiat raciborski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.91567,
+    18.03448,
+    50.25824,
+    18.50326
+   ]
+  },
+  {
+   "id": "pl-powiat-rybnicki",
+   "region": "powiat rybnicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.99677,
+    18.28308,
+    50.20191,
+    18.75279
+   ]
+  },
+  {
+   "id": "pl-powiat-tarnogorski",
+   "region": "powiat tarnogórski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.32802,
+    18.5908,
+    50.61754,
+    19.13437
+   ]
+  },
+  {
+   "id": "pl-powiat-bierunsko-ledzinski",
+   "region": "powiat bieruńsko-lędziński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.01706,
+    19.03056,
+    50.16946,
+    19.25503
+   ]
+  },
+  {
+   "id": "pl-powiat-wodzislawski",
+   "region": "powiat wodzisławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.89946,
+    18.23841,
+    50.08708,
+    18.61176
+   ]
+  },
+  {
+   "id": "pl-powiat-zawiercianski",
+   "region": "powiat zawierciański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.35933,
+    19.24978,
+    50.72915,
+    19.974
+   ]
+  },
+  {
+   "id": "pl-powiat-zywiecki",
+   "region": "powiat żywiecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.39398,
+    18.94658,
+    49.82888,
+    19.48076
+   ]
+  },
+  {
+   "id": "pl-powiat-bielsko-biala",
+   "region": "powiat Bielsko-Biała",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.73668,
+    18.94538,
+    49.88744,
+    19.1321
+   ]
+  },
+  {
+   "id": "pl-powiat-bytom",
+   "region": "powiat Bytom",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.31671,
+    18.78858,
+    50.4137,
+    18.96414
+   ]
+  },
+  {
+   "id": "pl-powiat-chorzow",
+   "region": "powiat Chorzów",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.23913,
+    18.91897,
+    50.33786,
+    19.00683
+   ]
+  },
+  {
+   "id": "pl-powiat-czestochowa",
+   "region": "powiat Częstochowa",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.73473,
+    19.01125,
+    50.88454,
+    19.23318
+   ]
+  },
+  {
+   "id": "pl-powiat-dabrowa-gornicza",
+   "region": "powiat Dąbrowa Górnicza",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.29159,
+    19.15497,
+    50.44803,
+    19.48765
+   ]
+  },
+  {
+   "id": "pl-powiat-gliwice",
+   "region": "powiat Gliwice",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.22721,
+    18.54334,
+    50.37514,
+    18.75632
+   ]
+  },
+  {
+   "id": "pl-powiat-jastrzebie-zdroj",
+   "region": "powiat Jastrzębie-Zdrój",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.89658,
+    18.51441,
+    50.02468,
+    18.68666
+   ]
+  },
+  {
+   "id": "pl-powiat-jaworzno",
+   "region": "powiat Jaworzno",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.11693,
+    19.16069,
+    50.26189,
+    19.44198
+   ]
+  },
+  {
+   "id": "pl-powiat-katowice",
+   "region": "powiat Katowice",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.13006,
+    18.89154,
+    50.29769,
+    19.12442
+   ]
+  },
+  {
+   "id": "pl-powiat-myslowice",
+   "region": "powiat Mysłowice",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.15237,
+    19.06743,
+    50.26686,
+    19.24175
+   ]
+  },
+  {
+   "id": "pl-powiat-piekary-slaskie",
+   "region": "powiat Piekary Śląskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.33065,
+    18.91449,
+    50.42101,
+    19.04153
+   ]
+  },
+  {
+   "id": "pl-powiat-ruda-slaska",
+   "region": "powiat Ruda Śląska",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.20842,
+    18.79234,
+    50.3317,
+    18.95615
+   ]
+  },
+  {
+   "id": "pl-powiat-rybnik",
+   "region": "powiat Rybnik",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.03537,
+    18.4417,
+    50.1857,
+    18.65677
+   ]
+  },
+  {
+   "id": "pl-powiat-siemianowice-slaskie",
+   "region": "powiat Siemianowice Śląskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.27484,
+    18.9853,
+    50.34986,
+    19.06126
+   ]
+  },
+  {
+   "id": "pl-powiat-sosnowiec",
+   "region": "powiat Sosnowiec",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.22552,
+    19.07131,
+    50.31695,
+    19.31795
+   ]
+  },
+  {
+   "id": "pl-powiat-swietochlowice",
+   "region": "powiat Świętochłowice",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.27076,
+    18.88347,
+    50.32496,
+    18.93697
+   ]
+  },
+  {
+   "id": "pl-powiat-tychy",
+   "region": "powiat Tychy",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.07717,
+    18.92524,
+    50.17583,
+    19.09152
+   ]
+  },
+  {
+   "id": "pl-powiat-zabrze",
+   "region": "powiat Zabrze",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    50.24581,
+    18.73074,
+    50.38268,
+    18.86234
+   ]
+  },
+  {
+   "id": "pl-powiat-zory",
+   "region": "powiat Żory",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Śląskie",
+   "parentId": "slaskie",
+   "extract": "europe/poland/slaskie",
+   "bbox": [
+    49.9963,
+    18.60055,
+    50.0816,
+    18.77624
+   ]
+  },
+  {
+   "id": "pl-powiat-buski",
+   "region": "powiat buski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.27329,
+    20.60431,
+    50.63835,
+    21.14816
+   ]
+  },
+  {
+   "id": "pl-powiat-jedrzejowski",
+   "region": "powiat jędrzejowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.44722,
+    19.78807,
+    50.86622,
+    20.58488
+   ]
+  },
+  {
+   "id": "pl-powiat-kazimierski",
+   "region": "powiat kazimierski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Małopolskie",
+   "parentId": "malopolskie",
+   "extract": "europe/poland/malopolskie",
+   "bbox": [
+    50.18545,
+    20.29189,
+    50.39076,
+    20.77473
+   ]
+  },
+  {
+   "id": "pl-powiat-kielecki",
+   "region": "powiat kielecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.53649,
+    20.0924,
+    51.06664,
+    21.17404
+   ]
+  },
+  {
+   "id": "pl-powiat-konecki",
+   "region": "powiat konecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.96047,
+    19.98177,
+    51.34244,
+    20.70269
+   ]
+  },
+  {
+   "id": "pl-powiat-opatowski",
+   "region": "powiat opatowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.67977,
+    21.13134,
+    51.07802,
+    21.83581
+   ]
+  },
+  {
+   "id": "pl-powiat-ostrowiecki",
+   "region": "powiat ostrowiecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.8193,
+    21.12762,
+    51.06531,
+    21.68721
+   ]
+  },
+  {
+   "id": "pl-powiat-pinczowski",
+   "region": "powiat pińczowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.32873,
+    20.26061,
+    50.67083,
+    20.68446
+   ]
+  },
+  {
+   "id": "pl-powiat-sandomierski",
+   "region": "powiat sandomierski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.50924,
+    21.34918,
+    50.88087,
+    21.86912
+   ]
+  },
+  {
+   "id": "pl-powiat-skarzyski",
+   "region": "powiat skarżyski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.93464,
+    20.60089,
+    51.19534,
+    20.98367
+   ]
+  },
+  {
+   "id": "pl-powiat-starachowicki",
+   "region": "powiat starachowicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.89584,
+    20.90279,
+    51.21143,
+    21.3831
+   ]
+  },
+  {
+   "id": "pl-powiat-staszowski",
+   "region": "powiat staszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.32982,
+    20.87406,
+    50.70495,
+    21.51771
+   ]
+  },
+  {
+   "id": "pl-powiat-wloszczowski",
+   "region": "powiat włoszczowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.61581,
+    19.7043,
+    51.04831,
+    20.24962
+   ]
+  },
+  {
+   "id": "pl-powiat-kielce",
+   "region": "powiat Kielce",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Świętokrzyskie",
+   "parentId": "swietokrzyskie",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.7933,
+    20.51052,
+    50.91508,
+    20.72063
+   ]
+  },
+  {
+   "id": "pl-powiat-bartoszycki",
+   "region": "powiat bartoszycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.02285,
+    20.26098,
+    54.40213,
+    21.22055
+   ]
+  },
+  {
+   "id": "pl-powiat-braniewski",
+   "region": "powiat braniewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.10239,
+    19.61914,
+    54.45327,
+    20.39363
+   ]
+  },
+  {
+   "id": "pl-powiat-dzialdowski",
+   "region": "powiat działdowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.13912,
+    19.68212,
+    53.43853,
+    20.41426
+   ]
+  },
+  {
+   "id": "pl-powiat-elblaski",
+   "region": "powiat elbląski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.92628,
+    19.21728,
+    54.39224,
+    20.05836
+   ]
+  },
+  {
+   "id": "pl-powiat-elcki",
+   "region": "powiat ełcki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.62676,
+    22.02386,
+    54.0067,
+    22.78543
+   ]
+  },
+  {
+   "id": "pl-powiat-gizycki",
+   "region": "powiat giżycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.85461,
+    21.42966,
+    54.18156,
+    22.21416
+   ]
+  },
+  {
+   "id": "pl-powiat-ilawski",
+   "region": "powiat iławski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.43287,
+    19.12764,
+    53.91671,
+    19.94807
+   ]
+  },
+  {
+   "id": "pl-powiat-ketrzynski",
+   "region": "powiat kętrzyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.93819,
+    21.02203,
+    54.33482,
+    21.60231
+   ]
+  },
+  {
+   "id": "pl-powiat-lidzbarski",
+   "region": "powiat lidzbarski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.98291,
+    19.94358,
+    54.2287,
+    20.81705
+   ]
+  },
+  {
+   "id": "pl-powiat-mragowski",
+   "region": "powiat mrągowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.62548,
+    21.05137,
+    53.99626,
+    21.74379
+   ]
+  },
+  {
+   "id": "pl-powiat-nidzicki",
+   "region": "powiat nidzicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.21417,
+    20.18012,
+    53.5307,
+    20.81704
+   ]
+  },
+  {
+   "id": "pl-powiat-nowomiejski",
+   "region": "powiat nowomiejski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.30207,
+    19.1892,
+    53.56937,
+    19.90402
+   ]
+  },
+  {
+   "id": "pl-powiat-olecki",
+   "region": "powiat olecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.88753,
+    22.11015,
+    54.21506,
+    22.72374
+   ]
+  },
+  {
+   "id": "pl-powiat-olsztynski",
+   "region": "powiat olsztyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.45373,
+    20.10664,
+    54.10376,
+    21.12773
+   ]
+  },
+  {
+   "id": "pl-powiat-ostrodzki",
+   "region": "powiat ostródzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.37849,
+    19.55589,
+    54.07986,
+    20.27239
+   ]
+  },
+  {
+   "id": "pl-powiat-piski",
+   "region": "powiat piski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.45892,
+    21.40882,
+    53.9026,
+    22.30564
+   ]
+  },
+  {
+   "id": "pl-powiat-szczycienski",
+   "region": "powiat szczycieński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.29228,
+    20.58897,
+    53.79124,
+    21.55169
+   ]
+  },
+  {
+   "id": "pl-powiat-goldapski",
+   "region": "powiat gołdapski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.1576,
+    21.9383,
+    54.36378,
+    22.80614
+   ]
+  },
+  {
+   "id": "pl-powiat-wegorzewski",
+   "region": "powiat węgorzewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.08084,
+    21.53115,
+    54.33371,
+    22.02614
+   ]
+  },
+  {
+   "id": "pl-powiat-elblag",
+   "region": "powiat Elbląg",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.13443,
+    19.35905,
+    54.26326,
+    19.50983
+   ]
+  },
+  {
+   "id": "pl-powiat-olsztyn",
+   "region": "powiat Olsztyn",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Warmińsko-Mazurskie",
+   "parentId": "warminsko-mazurskie",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.72413,
+    20.36649,
+    53.82899,
+    20.56665
+   ]
+  },
+  {
+   "id": "pl-powiat-chodzieski",
+   "region": "powiat chodzieski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.81596,
+    16.73205,
+    53.08986,
+    17.29886
+   ]
+  },
+  {
+   "id": "pl-powiat-czarnkowsko-trzcianecki",
+   "region": "powiat czarnkowsko-trzcianecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.72572,
+    15.89322,
+    53.13192,
+    16.80013
+   ]
+  },
+  {
+   "id": "pl-powiat-gnieznienski",
+   "region": "powiat gnieźnieński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.36825,
+    17.15062,
+    52.73895,
+    17.99156
+   ]
+  },
+  {
+   "id": "pl-powiat-gostynski",
+   "region": "powiat gostyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.69339,
+    16.72885,
+    51.9802,
+    17.34056
+   ]
+  },
+  {
+   "id": "pl-powiat-grodziski-wielkopolskie",
+   "region": "powiat grodziski, Wielkopolskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.03323,
+    16.06312,
+    52.28722,
+    16.60821
+   ]
+  },
+  {
+   "id": "pl-powiat-jarocinski",
+   "region": "powiat jarociński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.8734,
+    17.18639,
+    52.14567,
+    17.72356
+   ]
+  },
+  {
+   "id": "pl-powiat-kaliski",
+   "region": "powiat kaliski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.53288,
+    17.93404,
+    52.0455,
+    18.4816
+   ]
+  },
+  {
+   "id": "pl-powiat-kepinski",
+   "region": "powiat kępiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.10365,
+    17.73823,
+    51.39338,
+    18.18029
+   ]
+  },
+  {
+   "id": "pl-powiat-kolski",
+   "region": "powiat kolski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.06093,
+    18.4569,
+    52.42836,
+    19.105
+   ]
+  },
+  {
+   "id": "pl-powiat-koninski",
+   "region": "powiat koniński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.9757,
+    17.93464,
+    52.54337,
+    18.65768
+   ]
+  },
+  {
+   "id": "pl-powiat-koscianski",
+   "region": "powiat kościański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.91685,
+    16.42064,
+    52.21546,
+    17.00968
+   ]
+  },
+  {
+   "id": "pl-powiat-krotoszynski",
+   "region": "powiat krotoszyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.58232,
+    17.12707,
+    51.90115,
+    17.71452
+   ]
+  },
+  {
+   "id": "pl-powiat-leszczynski",
+   "region": "powiat leszczyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.70488,
+    16.09821,
+    51.99519,
+    16.90439
+   ]
+  },
+  {
+   "id": "pl-powiat-miedzychodzki",
+   "region": "powiat międzychodzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.44826,
+    15.77635,
+    52.75541,
+    16.33854
+   ]
+  },
+  {
+   "id": "pl-powiat-nowotomyski",
+   "region": "powiat nowotomyski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.18251,
+    15.80415,
+    52.51422,
+    16.51266
+   ]
+  },
+  {
+   "id": "pl-powiat-obornicki",
+   "region": "powiat obornicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.54454,
+    16.57623,
+    52.88885,
+    17.1325
+   ]
+  },
+  {
+   "id": "pl-powiat-ostrowski-wielkopolskie",
+   "region": "powiat ostrowski, Wielkopolskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.39949,
+    17.51215,
+    51.81646,
+    18.18841
+   ]
+  },
+  {
+   "id": "pl-powiat-ostrzeszowski",
+   "region": "powiat ostrzeszowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.29308,
+    17.70431,
+    51.58234,
+    18.3828
+   ]
+  },
+  {
+   "id": "pl-powiat-pilski",
+   "region": "powiat pilski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.95173,
+    16.39053,
+    53.36383,
+    17.43879
+   ]
+  },
+  {
+   "id": "pl-powiat-pleszewski",
+   "region": "powiat pleszewski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.7597,
+    17.51403,
+    52.09094,
+    18.04297
+   ]
+  },
+  {
+   "id": "pl-powiat-poznanski",
+   "region": "powiat poznański",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.1516,
+    16.45282,
+    52.68066,
+    17.39773
+   ]
+  },
+  {
+   "id": "pl-powiat-rawicki",
+   "region": "powiat rawicki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.54361,
+    16.63858,
+    51.74642,
+    17.26039
+   ]
+  },
+  {
+   "id": "pl-powiat-slupecki",
+   "region": "powiat słupecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.07339,
+    17.68343,
+    52.55505,
+    18.13362
+   ]
+  },
+  {
+   "id": "pl-powiat-szamotulski",
+   "region": "powiat szamotulski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.37375,
+    16.01377,
+    52.79406,
+    16.74077
+   ]
+  },
+  {
+   "id": "pl-powiat-sredzki-wielkopolskie",
+   "region": "powiat średzki, Wielkopolskie",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.01062,
+    17.09118,
+    52.34972,
+    17.52283
+   ]
+  },
+  {
+   "id": "pl-powiat-sremski",
+   "region": "powiat śremski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.92478,
+    16.79025,
+    52.19801,
+    17.32704
+   ]
+  },
+  {
+   "id": "pl-powiat-turecki",
+   "region": "powiat turecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.82079,
+    18.21821,
+    52.17083,
+    18.76795
+   ]
+  },
+  {
+   "id": "pl-powiat-wagrowiecki",
+   "region": "powiat wągrowiecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.56679,
+    17.00263,
+    53.0841,
+    17.52846
+   ]
+  },
+  {
+   "id": "pl-powiat-wolsztynski",
+   "region": "powiat wolsztyński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.92922,
+    15.8333,
+    52.24666,
+    16.46592
+   ]
+  },
+  {
+   "id": "pl-powiat-wrzesinski",
+   "region": "powiat wrzesiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.06305,
+    17.34679,
+    52.41877,
+    17.8336
+   ]
+  },
+  {
+   "id": "pl-powiat-zlotowski",
+   "region": "powiat złotowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    53.16934,
+    16.43624,
+    53.65587,
+    17.39405
+   ]
+  },
+  {
+   "id": "pl-powiat-kalisz",
+   "region": "powiat Kalisz",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.70078,
+    17.99504,
+    51.79385,
+    18.15708
+   ]
+  },
+  {
+   "id": "pl-powiat-konin",
+   "region": "powiat Konin",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.18226,
+    18.19261,
+    52.32999,
+    18.33269
+   ]
+  },
+  {
+   "id": "pl-powiat-leszno",
+   "region": "powiat Leszno",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.80663,
+    16.52773,
+    51.88149,
+    16.62424
+   ]
+  },
+  {
+   "id": "pl-powiat-poznan",
+   "region": "powiat Poznań",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Wielkopolskie",
+   "parentId": "wielkopolskie",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.29193,
+    16.73159,
+    52.50933,
+    17.07171
+   ]
+  },
+  {
+   "id": "pl-powiat-bialogardzki",
+   "region": "powiat białogardzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.80806,
+    15.7201,
+    54.14566,
+    16.45695
+   ]
+  },
+  {
+   "id": "pl-powiat-choszczenski",
+   "region": "powiat choszczeński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    52.94164,
+    15.20487,
+    53.34393,
+    16.03709
+   ]
+  },
+  {
+   "id": "pl-powiat-drawski",
+   "region": "powiat drawski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.20098,
+    15.58452,
+    53.6939,
+    16.45791
+   ]
+  },
+  {
+   "id": "pl-powiat-goleniowski",
+   "region": "powiat goleniowski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.40298,
+    14.38141,
+    53.81776,
+    15.3274
+   ]
+  },
+  {
+   "id": "pl-powiat-gryficki",
+   "region": "powiat gryficki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.72679,
+    14.89525,
+    54.15961,
+    15.48613
+   ]
+  },
+  {
+   "id": "pl-powiat-gryfinski",
+   "region": "powiat gryfiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    52.68034,
+    14.12298,
+    53.36606,
+    14.87521
+   ]
+  },
+  {
+   "id": "pl-powiat-kamienski",
+   "region": "powiat kamieński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.7673,
+    14.39099,
+    54.0557,
+    15.0967
+   ]
+  },
+  {
+   "id": "pl-powiat-kolobrzeski",
+   "region": "powiat kołobrzeski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.87304,
+    15.34736,
+    54.22781,
+    15.88056
+   ]
+  },
+  {
+   "id": "pl-powiat-koszalinski",
+   "region": "powiat koszaliński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.8854,
+    15.79115,
+    54.33401,
+    16.81265
+   ]
+  },
+  {
+   "id": "pl-powiat-mysliborski",
+   "region": "powiat myśliborski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    52.62445,
+    14.43638,
+    53.08515,
+    15.33269
+   ]
+  },
+  {
+   "id": "pl-powiat-policki",
+   "region": "powiat policki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.27434,
+    14.26681,
+    53.7852,
+    14.63597
+   ]
+  },
+  {
+   "id": "pl-powiat-pyrzycki",
+   "region": "powiat pyrzycki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    52.97026,
+    14.66866,
+    53.28477,
+    15.21219
+   ]
+  },
+  {
+   "id": "pl-powiat-slawienski",
+   "region": "powiat sławieński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    54.18895,
+    16.21354,
+    54.57022,
+    16.86542
+   ]
+  },
+  {
+   "id": "pl-powiat-stargardzki",
+   "region": "powiat stargardzki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.08187,
+    14.73198,
+    53.5485,
+    15.72171
+   ]
+  },
+  {
+   "id": "pl-powiat-szczecinecki",
+   "region": "powiat szczecinecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.4703,
+    16.19707,
+    54.00512,
+    16.98206
+   ]
+  },
+  {
+   "id": "pl-powiat-swidwinski",
+   "region": "powiat świdwiński",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.64457,
+    15.52847,
+    53.97041,
+    16.26822
+   ]
+  },
+  {
+   "id": "pl-powiat-walecki",
+   "region": "powiat wałecki",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.01195,
+    15.96248,
+    53.4606,
+    16.71447
+   ]
+  },
+  {
+   "id": "pl-powiat-lobeski",
+   "region": "powiat łobeski",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.46804,
+    15.14453,
+    53.87775,
+    15.80008
+   ]
+  },
+  {
+   "id": "pl-powiat-koszalin",
+   "region": "powiat Koszalin",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    54.13737,
+    16.08053,
+    54.27699,
+    16.32321
+   ]
+  },
+  {
+   "id": "pl-powiat-szczecin",
+   "region": "powiat Szczecin",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.32171,
+    14.44382,
+    53.53768,
+    14.80542
+   ]
+  },
+  {
+   "id": "pl-powiat-swinoujscie",
+   "region": "powiat Świnoujście",
+   "country": "Poland",
+   "countryCode": "PL",
+   "level": "admin2",
+   "parent": "Zachodniopomorskie",
+   "parentId": "zachodniopomorskie",
+   "extract": "europe/poland/zachodniopomorskie",
+   "bbox": [
+    53.76863,
+    14.18533,
+    53.93759,
+    14.44095
+   ]
+  }
+ ]
+}
