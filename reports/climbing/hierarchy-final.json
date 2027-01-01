@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57756,
-    "mapPointsBefore": 12519,
-    "mapPointsAfter": 12496,
-    "drawnBefore": 12519,
-    "drawnAfter": 12496,
-    "sectionsBefore": 44584,
-    "sectionsAfter": 44607,
-    "regions": 653,
-    "familiesChanged": 7,
-    "movedToSection": 23,
+    "publishedRows": 57795,
+    "mapPointsBefore": 12533,
+    "mapPointsAfter": 12506,
+    "drawnBefore": 12533,
+    "drawnAfter": 12506,
+    "sectionsBefore": 44607,
+    "sectionsAfter": 44634,
+    "regions": 655,
+    "familiesChanged": 4,
+    "movedToSection": 27,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 23
+    "exactCoordinateSiblings": 8,
+    "distinctCoordinateSections": 19
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,215 +57,222 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "106061836",
-      "name": "Rancho San Lorenzo",
-      "beforeMapPoints": 13,
+      "key": "109904127",
+      "name": "Mineral del Chico",
+      "beforeMapPoints": 12,
       "afterMapPoints": 1,
-      "changedRows": 12
+      "changedRows": 11
     },
     {
-      "key": "106366137",
-      "name": "Barranca del Cobre",
-      "beforeMapPoints": 3,
+      "key": "119974811",
+      "name": "Cumbres de Majalca",
+      "beforeMapPoints": 10,
       "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 9
     },
     {
-      "key": "111995913",
-      "name": "Cueva de la Olla",
-      "beforeMapPoints": 3,
+      "key": "119977655",
+      "name": "San Antonio el Grande",
+      "beforeMapPoints": 5,
       "afterMapPoints": 1,
-      "changedRows": 2
+      "changedRows": 4
     },
     {
-      "key": "114344877",
-      "name": "El Willy",
-      "beforeMapPoints": 3,
+      "key": "119975651",
+      "name": "Nuevo Majalca",
+      "beforeMapPoints": 4,
       "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "113989063",
-      "name": "Peñoles",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "119961699",
-      "name": "Sierra de Conan",
-      "beforeMapPoints": 3,
-      "afterMapPoints": 1,
-      "changedRows": 2
-    },
-    {
-      "key": "112354822",
-      "name": "El Solito",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 3
     }
   ],
   "moved": [
     {
-      "name": "Amanita",
-      "key": "116536255",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Aurora",
+      "key": "119977736",
+      "cragKey": "119977655",
+      "cragName": "San Antonio el Grande",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Calabera",
-      "key": "116548018",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Aventura",
+      "key": "119975362",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Aventura Izquierda",
+      "key": "119975394",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Bajada de Agua",
+      "key": "121614698",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Callejon de las Tribus",
-      "key": "116544616",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Cabalgatas",
+      "key": "119975171",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Cabalgatas Izquierda",
+      "key": "119975200",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Colibri",
+      "key": "119974824",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Callejon del Pino",
-      "key": "116544731",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Cruce del Rio",
+      "key": "119975409",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "El Fistol del Diablo",
+      "key": "112484342",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cerro Peñascudo",
-      "key": "113989083",
-      "cragKey": "113989063",
-      "cragName": "Peñoles",
+      "name": "El Indio",
+      "key": "119976461",
+      "cragKey": "119975651",
+      "cragName": "Nuevo Majalca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Chachamuri",
-      "key": "116547988",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "La Botella",
+      "key": "112852283",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Chachamuri Derecha",
-      "key": "116548001",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "La Muela",
+      "key": "122049160",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Creel Crag",
-      "key": "106366151",
-      "cragKey": "106366137",
-      "cragName": "Barranca del Cobre",
+      "name": "La Tanda",
+      "key": "121623381",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cueva del Puma",
-      "key": "116536176",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Las Cortinas",
+      "key": "121614571",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Mammut",
-      "key": "112422934",
-      "cragKey": "112354822",
-      "cragName": "El Solito",
+      "name": "Las Monjas",
+      "key": "123818316",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Puente",
-      "key": "114391030",
-      "cragKey": "114344877",
-      "cragName": "El Willy",
+      "name": "Las Muelas",
+      "key": "119975661",
+      "cragKey": "119975651",
+      "cragName": "Nuevo Majalca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las de la vuelta",
-      "key": "119961989",
-      "cragKey": "119961699",
-      "cragName": "Sierra de Conan",
+      "name": "Las Ventanas",
+      "key": "112852487",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Piedras de Conan",
-      "key": "119961760",
-      "cragKey": "119961699",
-      "cragName": "Sierra de Conan",
+      "name": "Las Ventanas",
+      "key": "112484335",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Los Arcos",
-      "key": "114393196",
-      "cragKey": "114344877",
-      "cragName": "El Willy",
+      "name": "Madroño",
+      "key": "119974895",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Madroño Izquierda",
+      "key": "119975117",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Minas",
+      "key": "119977486",
+      "cragKey": "119977655",
+      "cragName": "San Antonio el Grande",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Olla",
-      "key": "116535629",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Nueva España",
+      "key": "119976595",
+      "cragKey": "119975651",
+      "cragName": "Nuevo Majalca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pachanga",
-      "key": "113882208",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Palmillas",
+      "key": "119975138",
+      "cragKey": "119974811",
+      "cragName": "Cumbres de Majalca",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Rosendo de la Peña",
+      "key": "123818331",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Pinole",
-      "key": "116534695",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
+      "name": "Tarantula",
+      "key": "119977674",
+      "cragKey": "119977655",
+      "cragName": "San Antonio el Grande",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector Camping",
-      "key": "111995925",
-      "cragKey": "111995913",
-      "cragName": "Cueva de la Olla",
+      "name": "TRUCHA",
+      "key": "124033733",
+      "cragKey": "109904127",
+      "cragName": "Mineral del Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sector El Tarin",
-      "key": "111999613",
-      "cragKey": "111995913",
-      "cragName": "Cueva de la Olla",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tascate",
-      "key": "116548009",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tete",
-      "key": "116544690",
-      "cragKey": "106061836",
-      "cragName": "Rancho San Lorenzo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Unknown prominent summit",
-      "key": "112392749",
-      "cragKey": "106366137",
-      "cragName": "Barranca del Cobre",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Valle de Villa",
-      "key": "123101917",
-      "cragKey": "113989063",
-      "cragName": "Peñoles",
+      "name": "Tufas",
+      "key": "119977940",
+      "cragKey": "119977655",
+      "cragName": "San Antonio el Grande",
       "exactCoordinateSibling": false
     }
   ],

@@ -4,15 +4,15 @@ Generated: 2027-01-01
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **10,430**
-- Areas with a usable point: **10,378**
-- Directory ids with a row: **10,372**
-- Rows added by this source: **8,362**
-- New rows that still carry a map point: **3,317**
-- Matched to an existing crag: **2,016**
-- Queue remaining: **284**
+- Directory areas seen: **10,470**
+- Areas with a usable point: **10,418**
+- Directory ids with a row: **10,412**
+- Rows added by this source: **8,401**
+- New rows that still carry a map point: **3,327**
+- Matched to an existing crag: **2,017**
+- Queue remaining: **282**
 
-Last batch: 341, 40 pages in 2421s, 40 network and 0 cache.
+Last batch: 342, 40 pages in 2420s, 40 network and 0 cache.
 
 ## New map points per country
 
@@ -27,7 +27,7 @@ Last batch: 341, 40 pages in 2421s, 40 network and 0 cache.
 | Greece | 355 | 355 | 141 | 350 |
 | Switzerland | 322 | 322 | 147 | 303 |
 | Norway | 256 | 256 | 108 | 254 |
-| Mexico | 181 | 181 | 48 | 181 |
+| Mexico | 221 | 221 | 58 | 220 |
 | Austria | 166 | 166 | 65 | 156 |
 | Croatia | 138 | 138 | 79 | 132 |
 | Slovenia | 97 | 97 | 63 | 97 |
