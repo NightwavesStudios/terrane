@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57512,
-    "mapPointsBefore": 12397,
-    "mapPointsAfter": 12392,
-    "drawnBefore": 12397,
-    "drawnAfter": 12392,
-    "sectionsBefore": 44480,
-    "sectionsAfter": 44485,
-    "regions": 635,
+    "publishedRows": 57597,
+    "mapPointsBefore": 12470,
+    "mapPointsAfter": 12450,
+    "drawnBefore": 12470,
+    "drawnAfter": 12450,
+    "sectionsBefore": 44486,
+    "sectionsAfter": 44506,
+    "regions": 641,
     "familiesChanged": 2,
-    "movedToSection": 5,
+    "movedToSection": 20,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 5
+    "distinctCoordinateSections": 20
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,54 +57,159 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "201444256",
-      "name": "Eagle's Nest",
-      "beforeMapPoints": 5,
+      "key": "110941305",
+      "name": "Cañon El Tajo",
+      "beforeMapPoints": 19,
       "afterMapPoints": 1,
-      "changedRows": 4
+      "changedRows": 18
     },
     {
-      "key": "109434027",
-      "name": "Paint Mountain/Tsí Dhǟl (Haines Junction)",
-      "beforeMapPoints": 2,
+      "key": "126509520",
+      "name": "Otter Lake",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Below Crevice",
-      "key": "201803150",
-      "cragKey": "201444256",
-      "cragName": "Eagle's Nest",
+      "name": "Balloon Dome",
+      "key": "124266829",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Crevice",
-      "key": "201803128",
-      "cragKey": "201444256",
-      "cragName": "Eagle's Nest",
+      "name": "Beaver crag",
+      "key": "126509545",
+      "cragKey": "126509520",
+      "cragName": "Otter Lake",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Left of Crevice",
-      "key": "201803122",
-      "cragKey": "201444256",
-      "cragName": "Eagle's Nest",
+      "name": "Bell Dome",
+      "key": "124266536",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Right of Crevice",
-      "key": "201803137",
-      "cragKey": "201444256",
-      "cragName": "Eagle's Nest",
+      "name": "Chief Eagle Head",
+      "key": "124266701",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Swiss Wall",
-      "key": "109434888",
-      "cragKey": "109434027",
-      "cragName": "Paint Mountain/Tsí Dhǟl (Haines Junction)",
+      "name": "Desperado Wall",
+      "key": "124266619",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "East Wall",
+      "key": "124883389",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Freeway (Wall Street) upper part",
+      "key": "124893715",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Gran Trono Blanco",
+      "key": "124266646",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North side",
+      "key": "125953312",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North Wall",
+      "key": "124883395",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "North Wall",
+      "key": "202398239",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Northwest Wall",
+      "key": "125749475",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Otter Crag",
+      "key": "126516842",
+      "cragKey": "126509520",
+      "cragName": "Otter Lake",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Punk Rock",
+      "key": "124266637",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "South Wall",
+      "key": "124266542",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "South Wall",
+      "key": "124883386",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall Street South face",
+      "key": "202737577",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall Street West Face",
+      "key": "124893706",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wall-Street",
+      "key": "124266814",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "West Wall",
+      "key": "124894379",
+      "cragKey": "110941305",
+      "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     }
   ],
