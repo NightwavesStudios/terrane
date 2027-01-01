@@ -4,22 +4,22 @@ Generated: 2027-01-01
 
 Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.
 
-- Directory areas seen: **9,949**
-- Areas with a usable point: **9,899**
-- Directory ids with a row: **9,893**
-- Rows added by this source: **8,066**
-- New rows that still carry a map point: **3,176**
-- Matched to an existing crag: **1,833**
-- Queue remaining: **296**
+- Directory areas seen: **10,029**
+- Areas with a usable point: **9,979**
+- Directory ids with a row: **9,973**
+- Rows added by this source: **8,075**
+- New rows that still carry a map point: **3,185**
+- Matched to an existing crag: **1,904**
+- Queue remaining: **268**
 
-Last batch: 329, 40 pages in 2416s, 40 network and 0 cache.
+Last batch: 331, 40 pages in 2416s, 40 network and 0 cache.
 
 ## New map points per country
 
 | Country | Directory areas | Rows now | Map points | Rows added |
 | --- | ---: | ---: | ---: | ---: |
 | Spain | 1419 | 1419 | 328 | 1401 |
-| Canada | 2856 | 2851 | 1090 | 1244 |
+| Canada | 2936 | 2931 | 1120 | 1253 |
 | Italy | 983 | 983 | 291 | 950 |
 | United Kingdom | 919 | 919 | 154 | 914 |
 | France | 829 | 829 | 262 | 776 |
@@ -65,7 +65,7 @@ Last batch: 329, 40 pages in 2416s, 40 network and 0 cache.
 
 | Country | Rows | Rows with an MP id | Harvested areas | Reason |
 | --- | ---: | ---: | ---: | --- |
-| Canada | 2971 | 0 | 2856 | below the MP id share threshold; the next batch adds more areas |
+| Canada | 2971 | 0 | 2936 | below the MP id share threshold; the next batch adds more areas |
 | Germany | 1494 | 0 | 789 | below the MP id share threshold; the next batch adds more areas |
 | France | 1191 | 0 | 829 | below the MP id share threshold; the next batch adds more areas |
 | Poland | 1171 | 0 | 68 | below the MP id share threshold; the next batch adds more areas |
