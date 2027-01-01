@@ -1,0 +1,71 @@
+{
+ "regionId": "hu-jaras-bonyhadi-jaras",
+ "region": "Bonyhádi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.18138,
+  18.3364,
+  46.49504,
+  18.66354
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Hónigpuszta",
+   "parent": "Bonyhádi járás",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Link dűlő",
+   "parent": "Bonyhádi járás",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Nap utca",
+   "parent": "Bonyhádi járás",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Szarvas-szurdik",
+   "parent": "Bonyhádi járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Öreg híd",
+   "parent": "Bonyhádi járás",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Bodzás-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felső futókör",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puszta hegy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skóciai Szent Margit út",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

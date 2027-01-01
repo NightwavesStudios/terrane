@@ -1,0 +1,69 @@
+{
+ "regionId": "hu-jaras-kormendi-jaras",
+ "region": "Körmendi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.71422,
+  16.29139,
+  47.12723,
+  16.74394
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Csapás utca",
+   "parent": "Körmendi járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Dózsa út",
+   "parent": "Körmendi járás",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Kossuth utca",
+   "parent": "Körmendi járás",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Puszta utca",
+   "parent": "Körmendi járás",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Ritás utca",
+   "parent": "Körmendi járás",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rába köz",
+   "parent": "Körmendi járás",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Alsó dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iskolaköz utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
