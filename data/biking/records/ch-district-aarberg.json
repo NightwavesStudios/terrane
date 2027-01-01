@@ -1,0 +1,385 @@
+{
+ "regionId": "ch-district-aarberg",
+ "region": "Aarberg",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.97327,
+  7.17379,
+  47.10098,
+  7.4495
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 34 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-aarberg-aarberg",
+   "slug": "ch-district-aarberg-aarberg",
+   "name": "Aarberg",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-aarberg-flurweg",
+   "slug": "flurweg",
+   "name": "Flurweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aarberg",
+   "parentAreaId": "ch-district-aarberg-aarberg",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aarberg, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-aarberg-hoheweg",
+   "slug": "hoheweg",
+   "name": "Höheweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aarberg",
+   "parentAreaId": "ch-district-aarberg-aarberg",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aarberg, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-aarberg-ringweg",
+   "slug": "ringweg",
+   "name": "Ringweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Aarberg",
+   "parentAreaId": "ch-district-aarberg-aarberg",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Aarberg, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brunnleitiweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Buechi Brüggli",
+   "parent": "Aarberg",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Burg",
+   "parent": "Aarberg",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Chrummeriedweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chutzenhüttenweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chutzenturm",
+   "parent": "Aarberg",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Fachenmoosweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Gässli",
+   "parent": "Aarberg",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Horbengasse",
+   "parent": "Aarberg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Janzenhuseggen",
+   "parent": "Aarberg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Juchhubelweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchrain",
+   "parent": "Aarberg",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Kohlweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Lättgrubenweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Querweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Scheuerackerweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Uedeliweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "VCK",
+   "parent": "Aarberg",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Verbindungsweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Vita Parcours Rapperswil (BE)",
+   "parent": "Aarberg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Widderweg",
+   "parent": "Aarberg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bergweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bunkerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bächliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fencherenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forsthausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geraderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grubenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauptweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hubelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hurniweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hüttlirainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Schlatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägerhüttliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lärchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obereggeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Mittelöliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rehliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rewag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schoriweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schützenhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ueliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Under Firstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbrönntenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wahlendorfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weichelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidgrabeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wislezesaumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "regionId": "ch-district-muri",
+ "region": "Muri",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.14386,
+  8.2581,
+  47.34991,
+  8.41647
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Krummgasse",
+   "parent": "Muri",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Lunnerfeld",
+   "parent": "Muri",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rohrbachstrasse",
+   "parent": "Muri",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Altenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arenatrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Babylonstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossackerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neverending-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obergrien",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "regionId": "ch-district-bettingen",
+ "region": "Bettingen",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.55989,
+  7.63803,
+  47.58508,
+  7.68952
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ausserbergweg",
+   "parent": "Bettingen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Auweg",
+   "parent": "Bettingen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gumpenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 9879,
-  "done": 9310,
+  "done": 9340,
   "failed": 0,
-  "queued": 569,
-  "trails": 145765,
+  "queued": 539,
+  "trails": 145805,
   "official": 10164,
-  "mapOnly": 135601,
-  "withheld": 414914,
-  "areas": 3635,
-  "empty": 6402
+  "mapOnly": 135641,
+  "withheld": 416913,
+  "areas": 3655,
+  "empty": 6412
  },
  "queued": [
-  {
-   "id": "at-district-wolfsberg",
-   "region": "Wolfsberg",
-   "country": "Austria"
-  },
-  {
-   "id": "at-district-zell-am-see",
-   "region": "Zell am See",
-   "country": "Austria"
-  },
-  {
-   "id": "at-district-zwettl",
-   "region": "Zwettl",
-   "country": "Austria"
-  },
-  {
-   "id": "ch-district-aarau",
-   "region": "Aarau",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-baden",
-   "region": "Baden, Aargau",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-bremgarten",
-   "region": "Bremgarten",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-brugg",
-   "region": "Brugg",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-kulm",
-   "region": "Kulm",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-laufenburg",
-   "region": "Laufenburg",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-lenzburg",
-   "region": "Lenzburg",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-muri",
-   "region": "Muri",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-rheinfelden",
-   "region": "Rheinfelden",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-zofingen",
-   "region": "Zofingen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-zurzach",
-   "region": "Zurzach",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-arlesheim",
-   "region": "Arlesheim",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-laufen",
-   "region": "Laufen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-liestal",
-   "region": "Liestal",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-sissach",
-   "region": "Sissach",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-waldenburg",
-   "region": "Waldenburg",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-basel",
-   "region": "Basel",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-bettingen",
-   "region": "Bettingen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-riehen",
-   "region": "Riehen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-aarberg",
-   "region": "Aarberg",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-aarwangen",
-   "region": "Aarwangen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-buren",
-   "region": "Büren",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-biel",
-   "region": "Biel",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-burgdorf",
-   "region": "Burgdorf",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-courtelary",
-   "region": "Courtelary",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-erlach",
-   "region": "Erlach",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-fraubrunnen",
-   "region": "Fraubrunnen",
-   "country": "Switzerland"
-  },
   {
    "id": "ch-district-frutigen",
    "region": "Frutigen",
@@ -8969,6 +8819,78 @@
    "withheld": 20,
    "areas": 0,
    "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Oberösterreich (2 trails, official); Burgenland (27 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Kärnten (242 trails, official); Tirol (744 trails, map-only); Steiermark (230 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-wolfsberg",
+   "region": "Wolfsberg",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.60176,
+    14.61614,
+    47.05001,
+    15.06607
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 13,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-zell-am-see",
+   "region": "Zell am See",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.03608,
+    12.07665,
+    47.68325,
+    13.07691
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 337,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-zwettl",
+   "region": "Zwettl",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.32971,
+    14.78562,
+    48.77841,
+    15.5416
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 36,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -20468,6 +20390,654 @@
    "areas": 1,
    "note": "official Switzerland route-line feed already held by the parent record: the parent switzerland record holds 401 official SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY); these parent trails are not republished into the cantons, so these 26 cantons stay map-only; no separate canton-level official open-licensed MTB route-line feed was found beyond the SchweizMobil network: the Kanton Zurich OGD dataset GIS-ZH 202 (CC0, WFS/GeoPackage) holds the cantonal SchweizMobil Velo/Mountainbike/Skating route lines, which reproduce the SchweizMobil network already held by the parent switzerland record and are not republished; swisstopo and other cantonal geoportals publish base map, hiking or general cycling layers, and cantonal tourism portals offer per-route GPX or PDF maps without a stated open licence; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent switzerland record) at the same name and point; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 36 mapped trails stay map-only.",
    "sourceType": "SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY) are already held by the parent switzerland record as 401 official trails and are not republished; no canton-level open MTB route-line feed was found; cantonal geoportals and tourism portals publish base map layers, maps or per-route GPX without open bulk MTB licences; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-aarau",
+   "region": "Aarau",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.31289,
+    7.96744,
+    47.47229,
+    8.14496
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 57,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-aarberg",
+   "region": "Aarberg",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.97327,
+    7.17379,
+    47.10098,
+    7.4495
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 55,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-aarwangen",
+   "region": "Aarwangen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.09849,
+    7.70921,
+    47.27273,
+    7.89317
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 19,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-arlesheim",
+   "region": "Arlesheim",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.45024,
+    7.4978,
+    47.56452,
+    7.66887
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 113,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-baden",
+   "region": "Baden, Aargau",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.3759,
+    8.21582,
+    47.55209,
+    8.40049
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 193,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-basel",
+   "region": "Basel",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.52221,
+    7.55254,
+    47.59621,
+    7.62832
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 32,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-bettingen",
+   "region": "Bettingen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.55989,
+    7.63803,
+    47.58508,
+    7.68952
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-biel",
+   "region": "Biel",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.12656,
+    7.19466,
+    47.17932,
+    7.31475
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 32,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-bremgarten",
+   "region": "Bremgarten",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.29316,
+    8.21315,
+    47.41431,
+    8.45391
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 72,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-brugg",
+   "region": "Brugg",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.41591,
+    8.06524,
+    47.57137,
+    8.25697
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 59,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-buren",
+   "region": "Büren",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.07676,
+    7.29594,
+    47.21178,
+    7.49823
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 85,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-burgdorf",
+   "region": "Burgdorf",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.9792,
+    7.51734,
+    47.15868,
+    7.74412
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 29,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-courtelary",
+   "region": "Courtelary",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.08724,
+    6.86958,
+    47.25069,
+    7.35447
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 106,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-erlach",
+   "region": "Erlach",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.9779,
+    7.02618,
+    47.07848,
+    7.215
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 19,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-fraubrunnen",
+   "region": "Fraubrunnen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.00003,
+    7.4036,
+    47.17052,
+    7.59468
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 38,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-kulm",
+   "region": "Kulm",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.22522,
+    8.02316,
+    47.34211,
+    8.2342
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 28,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-laufen",
+   "region": "Laufen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.38479,
+    7.32961,
+    47.47374,
+    7.62589
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 73,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-laufenburg",
+   "region": "Laufenburg",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.43292,
+    7.93878,
+    47.59576,
+    8.17764
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 15,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-lenzburg",
+   "region": "Lenzburg",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.2761,
+    8.10418,
+    47.44656,
+    8.26073
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 76,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-liestal",
+   "region": "Liestal",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.417,
+    7.66371,
+    47.5407,
+    7.78805
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 92,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-muri",
+   "region": "Muri",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.14386,
+    8.2581,
+    47.34991,
+    8.41647
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 9,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-rheinfelden",
+   "region": "Rheinfelden",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.48863,
+    7.71627,
+    47.58889,
+    7.98413
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 175,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-riehen",
+   "region": "Riehen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.56242,
+    7.61554,
+    47.60067,
+    7.6936
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 27,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-sissach",
+   "region": "Sissach",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.38006,
+    7.77158,
+    47.54072,
+    7.96337
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 69,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-waldenburg",
+   "region": "Waldenburg",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.34217,
+    7.63327,
+    47.44842,
+    7.84384
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 20,
+   "areas": 0,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-zofingen",
+   "region": "Zofingen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.23583,
+    7.8286,
+    47.3546,
+    8.09139
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 57,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-zurzach",
+   "region": "Zurzach",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.51044,
+    8.15615,
+    47.621,
+    8.41995
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 58,
+   "areas": 1,
+   "note": "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Kärnten (242 trails, official); Salzburg (386 trails, official); Niederösterreich (242 trails, official); Aargau (26 trails, map-only); Basel-Landschaft (8 trails, map-only); Basel-Stadt (0 trails, map-only); Bern (36 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "ch-fribourg",

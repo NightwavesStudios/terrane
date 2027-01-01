@@ -1,0 +1,1048 @@
+{
+ "regionId": "ch-district-baden",
+ "region": "Baden, Aargau",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.3759,
+  8.21582,
+  47.55209,
+  8.40049
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 132 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-baden-baden-aargau",
+   "slug": "ch-district-baden-baden-aargau",
+   "name": "Baden, Aargau",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-baden-bahnweg",
+   "slug": "bahnweg",
+   "name": "Bahnweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Baden, Aargau",
+   "parentAreaId": "ch-district-baden-baden-aargau",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Baden, Aargau, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-baden-grenzweg",
+   "slug": "grenzweg",
+   "name": "Grenzweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Baden, Aargau",
+   "parentAreaId": "ch-district-baden-baden-aargau",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Baden, Aargau, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-baden-langenhagstrasse",
+   "slug": "langenhagstrasse",
+   "name": "Langenhagstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Baden, Aargau",
+   "parentAreaId": "ch-district-baden-baden-aargau",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Baden, Aargau, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-baden-limmatuferweg",
+   "slug": "limmatuferweg",
+   "name": "Limmatuferweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Baden, Aargau",
+   "parentAreaId": "ch-district-baden-baden-aargau",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Baden, Aargau, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Altschwangstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ammertweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Baawäg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtelstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Bachwisweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bifangweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bollenhofweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Breitistrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Büblikerweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chriesiweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chöölgartenweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Douglasweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Egglishagweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Flueraistrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Friedhofweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Fusionweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gratweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Gutweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Herrlickeit",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hertiweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Hofacherweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Honeretweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Hornweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hätschenweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hünerwadel",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Inselibrücke",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Langholzstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Langäckerstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Leibachweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Lerzenbachstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Lindenbühlstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lindmüliweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Marie Meierhofer-Weg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Melligerweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Neuenhoferweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Neuguthauweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Oberholzstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Oberrütiweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Postweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Radackerstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Reservatweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Reservoirweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rietwiesenstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Rötlerweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schlossgartenstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Schwelliweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sennhüttenweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenhofweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Stationenweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Stetterweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Stockmattweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Stäpflistrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Surbenweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Talweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Tromsberg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Unterhäuliweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Wakerenstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Weidgangstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Weidweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Zelgliweg",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zieglerstrasse",
+   "parent": "Baden, Aargau",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Siglistorferstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Althauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aufeldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badenerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badenerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badlochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldeggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baleeberenstrass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baleeberenwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bernerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bierkellerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bifangenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bifigweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birchstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Biremoosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birrharderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bächlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bättlerchuchiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Böttsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chelenring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chilpenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chratzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chriesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chäshalden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Denkmalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Egghaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggmattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichlihauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elefantesteiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fahlholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischreiherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fislisbacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fluhhofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freilerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freudenaustrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchseweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Föhrenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gaisstegweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galgenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gerliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gheistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gmeumerigasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gmeumeriweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grosszelgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grundlochstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüebli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüttweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardhäuliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haselstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hasenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hellweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herrlichkeit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterbüelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterriedereweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hulligenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höchistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hürstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Ried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Wirthli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Innerer Opfenauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischlagweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalberweidstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzlibergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limmatweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lucherenbachstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lägerenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ländliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maasweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mägenwilerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Märzenbrunnen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mülirainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münzelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Buckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Priorhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberwiler-Bergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Opfenauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pflanzgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plattenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plutzrainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pulverhüsliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rebbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedenbuckstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rindelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ritzbündtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rorweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rötelwegli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rötlerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütihofhalde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandacherstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schachenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheibenstandstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schibliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schulschlagweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadthallenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinbruchstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steirüscheweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stettfeldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stilliacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stüdlenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surbweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sädeliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taumoosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thomas-Bührer-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Buckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Kanalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Priorhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterrütiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untertannwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldhüttenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weymuthweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wieholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Witschgenbühlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zinggenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ötlisbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

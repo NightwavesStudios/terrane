@@ -1,0 +1,331 @@
+{
+ "regionId": "ch-district-zurzach",
+ "region": "Zurzach",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.51044,
+  8.15615,
+  47.621,
+  8.41995
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 45 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-zurzach-zurzach",
+   "slug": "ch-district-zurzach-zurzach",
+   "name": "Zurzach",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-zurzach-dammweg",
+   "slug": "dammweg",
+   "name": "Dammweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Zurzach",
+   "parentAreaId": "ch-district-zurzach-zurzach",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Zurzach, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Brühlstrasse",
+   "parent": "Zurzach",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dahlienweg",
+   "parent": "Zurzach",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Dr. Martin Erb-Strasse",
+   "parent": "Zurzach",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Fritelweg",
+   "parent": "Zurzach",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Fusionweg",
+   "parent": "Zurzach",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Hardstrasse",
+   "parent": "Zurzach",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Im Bären",
+   "parent": "Zurzach",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Kraftwerkstraße",
+   "parent": "Zurzach",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Neuguthauweg",
+   "parent": "Zurzach",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Pintenstrasse",
+   "parent": "Zurzach",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rheinweg",
+   "parent": "Zurzach",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Rietwiesenstrasse",
+   "parent": "Zurzach",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Schlossgartenstrasse",
+   "parent": "Zurzach",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Siglistorferstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Althauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ausserdorf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bahnweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bollerenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Böttsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Denkmalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Egghaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichlihauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eländstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischreiherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fluhhofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freudenaustrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fäsacker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Föhrenbuckstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüebli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huebstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischlagweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nurrenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Buckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Priorhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pflanzgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plattenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pulverhüsliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RUEDI MÜLLER WEG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheinpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rindelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rötelwegli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütihofhalde",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schulschlagweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schulweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steirüscheweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stettbrunnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stilliacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannenwäldlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thomas-Bührer-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Buckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Priorhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winkelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
