@@ -1,0 +1,73 @@
+{
+ "regionId": "pl-powiat-tychy",
+ "region": "powiat Tychy",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.07717,
+  18.92524,
+  50.17583,
+  19.09152
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Jana Targiela",
+   "parent": "powiat Tychy",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Migdałowa",
+   "parent": "powiat Tychy",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pasterska",
+   "parent": "powiat Tychy",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "wał Mlecznej",
+   "parent": "powiat Tychy",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Barwna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Borszacka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kabula",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marii Skłodowskiej-Curie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stawowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Żwakowska Droga Pożarowa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "regionId": "pl-powiat-sandomierski",
+ "region": "powiat sandomierski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.50924,
+  21.34918,
+  50.88087,
+  21.86912
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Letniskowa",
+   "parent": "powiat sandomierski",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Partyzantów",
+   "parent": "powiat sandomierski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Podwale Dolne",
+   "parent": "powiat sandomierski",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Wąwóz świętego Jacka Odrowąża",
+   "parent": "powiat sandomierski",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Emmendingen",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

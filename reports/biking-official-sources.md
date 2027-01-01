@@ -6521,3 +6521,27 @@ Withheld entries for this batch, split by reason: **duplicates 564, under 0.35 k
 Totals after batch 249 (from `data/biking/meta.json` and `npm run validate:biking`): **142711 published trails** (10273 official, 132438 map-only), **3541 riding areas**, **409957 withheld**, **9007 sources**, **331208.9 km**. The batch adds 28 trails, 14 areas, 30 sources. Queue: **380 regions — 270 done, 0 failed, 110 queued**; the ledger records **9110 done regions in total**, and the next queued region is `pl-powiat-bielsko-biala` (powiat Bielsko-Biała, Śląskie).
 
 **Build.** `free -m` before the build showed 15,988 MB total and 15122 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 39 s and was **not killed** for memory; the peak node memory seen by the monitor was **8671248 KB (about 8.27 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+**Push done.** Batches 242 to 249 (commits `19df6fe5` to `46928297`) were pushed together to `origin/main` at 05:10 UTC on 2027-01-01. The last push before that was 04:10 UTC, so the one-hour window was open. It was one push; remote `main` went from `eea766c7` to `46928297` and no force-push was used.
+
+## Batch 250: next 30 Polish powiats (queue-admin2)
+
+**Box check and names.** Before the crawl, all 30 entries (`pl-powiat-bielsko-biala` through `pl-powiat-starachowicki`) were checked against Geofabrik `poland.poly`: all 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region.
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2.json`: 30 powiats in Śląskie, Świętokrzyskie, Małopolskie, from `pl-powiat-bielsko-biala` to `pl-powiat-starachowicki`. It started at 05:12 UTC on 2027-01-01 with 3 workers; the extracts (europe/poland/slaskie, europe/poland/swietokrzyskie, europe/poland/malopolskie) passed their MD5 checks and were deleted at the end. **30 of 30 done, 0 failed**; no runner restart was needed. The crawl finished at 05:12 UTC; the round from the first check to the last gate took about 05:08 to 05:13 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails), same check as batch 241: no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found; the parent voivodeship state records (`slaskie`, 301 trails, official; `swietokrzyskie`, 52 trails, official; `malopolskie`, 121 trails, official) already hold the mapped trails from the same extracts and are not republished. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 9037).
+
+**Overlap filter and results.** The overlap filter withheld **205** candidates as duplicates of an existing region record (mostly the parent voivodeship records), and **123** candidates were under the 0.35 km minimum. That left **7 new published trails (all map-only) and 4 riding areas**; **4 of the 30 entries published at least one trail and 26 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 4 entries with trails: skarżyski 3 (1 area), jędrzejowski 2 (1 area), Katowice 1 (1 area), konecki 1 (1 area) — 7 trails and 4 areas in total.
+- 26 entries with none: Bielsko-Biała, buski, Bytom, Chorzów, Częstochowa, Dąbrowa Górnicza, Gliwice, Jastrzębie-Zdrój, Jaworzno, kazimierski, kielecki, Mysłowice, opatowski, ostrowiecki, Piekary Śląskie, pińczowski, Ruda Śląska, Rybnik, sandomierski, Siemianowice Śląskie, Sosnowiec, starachowicki, Świętochłowice, Tychy, Zabrze, Żory.
+- Existing trail slugs changed: **0** (checked with `git status` on `data/biking/trails`; only `index.json` changed among existing files).
+
+Withheld entries for this batch, split by reason: **duplicates 205, under 0.35 km 123, over 60 km 0, other 0** (328 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 250 (from `data/biking/meta.json` and `npm run validate:biking`): **142718 published trails** (10273 official, 132445 map-only), **3545 riding areas**, **410285 withheld**, **9037 sources**, **331223.1 km**. The batch adds 7 trails, 4 areas, 30 sources. Queue: **380 regions — 300 done, 0 failed, 80 queued**; the ledger records **9140 done regions in total**, and the next queued region is `pl-powiat-staszowski` (powiat staszowski, Świętokrzyskie).
+
+**Build.** `free -m` before the build showed 15,988 MB total and 15079 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 36 s and was **not killed** for memory; the peak node memory seen by the monitor was **8681148 KB (about 8.28 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+**Push.** Push is held because main was pushed at 05:10 UTC, less than one hour before this batch finished; the commit stays local and will be pushed with the next batch.

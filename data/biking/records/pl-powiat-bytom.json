@@ -1,0 +1,57 @@
+{
+ "regionId": "pl-powiat-bytom",
+ "region": "powiat Bytom",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.31671,
+  18.78858,
+  50.4137,
+  18.96414
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Do Kopca Wyzwolenia",
+   "parent": "powiat Bytom",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Stefana Żeromskiego",
+   "parent": "powiat Bytom",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Strzelców Bytomskich",
+   "parent": "powiat Bytom",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Tor rowerowy",
+   "parent": "powiat Bytom",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Ewy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Młodego Górnika",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

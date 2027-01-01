@@ -1,0 +1,43 @@
+{
+ "regionId": "pl-powiat-dabrowa-gornicza",
+ "region": "powiat Dąbrowa Górnicza",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.29159,
+  19.15497,
+  50.44803,
+  19.48765
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Wypaleniska",
+   "parent": "powiat Dąbrowa Górnicza",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lipówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pustynna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zakawie",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
