@@ -6545,3 +6545,25 @@ Totals after batch 250 (from `data/biking/meta.json` and `npm run validate:bikin
 **Build.** `free -m` before the build showed 15,988 MB total and 15079 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 36 s and was **not killed** for memory; the peak node memory seen by the monitor was **8681148 KB (about 8.28 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
 
 **Push.** Push is held because main was pushed at 05:10 UTC, less than one hour before this batch finished; the commit stays local and will be pushed with the next batch.
+
+## Batch 251: next 30 Polish powiats (queue-admin2)
+
+**Box check and names.** Before the crawl, all 30 entries (`pl-powiat-staszowski` through `pl-powiat-jarocinski`) were checked against Geofabrik `poland.poly`: all 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region.
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2.json`: 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie, from `pl-powiat-staszowski` to `pl-powiat-jarocinski`. It started at 05:21 UTC on 2027-01-01 with 3 workers; the extracts (europe/poland/swietokrzyskie, europe/poland/warminsko-mazurskie, europe/poland/wielkopolskie) passed their MD5 checks and were deleted at the end. **30 of 30 done, 0 failed**; no runner restart was needed. The crawl finished at 05:21 UTC; the round from the first check to the last gate took about 05:14 to 05:21 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails), same check as batch 241: no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found; the parent voivodeship state records (`swietokrzyskie`, 52 trails, official; `warminsko-mazurskie`, 27 trails, map-only; `wielkopolskie`, 90 trails, map-only) already hold the mapped trails from the same extracts and are not republished. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 9067).
+
+**Overlap filter and results.** The overlap filter withheld **67** candidates as duplicates of an existing region record (mostly the parent voivodeship records), and **27** candidates were under the 0.35 km minimum. That left **10 new published trails (all map-only) and 7 riding areas**; **7 of the 30 entries published at least one trail and 23 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 7 entries with trails: Kielce 3 (1 area), czarnkowsko-trzcianecki 2 (1 area), bartoszycki 1 (1 area), braniewski 1 (1 area), olsztyński 1 (1 area), staszowski 1 (1 area), włoszczowski 1 (1 area) — 10 trails and 7 areas in total.
+- 23 entries with none: chodzieski, działdowski, Elbląg, elbląski, ełcki, giżycki, gnieźnieński, gołdapski, gostyński, grodziski, Wielkopolskie, iławski, jarociński, kętrzyński, lidzbarski, mrągowski, nidzicki, nowomiejski, olecki, Olsztyn, ostródzki, piski, szczycieński, węgorzewski.
+- Existing trail slugs changed: **0** (checked with `git status` on `data/biking/trails`; only `index.json` changed among existing files).
+
+Withheld entries for this batch, split by reason: **duplicates 67, under 0.35 km 27, over 60 km 0, other 0** (94 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 251 (from `data/biking/meta.json` and `npm run validate:biking`): **142728 published trails** (10273 official, 132455 map-only), **3552 riding areas**, **410379 withheld**, **9067 sources**, **331259.6 km**. The batch adds 10 trails, 7 areas, 30 sources. Queue: **380 regions — 330 done, 0 failed, 50 queued**; the ledger records **9170 done regions in total**, and the next queued region is `pl-powiat-kaliski` (powiat kaliski, Wielkopolskie).
+
+**Build.** `free -m` before the build showed 15,988 MB total and 15042 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 27 s and was **not killed** for memory; the peak node memory seen by the monitor was **8800716 KB (about 8.39 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+**Push.** Push is held because main was pushed at 05:10 UTC and only one push is allowed this turn; the commit stays local for the next batch.

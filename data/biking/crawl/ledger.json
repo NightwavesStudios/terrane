@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 9220,
-  "done": 9140,
+  "done": 9170,
   "failed": 0,
-  "queued": 80,
-  "trails": 143955,
+  "queued": 50,
+  "trails": 143965,
   "official": 10164,
-  "mapOnly": 133791,
-  "withheld": 408341,
-  "areas": 3530,
-  "empty": 6337
+  "mapOnly": 133801,
+  "withheld": 408435,
+  "areas": 3537,
+  "empty": 6360
  },
  "queued": [
-  {
-   "id": "pl-powiat-staszowski",
-   "region": "powiat staszowski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-wloszczowski",
-   "region": "powiat włoszczowski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-kielce",
-   "region": "powiat Kielce",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-bartoszycki",
-   "region": "powiat bartoszycki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-braniewski",
-   "region": "powiat braniewski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-dzialdowski",
-   "region": "powiat działdowski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-elblaski",
-   "region": "powiat elbląski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-elcki",
-   "region": "powiat ełcki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-gizycki",
-   "region": "powiat giżycki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-ilawski",
-   "region": "powiat iławski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-ketrzynski",
-   "region": "powiat kętrzyński",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-lidzbarski",
-   "region": "powiat lidzbarski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-mragowski",
-   "region": "powiat mrągowski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-nidzicki",
-   "region": "powiat nidzicki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-nowomiejski",
-   "region": "powiat nowomiejski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-olecki",
-   "region": "powiat olecki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-olsztynski",
-   "region": "powiat olsztyński",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-ostrodzki",
-   "region": "powiat ostródzki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-piski",
-   "region": "powiat piski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-szczycienski",
-   "region": "powiat szczycieński",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-goldapski",
-   "region": "powiat gołdapski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-wegorzewski",
-   "region": "powiat węgorzewski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-elblag",
-   "region": "powiat Elbląg",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-olsztyn",
-   "region": "powiat Olsztyn",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-chodzieski",
-   "region": "powiat chodzieski",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-czarnkowsko-trzcianecki",
-   "region": "powiat czarnkowsko-trzcianecki",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-gnieznienski",
-   "region": "powiat gnieźnieński",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-gostynski",
-   "region": "powiat gostyński",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-grodziski-wielkopolskie",
-   "region": "powiat grodziski, Wielkopolskie",
-   "country": "Poland"
-  },
-  {
-   "id": "pl-powiat-jarocinski",
-   "region": "powiat jarociński",
-   "country": "Poland"
-  },
   {
    "id": "pl-powiat-kaliski",
    "region": "powiat kaliski",
@@ -100132,6 +99982,30 @@
    "sourceType": "the parent voivodeship state records (podkarpackie, podlaskie, pomorskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-bartoszycki",
+   "region": "powiat bartoszycki",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.02285,
+    20.26098,
+    54.40213,
+    21.22055
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 3,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-bedzinski",
    "region": "powiat będziński",
    "country": "Poland",
@@ -100492,6 +100366,30 @@
    "sourceType": "the parent voivodeship state record (dolnoslaskie) already holds the mapped trails and is not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-braniewski",
+   "region": "powiat braniewski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.10239,
+    19.61914,
+    54.45327,
+    20.39363
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 4,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-brodnicki",
    "region": "powiat brodnicki",
    "country": "Poland",
@@ -100804,6 +100702,30 @@
    "sourceType": "the parent voivodeship state records (kujawsko-pomorskie, lubelskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-chodzieski",
+   "region": "powiat chodzieski",
+   "country": "Poland",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.81596,
+    16.73205,
+    53.08986,
+    17.29886
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-chojnicki",
    "region": "powiat chojnicki",
    "country": "Poland",
@@ -100922,6 +100844,30 @@
    "areas": 1,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Pomorskie, Śląskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (pomorskie, 71 trails, map-only; slaskie, 301 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent voivodeship state records (pomorskie, slaskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-czarnkowsko-trzcianecki",
+   "region": "powiat czarnkowsko-trzcianecki",
+   "country": "Poland",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.72572,
+    15.89322,
+    53.13192,
+    16.80013
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 4,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-czestochowa",
@@ -101068,6 +101014,30 @@
    "sourceType": "the parent voivodeship state records (opolskie, podkarpackie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-dzialdowski",
+   "region": "powiat działdowski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.13912,
+    19.68212,
+    53.43853,
+    20.41426
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-dzierzoniowski",
    "region": "powiat dzierżoniowski",
    "country": "Poland",
@@ -101090,6 +101060,78 @@
    "areas": 1,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 Dolnośląskie powiats; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (Dolnośląska Cyklostrada cycle network, Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state record (dolnoslaskie, 393 trails, official) already holds the mapped trails from the same OSM extract and is not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state record) at the same name and point, so heavy overlap with the state record is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "the parent voivodeship state record (dolnoslaskie) already holds the mapped trails and is not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-elblag",
+   "region": "powiat Elbląg",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.13443,
+    19.35905,
+    54.26326,
+    19.50983
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-elblaski",
+   "region": "powiat elbląski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.92628,
+    19.21728,
+    54.39224,
+    20.05836
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-elcki",
+   "region": "powiat ełcki",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.62676,
+    22.02386,
+    54.0067,
+    22.78543
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-garwolinski",
@@ -101188,6 +101230,30 @@
    "sourceType": "the parent voivodeship state records (pomorskie, slaskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-gizycki",
+   "region": "powiat giżycki",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.85461,
+    21.42966,
+    54.18156,
+    22.21416
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-gliwice",
    "region": "powiat Gliwice",
    "country": "Poland",
@@ -101282,6 +101348,54 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Opolskie, Podkarpackie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (opolskie, 138 trails, map-only; podkarpackie, 46 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (opolskie, podkarpackie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-gnieznienski",
+   "region": "powiat gnieźnieński",
+   "country": "Poland",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.36825,
+    17.15062,
+    52.73895,
+    17.99156
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 8,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-goldapski",
+   "region": "powiat gołdapski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.1576,
+    21.9383,
+    54.36378,
+    22.80614
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-golubsko-dobrzynski",
@@ -101428,6 +101542,30 @@
    "sourceType": "the parent voivodeship state records (malopolskie, mazowieckie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-gostynski",
+   "region": "powiat gostyński",
+   "country": "Poland",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.69339,
+    16.72885,
+    51.9802,
+    17.34056
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-grajewski",
    "region": "powiat grajewski",
    "country": "Poland",
@@ -101474,6 +101612,30 @@
    "areas": 1,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Małopolskie, Mazowieckie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (malopolskie, 121 trails, official; mazowieckie, 0 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent voivodeship state records (malopolskie, mazowieckie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-grodziski-wielkopolskie",
+   "region": "powiat grodziski, Wielkopolskie",
+   "country": "Poland",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    52.03323,
+    16.06312,
+    52.28722,
+    16.60821
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-grojecki",
@@ -101596,6 +101758,30 @@
    "sourceType": "the parent voivodeship state records (kujawsko-pomorskie, lubelskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-ilawski",
+   "region": "powiat iławski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.43287,
+    19.12764,
+    53.91671,
+    19.94807
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-inowroclawski",
    "region": "powiat inowrocławski",
    "country": "Poland",
@@ -101642,6 +101828,30 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Kujawsko-Pomorskie and Lubelskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (Dolnośląska Cyklostrada cycle network, Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (kujawsko-pomorskie, 64 trails, official; lubelskie, 55 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (kujawsko-pomorskie, lubelskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-jarocinski",
+   "region": "powiat jarociński",
+   "country": "Poland",
+   "extract": "europe/poland/wielkopolskie",
+   "bbox": [
+    51.8734,
+    17.18639,
+    52.14567,
+    17.72356
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-jaroslawski",
@@ -101954,6 +102164,54 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Opolskie, Podkarpackie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (opolskie, 138 trails, map-only; podkarpackie, 46 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (opolskie, podkarpackie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-ketrzynski",
+   "region": "powiat kętrzyński",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.93819,
+    21.02203,
+    54.33482,
+    21.60231
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-kielce",
+   "region": "powiat Kielce",
+   "country": "Poland",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.7933,
+    20.51052,
+    50.91508,
+    20.72063
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 5,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-kielecki",
@@ -102652,6 +102910,30 @@
    "sourceType": "the parent voivodeship state records (opolskie, podkarpackie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-lidzbarski",
+   "region": "powiat lidzbarski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.98291,
+    19.94358,
+    54.2287,
+    20.81705
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-limanowski",
    "region": "powiat limanowski",
    "country": "Poland",
@@ -103348,6 +103630,30 @@
    "sourceType": "the parent voivodeship state records (podkarpackie, podlaskie, pomorskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-mragowski",
+   "region": "powiat mrągowski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.62548,
+    21.05137,
+    53.99626,
+    21.74379
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-myslenicki",
    "region": "powiat myślenicki",
    "country": "Poland",
@@ -103468,6 +103774,30 @@
    "sourceType": "the parent voivodeship state records (opolskie, podkarpackie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-nidzicki",
+   "region": "powiat nidzicki",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.21417,
+    20.18012,
+    53.5307,
+    20.81704
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-nizanski",
    "region": "powiat niżański",
    "country": "Poland",
@@ -103538,6 +103868,30 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Pomorskie, Śląskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (pomorskie, 71 trails, map-only; slaskie, 301 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (pomorskie, slaskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-nowomiejski",
+   "region": "powiat nowomiejski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.30207,
+    19.1892,
+    53.56937,
+    19.90402
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-nowosadecki",
@@ -103684,6 +104038,30 @@
    "sourceType": "the parent voivodeship state record (dolnoslaskie) already holds the mapped trails and is not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-olecki",
+   "region": "powiat olecki",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.88753,
+    22.11015,
+    54.21506,
+    22.72374
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-oleski",
    "region": "powiat oleski",
    "country": "Poland",
@@ -103754,6 +104132,54 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Małopolskie, Mazowieckie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (malopolskie, 121 trails, official; mazowieckie, 0 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (malopolskie, mazowieckie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-olsztyn",
+   "region": "powiat Olsztyn",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.72413,
+    20.36649,
+    53.82899,
+    20.56665
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-olsztynski",
+   "region": "powiat olsztyński",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.45373,
+    20.10664,
+    54.10376,
+    21.12773
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 13,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-opatowski",
@@ -103874,6 +104300,30 @@
    "areas": 1,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Opolskie, Podkarpackie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (opolskie, 138 trails, map-only; podkarpackie, 46 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
    "sourceType": "the parent voivodeship state records (opolskie, podkarpackie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-ostrodzki",
+   "region": "powiat ostródzki",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.37849,
+    19.55589,
+    54.07986,
+    20.27239
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-ostrolecki",
@@ -104210,6 +104660,30 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Lubuskie, Łódzkie, Małopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (lubuskie, 107 trails, map-only; lodzkie, 50 trails, map-only; malopolskie, 121 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (lubuskie, lodzkie, malopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-piski",
+   "region": "powiat piski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.45892,
+    21.40882,
+    53.9026,
+    22.30564
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-plock",
@@ -105580,6 +106054,30 @@
    "sourceType": "the parent voivodeship state records (pomorskie, slaskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-staszowski",
+   "region": "powiat staszowski",
+   "country": "Poland",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.32982,
+    20.87406,
+    50.70495,
+    21.51771
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 4,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-strzelecki",
    "region": "powiat strzelecki",
    "country": "Poland",
@@ -105890,6 +106388,30 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Śląskie, Świętokrzyskie, Małopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (slaskie, 301 trails, official; swietokrzyskie, 52 trails, official; malopolskie, 121 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (slaskie, swietokrzyskie, malopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-szczycienski",
+   "region": "powiat szczycieński",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    53.29228,
+    20.58897,
+    53.79124,
+    21.55169
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 7,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-sztumski",
@@ -106420,6 +106942,30 @@
    "sourceType": "the parent voivodeship state records (mazowieckie, opolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "pl-powiat-wegorzewski",
+   "region": "powiat węgorzewski",
+   "country": "Poland",
+   "extract": "europe/poland/warminsko-mazurskie",
+   "bbox": [
+    54.08084,
+    21.53115,
+    54.33371,
+    22.02614
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "pl-powiat-wegrowski",
    "region": "powiat węgrowski",
    "country": "Poland",
@@ -106610,6 +107156,30 @@
    "areas": 0,
    "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Lubelskie and Lubuskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (Dolnośląska Cyklostrada cycle network, Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (lubelskie, 55 trails, map-only; lubuskie, 107 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent voivodeship state records (lubelskie, lubuskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "pl-powiat-wloszczowski",
+   "region": "powiat włoszczowski",
+   "country": "Poland",
+   "extract": "europe/poland/swietokrzyskie",
+   "bbox": [
+    50.61581,
+    19.7043,
+    51.04831,
+    20.24962
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Świętokrzyskie, Warmińsko-Mazurskie, Wielkopolskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (for example Dolnośląska Cyklostrada and Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (swietokrzyskie, 52 trails, official; warminsko-mazurskie, 27 trails, map-only; wielkopolskie, 90 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent voivodeship state records (swietokrzyskie, warminsko-mazurskie, wielkopolskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "pl-powiat-wodzislawski",

@@ -1,0 +1,116 @@
+{
+ "regionId": "pl-powiat-czarnkowsko-trzcianecki",
+ "region": "powiat czarnkowsko-trzcianecki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.72572,
+  15.89322,
+  53.13192,
+  16.80013
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-czarnkowsko-trzcianecki-powiat-czarnkowsko-trzcianecki",
+   "slug": "pl-powiat-czarnkowsko-trzcianecki-powiat-czarnkowsko-trzcianecki",
+   "name": "powiat czarnkowsko-trzcianecki",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-czarnkowsko-trzcianecki-trakt-drezdenski",
+   "slug": "trakt-drezdenski",
+   "name": "Trakt Drezdeński",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat czarnkowsko-trzcianecki",
+   "parentAreaId": "pl-powiat-czarnkowsko-trzcianecki-powiat-czarnkowsko-trzcianecki",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 14.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "cobblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat czarnkowsko-trzcianecki, difficulty not published, 14.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pl-powiat-czarnkowsko-trzcianecki-trakt-wielenski",
+   "slug": "trakt-wielenski",
+   "name": "Trakt Wieleński",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat czarnkowsko-trzcianecki",
+   "parentAreaId": "pl-powiat-czarnkowsko-trzcianecki-powiat-czarnkowsko-trzcianecki",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 6.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat czarnkowsko-trzcianecki, difficulty not published, 6.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Promenada Logo",
+   "parent": "powiat czarnkowsko-trzcianecki",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Gogolecka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Leśna 33",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada Miejska",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

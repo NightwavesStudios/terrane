@@ -1,0 +1,39 @@
+{
+ "regionId": "pl-powiat-wegorzewski",
+ "region": "powiat węgorzewski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.08084,
+  21.53115,
+  54.33371,
+  22.02614
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bulwar Loir Et Cher",
+   "parent": "powiat węgorzewski",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Braci Ejsmontów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dawna linia kolejowa Węgorzewo-Kruklanki",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "regionId": "pl-powiat-gizycki",
+ "region": "powiat giżycki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.85461,
+  21.42966,
+  54.18156,
+  22.21416
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Most drewniany",
+   "parent": "powiat giżycki",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Dawna linia kolejowa Węgorzewo-Kruklanki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada Niegocin",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

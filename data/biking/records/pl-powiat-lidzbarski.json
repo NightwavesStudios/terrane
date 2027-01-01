@@ -1,0 +1,39 @@
+{
+ "regionId": "pl-powiat-lidzbarski",
+ "region": "powiat lidzbarski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.98291,
+  19.94358,
+  54.2287,
+  20.81705
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Grobla Filozofów",
+   "parent": "powiat lidzbarski",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Szlak Zwiniętych Torów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szlak Zwiniętych Torów (Dawna linia kolejowa Lidzbark Warmiński - Orneta)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

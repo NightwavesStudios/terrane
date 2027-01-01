@@ -1,0 +1,51 @@
+{
+ "regionId": "pl-powiat-elblaski",
+ "region": "powiat elbląski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.92628,
+  19.21728,
+  54.39224,
+  20.05836
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bukowa",
+   "parent": "powiat elbląski",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Mokra",
+   "parent": "powiat elbląski",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Portowa",
+   "parent": "powiat elbląski",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Czarna Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nadbrzeżna",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

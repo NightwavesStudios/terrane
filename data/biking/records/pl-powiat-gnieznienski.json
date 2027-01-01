@@ -1,0 +1,61 @@
+{
+ "regionId": "pl-powiat-gnieznienski",
+ "region": "powiat gnieźnieński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.36825,
+  17.15062,
+  52.73895,
+  17.99156
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Księdza Dziekana Jana Szlachty",
+   "parent": "powiat gnieźnieński",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lipowa",
+   "parent": "powiat gnieźnieński",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Główna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "P.poz. 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "P.poz.2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada Niepodległości",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Dębiniecki",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

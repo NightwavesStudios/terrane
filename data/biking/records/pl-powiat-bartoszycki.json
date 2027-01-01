@@ -1,0 +1,89 @@
+{
+ "regionId": "pl-powiat-bartoszycki",
+ "region": "powiat bartoszycki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.02285,
+  20.26098,
+  54.40213,
+  21.22055
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-bartoszycki-powiat-bartoszycki",
+   "slug": "pl-powiat-bartoszycki-powiat-bartoszycki",
+   "name": "powiat bartoszycki",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-bartoszycki-szlak-zwinietych-torow",
+   "slug": "szlak-zwinietych-torow",
+   "name": "Szlak Zwiniętych Torów",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat bartoszycki",
+   "parentAreaId": "pl-powiat-bartoszycki-powiat-bartoszycki",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in powiat bartoszycki, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aleja Naukowców",
+   "parent": "powiat bartoszycki",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Grobla Filozofów",
+   "parent": "powiat bartoszycki",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Szlak Zwiniętych Torów (Dawna linia kolejowa Lidzbark Warmiński - Orneta)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "regionId": "pl-powiat-mragowski",
+ "region": "powiat mrągowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.62548,
+  21.05137,
+  53.99626,
+  21.74379
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "dojazd pożarowy 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 26",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 33",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

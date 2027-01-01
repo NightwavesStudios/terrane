@@ -1,0 +1,77 @@
+{
+ "regionId": "pl-powiat-wloszczowski",
+ "region": "powiat włoszczowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.61581,
+  19.7043,
+  51.04831,
+  20.24962
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-wloszczowski-powiat-w-oszczowski",
+   "slug": "pl-powiat-wloszczowski-powiat-w-oszczowski",
+   "name": "powiat włoszczowski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-wloszczowski-dojazd-pozarowy-4",
+   "slug": "dojazd-pozarowy-4",
+   "name": "dojazd pożarowy 4",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat włoszczowski",
+   "parentAreaId": "pl-powiat-wloszczowski-powiat-w-oszczowski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat włoszczowski, difficulty not published, 2.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "dojazd pożarowy 2",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

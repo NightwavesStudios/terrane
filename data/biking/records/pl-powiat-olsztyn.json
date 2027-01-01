@@ -1,0 +1,57 @@
+{
+ "regionId": "pl-powiat-olsztyn",
+ "region": "powiat Olsztyn",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.72413,
+  20.36649,
+  53.82899,
+  20.56665
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Most Smętka",
+   "parent": "powiat Olsztyn",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Plac Powstańców Warszawy",
+   "parent": "powiat Olsztyn",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Wiosenna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wrzosowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Łynostrada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Świętego Franciszka z Asyżu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ścieżka rowerowa im. Zbyszka Rojka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
