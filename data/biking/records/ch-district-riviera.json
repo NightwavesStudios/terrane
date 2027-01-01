@@ -1,0 +1,43 @@
+{
+ "regionId": "ch-district-riviera",
+ "region": "Riviera",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.23555,
+  8.89719,
+  46.39984,
+  9.09554
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Via Mondate",
+   "parent": "Riviera",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Percorso Vita Bodio (partial)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero basso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero pizzo di  Claro",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

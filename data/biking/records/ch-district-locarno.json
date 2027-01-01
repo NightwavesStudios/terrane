@@ -1,0 +1,313 @@
+{
+ "regionId": "ch-district-locarno",
+ "region": "Locarno",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.07575,
+  8.46082,
+  46.40482,
+  8.94203
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 26 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-locarno-locarno",
+   "slug": "ch-district-locarno-locarno",
+   "name": "Locarno",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-locarno-arosio-trail",
+   "slug": "arosio-trail",
+   "name": "Arosio-Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Locarno",
+   "parentAreaId": "ch-district-locarno-locarno",
+   "routes": [
+    "Lugano Bike Tappa 3",
+    "Monte Tamaro Bike"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Locarno, MTB scale 1, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bassa di Cardada",
+   "parent": "Locarno",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Cantonitt",
+   "parent": "Locarno",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Caraa Pianèzz",
+   "parent": "Locarno",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Cardada-Trail",
+   "parent": "Locarno",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Foppa-Nord-Trail",
+   "parent": "Locarno",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Lucertole",
+   "parent": "Locarno",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Parkplatz Munt la Reita",
+   "parent": "Locarno",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Al Lauro",
+   "parent": "Locarno",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Fontanelle",
+   "parent": "Locarno",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Molina",
+   "parent": "Locarno",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero Motto Borre",
+   "parent": "Locarno",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero al Ragno",
+   "parent": "Locarno",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero alle Coste",
+   "parent": "Locarno",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via Moscia",
+   "parent": "Locarno",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Via Tre Case",
+   "parent": "Locarno",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via ai Monti",
+   "parent": "Locarno",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via alla Riva",
+   "parent": "Locarno",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo dell'Asilo",
+   "parent": "Locarno",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Vigere",
+   "parent": "Locarno",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Zotta",
+   "parent": "Locarno",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "in Ciaparía",
+   "parent": "Locarno",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Alpe di Foppiana - Sassariente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cardada-Trail 397",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cardana-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti Golasecca - Alpe di Foppiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti della Gana - Alpe di Sassello",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti di Motti - Alpe di Foppiana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Motto delle Formiche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mulattiera San Bernardo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PS1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Passerotto Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso Vita Bodio (partial)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Monda-Aunèd-Bolla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Monte Bré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Olgia-Ponte Ribellasca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Peróss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Salmina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Terra Vecchia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero del Tuna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Romana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamaro_Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traversa della Pepa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mappo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via San Giorgio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Veccia Cantonale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Zona Protetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Valeggia",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

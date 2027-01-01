@@ -1,0 +1,157 @@
+{
+ "regionId": "ch-district-leventina",
+ "region": "Leventina",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.30482,
+  8.38485,
+  46.58932,
+  8.9632
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-leventina-leventina",
+   "slug": "ch-district-leventina-leventina",
+   "name": "Leventina",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-leventina-sentiero-basso",
+   "slug": "sentiero-basso",
+   "name": "Sentiero basso",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Leventina",
+   "parentAreaId": "ch-district-leventina-leventina",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Leventina, MTB scale 4, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "2",
+   "parent": "Leventina",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Al Sass Tumás",
+   "parent": "Leventina",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Via Navone",
+   "parent": "Leventina",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Puzzaráca",
+   "parent": "Leventina",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Via ai Grotti",
+   "parent": "Leventina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Bovarina Bike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nuova Strada Anas 424 ex Strada Statale 659 di Valle Antigorio e Val Formazza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "OberwaldFurkapass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Percorso Vita Bodio (partial)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pista Monda-Aunèd-Bolla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Alto Blenio",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sommascona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada Vecchia del Sosto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Rondadura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Campagna di Valle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Crest la Crusch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Vatgira",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

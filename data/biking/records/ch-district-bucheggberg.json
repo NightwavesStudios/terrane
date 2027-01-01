@@ -1,0 +1,291 @@
+{
+ "regionId": "ch-district-bucheggberg",
+ "region": "Bucheggberg",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.07711,
+  7.37211,
+  47.20834,
+  7.53104
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 21 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-bucheggberg-bucheggberg",
+   "slug": "ch-district-bucheggberg-bucheggberg",
+   "name": "Bucheggberg",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-bucheggberg-limmersmattweg",
+   "slug": "limmersmattweg",
+   "name": "Limmersmattweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bucheggberg",
+   "parentAreaId": "ch-district-bucheggberg-bucheggberg",
+   "routes": [
+    "Grenchen Bike"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Bucheggberg, MTB scale 1, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Archwägli",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Brühlstrasse",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Buchrainweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Calvinstrasse",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Chappelikehrweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Eichackerweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Eichholzweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Fachenmoosweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Heilbronnerstrasse",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Janzenhuseggen",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lättgrubenweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Michelweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Muntersweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Oberhofstrasse",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Panoramaweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Reservoirweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Resuweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Segetzstrasse",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Stierenmattweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Waldrandweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Widderweg",
+   "parent": "Bucheggberg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Allmetweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chappeliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dählengrabenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garnbuchiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guggershofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herrenwäldliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochgrabenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlauchgrabenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwobsbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tscheppachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unter Einschlägliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbrönntenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wasserlochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widiacher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ziegelriedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

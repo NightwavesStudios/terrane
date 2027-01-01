@@ -1,0 +1,251 @@
+{
+ "regionId": "ch-district-einsiedeln",
+ "region": "Einsiedeln",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.06741,
+  8.68783,
+  47.1818,
+  8.89085
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 24 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-einsiedeln-einsiedeln",
+   "slug": "ch-district-einsiedeln-einsiedeln",
+   "name": "Einsiedeln",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-einsiedeln-grosser-runs-strasse",
+   "slug": "grosser-runs-strasse",
+   "name": "Grosser Runs-Strasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Einsiedeln",
+   "parentAreaId": "ch-district-einsiedeln-einsiedeln",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 4.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Einsiedeln, MTB scale 0, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-einsiedeln-sihltalhutte",
+   "slug": "sihltalhutte",
+   "name": "Sihltalhütte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Einsiedeln",
+   "parentAreaId": "ch-district-einsiedeln-einsiedeln",
+   "routes": [
+    "Iron Bike Rennstrecke lang",
+    "Iron Bike Rennstrecke mittel"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Einsiedeln, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chuen",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Holzhofstrasse",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Luegetenstrasse",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Ofenrohr",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Riedbodenweg",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "St. Benediktweg",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Stegweg",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Äussere Altmatt",
+   "parent": "Einsiedeln",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bibersteg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brentenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chlösterli-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chlösterliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chnüweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Etzelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischbach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flüehstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friesisschwand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friherrenberg-Wäni -Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gruebweidstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hartmannsegg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katzenstrickstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedbödelistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schanzen-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schrähwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sennenried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sennrütiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stationenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triesstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vogelherdweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weisstannenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

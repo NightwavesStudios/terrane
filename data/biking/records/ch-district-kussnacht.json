@@ -1,0 +1,55 @@
+{
+ "regionId": "ch-district-kussnacht",
+ "region": "Küssnacht",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.05236,
+  8.39501,
+  47.11775,
+  8.49356
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Burg",
+   "parent": "Küssnacht",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Staffelhöheweg",
+   "parent": "Küssnacht",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Vitaparcours",
+   "parent": "Küssnacht",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Seebodenalp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staffelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tönihof",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

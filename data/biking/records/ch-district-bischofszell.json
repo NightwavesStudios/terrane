@@ -1,0 +1,77 @@
+{
+ "regionId": "ch-district-bischofszell",
+ "region": "Bischofszell",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.47574,
+  9.1503,
+  47.57795,
+  9.3427
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alleeweg",
+   "parent": "Bischofszell",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Hagenwilerweg",
+   "parent": "Bischofszell",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Holzbifangweg",
+   "parent": "Bischofszell",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Schmittenstrasse",
+   "parent": "Bischofszell",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Thurdammweg",
+   "parent": "Bischofszell",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Tobelholz",
+   "parent": "Bischofszell",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Heubergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Käsereistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattenhofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Ghöggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

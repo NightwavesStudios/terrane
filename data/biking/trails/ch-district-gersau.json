@@ -1,0 +1,95 @@
+{
+ "regionId": "ch-district-gersau",
+ "region": "Gersau",
+ "country": "Switzerland",
+ "trails": [
+  {
+   "id": "ch-district-gersau-scheideggstrasse",
+   "slug": "scheideggstrasse",
+   "name": "Scheideggstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gersau",
+   "parentAreaId": "ch-district-gersau-gersau",
+   "routes": [
+    "Rigi Bike Tour"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Gersau, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm",
+   "regionId": "ch-district-gersau",
+   "region": "Gersau",
+   "country": "Switzerland",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 8.50206,
+    "lat": 47.0274
+   },
+   "geometryFile": "ch-district-gersau.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "ch-district-gersau-gersau",
+   "slug": "ch-district-gersau-gersau",
+   "name": "Gersau",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "ch-district-gersau",
+   "region": "Gersau",
+   "country": "Switzerland"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Bergstrasse",
+   "region": "Gersau",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

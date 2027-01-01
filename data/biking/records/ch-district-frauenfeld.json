@@ -1,0 +1,547 @@
+{
+ "regionId": "ch-district-frauenfeld",
+ "region": "Frauenfeld",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.4637,
+  8.74182,
+  47.62546,
+  9.021
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 33 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-frauenfeld-frauenfeld",
+   "slug": "ch-district-frauenfeld-frauenfeld",
+   "name": "Frauenfeld",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-frauenfeld-grellstrasse",
+   "slug": "grellstrasse",
+   "name": "Grellstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Frauenfeld",
+   "parentAreaId": "ch-district-frauenfeld-frauenfeld",
+   "routes": [
+    "Biketrail Elgg"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Frauenfeld, MTB scale 0, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-frauenfeld-kyburgerfussweg",
+   "slug": "kyburgerfussweg",
+   "name": "Kyburgerfussweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Frauenfeld",
+   "parentAreaId": "ch-district-frauenfeld-frauenfeld",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Frauenfeld, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-frauenfeld-schauenbergstrasse",
+   "slug": "schauenbergstrasse",
+   "name": "Schauenbergstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Frauenfeld",
+   "parentAreaId": "ch-district-frauenfeld-frauenfeld",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Frauenfeld, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte Heurütistrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Arbergstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Asperfeldstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Aumühlweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bachweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Bettliweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 1",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 2",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 3",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Breitenweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Brügglerweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Buebenweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Buechweidweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Büelstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chilchackerweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Eschikofer Brücke",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Feldisteg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Florenzelgweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Fohrenbergstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Gleisweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Gotzenwilerstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Grundstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Heidenbüelstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Im Weidli",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Interniertenstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Krebsbachweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Möserenweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Neubruggweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Rütsteinstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Olpisweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Quellenstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Scheideggweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schülerweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenhalde",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Speicherstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Stockemerbergweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sulackerstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Rütisteinstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Waldeggstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Waldeggweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Waldhüttenstrasse",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Weierwis",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Wissrain",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Wüesti",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Zugwisenweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Züniker Kirchweg",
+   "parent": "Frauenfeld",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Abseggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auligstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bernhard-Greuter-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chalberweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dickbucher Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Etzbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eulachstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galoppweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Sal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Katzensteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lucketenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meisenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moorwiler-Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mülihaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nachtweid-Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Bodenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Ohrbühlstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberloostrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumisbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheunbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schützenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tristelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Reutlingerfussweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiedackerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

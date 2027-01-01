@@ -1,0 +1,213 @@
+{
+ "regionId": "ch-district-bellinzona",
+ "region": "Bellinzona",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.10697,
+  8.91611,
+  46.2891,
+  9.15837
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-bellinzona-bellinzona",
+   "slug": "ch-district-bellinzona-bellinzona",
+   "name": "Bellinzona",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-bellinzona-xc-murecc",
+   "slug": "xc-murecc",
+   "name": "XC Murecc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Bellinzona",
+   "parentAreaId": "ch-district-bellinzona-bellinzona",
+   "routes": [
+    "Isone Bike"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Bellinzona, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Campitt",
+   "parent": "Bellinzona",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Caraa de Les",
+   "parent": "Bellinzona",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Piana de Val",
+   "parent": "Bellinzona",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Scima al Mott",
+   "parent": "Bellinzona",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentee de Val",
+   "parent": "Bellinzona",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Strada delle Vigere",
+   "parent": "Bellinzona",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Via Chicherio",
+   "parent": "Bellinzona",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Via Convento",
+   "parent": "Bellinzona",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Via Gaggiole",
+   "parent": "Bellinzona",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Via Golena",
+   "parent": "Bellinzona",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Via Ripari Tondi",
+   "parent": "Bellinzona",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Via Roggia dei Mulini",
+   "parent": "Bellinzona",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via alle Gerre",
+   "parent": "Bellinzona",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Vicolo Nuovo",
+   "parent": "Bellinzona",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "A Revüira",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bassa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Golena fiume Ticino",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentee Lucc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiero Giovo - Sommafiume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentée par i Munt d'Arágn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strada della Pobbia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bassa di Dentro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mondascia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via della Valeggia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ai Mürècc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "trail paudo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

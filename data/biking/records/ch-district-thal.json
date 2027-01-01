@@ -1,0 +1,315 @@
+{
+ "regionId": "ch-district-thal",
+ "region": "Thal",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.24789,
+  7.41977,
+  47.37664,
+  7.78966
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 26 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-thal-thal",
+   "slug": "ch-district-thal-thal",
+   "name": "Thal",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-thal-heuweg",
+   "slug": "heuweg",
+   "name": "Heuweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Thal",
+   "parentAreaId": "ch-district-thal-thal",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Thal, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bahnweg",
+   "parent": "Thal",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Begliweg",
+   "parent": "Thal",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bergmattweg",
+   "parent": "Thal",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Buchsweg",
+   "parent": "Thal",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bürgerhausweg",
+   "parent": "Thal",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Bergerie",
+   "parent": "Thal",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chicken Cici Way",
+   "parent": "Thal",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Dünnerngätterliweg",
+   "parent": "Thal",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Erlenweg im Staatswald",
+   "parent": "Thal",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Flueweg",
+   "parent": "Thal",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Flüebrunnenweg",
+   "parent": "Thal",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hardchrüzliweg",
+   "parent": "Thal",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Heinecken Avenue",
+   "parent": "Thal",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Herrenmattweg",
+   "parent": "Thal",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Langenthalerweg",
+   "parent": "Thal",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Montagne du Droit",
+   "parent": "Thal",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Planetenweg",
+   "parent": "Thal",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Quellenweg",
+   "parent": "Thal",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Schloss-Strasse",
+   "parent": "Thal",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Schützenhausweg",
+   "parent": "Thal",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sternenweg",
+   "parent": "Thal",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Weitweidweg",
+   "parent": "Thal",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Passwangstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Bremgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Hollenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechbannweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cici Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dachslöcherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Delirium",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail Weissenstein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gschliff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoggenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Husbrunnen-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Chère Bien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Tchaitelat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mastenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Schlittliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuweg Staatswald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringweg Wald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roggenweg Berg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siegristweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Simsalabim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Hardweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wendelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

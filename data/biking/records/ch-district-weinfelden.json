@@ -1,0 +1,73 @@
+{
+ "regionId": "ch-district-weinfelden",
+ "region": "Weinfelden",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.50865,
+  9.0018,
+  47.62659,
+  9.24887
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Eschikofer Brücke",
+   "parent": "Weinfelden",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Feldstrasse",
+   "parent": "Weinfelden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Bühlstrasse",
+   "parent": "Weinfelden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Vorbrücke",
+   "parent": "Weinfelden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesenpfad",
+   "parent": "Weinfelden",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Zollbrücke",
+   "parent": "Weinfelden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Buechenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flugplatzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heubergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
