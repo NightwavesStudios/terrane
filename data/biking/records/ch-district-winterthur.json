@@ -1,0 +1,1393 @@
+{
+ "regionId": "ch-district-winterthur",
+ "region": "Winterthur",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.40638,
+  8.60722,
+  47.59671,
+  8.93431
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 106 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-winterthur-winterthur",
+   "slug": "ch-district-winterthur-winterthur",
+   "name": "Winterthur",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-winterthur-brandholzweg",
+   "slug": "brandholzweg",
+   "name": "Brandholzweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Winterthur",
+   "parentAreaId": "ch-district-winterthur-winterthur",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Winterthur, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-winterthur-gratweg",
+   "slug": "gratweg",
+   "name": "Gratweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Winterthur",
+   "parentAreaId": "ch-district-winterthur-winterthur",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "pebblestone",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Winterthur, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-winterthur-reitweg",
+   "slug": "reitweg",
+   "name": "Reitweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Winterthur",
+   "parentAreaId": "ch-district-winterthur-winterthur",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Winterthur, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allmendstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Alpenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Heurütistrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Schwändistrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Arbergstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Arkadenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Aspacherstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Asperfeldstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Aufwiesenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Aumühlweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtelweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Bachwies",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnfussweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Baltenswilerstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Baltenswilerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bergstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bettliweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bietenholzer Gässli",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 1",
+   "parent": "Winterthur",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 2",
+   "parent": "Winterthur",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 3",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Birkenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Breiteholzweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Breitholzweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Breitächer-Strasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Bruni-Brücke Reitplatz",
+   "parent": "Winterthur",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Brügglerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Brüggliweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Brüttemer Fussweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Buebenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Buechweidweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Burgwiesweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Burkhard-Weg",
+   "parent": "Winterthur",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Büechliweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Büelstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chilchackerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chilenstapfeten",
+   "parent": "Winterthur",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Chilerain",
+   "parent": "Winterthur",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chileweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chriesbachweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chuppenacherweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Claisstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dorfstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Effretikonstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Erggelweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Feldisteg",
+   "parent": "Winterthur",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Florenzelgweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Fohrenbergstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Furthstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Fussweg Solenbach",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Fussweg-Rostel",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Gleisweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Gotzenwilerstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Grundstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Gsangweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hahrütiweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Harzighöllstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Harzighöllweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Haselbach",
+   "parent": "Winterthur",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Heidenbüelstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Herrenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Herrgottsbühlweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Holziberg",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Holzibergweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Huebweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hörnligrabenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Im Schmittenacher",
+   "parent": "Winterthur",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Im Stutz",
+   "parent": "Winterthur",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Im Weidli",
+   "parent": "Winterthur",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Im Wygarte",
+   "parent": "Winterthur",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Interniertenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Isenbergstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Kemletertobelstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kemptweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Kleinikerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kratzgasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Krebsbachweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Langenacherweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Langriemenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lindstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Möserenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlebachweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Mülitobelstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Neftenbacherstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Neugutweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Rütsteinstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Obstgartenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Olpisweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Pfarrweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Pflanzschulstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Pflanzschulweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Quellenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rennweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Reservoirweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ringstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Römerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Sagirain",
+   "parent": "Winterthur",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Scheideggweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schlosstalweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Schürhofstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Seilerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Sidewegli",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenhalde",
+   "parent": "Winterthur",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Speicherstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Sportzplatzweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Stapfackerweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Stapfenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Stockemerbergweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Stockrütiweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Sulackerstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Terrassenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Thurhölzliweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Tobelsteigweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trittliweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Tugbrüggli",
+   "parent": "Winterthur",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tugbrügglifussweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Turmfussweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Tätschfelsweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Unterbächiweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Rütisteinstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Steglistrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Up-Hill",
+   "parent": "Winterthur",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Vorbuchenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Vordere Hohlgasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Vordergubelweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Waldeggstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Waldeggweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Waldhüttenstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Wallisellerwegli",
+   "parent": "Winterthur",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Weierwis",
+   "parent": "Winterthur",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Weiherstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesentalweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wingertstrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Wissrain",
+   "parent": "Winterthur",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Zelglistrasse",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Zelgliweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Ziegelhütte",
+   "parent": "Winterthur",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Zugwisenweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Züniker Kirchweg",
+   "parent": "Winterthur",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Abseggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auligstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bahnweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baltenswilstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bernhard-Greuter-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Biketrail Elgg - Abschnitt Guegenhard 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Biketrail Weidtobel Kyburg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brotkorbweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruderhausfussweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brünneliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchacherstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bächlerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chalberweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chretzerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dickbucher Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Etzbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eulachstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frohbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchslöcherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furtbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fussweg Wisental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Galoppweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grellstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grünauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Handgassweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterbuchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hintere Krebsbachstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Husmattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hüenerrainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Gruebental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Sal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Katzensteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kemletenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kindhauserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kyburgerfussweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leimeneggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leisackerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lucketenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattenbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meisenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Multbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mülihaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neumüliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niesenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nürensdorferstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Bodenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Langenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Meserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Ohrbühlstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Steglistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberloostrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pöschenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rebweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rietlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roggenrainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumisbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Röhrlitrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rötelhaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schaffhauserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schauenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schauenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheunbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwarzengass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwesternweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schützenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schützenwiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seemerrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tagelswangerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talbachstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talstrasse Mitte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talstrasse Oben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Bad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Good",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Ugly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobelacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tristelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trubenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turmweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tössvorlandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tüfitalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Bannhaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Langenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Meserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Freihaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Reutlingerfussweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderrüti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wangenerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weisslingerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiedackerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

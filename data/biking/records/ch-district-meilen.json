@@ -1,0 +1,1355 @@
+{
+ "regionId": "ch-district-meilen",
+ "region": "Meilen",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.2159,
+  8.55518,
+  47.35926,
+  8.80999
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 92 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-meilen-meilen",
+   "slug": "ch-district-meilen-meilen",
+   "name": "Meilen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-meilen-mulitobelweg",
+   "slug": "mulitobelweg",
+   "name": "Mülitobelweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meilen",
+   "parentAreaId": "ch-district-meilen-meilen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meilen, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-meilen-rebweg",
+   "slug": "rebweg",
+   "name": "Rebweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meilen",
+   "parentAreaId": "ch-district-meilen-meilen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meilen, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-meilen-talstrasse",
+   "slug": "talstrasse",
+   "name": "Talstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Meilen",
+   "parentAreaId": "ch-district-meilen-meilen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Meilen, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aeschholzstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Bergstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Forchstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Riedikerstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Herrenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Anesliweg",
+   "parent": "Meilen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Ankenrietweg",
+   "parent": "Meilen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Arkadenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Aschbach",
+   "parent": "Meilen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtobelweg",
+   "parent": "Meilen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Badholzweg",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Badiweg",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnweg",
+   "parent": "Meilen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Balmacherweg",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bergacherstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bergacherweg",
+   "parent": "Meilen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bermelweg",
+   "parent": "Meilen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Berufsschulweg",
+   "parent": "Meilen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Biberhaldenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Birkenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Blümlisalpweg",
+   "parent": "Meilen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Brauiweg",
+   "parent": "Meilen",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Breitiweg",
+   "parent": "Meilen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Bruederhalweg",
+   "parent": "Meilen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Brändli-Weg",
+   "parent": "Meilen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Buchholzstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bölweg",
+   "parent": "Meilen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Cher",
+   "parent": "Meilen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chleiweidliweg",
+   "parent": "Meilen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chrottenbüelweg",
+   "parent": "Meilen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Dachslerenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Dreilindenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Eggacher",
+   "parent": "Meilen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Eggbüelweg",
+   "parent": "Meilen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eicheracherweg",
+   "parent": "Meilen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eichhaldenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eichstockstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Einsiedlerweg",
+   "parent": "Meilen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Emil-Gehri-Weg",
+   "parent": "Meilen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Erich-Schärer-Weg",
+   "parent": "Meilen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Fabrikweg",
+   "parent": "Meilen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Fangenbachweg",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Fangenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Farnerweg",
+   "parent": "Meilen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Feldgüetliweg",
+   "parent": "Meilen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Felseneggstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Forchbüelweg",
+   "parent": "Meilen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Forchstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Friedhofweg",
+   "parent": "Meilen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Furrgasse",
+   "parent": "Meilen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Glarnerwiesweg",
+   "parent": "Meilen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Gmeinwerchweg",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Gründlenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Gschwaderweg",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Gubelgässli",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Guglenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Gumelenstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Halunggetöbeliweg",
+   "parent": "Meilen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Haneggweg",
+   "parent": "Meilen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Hartgrundweg",
+   "parent": "Meilen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Haselstudenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Heerenzilweg",
+   "parent": "Meilen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Heidweg",
+   "parent": "Meilen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Helen-Dahm-Weg",
+   "parent": "Meilen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hermann-Ochsner-Weg",
+   "parent": "Meilen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Hernerholzgasse",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hintere Etzelstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hintere Runsstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Hinterer Trimuelenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hohfurenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Holzgasse",
+   "parent": "Meilen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Häulibodenstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ifangweg",
+   "parent": "Meilen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Im Haberacker",
+   "parent": "Meilen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "In der Grünau",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Jungholzweg",
+   "parent": "Meilen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchweg",
+   "parent": "Meilen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Knabenhansweg",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Korporationsweg",
+   "parent": "Meilen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kratzstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lindenhofstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Länzweg",
+   "parent": "Meilen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Morgentalweg",
+   "parent": "Meilen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mühleholzstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlehölzlistrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Mühletalweg",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mülacherweg",
+   "parent": "Meilen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Naturerlebispfad",
+   "parent": "Meilen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Neubühlweg",
+   "parent": "Meilen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Neuforststrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Neuhofweg",
+   "parent": "Meilen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Oberdorfstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Rotestäi-Wääg",
+   "parent": "Meilen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Oberhofweg",
+   "parent": "Meilen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Oberredlikonerstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Oedischwendweg",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Oedischwändweg",
+   "parent": "Meilen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Pfahlbautenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pfisterberg",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Poststrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Postweg",
+   "parent": "Meilen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Pulverhüsliweg",
+   "parent": "Meilen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Quellenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Riesbächlerweg",
+   "parent": "Meilen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ruebsteinstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rumenseeweg",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rällikerfussweg",
+   "parent": "Meilen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Räspweg",
+   "parent": "Meilen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Sackholzweg",
+   "parent": "Meilen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Schmidgass",
+   "parent": "Meilen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Schmidweg",
+   "parent": "Meilen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schul-Weg",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schulweg",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Schweikhofweg",
+   "parent": "Meilen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Schwerzistrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schöneggweg",
+   "parent": "Meilen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Seidenhausweg",
+   "parent": "Meilen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Sennhusrainweg",
+   "parent": "Meilen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenwiesweg",
+   "parent": "Meilen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Springhaldenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Steinacherstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Steinacherweg",
+   "parent": "Meilen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Steinerweg",
+   "parent": "Meilen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Stigelenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Stollenweg",
+   "parent": "Meilen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Stollenwisweg",
+   "parent": "Meilen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Strandbadstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Stöckentobelweg",
+   "parent": "Meilen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Sunnewisweg",
+   "parent": "Meilen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Talweg",
+   "parent": "Meilen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Tannistrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Tobel-Wääg",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Trichtenhausenfussweg",
+   "parent": "Meilen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Vogteiweg",
+   "parent": "Meilen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Walkestrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Wasersteig",
+   "parent": "Meilen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Weiherweg",
+   "parent": "Meilen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Weinhaldenstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesengrundstrasse",
+   "parent": "Meilen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wädenswilerweg",
+   "parent": "Meilen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Zelggasse",
+   "parent": "Meilen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Reservoir",
+   "parent": "Meilen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Alauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Landstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auslikerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berglenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergwiseweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bickelrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodenholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunisbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenholzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchhaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäpurstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chapfholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chilchrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chlemmeribodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorfbachtobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ebnetstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggbüelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eierbüelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emmetweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischbaumgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flarzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gerstenchrützweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gottsacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harnischbaumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haselweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hauflandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heggentobelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hintere Altenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterer Hornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohlgass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hotwielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hüttenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Gräbel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Unteren Halden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knonauerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochrainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lorenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Märzenacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberstmattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obsirainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ofenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peterwassbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pfadiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rifrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risibodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotestäiwääg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sackweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schaubigerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schluchtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schuepisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sennhofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sihlwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinkrattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinmattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sternenhaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stuckiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stöckenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnengartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tambelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannsbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torlenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trachterholzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vordere Altenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Hornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Sennwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Trimuelenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldgatter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wehrenbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weinhaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widen-Stocken-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wisspeterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Chaltenstein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Änglismattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 9879,
-  "done": 9460,
+  "done": 9490,
   "failed": 0,
-  "queued": 419,
-  "trails": 145920,
+  "queued": 389,
+  "trails": 146022,
   "official": 10164,
-  "mapOnly": 135756,
-  "withheld": 425270,
-  "areas": 3710,
-  "empty": 6479
+  "mapOnly": 135858,
+  "withheld": 434847,
+  "areas": 3735,
+  "empty": 6484
  },
  "queued": [
-  {
-   "id": "ch-district-hinwil",
-   "region": "Hinwil",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-horgen",
-   "region": "Horgen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-meilen",
-   "region": "Meilen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-pfaffikon",
-   "region": "Pfäffikon",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-uster",
-   "region": "Uster",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-winterthur",
-   "region": "Winterthur",
-   "country": "Switzerland"
-  },
-  {
-   "id": "be-arrondissement-alost",
-   "region": "Alost",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-anvers",
-   "region": "Anvers",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-arlon",
-   "region": "Arlon",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-ath",
-   "region": "Ath",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-audenarde",
-   "region": "Audenarde",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-bastogne",
-   "region": "Bastogne",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-bruges",
-   "region": "Bruges",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-charleroi",
-   "region": "Charleroi",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-courtrai",
-   "region": "Courtrai",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-dinant",
-   "region": "Dinant",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-dixmude",
-   "region": "Dixmude",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-eeklo",
-   "region": "Eeklo",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-furnes",
-   "region": "Furnes",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-gand",
-   "region": "Gand",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-hal-vilvorde",
-   "region": "Hal-Vilvorde",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-hasselt",
-   "region": "Hasselt",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-huy",
-   "region": "Huy",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-louvain",
-   "region": "Louvain",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-maaseik",
-   "region": "Maaseik",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-malines",
-   "region": "Malines",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-marche-en-famenne",
-   "region": "Marche-en-Famenne",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-mons",
-   "region": "Mons",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-mouscron",
-   "region": "Mouscron",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-neufchateau",
-   "region": "Neufchâteau, Namur",
-   "country": "Belgium"
-  },
   {
    "id": "be-arrondissement-ostende",
    "region": "Ostende",
@@ -11845,6 +11695,582 @@
    "note": "Belgium was already checked for the parent country record `belgium` (source `be-sport-vlaanderen-wallonie-mtb`: Sport Vlaanderen offers MTB GPX per route on its route finder without a stated open licence or bulk dataset, and Wallonia's open RAVeL layer covers general cycle routes without VTT designation); these provinces were checked again for this batch: no official open-licensed MTB route-line feed was found; the Flemish Toeristisch recreatief fietsnetwerk WFS (CC0) is a recreational road and cycle-node network, not mountain-bike trails; the Wallonia RAVeL and Véloroutes GeoPackage (CC BY 4.0) covers road, greenway and long-distance cycle routes, not mountain-bike trails; data.gov.be and geo.be hold reference and road data with no MTB route-layer feed; community GPX on Trailforks, Komoot and Wikiloc is not official; HDX layers are OSM roads only; the parent `belgium` record holds its 3,295 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. Map fallback: 22 mapped trails stay map-only."
   },
   {
+   "id": "be-arrondissement-alost",
+   "region": "Alost",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.72752,
+    3.74681,
+    50.99485,
+    4.16394
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 637,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-anvers",
+   "region": "Anvers",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    51.07148,
+    4.21651,
+    51.48233,
+    4.77663
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 401,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-arlon",
+   "region": "Arlon",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.53881,
+    5.67696,
+    49.85777,
+    5.91069
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 23,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-ath",
+   "region": "Ath",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.44229,
+    3.48742,
+    50.78186,
+    3.91342
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 133,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-audenarde",
+   "region": "Audenarde",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.72096,
+    3.45158,
+    50.95322,
+    3.88228
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 360,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-bastogne",
+   "region": "Bastogne",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.81956,
+    5.41463,
+    50.34841,
+    6.0345
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 54,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-bruges",
+   "region": "Bruges",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    51.0135,
+    3.03986,
+    51.36862,
+    3.41092
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 167,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-charleroi",
+   "region": "Charleroi",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.3146,
+    4.18634,
+    50.60162,
+    4.61708
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 145,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-courtrai",
+   "region": "Courtrai",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.70949,
+    3.08046,
+    50.91138,
+    3.52367
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 213,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-dinant",
+   "region": "Dinant",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.78545,
+    4.72637,
+    50.41729,
+    5.40259
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 184,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-dixmude",
+   "region": "Dixmude",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.90382,
+    2.69656,
+    51.13361,
+    3.07007
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 58,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-eeklo",
+   "region": "Eeklo",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    51.14683,
+    3.36042,
+    51.30606,
+    3.85621
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 65,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-furnes",
+   "region": "Furnes",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.90669,
+    2.54543,
+    51.16159,
+    2.82491
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 21,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-gand",
+   "region": "Gand",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.89476,
+    3.33129,
+    51.22541,
+    3.99849
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 779,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-hal-vilvorde",
+   "region": "Hal-Vilvorde",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.68753,
+    3.88926,
+    51.04318,
+    4.61884
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 1771,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-hasselt",
+   "region": "Hasselt",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.69548,
+    4.9803,
+    51.14718,
+    5.6431
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 507,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-huy",
+   "region": "Huy",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.36494,
+    5.02748,
+    50.63716,
+    5.70944
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 280,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-louvain",
+   "region": "Louvain",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.70335,
+    4.44763,
+    51.0499,
+    5.18808
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 17 mapped trails stay map-only.",
+   "source": null,
+   "trails": 17,
+   "official": 0,
+   "mapOnly": 17,
+   "withheld": 1474,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 17 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-maaseik",
+   "region": "Maaseik",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.99605,
+    5.2145,
+    51.30023,
+    5.85569
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 192,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-malines",
+   "region": "Malines",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.9902,
+    4.17227,
+    51.1811,
+    4.81814
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 326,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-marche-en-famenne",
+   "region": "Marche-en-Famenne",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.04758,
+    5.20648,
+    50.4306,
+    5.74813
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 76,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-mons",
+   "region": "Mons",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.30323,
+    3.65536,
+    50.61719,
+    4.08492
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 97,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-mouscron",
+   "region": "Mouscron",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.6924,
+    2.84215,
+    50.81078,
+    3.32904
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 97,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-neufchateau",
+   "region": "Neufchâteau, Namur",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.7093,
+    4.96839,
+    50.1231,
+    5.70535
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 72,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "be-brussels",
    "region": "Brussels",
    "country": "Belgium",
@@ -20944,6 +21370,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-hinwil",
+   "region": "Hinwil",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.24834,
+    8.72881,
+    47.3807,
+    8.98602
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 150,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-hochdorf",
    "region": "Hochdorf",
    "country": "Switzerland",
@@ -20989,6 +21439,30 @@
    "withheld": 34,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Schwyz (4 trails, map-only); Solothurn (1 trails, map-only); Thurgau (5 trails, map-only); Ticino (2 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-horgen",
+   "region": "Horgen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.16357,
+    8.50501,
+    47.3447,
+    8.74059
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 241,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -21832,6 +22306,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-meilen",
+   "region": "Meilen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.2159,
+    8.55518,
+    47.35926,
+    8.80999
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 235,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-mendrisio",
    "region": "Mendrisio",
    "country": "Switzerland",
@@ -22213,6 +22711,30 @@
    "withheld": 52,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-pfaffikon",
+   "region": "Pfäffikon",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.34217,
+    8.65728,
+    47.47371,
+    8.94467
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 213,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -22984,6 +23506,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-uster",
+   "region": "Uster",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.27934,
+    8.58609,
+    47.4366,
+    8.76183
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "source": null,
+   "trails": 12,
+   "official": 0,
+   "mapOnly": 12,
+   "withheld": 361,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-val-de-ruz",
    "region": "Val-de-Ruz",
    "country": "Switzerland",
@@ -23269,6 +23815,30 @@
    "withheld": 16,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Graubünden (13 trails, map-only); Jura (3 trails, map-only); Luzern (? trails, map-only); Neuchâtel (1 trails, map-only); St. Gallen (? trails, map-only); Schaffhausen (8 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-winterthur",
+   "region": "Winterthur",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.40638,
+    8.60722,
+    47.59671,
+    8.93431
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 245,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {

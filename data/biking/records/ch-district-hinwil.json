@@ -1,0 +1,840 @@
+{
+ "regionId": "ch-district-hinwil",
+ "region": "Hinwil",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.24834,
+  8.72881,
+  47.3807,
+  8.98602
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 79 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-hinwil-hinwil",
+   "slug": "ch-district-hinwil-hinwil",
+   "name": "Hinwil",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-hinwil-fischbaumgartenweg",
+   "slug": "fischbaumgartenweg",
+   "name": "Fischbaumgartenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hinwil",
+   "parentAreaId": "ch-district-hinwil-hinwil",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Hinwil, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-hinwil-weinhaldenweg",
+   "slug": "weinhaldenweg",
+   "name": "Weinhaldenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hinwil",
+   "parentAreaId": "ch-district-hinwil-hinwil",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hinwil, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte Längistrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ankenrietweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Arkadenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtobelweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Balmacherweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bikepark Pfäffikon Flowtrail",
+   "parent": "Hinwil",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bikepark Pfäffikon Jumpline",
+   "parent": "Hinwil",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bikepark Pfäffikon Techline",
+   "parent": "Hinwil",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Binzholzweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Brunisbergstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Brändli-Weg",
+   "parent": "Hinwil",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Buestockweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Cher",
+   "parent": "Hinwil",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Cholenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Cholrütiweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dreiländersteinweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Eggacher",
+   "parent": "Hinwil",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Emil-Gehri-Weg",
+   "parent": "Hinwil",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fabrikweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Farnerstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Farnerweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Freudenbergweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Gfäderweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Gmeindrütistrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Gründlenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Haltberg",
+   "parent": "Hinwil",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hasenstrickweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Heidweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Hinterer Trimuelenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Huebweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "In der Grünau",
+   "parent": "Hinwil",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Krattenallee",
+   "parent": "Hinwil",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Kratzstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lediweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Lochrainweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mettlenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Morgentalweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mühleholzstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Neuhofweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Nordholz-Trail",
+   "parent": "Hinwil",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Ober Gmeindweidweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Langfurri",
+   "parent": "Hinwil",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Oberredlikonerstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pfahlbautenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pfisterberg",
+   "parent": "Hinwil",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Poststrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pulverhüsliweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Risibodenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rothbündtweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rütistrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Schmidweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schwendibuckweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sennenbergstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Steinackerweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Stigelenweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Strandbadstrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Stutzgasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Stutzholzweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sunnehaldeweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Talweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Tannistrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Tössstockweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Unterbachweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Schweipelweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Waldgässli",
+   "parent": "Hinwil",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Walkestrasse",
+   "parent": "Hinwil",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Weierwiesweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Wissenbach",
+   "parent": "Hinwil",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Wissenbachweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Wässeriweg",
+   "parent": "Hinwil",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Reservoir",
+   "parent": "Hinwil",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Alauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Auslikerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachtelhörnliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Batzbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodenholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitenrietweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäpurstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dägelsbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eierbüelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ergetenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ettenbohlstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flarzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghöchstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghöchweidstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ghöchweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gottsacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossweierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grosswiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guyer-Zeller-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hardweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haselweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heggentobelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hintere Altenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hintere Hörnlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterer Hornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hochrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohlgass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hundschilenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hörnlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hüttenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Josenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loorentobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lättenholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nasen-Obereggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obsirainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ornhaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rifrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüeggshuserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüssel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütiholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sagenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schuepisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwabenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwämmistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siliseggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stampfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoffel-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoffelebni-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoffelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stutzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnengartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sägelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannenboden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannsbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterbachtelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Höchopfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vordere Altenbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Hornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Sennwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderer Trimuelenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Väsperrous-Tössstockhütte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wisspeterweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Witzbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Änglismattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

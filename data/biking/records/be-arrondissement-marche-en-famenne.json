@@ -1,0 +1,466 @@
+{
+ "regionId": "be-arrondissement-marche-en-famenne",
+ "region": "Marche-en-Famenne",
+ "country": "Belgium",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.04758,
+  5.20648,
+  50.4306,
+  5.74813
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 49 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "be-arrondissement-marche-en-famenne-marche-en-famenne",
+   "slug": "be-arrondissement-marche-en-famenne-marche-en-famenne",
+   "name": "Marche-en-Famenne",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "be-arrondissement-marche-en-famenne-chemin-de-la-corteille",
+   "slug": "chemin-de-la-corteille",
+   "name": "Chemin de la Corteille",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marche-en-Famenne",
+   "parentAreaId": "be-arrondissement-marche-en-famenne-marche-en-famenne",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0",
+     "1",
+     "3"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Marche-en-Famenne, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "be-arrondissement-marche-en-famenne-ravel-l126",
+   "slug": "ravel-l126",
+   "name": "RAVeL L126",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Marche-en-Famenne",
+   "parentAreaId": "be-arrondissement-marche-en-famenne-marche-en-famenne",
+   "routes": [
+    "Sentiers d'Art"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Marche-en-Famenne, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bardonwez",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Maladrée",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Cortis",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Meunier",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Clos du Houilleur",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Grande Enneille",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Himbe",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse du réservoir",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "La Hestroulle",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Porcheresse/Chemin n° 13 [VP]",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Pré Cawiai",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Champêtre",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Devant le Bois",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Fagne de Boca",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Ry de Blaire",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Vallée",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Champs d'Héblon",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Quatre Vents",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Trois Sapins",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Château",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Pré Pagnare",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Moulin",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Scy/Chemin n° 15",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Scy/Chemin n° 16 [VP]",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Sébastopol",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Tier dè Rinze",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Voie de Forte Terre",
+   "parent": "Marche-en-Famenne",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Champoutre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Haudrenne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Hogne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Rahimont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Ourthe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Diglette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Halle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Haies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Maquisards",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Trappistes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Pafy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Siroux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vieux Pont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin n° i1 [VP]",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin n° i2 [VP]",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin privé mobilité douce et débardage Ct4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin privé ouvert mobilité douce et débardage Ct2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chevron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drêve de Waillet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grinvet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Block",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Grand Sifret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mohiville/Chemin n° 8 [VP]",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moressée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petit mur de buisson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pont-des-Gattes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RAVeL Erezée - Hotton",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Laid-Trou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du tram",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Bois-des-Sarts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue D'En Bry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Fond de Tave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Humain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Hédrée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Louve",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Marsale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Menhir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Thier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scy/Chemin n° 17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Monsieur Frans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des crêtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du cheval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tier-Saint-Antoine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallée des Fées",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieille Route de Marloie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vieille Route de Rochefort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie du tram - ligne 516 (vicinal SNCV)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin n°34",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ligne 516 (vicinal SNCV)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

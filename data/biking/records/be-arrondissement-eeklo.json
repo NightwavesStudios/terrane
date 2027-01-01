@@ -1,0 +1,422 @@
+{
+ "regionId": "be-arrondissement-eeklo",
+ "region": "Eeklo",
+ "country": "Belgium",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.14683,
+  3.36042,
+  51.30606,
+  3.85621
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 33 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "be-arrondissement-eeklo-eeklo",
+   "slug": "be-arrondissement-eeklo-eeklo",
+   "name": "Eeklo",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "be-arrondissement-eeklo-boswegel",
+   "slug": "boswegel",
+   "name": "Boswegel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eeklo",
+   "parentAreaId": "be-arrondissement-eeklo-eeklo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Eeklo, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "be-arrondissement-eeklo-meulewegel",
+   "slug": "meulewegel",
+   "name": "Meulewegel",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Eeklo",
+   "parentAreaId": "be-arrondissement-eeklo-eeklo",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Eeklo, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Botermanstraatje",
+   "parent": "Eeklo",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Burgemeester Lionel Van Dammelaan",
+   "parent": "Eeklo",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "De Coninck-Dervaesdreef",
+   "parent": "Eeklo",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "De Gastels",
+   "parent": "Eeklo",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "De Peirdebulken",
+   "parent": "Eeklo",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Dijckmeesterweg",
+   "parent": "Eeklo",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Dijkstraat",
+   "parent": "Eeklo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Graafjansdijk",
+   "parent": "Eeklo",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Groenendijk",
+   "parent": "Eeklo",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Het 'Bouwke van Ursel'",
+   "parent": "Eeklo",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hoge Avrijestraat",
+   "parent": "Eeklo",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hogevorstwegel",
+   "parent": "Eeklo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Jannekespad",
+   "parent": "Eeklo",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Lappersfort",
+   "parent": "Eeklo",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Louisepark",
+   "parent": "Eeklo",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Middenveld",
+   "parent": "Eeklo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Oosteeklowegel",
+   "parent": "Eeklo",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Oude Weg",
+   "parent": "Eeklo",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Peignagewegel",
+   "parent": "Eeklo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Pijkensakker",
+   "parent": "Eeklo",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Pilorijnstraat",
+   "parent": "Eeklo",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Prelatenpad",
+   "parent": "Eeklo",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Rijkestraat",
+   "parent": "Eeklo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Schooldreefje",
+   "parent": "Eeklo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Singelsepad",
+   "parent": "Eeklo",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Stoofstraatje",
+   "parent": "Eeklo",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Terreketel",
+   "parent": "Eeklo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Wachtebeke-Dorp",
+   "parent": "Eeklo",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wandelpad door boomgaard in begrazingsbeheer",
+   "parent": "Eeklo",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Wilgentunnel",
+   "parent": "Eeklo",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Winkelpad",
+   "parent": "Eeklo",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Zuiderbruggeweg",
+   "parent": "Eeklo",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Antwerpse Heirweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Booneveld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bouwdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandkreekdijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Draailingpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eedsche Kerkwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gouden Dries",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grote Nieuwhofdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haakdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heihoekse Kerkwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heinewegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hulseloostraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jachtdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kruiskenstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kwadenbospad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leendreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meistraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moervaartkaai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Brugseweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pannepolderstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Papenpoldersedijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Papinglodreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prins de Croÿdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rijschootstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schipstaldreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Struikheidedreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stuiver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tragelstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veertig Gemetenstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Volpensweegschekerkpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winkeldreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiskenstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zeedijk",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

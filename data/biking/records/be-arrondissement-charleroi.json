@@ -1,0 +1,857 @@
+{
+ "regionId": "be-arrondissement-charleroi",
+ "region": "Charleroi",
+ "country": "Belgium",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.3146,
+  4.18634,
+  50.60162,
+  4.61708
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 71 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "be-arrondissement-charleroi-charleroi",
+   "slug": "be-arrondissement-charleroi-charleroi",
+   "name": "Charleroi",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "be-arrondissement-charleroi-avenue-du-premier-empire",
+   "slug": "avenue-du-premier-empire",
+   "name": "Avenue du Premier Empire",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charleroi",
+   "parentAreaId": "be-arrondissement-charleroi-charleroi",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charleroi, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "be-arrondissement-charleroi-ravel",
+   "slug": "ravel",
+   "name": "RAVeL",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charleroi",
+   "parentAreaId": "be-arrondissement-charleroi-charleroi",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 4.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charleroi, difficulty not published, 4.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "be-arrondissement-charleroi-chemin-85",
+   "slug": "chemin-85",
+   "name": "chemin 85",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Charleroi",
+   "parentAreaId": "be-arrondissement-charleroi-charleroi",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Charleroi, MTB scale 3, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ancienne ligne 110",
+   "parent": "Charleroi",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ancienne ligne 113(W) SNCB",
+   "parent": "Charleroi",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Atlas des voiries vicinales de 1841 : N° 55",
+   "parent": "Charleroi",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Atlas des voiries vicinales de 1841 : N° 82",
+   "parent": "Charleroi",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue des Muguets",
+   "parent": "Charleroi",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bois du Grand Bon-Dieu",
+   "parent": "Charleroi",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Colau Pirette (anc. de Pany) (nᵒ 4)",
+   "parent": "Charleroi",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Pontaille (n°8)",
+   "parent": "Charleroi",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Escavée (n° 17)",
+   "parent": "Charleroi",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Chambre (n 12)",
+   "parent": "Charleroi",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Halage",
+   "parent": "Charleroi",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pont à Pierrots",
+   "parent": "Charleroi",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin n° 13",
+   "parent": "Charleroi",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin n° 22",
+   "parent": "Charleroi",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin n° 24",
+   "parent": "Charleroi",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin n°49bis",
+   "parent": "Charleroi",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin nᵒ 13",
+   "parent": "Charleroi",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin vicinal n°37 de Falisolle",
+   "parent": "Charleroi",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Cour de la Copenne",
+   "parent": "Charleroi",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Digue Caverne du Philosophe",
+   "parent": "Charleroi",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Grand-Place",
+   "parent": "Charleroi",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Le Ry à Froment",
+   "parent": "Charleroi",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Ligne de tramway 30",
+   "parent": "SNCV/NMVB Hainaut",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Passage de l'Éléphant Blanc",
+   "parent": "Charleroi",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Piedsente des 5 sens",
+   "parent": "Charleroi",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Piedsente du Tierne",
+   "parent": "Charleroi",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Quai des Ponts",
+   "parent": "Charleroi",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Quai du Rivage",
+   "parent": "Charleroi",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Quai du Sud",
+   "parent": "Charleroi",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "RAVeL",
+   "parent": "ncn",
+   "lengthKm": 0.9,
+   "reason": "same name as Charleroi"
+  },
+  {
+   "name": "RAVeL Ligne 141",
+   "parent": "Charleroi",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "RAVeL Sabre",
+   "parent": "Charleroi",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Bon Air",
+   "parent": "Charleroi",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Chevesne",
+   "parent": "Charleroi",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Morelmont",
+   "parent": "Charleroi",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Villers",
+   "parent": "Charleroi",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de l'S",
+   "parent": "Charleroi",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Ferme de Courriaulx",
+   "parent": "Charleroi",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Plagne",
+   "parent": "Charleroi",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de la Taille Loquet",
+   "parent": "Charleroi",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Baty",
+   "parent": "Charleroi",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Gouffre",
+   "parent": "Charleroi",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Gué Gobeau",
+   "parent": "Charleroi",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rue du Nespériat",
+   "parent": "Charleroi",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle Telly",
+   "parent": "Charleroi",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de la Chapelle",
+   "parent": "Charleroi",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle des Plats Pids",
+   "parent": "Charleroi",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle du Riau",
+   "parent": "Charleroi",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Cath&Jean",
+   "parent": "Charleroi",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Fond des Maçons",
+   "parent": "Charleroi",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Raymond Neffe",
+   "parent": "Charleroi",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Chenimont (n°152)",
+   "parent": "Charleroi",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Nautrive (n°32)",
+   "parent": "Charleroi",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de Saint-Roch (n°96)",
+   "parent": "Charleroi",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Montagne",
+   "parent": "Charleroi",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Bois d\"en Bas",
+   "parent": "Charleroi",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Bois de Bérinnes (n°139)",
+   "parent": "Charleroi",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Bon Dieu Delatte",
+   "parent": "Charleroi",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Champ Gérard (nᵒ 32)",
+   "parent": "Charleroi",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Tremblement",
+   "parent": "Charleroi",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du Try (n°151)",
+   "parent": "Charleroi",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier du champ Là-haut",
+   "parent": "Charleroi",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier n° 110",
+   "parent": "Charleroi",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier n°17",
+   "parent": "Charleroi",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier n°35",
+   "parent": "Charleroi",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier nᵒ 31",
+   "parent": "Charleroi",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier nᵒ 37 Becquet",
+   "parent": "Charleroi",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Venelle des Cloutiers",
+   "parent": "Charleroi",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "chemin 18",
+   "parent": "Charleroi",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "sentier 30",
+   "parent": "Charleroi",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "sentier 41 Au Beur",
+   "parent": "Charleroi",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "sentier 43",
+   "parent": "Charleroi",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "sentier 57 Pré de la Bruyère Coquiat",
+   "parent": "Charleroi",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "sentier 62 Ruelle à Loute",
+   "parent": "Charleroi",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Allée des Templiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne ligne 251",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancienne voie du tram",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue de la Petite Suisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Avenue des Grottes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chaussée Romaine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin 1 \"du Marais des Chiens\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin 22 de la Bruyère des Censes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Des Morts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Couriau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Fontaine-l'Évêque",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Hallage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mont Fayi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Warimez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l'Escavée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Haute Borne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Maquette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Warte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Moines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Potiers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Longfaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Plan Incliné",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Puits Saint-Louis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin n° 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin nᵒ 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chêne Maillard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drève Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drève des Quatre Chênes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fond des Rys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Mourettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne 119",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ligne 131",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piedsente Haye Geant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piedsente de Rambousseaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piedsente du Roquia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quai de Sambre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravel Sambre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Bernimont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Four à Verre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Grivegnée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Fantignies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Leernes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de Namur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de l'Espêche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de l'Écluse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Chaussée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue de la Rosière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Gottaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Laury",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue du Pont du Chemin de fer (dite de Mariemont-en-Bascoup)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruelle des Champs des Oiseaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier 46",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Stronard (n°45)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Vallée Saint-Hubert (n°103)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Larmoulin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Zone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Chouette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Duchère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier des Dix Pieds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Socquia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier n°55",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier n°57",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier n°59",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier nᵒ 137",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier nᵒ 50",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trou d'Aulne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voie Royale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin 21",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin 21 du Ry Saint-Bernard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin 86",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "chemin du Petit Marbais n°16",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

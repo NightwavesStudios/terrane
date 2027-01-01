@@ -1,0 +1,1456 @@
+{
+ "regionId": "ch-district-horgen",
+ "region": "Horgen",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.16357,
+  8.50501,
+  47.3447,
+  8.74059
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 103 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-horgen-horgen",
+   "slug": "ch-district-horgen-horgen",
+   "name": "Horgen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 6,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-horgen-allmendtrail",
+   "slug": "allmendtrail",
+   "name": "Allmendtrail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horgen",
+   "parentAreaId": "ch-district-horgen-horgen",
+   "routes": [
+    "Allmendtrail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Horgen, MTB scale 1, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-horgen-birchstrasse",
+   "slug": "birchstrasse",
+   "name": "Birchstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horgen",
+   "parentAreaId": "ch-district-horgen-horgen",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Horgen, MTB scale 0, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-horgen-hocklerstrasse",
+   "slug": "hocklerstrasse",
+   "name": "Höcklerstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horgen",
+   "parentAreaId": "ch-district-horgen-horgen",
+   "routes": [
+    "Zürich-Einsiedeln Bike"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horgen, difficulty not published, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-horgen-hohenweg",
+   "slug": "hohenweg",
+   "name": "Höhenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horgen",
+   "parentAreaId": "ch-district-horgen-horgen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horgen, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-horgen-meierholzstrasse",
+   "slug": "meierholzstrasse",
+   "name": "Meierholzstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horgen",
+   "parentAreaId": "ch-district-horgen-horgen",
+   "routes": [
+    "Zürich-Einsiedeln Bike"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horgen, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-horgen-stockenweg",
+   "slug": "stockenweg",
+   "name": "Stöckenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horgen",
+   "parentAreaId": "ch-district-horgen-horgen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horgen, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aeschholzstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Albishornstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Bergstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Erlenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Landstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Riedikerstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Altenbachstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Herrenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Kirchenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Anesliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtelenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Badholzweg",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnweg",
+   "parent": "Horgen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bellenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Bermelweg",
+   "parent": "Horgen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Biberhaldenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Bliggistrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Blümlisalpweg",
+   "parent": "Horgen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Breitiweg",
+   "parent": "Horgen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Bruederhalweg",
+   "parent": "Horgen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Brugghölzliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Buchenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Buchholzstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Burgweg",
+   "parent": "Horgen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chleiweidliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chrüzrainweg",
+   "parent": "Horgen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chuen",
+   "parent": "Horgen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Dangelweg",
+   "parent": "Horgen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Dietlimoosweg",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Dreilindenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Eggacher",
+   "parent": "Horgen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Eggbüelweg",
+   "parent": "Horgen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eicheracherweg",
+   "parent": "Horgen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eichhaldenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Eichstockstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Einsiedlerweg",
+   "parent": "Horgen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Entlisberg-/Lochenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Erich-Schärer-Weg",
+   "parent": "Horgen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Feldgüetliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Feldweidweg",
+   "parent": "Horgen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Felseneggstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Feuersalamanderweg",
+   "parent": "Horgen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Friedhofweg",
+   "parent": "Horgen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Furrgasse",
+   "parent": "Horgen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Glarner-Höhlen-Weg",
+   "parent": "Horgen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Gmeinwerchweg",
+   "parent": "Horgen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Gstalderweg",
+   "parent": "Horgen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Gumelenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Gänzilooweg",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Halunggetöbeliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Haneggweg",
+   "parent": "Horgen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Haselstudenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Heerenzilweg",
+   "parent": "Horgen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Helen-Dahm-Weg",
+   "parent": "Horgen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Hernerholzgasse",
+   "parent": "Horgen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hintere Etzelstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hintere Runsstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Hinterhagenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Holzgasse",
+   "parent": "Horgen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Höcklerbrücke",
+   "parent": "Horgen",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Höcklertrail 2/4",
+   "parent": "Horgen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Höcklertrail 4/4",
+   "parent": "Horgen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Hüttnereggweg",
+   "parent": "Horgen",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Ifangweg",
+   "parent": "Horgen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Im Lätten",
+   "parent": "Horgen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Junkerweg",
+   "parent": "Horgen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchweg",
+   "parent": "Horgen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Klebestrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Knabenhansweg",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Konrad Hitz-Weg",
+   "parent": "Horgen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Korporationsweg",
+   "parent": "Horgen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lettenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Lindenhofstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Länzweg",
+   "parent": "Horgen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Maneggweg",
+   "parent": "Horgen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Meiredebächliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Mühlehölzlistrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Mühletalweg",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Mülacherweg",
+   "parent": "Horgen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mülimattenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Mülitobelstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Müsli",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Naturerlebispfad",
+   "parent": "Horgen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Neuforststrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Oberdorfstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Chopfholzstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Rotestäi-Wääg",
+   "parent": "Horgen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Oberhofweg",
+   "parent": "Horgen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Obermüliweg",
+   "parent": "Horgen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Obstgartenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Oedischwendweg",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Oedischwändweg",
+   "parent": "Horgen",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Parkweg",
+   "parent": "Horgen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Pilgerweg",
+   "parent": "Horgen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Postweg",
+   "parent": "Horgen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Riedweg",
+   "parent": "Horgen",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rinderweidstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Roosweidweg",
+   "parent": "Horgen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Ruebsteinstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rumenseeweg",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rällikerfussweg",
+   "parent": "Horgen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Räspweg",
+   "parent": "Horgen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Sackholzweg",
+   "parent": "Horgen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Schiffli",
+   "parent": "Horgen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Schmidgass",
+   "parent": "Horgen",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Schul-Weg",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schulweg",
+   "parent": "Horgen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Schweikhofweg",
+   "parent": "Horgen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Schwerzistrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Schöneggweg",
+   "parent": "Horgen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Seidenhausweg",
+   "parent": "Horgen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Sennhusrainweg",
+   "parent": "Horgen",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sibnerweg",
+   "parent": "Horgen",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sihlhaldenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Sihlquai",
+   "parent": "Horgen",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenwiesweg",
+   "parent": "Horgen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Springhaldenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Spulenbrücke",
+   "parent": "Horgen",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Steinacherstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Steinacherweg",
+   "parent": "Horgen",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Steinerweg",
+   "parent": "Horgen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Stirnemannsteg",
+   "parent": "Horgen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stollenweg",
+   "parent": "Horgen",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Stollenwisweg",
+   "parent": "Horgen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Suenerstäg",
+   "parent": "Horgen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Tobel-Wääg",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Unter Altschloss",
+   "parent": "Horgen",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Untere Lettenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Vogteiweg",
+   "parent": "Horgen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Waldmattstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Weiherweg",
+   "parent": "Horgen",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Weinhaldenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Werdsteg",
+   "parent": "Horgen",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesengrundstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Winterhaldenstrasse",
+   "parent": "Horgen",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Wädenswilerweg",
+   "parent": "Horgen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Zelggasse",
+   "parent": "Horgen",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Reservoir",
+   "parent": "Horgen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Albishornweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bickelrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birrwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruchstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunisbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchhaldenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bähnliwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäpurstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bühlholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chapfholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chilchrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chileweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chlemmeribodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorfbachtobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ebnetstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggbüelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichhofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eichhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eidechsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Entlisbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felseneggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fischbaumgartenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friesisschwand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fritschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furtweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gerstenchrützweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gottsacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gratstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grenzwiesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossrainstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harnischbaumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Häulibodenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höcklertrail 3/4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höcklerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hüsli-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Gräbel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In der Unteren Halden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jörenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knonauerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kühweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leiterli-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lochrainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Löchliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mattliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muggenbühlerhölzliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Märzenacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mülitobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neumattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberstmattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obsirainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ofenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peterwassbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planetenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedbödelistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinderweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risibodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotestäiwääg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüteliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sackweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schaubigerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schellhammerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schellhammerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schluchtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schluhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schuepisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schäferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönautobelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sennrütiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sennweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sihluferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sihlwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spinnerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spulenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinkrattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinmattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sternenhaldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stuckiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tambelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teufenbachweiherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trachterholzstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vordere Längimoosstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waidmattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldgatter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widen-Stocken-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winzelenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wytiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Chaltenstein",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
