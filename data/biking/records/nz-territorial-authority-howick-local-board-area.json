@@ -1,0 +1,47 @@
+{
+ "regionId": "nz-territorial-authority-howick-local-board-area",
+ "region": "Howick Local Board Area",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -37.0017,
+  174.85829,
+  -36.84637,
+  174.96843
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Flat Bush School Shared Path",
+   "parent": "Howick Local Board Area",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Murphys Shared Path",
+   "parent": "Howick Local Board Area",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pony Express",
+   "parent": "Howick Local Board Area",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Piwakawaka Track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

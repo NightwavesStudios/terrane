@@ -1,0 +1,49 @@
+{
+ "regionId": "nz-territorial-authority-opotiki-district",
+ "region": "Ōpōtiki District",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -38.5341,
+  177.10199,
+  -37.53639,
+  178.10755
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Dunes Trail",
+   "parent": "Ōpōtiki District",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Pakowhai ki Otutaopuku Bridge",
+   "parent": "Ōpōtiki District",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Otara Stopbank Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pakihi Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waioweka Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

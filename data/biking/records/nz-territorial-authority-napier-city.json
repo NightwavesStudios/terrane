@@ -1,0 +1,57 @@
+{
+ "regionId": "nz-territorial-authority-napier-city",
+ "region": "Napier City",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -39.57058,
+  176.81127,
+  -39.38794,
+  176.92646
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Rotary Pathway",
+   "parent": "Napier City",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Way Home",
+   "parent": "Napier City",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Beacons Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bledisloe Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mervs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarantine Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wahoo",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
