@@ -1,0 +1,182 @@
+{
+ "regionId": "ca-division-cape-breton",
+ "region": "Cape Breton",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  45.46666,
+  -61.60152,
+  47.22444,
+  -59.67417
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 16 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-cape-breton-cape-breton",
+   "slug": "ca-division-cape-breton-cape-breton",
+   "name": "Cape Breton",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-cape-breton-old-keltic-road",
+   "slug": "old-keltic-road",
+   "name": "Old Keltic Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cape Breton",
+   "parentAreaId": "ca-division-cape-breton-cape-breton",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Cape Breton, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-cape-breton-trans-canada-trail",
+   "slug": "trans-canada-trail",
+   "name": "Trans-Canada Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cape Breton",
+   "parentAreaId": "ca-division-cape-breton-cape-breton",
+   "routes": [
+    "Trans-Canada Trail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Cape Breton, difficulty not published, 4.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "ShortCut Trail",
+   "parent": "Cape Breton",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Trail Shortcut",
+   "parent": "Cape Breton",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Whycocomagh Mountain Road",
+   "parent": "Cape Breton",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "ATV",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ATV track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ATV2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Branch Pond Lookoff (CLOSED)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Champlian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenlink",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lewis Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail to Lowland-Cove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trailrough",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Canada Trail - Ceilidh Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Canada Trail - Inverness Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Canada Trail - Judique Flyer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Under Power Lines Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Point Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "atv/municipal access",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

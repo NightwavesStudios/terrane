@@ -830,7 +830,7 @@
   },
   {
    "id": "quebec-la-descente",
-   "slug": "la-descente",
+   "slug": "la-descente-quebec",
    "name": "La Descente",
    "kind": "trail",
    "activities": [
@@ -1447,59 +1447,6 @@
    "published": true
   },
   {
-   "id": "quebec-le-noroit",
-   "slug": "le-noroit",
-   "name": "Le Noroît",
-   "kind": "trail",
-   "activities": [
-    "mountain-biking"
-   ],
-   "parentArea": "Sépaq official mountain-bike trails",
-   "parentAreaId": "quebec-sepaq-mtb",
-   "routes": [
-    "Québec bikepacking traverse Segment VII"
-   ],
-   "trailType": "track",
-   "difficulty": null,
-   "lengthKm": 14.55,
-   "ascentM": null,
-   "descentM": null,
-   "surface": "unpaved",
-   "direction": null,
-   "accessKind": "official",
-   "status": "open",
-   "statusBasis": "Sépaq Sentiers estivaux lists Usager Vélo de montagne in Gaspésie.",
-   "accessNote": "Official Sépaq summer trail open to mountain bikes (Usager Vélo de montagne). Follow park signs, land rules and closures.",
-   "summary": "Track in Quebec, difficulty not published, 14.6 km.",
-   "accessSourceId": "ca-qc-sepaq-sentiers",
-   "sourceId": "ca-qc-sepaq-sentiers",
-   "sourceLine": "Source: Société des établissements de plein air du Québec (Sépaq) — Sentiers estivaux — https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux (retrieved 2026-12-16). Map geometry remains OpenStreetMap.",
-   "licenceLine": "Map geometry licence: ODbL-1.0 — https://www.openstreetmap.org/copyright. Access source licence: CC-BY-4.0 — https://www.donneesquebec.ca/licence/#cc-by. Sépaq / Données Québec.",
-   "regionId": "quebec",
-   "region": "Quebec",
-   "country": "Canada",
-   "accessSource": {
-    "name": "Société des établissements de plein air du Québec (Sépaq) — Sentiers estivaux",
-    "url": "https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux",
-    "tier": 3,
-    "licence": "CC-BY-4.0",
-    "retrieved": "2026-12-16"
-   },
-   "start": {
-    "lon": -66.48985,
-    "lat": 48.93929
-   },
-   "geometryFile": "quebec.json",
-   "source": {
-    "name": "Société des établissements de plein air du Québec (Sépaq) — Sentiers estivaux",
-    "url": "https://www.donneesquebec.ca/recherche/dataset/sentiers-estivaux",
-    "tier": 3,
-    "licence": "CC-BY-4.0",
-    "retrieved": "2026-12-16"
-   },
-   "published": true
-  },
-  {
    "id": "quebec-le-ruisseau-aux-mures",
    "slug": "le-ruisseau-aux-mures",
    "name": "Le Ruisseau-aux-Mûres",
@@ -1695,6 +1642,14 @@
   }
  ],
  "withheld": [
+  {
+   "id": "quebec-le-noroit",
+   "name": "Le Noroît",
+   "region": "Quebec",
+   "reasons": [
+    "duplicate name at the same point (also in ca-division-cote-nord)"
+   ]
+  },
   {
    "name": "06",
    "region": "Quebec",

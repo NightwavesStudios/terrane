@@ -1,0 +1,109 @@
+{
+ "regionId": "ca-division-edmundston-woodstock",
+ "region": "Edmundston-Woodstock",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  45.93273,
+  -69.05328,
+  47.79078,
+  -66.74465
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-edmundston-woodstock-edmundston-woodstock",
+   "slug": "ca-division-edmundston-woodstock-edmundston-woodstock",
+   "name": "Edmundston-Woodstock",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-edmundston-woodstock-parc-lineaire-interprovincial-petit-temis",
+   "slug": "parc-lineaire-interprovincial-petit-temis",
+   "name": "Parc linéaire interprovincial Petit-Témis",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Edmundston-Woodstock",
+   "parentAreaId": "ca-division-edmundston-woodstock-edmundston-woodstock",
+   "routes": [
+    "Québec bikepacking traverse Segment VI"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 16.53,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Edmundston-Woodstock, difficulty not published, 16.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Refuge du Curé Cyr",
+   "parent": "Edmundston-Woodstock",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Keswick Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NB Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Grey-Owl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shogomoc Subdivision",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowmobile ITS 85",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Canada Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

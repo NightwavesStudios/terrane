@@ -1,0 +1,6264 @@
+{
+ "regionId": "ca-division-mauricie",
+ "region": "Mauricie",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.15692,
+  -75.52506,
+  49.00008,
+  -71.89256
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 180 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-mauricie-mauricie",
+   "slug": "ca-division-mauricie-mauricie",
+   "name": "Mauricie",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 139,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ca-division-mauricie-mauricie-national-park",
+   "slug": "ca-division-mauricie-mauricie-national-park",
+   "name": "Mauricie National Park",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 9,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ca-division-mauricie-secteurville",
+   "slug": "ca-division-mauricie-secteurville",
+   "name": "SecteurVille",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-mauricie-1-l-ilot",
+   "slug": "1-l-ilot",
+   "name": "1 L'Îlot",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 0, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-1-le-pont-suspendu",
+   "slug": "1-le-pont-suspendu",
+   "name": "1 Le Pont Suspendu",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.03,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-1-le-portage",
+   "slug": "1-le-portage",
+   "name": "1 Le Portage",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 3.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-10-la-boucle",
+   "slug": "10-la-boucle",
+   "name": "10- La Boucle",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.24,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-11-la-familiale",
+   "slug": "11-la-familiale",
+   "name": "11 - La Familiale",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 3.23,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie National Park, IMBA 1, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-11-le-lac-derby",
+   "slug": "11-le-lac-derby",
+   "name": "11- Le Lac Derby",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-12-les-ilots",
+   "slug": "12-les-ilots",
+   "name": "12 Les Îlots",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-12-la-traverse",
+   "slug": "12-la-traverse",
+   "name": "12- La Traverse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-13-la-montee",
+   "slug": "13-la-montee",
+   "name": "13- La Montée",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-14-la-wabush",
+   "slug": "14-la-wabush",
+   "name": "14- La Wabush",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-15-le-gap",
+   "slug": "15-le-gap",
+   "name": "15- Le Gap",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-16-la-silver",
+   "slug": "16-la-silver",
+   "name": "16- La Silver",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-17-la-buse",
+   "slug": "17-la-buse",
+   "name": "17- La Buse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-18-la-becasse",
+   "slug": "18-la-becasse",
+   "name": "18- La Bécasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-19-l-orignal",
+   "slug": "19-l-orignal",
+   "name": "19- L'Orignal",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-2-lac-parker-sud",
+   "slug": "2-lac-parker-sud",
+   "name": "2- Lac Parker Sud",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 6.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 6.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-20-la-salsa",
+   "slug": "20-la-salsa",
+   "name": "20 La Salsa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.92,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-20-la-v-braque",
+   "slug": "20-la-v-braque",
+   "name": "20 La V-Braque",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-20-l-erabliere",
+   "slug": "20-l-erabliere",
+   "name": "20- L'Érablière",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.26,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-21-basse-amazone",
+   "slug": "21-basse-amazone",
+   "name": "21 Basse Amazone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-21-la-tourbiere",
+   "slug": "21-la-tourbiere",
+   "name": "21- La Tourbière",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-21a-haute-amazone",
+   "slug": "21a-haute-amazone",
+   "name": "21a Haute Amazone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-21b-l-interzone",
+   "slug": "21b-l-interzone",
+   "name": "21b L'Interzone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-22-le-sentier-de-la-riviere",
+   "slug": "22-le-sentier-de-la-riviere",
+   "name": "22 Le Sentier de la Rivière",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 4.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 4.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-22-l-ours",
+   "slug": "22-l-ours",
+   "name": "22- L'Ours",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-23-le-laryx",
+   "slug": "23-le-laryx",
+   "name": "23- Le Laryx",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-23b-moyen-braquet",
+   "slug": "23b-moyen-braquet",
+   "name": "23b Moyen Braquet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-23c-moyen-braquet",
+   "slug": "23c-moyen-braquet",
+   "name": "23c Moyen Braquet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-23d-gros-braquet",
+   "slug": "23d-gros-braquet",
+   "name": "23d Gros Braquet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-24-la-cahoteuse",
+   "slug": "24-la-cahoteuse",
+   "name": "24 La Cahoteuse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-24-le-cougar",
+   "slug": "24-le-cougar",
+   "name": "24- Le Cougar",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 3.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-25-le-sous-bois",
+   "slug": "25-le-sous-bois",
+   "name": "25 Le Sous-Bois",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-25-la-gelinotte",
+   "slug": "25-la-gelinotte",
+   "name": "25- La Gélinotte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-26-le-ricochet",
+   "slug": "26-le-ricochet",
+   "name": "26 Le Ricochet",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-26a-le-couloir",
+   "slug": "26a-le-couloir",
+   "name": "26a Le Couloir",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-26b-le-slalom",
+   "slug": "26b-le-slalom",
+   "name": "26b Le Slalom",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-27-le-creek-crack",
+   "slug": "27-le-creek-crack",
+   "name": "27 Le Creek Crack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-27-la-tremblaie",
+   "slug": "27-la-tremblaie",
+   "name": "27- La Tremblaie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-28-le-creek",
+   "slug": "28-le-creek",
+   "name": "28 Le Creek",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2",
+     "4"
+    ]
+   },
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-29-la-descente",
+   "slug": "29-la-descente",
+   "name": "29- La Descente",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-3-sentier-national",
+   "slug": "3-sentier-national",
+   "name": "3 - Sentier National",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "Sentier No3"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 10.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie National Park, MTB scale 1, 10.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-3-le-lac-parker-nord",
+   "slug": "3-le-lac-parker-nord",
+   "name": "3- Le Lac Parker Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 7.09,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 7.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-30-les-crans",
+   "slug": "30-les-crans",
+   "name": "30 Les Crans",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 5.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 5.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-30-la-smurfit",
+   "slug": "30-la-smurfit",
+   "name": "30- La Smurfit",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-30a-le-plateau",
+   "slug": "30a-le-plateau",
+   "name": "30a Le Plateau",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-30b-la-boreale",
+   "slug": "30b-la-boreale",
+   "name": "30b La Boréale",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-30c-la-chouape",
+   "slug": "30c-la-chouape",
+   "name": "30c La Chouape",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-31-l-olympique",
+   "slug": "31-l-olympique",
+   "name": "31 L'Olympique",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-31-dan-express",
+   "slug": "31-dan-express",
+   "name": "31- Dan Express",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-32-la-montagneuse",
+   "slug": "32-la-montagneuse",
+   "name": "32 La Montagneuse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-32a-la-vietnam",
+   "slug": "32a-la-vietnam",
+   "name": "32A- La Vietnam",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-32b-la-vietnam",
+   "slug": "32b-la-vietnam",
+   "name": "32B- La Vietnam",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-32c-la-vietnam",
+   "slug": "32c-la-vietnam",
+   "name": "32C- La Vietnam",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.04,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-32a-le-ruisseau",
+   "slug": "32a-le-ruisseau",
+   "name": "32a Le Ruisseau",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-32b-la-brindille",
+   "slug": "32b-la-brindille",
+   "name": "32b La Brindille",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-33-chemin-du-lac-julien",
+   "slug": "33-chemin-du-lac-julien",
+   "name": "33 Chemin du Lac Julien",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 2.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-33a-lac-julien-nord",
+   "slug": "33a-lac-julien-nord",
+   "name": "33a Lac Julien Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "3",
+     "4"
+    ]
+   },
+   "lengthKm": 1.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-33b-lac-julien-sud",
+   "slug": "33b-lac-julien-sud",
+   "name": "33b Lac Julien Sud",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 2.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-33c-la-montee-du-lac",
+   "slug": "33c-la-montee-du-lac",
+   "name": "33c La Montée du Lac",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-34-boucle-des-kamikazes",
+   "slug": "34-boucle-des-kamikazes",
+   "name": "34 Boucle des Kamikazes",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-34a-la-kamikaze-nord",
+   "slug": "34a-la-kamikaze-nord",
+   "name": "34a La Kamikaze Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-34b-la-kamikaze-sud",
+   "slug": "34b-la-kamikaze-sud",
+   "name": "34b La Kamikaze Sud",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-35-la-petite-savane",
+   "slug": "35-la-petite-savane",
+   "name": "35 La Petite Savane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.11,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-35a-la-savane-est",
+   "slug": "35a-la-savane-est",
+   "name": "35a La Savane Est",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-35b-la-savane-ouest",
+   "slug": "35b-la-savane-ouest",
+   "name": "35b La Savane Ouest",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-36-les-options",
+   "slug": "36-les-options",
+   "name": "36 Les Options",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-36b-l-extreme-option",
+   "slug": "36b-l-extreme-option",
+   "name": "36b L'Extrême Option",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-37-la-ligne-verte",
+   "slug": "37-la-ligne-verte",
+   "name": "37 La Ligne Verte",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-4-le-site-valliere",
+   "slug": "4-le-site-valliere",
+   "name": "4- Le Site Vallière",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-44-la-1-1",
+   "slug": "44-la-1-1",
+   "name": "44- La 1.1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie, IMBA 2, 3.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-45-la-trail-de-skidoo",
+   "slug": "45-la-trail-de-skidoo",
+   "name": "45- La Trail de Skidoo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 8.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 8.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-46-chemin-apres-le-gazoduc",
+   "slug": "46-chemin-apres-le-gazoduc",
+   "name": "46- Chemin apres le Gazoduc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 4.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-47-la-cariboo",
+   "slug": "47-la-cariboo",
+   "name": "47- La Cariboo",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 4.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie, IMBA 2, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-5",
+   "slug": "5",
+   "name": "5",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 3.65,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie National Park, IMBA 3, 3.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-5-chemin-du-relais",
+   "slug": "5-chemin-du-relais",
+   "name": "5 Chemin du Relais",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie, IMBA 0, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-5-le-chemin-du-relais",
+   "slug": "5-le-chemin-du-relais",
+   "name": "5 Le Chemin du Relais",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie, IMBA 0, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-5-la-coulee",
+   "slug": "5-la-coulee",
+   "name": "5- La Coulée",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-50-la-cinquante",
+   "slug": "50-la-cinquante",
+   "name": "50 La Cinquante",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-52-la-cool-trail",
+   "slug": "52-la-cool-trail",
+   "name": "52 La Cool Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 2.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-53-descente-du-diable",
+   "slug": "53-descente-du-diable",
+   "name": "53 Descente du Diable",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-59-machu-picchu",
+   "slug": "59-machu-picchu",
+   "name": "59 Machu Picchu",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-6",
+   "slug": "6",
+   "name": "6",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 2.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie National Park, IMBA 1, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-6-le-raccourci",
+   "slug": "6-le-raccourci",
+   "name": "6- Le Raccourci",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-60-sentier-desjardins",
+   "slug": "60-sentier-desjardins",
+   "name": "60 Sentier Desjardins",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.59,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-61-descente-castor",
+   "slug": "61-descente-castor",
+   "name": "61 Descente Castor",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-6a",
+   "slug": "6a",
+   "name": "6A",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie National Park, IMBA 2, 2.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-7",
+   "slug": "7",
+   "name": "7",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie",
+    "Sentier 7"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie National Park, IMBA 2, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-7-le-lac-real",
+   "slug": "7-le-lac-real",
+   "name": "7- Le Lac Réal",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.78,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-8",
+   "slug": "8",
+   "name": "8",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 3.52,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie National Park, IMBA 2, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-9",
+   "slug": "9",
+   "name": "9",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "lengthKm": 6.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie National Park, IMBA 1, 7.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-acces",
+   "slug": "acces",
+   "name": "Acces",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB St-Donat"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 0, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-black-jack",
+   "slug": "black-jack",
+   "name": "Black Jack",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-black-slabath",
+   "slug": "black-slabath",
+   "name": "Black Slabath",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, MTB scale 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-bonhomme-bracket",
+   "slug": "bonhomme-bracket",
+   "name": "Bonhomme Bracket",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-boulevard-du-sacre-coeur",
+   "slug": "boulevard-du-sacre-coeur",
+   "name": "Boulevard du Sacré-Coeur",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "Route Verte 8"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.72,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Mauricie, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-brake-manon",
+   "slug": "brake-manon",
+   "name": "Brake Manon",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-castor-all-dressed",
+   "slug": "castor-all-dressed",
+   "name": "Castor All-Dressed",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-chemin-alfred-villeneuve",
+   "slug": "chemin-alfred-villeneuve",
+   "name": "Chemin Alfred-Villeneuve",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "Route Verte 8"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 2.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Mauricie, difficulty not published, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-descente-du-belvedere",
+   "slug": "descente-du-belvedere",
+   "name": "Descente du Belvédère",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.42,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-el-camino",
+   "slug": "el-camino",
+   "name": "El Camino",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie, IMBA 0, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-gazoduc",
+   "slug": "gazoduc",
+   "name": "Gazoduc",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mauricycle"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 6.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 6.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-gullyvair",
+   "slug": "gullyvair",
+   "name": "Gullyvair",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, MTB scale 4, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-jean-veut-plus-partie-1",
+   "slug": "jean-veut-plus-partie-1",
+   "name": "Jean Veut Plus partie 1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-jean-veut-plus-partie-2",
+   "slug": "jean-veut-plus-partie-2",
+   "name": "Jean Veut Plus partie 2",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-l-acv",
+   "slug": "l-acv",
+   "name": "L'ACV",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-l-halleluia",
+   "slug": "l-halleluia",
+   "name": "L'Halléluia",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-bobepine",
+   "slug": "la-bobepine",
+   "name": "La Bobépine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-c-line",
+   "slug": "la-c-line",
+   "name": "La C-line",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-coulee",
+   "slug": "la-coulee",
+   "name": "La Coulée",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.86,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-descente-xc",
+   "slug": "la-descente-xc",
+   "name": "La Descente XC",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.73,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-gelinote",
+   "slug": "la-gelinote",
+   "name": "La Gélinote",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.2,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-jumanji",
+   "slug": "la-jumanji",
+   "name": "La Jumanji",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-montee-de-belvedere",
+   "slug": "la-montee-de-belvedere",
+   "name": "La Montée de Belvédère",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.48,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-montee-des-anges",
+   "slug": "la-montee-des-anges",
+   "name": "La Montée des Anges",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 1.15,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-peanut",
+   "slug": "la-peanut",
+   "name": "La Peanut",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-plantation",
+   "slug": "la-plantation",
+   "name": "La Plantation",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-ptarmigan",
+   "slug": "la-ptarmigan",
+   "name": "La Ptarmigan",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-racine",
+   "slug": "la-racine",
+   "name": "La Racine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 3.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, difficulty not published, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-sainte-marguerite",
+   "slug": "la-sainte-marguerite",
+   "name": "La Sainte-Marguerite",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, difficulty not published, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-sauterie",
+   "slug": "la-sauterie",
+   "name": "La Sauterie",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-savard",
+   "slug": "la-savard",
+   "name": "La Savard",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-station",
+   "slug": "la-station",
+   "name": "La Station",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.34,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-trail-des-gras",
+   "slug": "la-trail-des-gras",
+   "name": "La Trail des Gras",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-la-tricoline",
+   "slug": "la-tricoline",
+   "name": "La Tricoline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-le-lievre",
+   "slug": "le-lievre",
+   "name": "Le Lièvre",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 2.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-le-p-tit-train-du-nord",
+   "slug": "le-p-tit-train-du-nord",
+   "name": "Le P'tit Train du Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "SecteurVille",
+   "parentAreaId": "ca-division-mauricie-secteurville",
+   "routes": [
+    "Québec bikepacking traverse Segment II",
+    "Route Verte 2"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 5.7,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in SecteurVille, difficulty not published, 5.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-le-t-bar",
+   "slug": "le-t-bar",
+   "name": "Le T-bar",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-legzpress",
+   "slug": "legzpress",
+   "name": "Legzpress",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 1.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-les-cuisses-de-feu",
+   "slug": "les-cuisses-de-feu",
+   "name": "Les Cuisses de Feu",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.96,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-les-flancs",
+   "slug": "les-flancs",
+   "name": "Les Flancs",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-new-school",
+   "slug": "new-school",
+   "name": "New School",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-old-school",
+   "slug": "old-school",
+   "name": "Old School",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.56,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-paparmane",
+   "slug": "paparmane",
+   "name": "Paparmane",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-patate-douce",
+   "slug": "patate-douce",
+   "name": "Patate Douce",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 1, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-petit-castor",
+   "slug": "petit-castor",
+   "name": "Petit Castor",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-pousse-pas-ta-luck",
+   "slug": "pousse-pas-ta-luck",
+   "name": "Pousse pas ta luck",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "5"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, MTB scale 5, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-poy-line",
+   "slug": "poy-line",
+   "name": "Poy-Line",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Vélo St-Félicien"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-roc",
+   "slug": "roc",
+   "name": "ROC",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, MTB scale 2, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-raccoon-mcsquare",
+   "slug": "raccoon-mcsquare",
+   "name": "Raccoon Mcsquare",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-redneck",
+   "slug": "redneck",
+   "name": "Redneck",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-root-beer",
+   "slug": "root-beer",
+   "name": "Root Beer",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 3, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-roulette-russe",
+   "slug": "roulette-russe",
+   "name": "Roulette Russe",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-route-saint-eusebe",
+   "slug": "route-saint-eusebe",
+   "name": "Route Saint-Eusèbe",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "Route Verte 8"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 1.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Mauricie, difficulty not published, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-sentier-no-3",
+   "slug": "sentier-no-3",
+   "name": "Sentier No 3",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie National Park",
+   "parentAreaId": "ca-division-mauricie-mauricie-national-park",
+   "routes": [
+    "MTB Parc de la Mauricie",
+    "Sentier No3"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 3.47,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Mauricie National Park, IMBA 2, 3.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-stone",
+   "slug": "stone",
+   "name": "Stone",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 4, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-t-bar-2",
+   "slug": "t-bar-2",
+   "name": "T-Bar 2",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Mont St-Mathieu"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.74,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-veloroute-des-bleuets",
+   "slug": "veloroute-des-bleuets",
+   "name": "Véloroute des Bleuets",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "Route Verte 8"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 15.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Mauricie, difficulty not published, 15.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-wasabee",
+   "slug": "wasabee",
+   "name": "Wasabee",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Recreoforestier"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.81,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, IMBA 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-mauricie-zigzag-nord",
+   "slug": "zigzag-nord",
+   "name": "Zigzag Nord",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Mauricie",
+   "parentAreaId": "ca-division-mauricie-mauricie",
+   "routes": [
+    "MTB Parc Batiscan"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.54,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Mauricie, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "12 - Lien Familiale",
+   "parent": "Mauricie National Park",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "2 P'tite tannante",
+   "parent": "Mauricie",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "23a Petit Braquet",
+   "parent": "Mauricie",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "26- Le Castor",
+   "parent": "Mauricie",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "28- L'Éricacée",
+   "parent": "Mauricie",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "3 Le Sous-Bois",
+   "parent": "Mauricie",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "36a La Petite Option",
+   "parent": "Mauricie",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "39 L'Amiral",
+   "parent": "Mauricie",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "48e Rue",
+   "parent": "Mauricie",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "4a La Fugue",
+   "parent": "Mauricie",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "4b L'Exemption",
+   "parent": "Mauricie",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "54 Descente des Anges",
+   "parent": "Mauricie",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "56 Le Champ de Mines",
+   "parent": "Mauricie",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "62 Le Barrage",
+   "parent": "Mauricie",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "63 Descente du Creek",
+   "parent": "Mauricie",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "7 La Rivière à l'Ours",
+   "parent": "Mauricie",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "8 La Reprise",
+   "parent": "Mauricie",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "A1 Grande-Allée",
+   "parent": "Mauricie",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "A4 La Mennais",
+   "parent": "Mauricie",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Accès 106e",
+   "parent": "Mauricie",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Garnier",
+   "parent": "Mauricie",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Avenue Melançon",
+   "parent": "Mauricie",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "B",
+   "parent": "Mauricie",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Banc",
+   "parent": "Mauricie",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Barreau",
+   "parent": "Mauricie",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard Gene-H.-Kruger",
+   "parent": "Mauricie",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Boulevard des Récollets",
+   "parent": "Mauricie",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "C Connecteur",
+   "parent": "Mauricie",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Cabinet",
+   "parent": "Mauricie",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chouette Sud",
+   "parent": "TremblantFatbike",
+   "lengthKm": 0.68,
+   "reason": "same name as Mauricie"
+  },
+  {
+   "name": "Compte à Rebours",
+   "parent": "Mauricie",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Connexion",
+   "parent": "Mauricie",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Connexion",
+   "parent": "TremblantFatbike",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Cratère",
+   "parent": "Mauricie",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Côte de la Hauteur",
+   "parent": "Mauricie",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Côte à Cody",
+   "parent": "Mauricie",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Descente Castor",
+   "parent": "Mauricie",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Diable",
+   "parent": "Mauricie",
+   "lengthKm": 0.85,
+   "reason": "same name as TremblantFatbike"
+  },
+  {
+   "name": "Double Identité",
+   "parent": "Mauricie",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "El Transito",
+   "parent": "Mauricie",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Extation",
+   "parent": "Mauricie",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Grand-Duc",
+   "parent": "Mauricie",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Humpty Dumpty",
+   "parent": "Mauricie",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Jonction",
+   "parent": "Mauricie",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Juge de Grandpré",
+   "parent": "Mauricie",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Jurisprudence",
+   "parent": "Mauricie",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "L'Aurore",
+   "parent": "Mauricie",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "L'Origine",
+   "parent": "Mauricie",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "L'Échange",
+   "parent": "Mauricie",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "L'Écu Mauve",
+   "parent": "Mauricie",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "L'Étang",
+   "parent": "Mauricie",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "La Ptarmigan (sortie)",
+   "parent": "Mauricie",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "La Racine (Sortie #1)",
+   "parent": "Mauricie",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "La Shortcut Station",
+   "parent": "Mauricie",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "La Villageoise",
+   "parent": "Mauricie",
+   "lengthKm": 1.44,
+   "reason": "same name as SecteurVille"
+  },
+  {
+   "name": "La Villageoise D",
+   "parent": "SecteurVille",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "La-Villageoise-de-Mont-Tremblant",
+   "parent": "SecteurVille",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Le Boule",
+   "parent": "Mauricie",
+   "lengthKm": 1.22,
+   "reason": "same name as MontTremblant"
+  },
+  {
+   "name": "Le P'tit Train du Nord",
+   "parent": "Mauricie",
+   "lengthKm": 104.52,
+   "reason": "length"
+  },
+  {
+   "name": "Le Portage",
+   "parent": "Mauricie",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Les Délivrance",
+   "parent": "Mauricie",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Les Pins Ouest",
+   "parent": "Mauricie",
+   "lengthKm": 0.46,
+   "reason": "same name as TremblantFatbike"
+  },
+  {
+   "name": "Lien",
+   "parent": "Mauricie",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Lien - Labyrinthe",
+   "parent": "TremblantFatbike",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lien Beurre d'Erable",
+   "parent": "Mauricie",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lien Beurre d'Erable & Tire d'Érable",
+   "parent": "Mauricie",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lien Rochante",
+   "parent": "Mauricie",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Litige",
+   "parent": "Mauricie",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Loupette",
+   "parent": "Mauricie",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Lynx",
+   "parent": "Mauricie",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Maître Noah",
+   "parent": "Mauricie",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Montée des Sucrés",
+   "parent": "Mauricie",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Parc Habiletés",
+   "parent": "Mauricie",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Parjure",
+   "parent": "Mauricie",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Duplessis",
+   "parent": "Mauricie",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Fortin",
+   "parent": "Mauricie",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Pont Jackrabbit",
+   "parent": "SecteurVille",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Pont du Creek",
+   "parent": "Mauricie",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Poomidge",
+   "parent": "Mauricie",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Poulaski",
+   "parent": "Mauricie",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Pro Bono",
+   "parent": "Mauricie",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Proline Cran",
+   "parent": "Mauricie",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Pékan",
+   "parent": "TremblantFatbike",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Raccourci",
+   "parent": "Mauricie",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Arthur",
+   "parent": "Mauricie",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rue Fusey",
+   "parent": "Mauricie",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Prairies",
+   "parent": "Mauricie",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Réquisition",
+   "parent": "Mauricie",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier Lac-du-Pimbina",
+   "parent": "Mauricie National Park",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier de la Passerelle",
+   "parent": "Mauricie",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier le Portage",
+   "parent": "Mauricie",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Silice",
+   "parent": "Mauricie",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Silice Plus",
+   "parent": "Mauricie",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "TNB",
+   "parent": "Mauricie",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Ti-Lou",
+   "parent": "Mauricie",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Viaduc du Creek",
+   "parent": "Mauricie",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Vie Cachée",
+   "parent": "Mauricie",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Zig-Zag",
+   "parent": "Mauricie",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Émi-quilibre",
+   "parent": "Mauricie",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "1 Le Ruisseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1 Récré",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1 Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "10 Race pace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "11 Pas Fine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "13 Roller Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "14 Food Monster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "15 L'Englaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "16 Freeride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "1A La Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2 La Falaise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2 Pays d'en Haut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "21 Brun (Familiale)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "22 Rouge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "23 Jaune",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "24 Orange",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "24B Orange",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "25 Bleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "25B Bleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "26 Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "26 Vert",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "3 Deadwood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "3 Retenue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "3A L'Érablière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "4 Directrice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "4 L'Orbite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "4 Le Versant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5 Beetle Juice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5 Le Sommet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5 Révision",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "6 L'École",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "6 Note de Passage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "6A Le Ravage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7 Autobus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7 Examen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7 La Coulée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "8 Silencieuse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "9 Top Gun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Remote Pente Principal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A1 Grande-Allée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A17 Villa Bellevue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A19 La Cloche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A2 / Harfang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A20 Jackrabbit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A23",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A4 La Mennais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A7 / Renard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Audience",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B Remonte Pente Secondaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbe à Gendron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belvédère",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beurre d'Erable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bishop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boneyard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boucle Lynx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boucle de la Station",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard à Gérald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulevard à Gérard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Quad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Quad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Rivière-Cachée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de l’Archipel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Chênes Rouges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Canton-Archambault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lac-Bouchard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Lac-Désy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chouette Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chouette Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chute à Gilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clémence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Comparution",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Connecteur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contre-Courant (A16)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contre-Courant (A21)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Contre-Courant (A3)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coulée Douce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coupe-Canada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Envoye En-Bas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Explosion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gauthier Julien",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geai Bleu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Lodge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand-Pic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grande Ourse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grande Évasion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Incident",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Incident 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Innocense",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "J. Ford",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "JCT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jazz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jim-Minty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jo Langlois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "King Créole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Aurore Bas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "L'Aurore Haut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Boréale Bas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Boréale Haut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Boucle-des-Chutes-Croches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Cachée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Descente",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Donatienne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Grande Légende",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Légende",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Piste du Loup",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Ptite Vite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Renardière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Transition",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Villageoise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La boucle du Lac-de-L'Assomption",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Labyrinthe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Boule",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Détour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Filon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Lac-Casagne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Liteau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Malard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Ruisseau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lemay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Pins Est",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Pins Ouest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marmite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montee #2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mèche Courte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Médiation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nord-Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "P'tite Cachée",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Patrouille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste #33",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Presto",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ptite-Crisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R5",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rochante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route Verte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Récidive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Révo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sapinière",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sciotte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secteur de la Presqu'Île",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Delaney",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Le Renard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Multifonctionnel Non-Motorisé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Nature-Études",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier Vallerand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'Archipel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de l'Archipelle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Chute-aux-Rats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de la Ferme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Bas-de-L'ile-",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Haut-de-l'Ile",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Lac-Allen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier l'Inter-Vals",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier le Corbeau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier un tour de champ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentiers des Étangs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serment",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stagiaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sucre d'Orge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TNT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tartosuc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tire d'Érable",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tomahawk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Travaux Forcés",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tremblante",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Truite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vertigo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vélo Parc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vélopiste Jacques-Cartier/Portneuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zigzag Centre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zigzag Sud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Écureuil",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
