@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 18047,
-  "done": 10029,
+  "done": 10059,
   "failed": 0,
-  "queued": 8018,
-  "trails": 148309,
+  "queued": 7988,
+  "trails": 148310,
   "official": 10164,
-  "mapOnly": 138145,
-  "withheld": 462740,
-  "areas": 3877,
-  "empty": 6922
+  "mapOnly": 138146,
+  "withheld": 463937,
+  "areas": 3878,
+  "empty": 6951
  },
  "queued": [
-  {
-   "id": "nz-territorial-authority-manurewa-local-board-area",
-   "region": "Manurewa Local Board Area",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-papakura-local-board-area",
-   "region": "Papakura Local Board Area",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-franklin-local-board-area",
-   "region": "Franklin Local Board Area",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-area-outside-territorial-authority",
-   "region": "Area Outside Territorial Authority",
-   "country": "New Zealand"
-  },
-  {
-   "id": "ar-departamento-arauco",
-   "region": "Arauco",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-tres-arroyos",
-   "region": "Tres Arroyos",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-el-carmen",
-   "region": "El Carmen",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-pinamar",
-   "region": "Pinamar",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-general-pinto",
-   "region": "General Pinto",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-montecarlo",
-   "region": "Montecarlo",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-general-juan-madariaga",
-   "region": "General Juan Madariaga",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-santa-rosa",
-   "region": "Santa Rosa, Mendoza",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-necochea",
-   "region": "Necochea",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-general-guido",
-   "region": "General Guido",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-pergamino",
-   "region": "Pergamino",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-jose-c-paz",
-   "region": "José C. Paz",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-santa-maria",
-   "region": "Santa María, Catamarca",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-choya",
-   "region": "Choya",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-diamante",
-   "region": "Diamante",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-punta-indio",
-   "region": "Punta Indio",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-coronel-suarez",
-   "region": "Coronel Suárez",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-independencia",
-   "region": "Independencia, La Rioja",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-general-ocampo",
-   "region": "General Ocampo",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-chascomus",
-   "region": "Chascomús",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-salliquelo",
-   "region": "Salliqueló",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-alberdi",
-   "region": "Alberdi",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-molinos",
-   "region": "Molinos",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-chamical",
-   "region": "Chamical",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-parana",
-   "region": "Paraná, Entre Ríos",
-   "country": "Argentina"
-  },
-  {
-   "id": "ar-departamento-bahia-blanca",
-   "region": "Bahía Blanca",
-   "country": "Argentina"
-  },
   {
    "id": "ar-departamento-la-paz",
    "region": "La Paz, Mendoza",
@@ -43400,6 +43250,630 @@
    "areas": 0,
    "note": "Argentina was already checked for the parent country record `argentina` (source `ar-apn-nahuel-huapi-mtb`: the Nahuel Huapi MTB page offers GPX/KML/GeoJSON without a stated licence and the APN open-data catalogue has no route geometry); these ten provinces were checked again for this batch: no official open-licensed feed of cycling or MTB route lines was found in datos.gob.ar, the provincial open-data portals, the provincial tourism ministries or Administración de Parques Nacionales pages (APN's cicloturismo page describes riding options as text; park pages give map viewers without licensed cycling-route files, for example the El Palmar map page); Buenos Aires City open data publishes ciclovías GeoJSON under CC BY 2.5 AR, but these are urban bike lanes in the federal capital, not mountain-bike trails and not in these provinces; community GPX on Wikiloc, Komoot and Trailforks is not official; HDX layers are OSM roads only; the parent `argentina` record holds its 133 map-only trails and 0 official trails; OSM map-only candidates for these provinces stay map-only unless the overlap filter matches a parent record at the same name and point. No map-data trails were found.",
    "sourceType": "The parent `argentina` record check `ar-apn-nahuel-huapi-mtb` and the batch check found no reusable official MTB route-line feed with a stated open licence: APN and park pages publish text descriptions or map viewers without licensed cycling-route files; datos.gob.ar and provincial open-data portals hold no cycling or MTB route layer; Buenos Aires City ciclovías GeoJSON (CC BY 2.5 AR) covers urban bike lanes in the capital, not MTB trails in these provinces; community GPX sites are not official; HDX layers are OSM roads; OSM map-only trails stay map-only unless a parent-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-alberdi",
+   "region": "Alberdi",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -26.92553,
+    -63.7737,
+    -26.21431,
+    -61.71116
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-arauco",
+   "region": "Arauco",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -28.85231,
+    -67.02335,
+    -28.26617,
+    -66.35101
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-bahia-blanca",
+   "region": "Bahía Blanca",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -38.81569,
+    -62.61514,
+    -38.36018,
+    -61.74319
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-chamical",
+   "region": "Chamical",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -30.52663,
+    -66.50141,
+    -29.82706,
+    -65.42299
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-chascomus",
+   "region": "Chascomús",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -35.86793,
+    -58.45495,
+    -35.32772,
+    -57.34627
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-choya",
+   "region": "Choya",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -29.5743,
+    -65.18819,
+    -28.14179,
+    -64.44864
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-coronel-suarez",
+   "region": "Coronel Suárez",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -38.17235,
+    -62.42549,
+    -36.90746,
+    -61.44237
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-diamante",
+   "region": "Diamante",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -32.68032,
+    -60.77618,
+    -31.80892,
+    -60.14063
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-el-carmen",
+   "region": "El Carmen",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -24.59653,
+    -65.36793,
+    -24.31383,
+    -64.85439
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-general-guido",
+   "region": "General Guido",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -37.07681,
+    -58.28634,
+    -36.27769,
+    -57.66096
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-general-juan-madariaga",
+   "region": "General Juan Madariaga",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -37.52794,
+    -57.67552,
+    -36.78446,
+    -56.82129
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-general-ocampo",
+   "region": "General Ocampo",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -31.36823,
+    -66.4899,
+    -30.74772,
+    -65.64167
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-general-pinto",
+   "region": "General Pinto",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -34.98393,
+    -62.34763,
+    -34.38355,
+    -61.67372
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-independencia",
+   "region": "Independencia, La Rioja",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -30.53126,
+    -67.99199,
+    -29.65604,
+    -66.84724
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-jose-c-paz",
+   "region": "José C. Paz",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -34.55713,
+    -58.82382,
+    -34.45192,
+    -58.72097
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-molinos",
+   "region": "Molinos",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -26.01817,
+    -66.87213,
+    -25.13133,
+    -65.99969
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-montecarlo",
+   "region": "Montecarlo",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -26.94925,
+    -54.80775,
+    -26.44506,
+    -54.26793
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-necochea",
+   "region": "Necochea",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -38.73555,
+    -59.67624,
+    -37.61638,
+    -58.6198
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-parana",
+   "region": "Paraná, Entre Ríos",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -32.08289,
+    -60.67449,
+    -31.18739,
+    -59.5022
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-pergamino",
+   "region": "Pergamino",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -34.17665,
+    -60.94414,
+    -33.53965,
+    -60.13863
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-pinamar",
+   "region": "Pinamar",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -37.18885,
+    -56.95006,
+    -37.02416,
+    -56.79017
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-punta-indio",
+   "region": "Punta Indio",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -35.71662,
+    -57.79732,
+    -35.19789,
+    -57.12766
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 21,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-salliquelo",
+   "region": "Salliqueló",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -36.86294,
+    -63.28246,
+    -36.47944,
+    -62.81607
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-santa-maria",
+   "region": "Santa María, Catamarca",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -27.31403,
+    -66.67025,
+    -26.13091,
+    -65.83016
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-santa-rosa",
+   "region": "Santa Rosa, Mendoza",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -34.22085,
+    -68.45514,
+    -32.83678,
+    -67.49966
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ar-departamento-tres-arroyos",
+   "region": "Tres Arroyos",
+   "country": "Argentina",
+   "extract": "south-america/argentina/argentina",
+   "bbox": [
+    -38.93094,
+    -60.74733,
+    -38.01633,
+    -59.62609
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "ar-entre-rios",
@@ -149715,6 +150189,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "nz-territorial-authority-area-outside-territorial-authority",
+   "region": "Area Outside Territorial Authority",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -43.06409,
+    172.02979,
+    -34.12964,
+    177.19499
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 1089,
+   "areas": 1,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "nz-territorial-authority-ashburton-district",
    "region": "Ashburton District",
    "country": "New Zealand",
@@ -149952,6 +150450,30 @@
    "withheld": 14,
    "areas": 0,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-franklin-local-board-area",
+   "region": "Franklin Local Board Area",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.29243,
+    174.53586,
+    -36.87432,
+    175.29148
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 76,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -150435,6 +150957,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "nz-territorial-authority-manurewa-local-board-area",
+   "region": "Manurewa Local Board Area",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.05902,
+    174.83714,
+    -36.98852,
+    174.93539
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "nz-territorial-authority-masterton-district",
    "region": "Masterton District",
    "country": "New Zealand",
@@ -150672,6 +151218,30 @@
    "withheld": 53,
    "areas": 1,
    "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Bay of Plenty Region (? trails, map-only); Hawke's Bay Region (? trails, map-only); Taranaki Region (? trails, map-only); Manawatu-Wanganui Region (? trails, map-only); Wellington Region (? trails, map-only); Auckland Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-papakura-local-board-area",
+   "region": "Papakura Local Board Area",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.11089,
+    174.89949,
+    -37.01059,
+    174.99122
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails; private trail sites with GPX are not official; the parent records (Auckland Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); La Rioja (140 trails, official); Buenos Aires (0 trails, map-only); Jujuy (0 trails, map-only); Misiones (0 trails, map-only); Mendoza (0 trails, map-only); Catamarca (1 trails, map-only); Santiago del Estero (0 trails, map-only); Entre Ríos (0 trails, map-only); Salta (0 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {

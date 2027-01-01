@@ -1,0 +1,47 @@
+{
+ "regionId": "ar-departamento-general-juan-madariaga",
+ "region": "General Juan Madariaga",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -37.52794,
+  -57.67552,
+  -36.78446,
+  -56.82129
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Acceso Muelle Los Horcones",
+   "parent": "General Juan Madariaga",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Acceso a Circuito Enduro",
+   "parent": "General Juan Madariaga",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Acceso a las dunas",
+   "parent": "General Juan Madariaga",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Huella Laguna Los Horcones",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
