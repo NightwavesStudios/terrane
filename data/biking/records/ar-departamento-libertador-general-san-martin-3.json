@@ -1,0 +1,35 @@
+{
+ "regionId": "ar-departamento-libertador-general-san-martin-3",
+ "region": "Libertador General San Martín, Misiones",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -27.09716,
+  -55.20438,
+  -26.64369,
+  -54.65545
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Tucumán",
+   "parent": "Libertador General San Martín, Misiones",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero al Salto la Olla",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

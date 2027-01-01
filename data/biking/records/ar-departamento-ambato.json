@@ -1,0 +1,57 @@
+{
+ "regionId": "ar-departamento-ambato",
+ "region": "Ambato",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -28.35146,
+  -66.09578,
+  -27.61668,
+  -65.72921
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "MTB Rally",
+   "parent": "Ambato",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mountainbike",
+   "parent": "Ambato",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Senda al Via Crusis",
+   "parent": "Ambato",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tarimas MTB RALLY",
+   "parent": "Ambato",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Camino a La Silleta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "El Rodeo MTB Race Extreme",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
