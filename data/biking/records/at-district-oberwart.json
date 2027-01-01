@@ -1,0 +1,241 @@
+{
+ "regionId": "at-district-oberwart",
+ "region": "Oberwart",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.11843,
+  16.01625,
+  47.45724,
+  16.49058
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 15 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-oberwart-oberwart",
+   "slug": "at-district-oberwart-oberwart",
+   "name": "Oberwart",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-oberwart-forststra-e-hollereben",
+   "slug": "forststra-e-hollereben",
+   "name": "Forststraße Hollereben",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Oberwart",
+   "parentAreaId": "at-district-oberwart-oberwart",
+   "routes": [
+    "Dreiländereck-Strecke"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Oberwart, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-oberwart-geschriebenstein-strecke-uphill-sud",
+   "slug": "geschriebenstein-strecke-uphill-sud",
+   "name": "Geschriebenstein Strecke (Uphill) Süd",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Oberwart",
+   "parentAreaId": "at-district-oberwart-oberwart",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 1.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Oberwart, MTB scale 2, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-oberwart-rechnitz-trail",
+   "slug": "rechnitz-trail",
+   "name": "Rechnitz Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Oberwart",
+   "parentAreaId": "at-district-oberwart-oberwart",
+   "routes": [
+    "Rechnitz Trail"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Oberwart, MTB scale 2, 2.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Am Sand",
+   "parent": "Oberwart",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hanggasse",
+   "parent": "Oberwart",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Hochtanngasse",
+   "parent": "Oberwart",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kapellenweg",
+   "parent": "Oberwart",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchenweg",
+   "parent": "Oberwart",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Langhansgasse",
+   "parent": "Oberwart",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "R63",
+   "parent": "Oberwart",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Am Massel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Batthyàny Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Battyàny Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnwiese",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eckweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Esterházy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geschriebenstein Strecke (Uphill) Nord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güterweg Bubendorf-Brunnwiesen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Head Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marchgraben",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Na Ravnici",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salzriegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vogelsang Trail (Variante Rot)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorderauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zöbernbachradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

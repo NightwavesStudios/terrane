@@ -2,13 +2,11 @@
 /**
  * Official-first checks and harvest for batch 254: the next 30 regions of the
  * admin-2 Europe queue (Amstetten through Innsbruck-Stadt). All boxes were checked against
- * the Geofabrik country polygons. No region name collides with an existing region.
+ * the Geofabrik country polygons.
  *
- * The crawl is map-only unless a source is found. Official-first check: no
- * national, regional or state (Land, canton, district) open-licensed bulk feed of named
- * mountain-bike route lines was found for these 30 districts. The parent admin1
- * records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same extracts, so the overlap
- * filter withholds duplicates at the same name and first point.
+ * The crawl is map-only unless a source is found. Official-first check: Austria.
+ * The parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails and the official routes from the same
+ * extracts, so the overlap filter withholds duplicates at the same name and first point.
  */
 import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
@@ -54,20 +52,71 @@ const REGIONS = [
   "at-district-innsbruck-stadt",
 ];
 
-const POL_CHECK = {
-  name: "Polish national, voivodeship and powiat open data (GUGiK BDOT10k, dane.gov.pl, geoportal.gov.pl, Lasy Państwowe BDL, PTTK regional trail portals, Dolnośląska Cyklostrada) plus OpenStreetMap",
-  url: "https://www.geoportal.gov.pl/pl/dane/baza-danych-obiektow-topograficznych-bdot10k",
-  licence: "government-work-attribution",
-  licenceUrl: "https://www.geoportal.gov.pl/pl/dane/baza-danych-obiektow-topograficznych-bdot10k",
-  reason:
-    "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
-  sourceType:
-    "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+const COUNTRY_CHECKS = {
+  Austria: {
+    name: "GIP.at OGD — Bikeroutes (Mountainbike Strecken und Singletrails)",
+    url: "https://open.gip.gv.at/ogd/C_gip_reference_ogd.zip",
+    licence: "CC-BY-4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by/4.0/",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
+  Switzerland: {
+    name: "Bundesamt fuer Strassen ASTRA / SchweizMobil Mountainbikeland (opendata.swiss BY, official stages already held by the parent switzerland record), swisstopo, cantonal geoportals and tourism portals, plus OSM/HDX road datasets",
+    url: "https://data.geo.admin.ch/ch.astra.mountainbikeland/mountainbikeland/mountainbikeland_2056.gpkg",
+    licence: "opendata.swiss-BY",
+    licenceUrl: "https://opendata.swiss/en/terms-of-use/#terms_by",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
+  Belgium: {
+    name: "Belgium open data (data.gov.be) and regional geoportals, plus OpenStreetMap",
+    url: "https://data.gov.be/",
+    licence: "government-work-attribution",
+    licenceUrl: "https://data.gov.be/",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
+  Slovakia: {
+    name: "Slovakia open data (data.gov.sk, GKÚ ZBGIS, ŠOP SR) plus OpenStreetMap",
+    url: "https://data.gov.sk/",
+    licence: "CC-BY-4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by/4.0/",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
+  Hungary: {
+    name: "Hungary open data (kozadat.hu, Lechner Knowledge Center, state forestry and tourism portals) plus OpenStreetMap",
+    url: "https://kozadat.hu/",
+    licence: "CC-BY-4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by/4.0/",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
+  Ireland: {
+    name: "Sport Ireland Get Ireland Active National Trails Register (GetIrelandActive_TrailRoutes), Coillte Recreation Information, data.gov.ie, local authority open data portals and OpenStreetMap",
+    url: "https://data.gov.ie/dataset/getirelandactive_trailroutes",
+    licence: "CC-BY-4.0",
+    licenceUrl: "https://creativecommons.org/licenses/by/4.0/",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
+  "United Kingdom": {
+    name: "Forestry England Recreation Routes (data.gov.uk), Forestry and Land Scotland National Forest Estate Recreation Routes (data.gov.uk), Natural Resources Wales per-forest pages, British Cycling and local authority open data pages",
+    url: "https://www.data.gov.uk/dataset/forestry-england-recreation-routes",
+    licence: "OGL-UK-3.0",
+    licenceUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    reason: "Austria has an official open-licensed MTB route-line feed, GIP.at OGD Bikeroutes (CC BY 4.0, Datenquelle: gip.gv.at), but its Mountainbike Strecke and Singletrail routes are already held in the parent admin1 records and are not republished at district level; Land Tirol / TIRIS Radrouten Tirol routes are held in the parent austria record and also not republished; private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    sourceType: "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found",
+  },
 };
 const CHECKS = {};
 for (const id of REGIONS) {
   if (!regionMeta.has(id)) throw new Error(`queue has no region ${id}`);
-  CHECKS[id] = { ...POL_CHECK, sourceId: `${id}-official-check` };
+  const country = regionMeta.get(id).country;
+  const base = COUNTRY_CHECKS[country];
+  if (!base) throw new Error(`no official check defined for country ${country}`);
+  CHECKS[id] = { ...base, sourceId: `${id}-official-check` };
 }
 const READY = REGIONS.filter((id) => existsSync(`data/biking/records/${id}.json`));
 

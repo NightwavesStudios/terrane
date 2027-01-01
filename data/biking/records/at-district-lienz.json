@@ -1,0 +1,332 @@
+{
+ "regionId": "at-district-lienz",
+ "region": "Lienz",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.65181,
+  12.12172,
+  47.15835,
+  12.96664
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 40 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-lienz-lienz",
+   "slug": "at-district-lienz-lienz",
+   "name": "Lienz",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-lienz-almweg",
+   "slug": "almweg",
+   "name": "Almweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lienz",
+   "parentAreaId": "at-district-lienz-lienz",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lienz, MTB scale 0, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-lienz-zeller-fusch",
+   "slug": "zeller-fusch",
+   "name": "Zeller Fusch",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Lienz",
+   "parentAreaId": "at-district-lienz-lienz",
+   "routes": [
+    "Trauneralm"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.16,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Lienz, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "23 --- Panoramaweg Leben am Steilhang",
+   "parent": "Lienz",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "445",
+   "parent": "Lienz",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Adler Trail",
+   "parent": "Lienz",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Edenweg",
+   "parent": "Lienz",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ederplanweg",
+   "parent": "Lienz",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Gries",
+   "parent": "Lienz",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Güterweg Lobersberg",
+   "parent": "Lienz",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Jungfernsprung",
+   "parent": "Lienz",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Klammlweg - Sentiero Klamml",
+   "parent": "Lienz",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Peter Sagan Trail",
+   "parent": "Lienz",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Raiffeisen Steg",
+   "parent": "Lienz",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "70",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Almweg Oberraster Alm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aufstieg Lackenalm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergwiesentrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bonner Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bonner Höhenweg - Alta Via Bonner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brechelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drauradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drautalradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Finanzieritrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forststrasse Schulteralpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forststraße Lackenalm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forststraße Schulteralpe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forstweg Obergail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fronstadlalmweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gailwanderweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glor-Berg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gornerwald Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güterweg Allas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kals-Matreier-Törl-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakata Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lesach-Alm-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niedergailer Almweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niedergailer Tal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niedergailer Talweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obergailer Almweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obergailer Talweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberraster Almweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pustertaler Almweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Russenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Temblerfelder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindungsweg z. Steinecke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldlehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg Lackenalm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilfentalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zufahrtstraße Karlsbader Hütte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "alter Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

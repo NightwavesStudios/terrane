@@ -176,8 +176,6 @@ const recordsByCountry = new Map();
 for (const f of readdirSync(RECORD_DIR).filter((x) => x.endsWith(".json"))) {
   const id = f.replace(/\.json$/, "");
   if (fromThisLayer(id)) continue;
-  if (admin3Queue.regions.some((r) => r.id === id)) continue;
-  if (admin2Queue.regions.some((r) => r.id === id)) continue;
   const rec = JSON.parse(readFileSync(path.join(RECORD_DIR, f), "utf8"));
   const old = oldById.get(id);
   const row = { id, region: rec.region, country: rec.country, bbox: rec.bbox, level: old?.level ?? "unknown" };
@@ -273,7 +271,9 @@ for (const c of COUNTRIES) {
     if (existingRegionNames.has(norm(name))) throw new Error(`${c.iso}: qualified name ${name} still collides`);
     existingRegionNames.add(norm(name));
 
-    const base = `${c.code}-${slugify(name)}`;
+    /* Ids are built from the feature's own name, not the qualified region
+       name, so a name qualification does not change an existing id. */
+    const base = `${c.code}-${slugify(f.name)}`;
     let id = base;
     let k = 1;
     while (usedIds.has(id)) { k += 1; id = `${base}-${k}`; }

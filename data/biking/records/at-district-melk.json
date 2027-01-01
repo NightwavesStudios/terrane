@@ -1,0 +1,228 @@
+{
+ "regionId": "at-district-melk",
+ "region": "Melk",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.00732,
+  14.9446,
+  48.37908,
+  15.5329
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-melk-melk",
+   "slug": "at-district-melk-melk",
+   "name": "Melk",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-melk-3-teich-weg",
+   "slug": "3-teich-weg",
+   "name": "3-Teich-Weg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Melk",
+   "parentAreaId": "at-district-melk-melk",
+   "routes": [
+    "Granittrail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Melk, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-melk-kaiserstra-e",
+   "slug": "kaiserstra-e",
+   "name": "Kaiserstraße",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Melk",
+   "parentAreaId": "at-district-melk-melk",
+   "routes": [
+    "Granittrail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.91,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Melk, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-melk-konigwaldstra-e",
+   "slug": "konigwaldstra-e",
+   "name": "Königwaldstraße",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Melk",
+   "parentAreaId": "at-district-melk-melk",
+   "routes": [
+    "MTB Ysperklamm-Strecke"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.93,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Melk, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-melk-sandweg",
+   "slug": "sandweg",
+   "name": "Sandweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Melk",
+   "parentAreaId": "at-district-melk-melk",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Melk, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bahnwegerl",
+   "parent": "Melk",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Feichsengasserl",
+   "parent": "Melk",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Fisolengasse",
+   "parent": "Melk",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Generationenweg",
+   "parent": "Melk",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Hafnersteg",
+   "parent": "Melk",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Johannesweg",
+   "parent": "Melk",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Maurerweg",
+   "parent": "Melk",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Neudasteg",
+   "parent": "Melk",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schweinzbach-Brücke",
+   "parent": "Melk",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Treppelweg",
+   "parent": "Melk",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Turmweg",
+   "parent": "Melk",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Oggersheimer Prommenaden Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saugraben",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
