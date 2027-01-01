@@ -489,12 +489,26 @@ async function main() {
       const left = (pendingExtracts.get(region.extract) ?? 1) - 1;
       pendingExtracts.set(region.extract, left);
       if (left <= 0 && pbf) {
-        const bytes = removeExtract(pbf);
-        freed += bytes;
-        if (bytes) {
+        const doneNow = new Set(ledger.done.map((row) => row.id));
+        const failedNow = new Set(ledger.failed.map((row) => row.id));
+        const stillQueued = regions.filter(
+          (row) =>
+            row.extract === region.extract &&
+            !doneNow.has(row.id) &&
+            !failedNow.has(row.id),
+        ).length;
+        if (stillQueued > 0) {
           console.log(
-            `crawl: removed the ${region.extract} extract (${(bytes / 1e6).toFixed(0)} MB)`,
+            `crawl: kept the ${region.extract} extract for ${stillQueued} queued region(s)`,
           );
+        } else {
+          const bytes = removeExtract(pbf);
+          freed += bytes;
+          if (bytes) {
+            console.log(
+              `crawl: removed the ${region.extract} extract (${(bytes / 1e6).toFixed(0)} MB)`,
+            );
+          }
         }
       }
     }

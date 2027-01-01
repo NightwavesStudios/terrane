@@ -1,0 +1,1632 @@
+{
+ "regionId": "ca-division-camrose-drumheller",
+ "region": "Camrose-Drumheller",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.04808,
+  -113.73637,
+  54.06209,
+  -110.00301
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 165 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-camrose-drumheller-camrose-drumheller",
+   "slug": "ca-division-camrose-drumheller-camrose-drumheller",
+   "name": "Camrose-Drumheller",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ca-division-camrose-drumheller-cooking-lake-blackfoot-nordic-zone-1",
+   "slug": "ca-division-camrose-drumheller-cooking-lake-blackfoot-nordic-zone-1",
+   "name": "Cooking Lake-Blackfoot Nordic Zone 1",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ca-division-camrose-drumheller-vermillionnordic",
+   "slug": "ca-division-camrose-drumheller-vermillionnordic",
+   "name": "VermillionNordic",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-camrose-drumheller-aspen-trail",
+   "slug": "aspen-trail",
+   "name": "Aspen Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "VermillionNordic",
+   "parentAreaId": "ca-division-camrose-drumheller-vermillionnordic",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in VermillionNordic, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-camrose-drumheller-death-valley",
+   "slug": "death-valley",
+   "name": "Death Valley",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Camrose-Drumheller",
+   "parentAreaId": "ca-division-camrose-drumheller-camrose-drumheller",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 2.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Camrose-Drumheller, MTB scale 1, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-camrose-drumheller-highline",
+   "slug": "highline",
+   "name": "Highline",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cooking Lake-Blackfoot Nordic Zone 1",
+   "parentAreaId": "ca-division-camrose-drumheller-cooking-lake-blackfoot-nordic-zone-1",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.02,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Cooking Lake-Blackfoot Nordic Zone 1, difficulty not published, 3.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-camrose-drumheller-porcupine",
+   "slug": "porcupine",
+   "name": "Porcupine",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Cooking Lake-Blackfoot Nordic Zone 1",
+   "parentAreaId": "ca-division-camrose-drumheller-cooking-lake-blackfoot-nordic-zone-1",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Cooking Lake-Blackfoot Nordic Zone 1, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-camrose-drumheller-river-valley-trail",
+   "slug": "river-valley-trail",
+   "name": "River Valley Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Camrose-Drumheller",
+   "parentAreaId": "ca-division-camrose-drumheller-camrose-drumheller",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Camrose-Drumheller, difficulty not published, 2.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-camrose-drumheller-spring-fling",
+   "slug": "spring-fling",
+   "name": "Spring Fling",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Camrose-Drumheller",
+   "parentAreaId": "ca-division-camrose-drumheller-camrose-drumheller",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Camrose-Drumheller, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "124 Street SW",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "43rd St Access",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "47 Avenue",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "48 Avenue",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "7-Up HitUp",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "780-Flow",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Andy Rooney",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "AoA Access",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Argyll bike skills loop",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Art of Avoidance",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Beaver",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Because You Can't",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Bed Bug",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Big Ramp",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Bobsled",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "CN",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "CSG Course 2",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "CSG Course 3",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "CSG Course 9",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Capilano Cres",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Capilano Park Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Champion Road NW",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Choctaw Ridge",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Cloverdale Bridge Detour",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Cloverdale Bridge Detour alt",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Crazy Maria",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Curling Club Access",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Cycling Connector",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.77,
+   "reason": "same name as Cooking Lake-Blackfoot Nordic Zone 2"
+  },
+  {
+   "name": "Dancing With The Trees",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Dawson Gravel",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Dawson Park Access",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Disciple 13",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Drier Weasel",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Drier Weasel too",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Edge of Tomorrow",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Edmonton Queen",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Fane Mews NW",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Faraway",
+   "parent": "Cooking Lake-Blackfoot Nordic Zone 4",
+   "lengthKm": 0.96,
+   "reason": "same name as Cooking Lake-Blackfoot Nordic Zone 3"
+  },
+  {
+   "name": "Flattail",
+   "parent": "Cooking Lake-Blackfoot Nordic Zone 1",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Fort Edmonton Footbridge",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Fort S Line",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Gas Line",
+   "parent": "Cooking Lake-Blackfoot Nordic Zone 3",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gavin's",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Go Trail Alt",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Gold Bar Park Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Hatchet",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Hefferman Drive Drop-in",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Henner's Lake Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Holy Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Hoot and Holler",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Hope",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Horseshoe",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Hulk Bogan",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "I AM gROOT",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Horse Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 85.26,
+   "reason": "length"
+  },
+  {
+   "name": "Judge Judy",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "LOV",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Little Hideaway",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Low Class",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Bed Springs",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Mark Messier",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "McClung Connector",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "McCutcheon Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Money $hot",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Moosestang",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Mud Sweat",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Mustang Access",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Mustang Climb",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Mustang Rewind",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Never Too Late",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Outlet",
+   "parent": "Cooking Lake-Blackfoot Nordic Zone 3",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Patricia Ravine Connector",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Patty Two",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Pecker's Conneckter",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Pedal Beach",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Pipe Dream",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Powder Monkey",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Quick Snapper",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rich Kid",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rio to Patricia Connector",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "River Vally Alliance Phase II",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Riverside In",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rocket Racoon",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rollin Coal",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Root Shoot",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Round Up",
+   "parent": "Cooking Lake-Blackfoot Nordic Zone 2",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Side Piece",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Silverback",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Skoot-n Shoot",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Slinky Mid",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Slinky Slumpy",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Smoke Bomb",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Snake Back",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Spanish Switchblade",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Sprite",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sproing!",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Squeeze My Lemon",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Ten Bumps",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Terwillegar - 1",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Terwillegar - 11",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Terwillegar - 14",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Terwillegar - 24",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "The Rutts",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Thunder",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Tin Pan Alley",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trans Canada Trail",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Turtle Berms",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Twisted's Little Sister",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Two Garths",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Under The End",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Under The End Connector",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Corkscrew",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Vegan Hollow",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Victoria's Lower Secret",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Wanisan",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 2.38,
+   "reason": "same name as Cooking Lake-Blackfoot Nordic Zone 1"
+  },
+  {
+   "name": "Waskehegan",
+   "parent": "Cooking Lake-Blackfoot Nordic Zone 1",
+   "lengthKm": 1.55,
+   "reason": "same name as Cooking Lake-Blackfoot Nordic Zone 4"
+  },
+  {
+   "name": "Wayne Gretzky",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Westpointe Express",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Westpointe Ravine",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Whitemud Creek Descent",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Wonder Woman",
+   "parent": "Camrose-Drumheller",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Andre's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apistikakakes / Magpie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "At the End of the Rainbow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B.F.T.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BDSM",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Breaker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back to School",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaverslide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bed Springs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Belgravia Access North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bellerose River Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Billy Goat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birdhouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blackfoot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breathless",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bridge Me Up Scottie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buck Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buena Visa Park Access (North)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CSG Course 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CSG course Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caddytrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Capilano Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carl's Revenge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cherry Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Classic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Burner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek Crossing Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cycling Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DMZ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dave's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dawson Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadfall Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deliverance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Detour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Don's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drumheller Subdivision",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EMP Blast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ed's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elkhorn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enchanted Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falcon Punch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faraway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fast and Loose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fireman's Descent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flat Pete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flatter Pete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnome Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Go Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Digger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldbar Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravel Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grey Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HUB Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hamburger Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Happy Ending",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hare",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hell's Haven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heron Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Gold Trail - West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Higher Edukation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homewrecker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hustler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jasper Ave Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Justice Training Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Justice Training Loop 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kinsmen River's Edge Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Line Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Red Weasel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Logarythmic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Love Child",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lover's Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Corkscrew",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Ewok",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lumberjack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Machete",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Master's Degree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadowlark Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Misasin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moonraker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mooseknuckle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morningside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr Burnside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muskrat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mustang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neon Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nesbit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Where Man",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Norris RIdge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northeast Passage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Timer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oleskiw Meadow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oscar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Over the Rainbow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Papaschase",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Papaschase Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Patricia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peckers Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Purple Bench",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Purple Haze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Push Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ramsay Ravine Multi-Use Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raven",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ray Gun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Willow Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Runner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risky Business",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Valley Alliance Phase II",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riverside Golf Course Doubletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Root Canal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rowland Road Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Science Park River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Selkirk Knights",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shoreline Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sideline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siksika",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Fox",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Six Shooter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skrood Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slinky North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slinky South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slow Burn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Springs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stink Damp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Straggler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Switch Backs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tequila Sunrise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terwillegar - 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Cowboy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Outlaw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Traffic Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Trap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The West Coast",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tie In",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Train in Vain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Sister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Ewok",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Victoria's Other Secret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Victoria's Secret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanisan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waskahegan Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waskahegan Trail Society Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waskehegan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wellsite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitetail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wood Bison Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wood Cutters",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dirt road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

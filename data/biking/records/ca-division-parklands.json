@@ -1,0 +1,349 @@
+{
+ "regionId": "ca-division-parklands",
+ "region": "Parklands",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.50611,
+  -101.67095,
+  52.84224,
+  -98.63383
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 45 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-parklands-parklands",
+   "slug": "ca-division-parklands-parklands",
+   "name": "Parklands",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-parklands-trans-canada-trail",
+   "slug": "trans-canada-trail",
+   "name": "Trans Canada Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Parklands",
+   "parentAreaId": "ca-division-parklands-parklands",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.71,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Parklands, difficulty not published, 2.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bobsled",
+   "parent": "Parklands",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bobsled #2 to Dirt Nap",
+   "parent": "Parklands",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bobsled Return Climb",
+   "parent": "Parklands",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Burls and Bittersweet Creek Bench",
+   "parent": "Parklands",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Burls and Bittersweet Lookout",
+   "parent": "Parklands",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Burls and Bittersweet Oxbow Loop",
+   "parent": "Parklands",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "East Gate Parking Access",
+   "parent": "Parklands",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Edward's Creek",
+   "parent": "Parklands",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ominnik Marsh Trail",
+   "parent": "Parklands",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Parkline Connector",
+   "parent": "Parklands",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Reeve Ravine",
+   "parent": "Parklands",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Seabiscuit",
+   "parent": "Parklands",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "The Finger",
+   "parent": "Parklands",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wall Ride to Seabiscuit",
+   "parent": "Parklands",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wall Street",
+   "parent": "Parklands",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Wall Street Connector",
+   "parent": "Parklands",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Bald Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Batka Major Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burls and Bittersweet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Co-op Family Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cowan Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crawford Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Nap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Gate Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Edward's Creek Connector Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Edwards Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Link Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Escarpment",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fire Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Front 10 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gatehouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gaylens Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grey Owl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "J.E.T.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jack Rabbit Shelter to Ski Hill Shelter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jersery Shore #1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kinosao",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parkline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quite Frankly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reeve Ravine (a)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reeve Ravine (b)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rolly Flowski",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundle Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scott Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sergeant Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ski Hill Parking to Jackrabbit Shelter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ski Hill Shelter to Tamarack Shelter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slim Jim - Jim's Ridgeline - The Ribbon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snoman Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Lake Trail Winter Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Ridgeline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunday Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamarack Shelter to Ski Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamarack Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tilson Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vern Jordan Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wall Street Return",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodchuck Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

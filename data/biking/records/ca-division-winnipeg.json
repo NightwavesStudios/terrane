@@ -1,0 +1,113 @@
+{
+ "regionId": "ca-division-winnipeg",
+ "region": "Winnipeg",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.71364,
+  -97.45385,
+  49.99388,
+  -96.95599
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-winnipeg-winnipeg",
+   "slug": "ca-division-winnipeg-winnipeg",
+   "name": "Winnipeg",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-winnipeg-crow-wing-trail",
+   "slug": "crow-wing-trail",
+   "name": "Crow Wing Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Winnipeg",
+   "parentAreaId": "ca-division-winnipeg-winnipeg",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 2.29,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Winnipeg, difficulty not published, 2.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Awasisak Mēskanow Greenway",
+   "parent": "Winnipeg",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Charleswood Rotary Boardwalk",
+   "parent": "Winnipeg",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Awasisak Mēskanow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camp Amisk Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kilkenny Bush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Point Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South St. Vital Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thundering Bison Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Canada Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

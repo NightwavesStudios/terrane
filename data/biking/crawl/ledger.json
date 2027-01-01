@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 18047,
-  "done": 9912,
+  "done": 9942,
   "failed": 0,
-  "queued": 8135,
-  "trails": 148028,
+  "queued": 8105,
+  "trails": 148160,
   "official": 10164,
-  "mapOnly": 137864,
-  "withheld": 444533,
-  "areas": 3818,
-  "empty": 6846
+  "mapOnly": 137996,
+  "withheld": 451275,
+  "areas": 3847,
+  "empty": 6856
  },
  "queued": [
-  {
-   "id": "ca-division-kingston-pembroke",
-   "region": "Kingston-Pembroke",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-muskoka-kawarthas",
-   "region": "Muskoka-Kawarthas",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-toronto",
-   "region": "Toronto",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-kitchener-waterloo-barrie",
-   "region": "Kitchener-Waterloo-Barrie",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-hamilton-niagara-peninsula",
-   "region": "Hamilton-Niagara Peninsula",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-london",
-   "region": "London",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-windsor-sarnia",
-   "region": "Windsor-Sarnia",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-stratford-bruce-peninsula",
-   "region": "Stratford-Bruce Peninsula",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-northeast-nord-est",
-   "region": "Northeast / Nord-est, Ontario",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-northwest-nord-ouest",
-   "region": "Northwest / Nord-ouest",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-southeast-sud-est",
-   "region": "Southeast / Sud-est",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-south-central-centre-sud",
-   "region": "South Central / Centre sud",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-southwest-sud-ouest",
-   "region": "Southwest / Sud-ouest",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-north-central-centre-nord",
-   "region": "North Central / Centre nord",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-winnipeg",
-   "region": "Winnipeg",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-interlake",
-   "region": "Interlake",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-parklands",
-   "region": "Parklands",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-regina-moose-mountain",
-   "region": "Regina-Moose Mountain",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-swift-current-moose-jaw",
-   "region": "Swift Current-Moose Jaw",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-saskatoon-biggar",
-   "region": "Saskatoon-Biggar",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-yorkton-melville",
-   "region": "Yorkton-Melville",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-prince-albert",
-   "region": "Prince Albert",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-northern-nord",
-   "region": "Northern / Nord",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-lethbridge-medicine-hat",
-   "region": "Lethbridge-Medicine Hat",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-camrose-drumheller",
-   "region": "Camrose-Drumheller",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-calgary",
-   "region": "Calgary",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-banff-jasper-rocky-mountain",
-   "region": "Banff-Jasper-Rocky Mountain",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-red-deer",
-   "region": "Red Deer",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-edmonton",
-   "region": "Edmonton",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-athabasca-grande-prairie-pe",
-   "region": "Athabasca-Grande Prairie-Pe",
-   "country": "Canada"
-  },
   {
    "id": "ca-division-wood-buffalo-cold-lake",
    "region": "Wood Buffalo-Cold Lake",
@@ -57885,6 +57735,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-athabasca-grande-prairie-pe",
+   "region": "Athabasca-Grande Prairie-Pe",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    53.59925,
+    -120.0027,
+    60.00006,
+    -112.31176
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 63,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-avalon-peninsula",
    "region": "Avalon Peninsula",
    "country": "Canada",
@@ -57906,6 +57780,30 @@
    "withheld": 8,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 21 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-banff-jasper-rocky-mountain",
+   "region": "Banff-Jasper-Rocky Mountain",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49.49759,
+    -120,
+    54.12207,
+    -113.99894
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 35 mapped trails stay map-only.",
+   "source": null,
+   "trails": 35,
+   "official": 0,
+   "mapOnly": 35,
+   "withheld": 2148,
+   "areas": 6,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 35 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -57933,6 +57831,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-calgary",
+   "region": "Calgary",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    50.3095,
+    -114.9944,
+    51.94076,
+    -113.3767
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 377,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-campbellton-miramichi",
    "region": "Campbellton-Miramichi",
    "country": "Canada",
@@ -57954,6 +57876,30 @@
    "withheld": 7,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-camrose-drumheller",
+   "region": "Camrose-Drumheller",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    50.04808,
+    -113.73637,
+    54.06209,
+    -110.00301
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 286,
+   "areas": 3,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58076,6 +58022,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "ca-division-edmonton",
+   "region": "Edmonton",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    52.75557,
+    -115.61109,
+    54.023,
+    -112.84068
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 260,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-edmundston-woodstock",
    "region": "Edmundston-Woodstock",
    "country": "Canada",
@@ -58196,6 +58166,102 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-hamilton-niagara-peninsula",
+   "region": "Hamilton-Niagara Peninsula",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    42.53842,
+    -80.74464,
+    43.47654,
+    -78.90825
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 25 mapped trails stay map-only.",
+   "source": null,
+   "trails": 25,
+   "official": 0,
+   "mapOnly": 25,
+   "withheld": 311,
+   "areas": 2,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 25 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-interlake",
+   "region": "Interlake",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49.91595,
+    -98.87764,
+    51.88578,
+    -96.26092
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 41,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-kingston-pembroke",
+   "region": "Kingston-Pembroke",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    43.83877,
+    -78.41249,
+    46.29274,
+    -76.16829
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 89,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-kitchener-waterloo-barrie",
+   "region": "Kitchener-Waterloo-Barrie",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    43.2668,
+    -80.99179,
+    44.9313,
+    -79.08183
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 24 mapped trails stay map-only.",
+   "source": null,
+   "trails": 24,
+   "official": 0,
+   "mapOnly": 24,
+   "withheld": 816,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 24 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-lanaudiere",
    "region": "Lanaudière",
    "country": "Canada",
@@ -58265,6 +58331,54 @@
    "withheld": 88,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 10 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-lethbridge-medicine-hat",
+   "region": "Lethbridge-Medicine Hat",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    48.99674,
+    -114.60507,
+    51.2134,
+    -110.00302
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 305,
+   "areas": 2,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-london",
+   "region": "London",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    42.47261,
+    -81.8355,
+    43.35334,
+    -80.43645
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 70,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58364,6 +58478,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-muskoka-kawarthas",
+   "region": "Muskoka-Kawarthas",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    43.91201,
+    -80.09775,
+    45.56108,
+    -77.64002
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "source": null,
+   "trails": 9,
+   "official": 0,
+   "mapOnly": 9,
+   "withheld": 339,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-nord-du-quebec",
    "region": "Nord-du-Québec",
    "country": "Canada",
@@ -58387,6 +58525,30 @@
    "note": "trails publish as map data only"
   },
   {
+   "id": "ca-division-north-central-centre-nord",
+   "region": "North Central / Centre nord",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49.53164,
+    -99.41517,
+    50.63937,
+    -97.16262
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 14,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-north-shore-cote-nord",
    "region": "North Shore / Côte-nord",
    "country": "Canada",
@@ -58408,6 +58570,78 @@
    "withheld": 92,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-northeast-nord-est",
+   "region": "Northeast / Nord-est, Ontario",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    45.09328,
+    -86.54943,
+    52.29313,
+    -77.49826
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 135,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-northern-nord",
+   "region": "Northern / Nord",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    53.6284,
+    -110.00569,
+    60.00006,
+    -101.76825
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 11,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-northwest-nord-ouest",
+   "region": "Northwest / Nord-ouest",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    47.34031,
+    -95.15431,
+    56.85904,
+    -81.51994
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 15,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58482,6 +58716,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-parklands",
+   "region": "Parklands",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    50.50611,
+    -101.67095,
+    52.84224,
+    -98.63383
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 61,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-prince-albert",
+   "region": "Prince Albert",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    52.14322,
+    -110.00662,
+    54.67496,
+    -101.63638
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 76,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-prince-edward-island-ile-du",
    "region": "Prince Edward Island / Île-du",
    "country": "Canada",
@@ -58503,6 +58785,54 @@
    "withheld": 65,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-red-deer",
+   "region": "Red Deer",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    51.88177,
+    -114.65596,
+    52.88788,
+    -112.90685
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-regina-moose-mountain",
+   "region": "Regina-Moose Mountain",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49,
+    -105.6364,
+    51.18314,
+    -101.36234
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 96,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58554,6 +58884,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-saskatoon-biggar",
+   "region": "Saskatoon-Biggar",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    51.09535,
+    -110.00589,
+    53.04599,
+    -104.79853
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 158,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-south-central-centre-sud",
+   "region": "South Central / Centre sud",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49.00001,
+    -99.49722,
+    49.62124,
+    -97.15986
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-south-coast-burin-peninsula",
    "region": "South Coast-Burin Peninsula",
    "country": "Canada",
@@ -58575,6 +58953,30 @@
    "withheld": 3,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-southeast-sud-est",
+   "region": "Southeast / Sud-est",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49,
+    -97.31011,
+    50.77721,
+    -95.15215
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 60,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58602,6 +59004,102 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-southwest-sud-ouest",
+   "region": "Southwest / Sud-ouest",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49,
+    -101.47744,
+    50.72711,
+    -99.09752
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 27,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-stratford-bruce-peninsula",
+   "region": "Stratford-Bruce Peninsula",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    43.20333,
+    -81.7774,
+    45.34183,
+    -80.22908
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 329,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-swift-current-moose-jaw",
+   "region": "Swift Current-Moose Jaw",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    48.9997,
+    -110.00802,
+    51.35918,
+    -105.21147
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 71,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-toronto",
+   "region": "Toronto",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    43.3717,
+    -80.16036,
+    44.51673,
+    -78.43698
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 469,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-west-coast-northern-peninsul",
    "region": "West Coast-Northern Peninsul",
    "country": "Canada",
@@ -58623,6 +59121,78 @@
    "withheld": 235,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Newfoundland and Labrador (0 trails, official); Prince Edward Island (48 trails, official); Nova Scotia (163 trails, map-only); New Brunswick (207 trails, map-only); Quebec (30 trails, official)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-windsor-sarnia",
+   "region": "Windsor-Sarnia",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    41.68144,
+    -83.12619,
+    43.31861,
+    -81.66855
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 48,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-winnipeg",
+   "region": "Winnipeg",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49.71364,
+    -97.45385,
+    49.99388,
+    -96.95599
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 9,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-yorkton-melville",
+   "region": "Yorkton-Melville",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    50.04585,
+    -105.00444,
+    52.31883,
+    -101.44597
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 51,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {

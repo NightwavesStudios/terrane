@@ -1,0 +1,2394 @@
+{
+ "regionId": "ca-division-toronto",
+ "region": "Toronto",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  43.3717,
+  -80.16036,
+  44.51673,
+  -78.43698
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 287 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-toronto-toronto",
+   "slug": "ca-division-toronto-toronto",
+   "name": "Toronto",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-toronto-flow-trail",
+   "slug": "flow-trail",
+   "name": "Flow Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toronto",
+   "parentAreaId": "ca-division-toronto-toronto",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Toronto, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-toronto-shoreline-trail",
+   "slug": "shoreline-trail",
+   "name": "Shoreline Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toronto",
+   "parentAreaId": "ca-division-toronto-toronto",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "grass",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Toronto, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-toronto-trillium-trail",
+   "slug": "trillium-trail",
+   "name": "Trillium Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toronto",
+   "parentAreaId": "ca-division-toronto-toronto",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.07,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Toronto, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-toronto-waterfront-trail",
+   "slug": "waterfront-trail",
+   "name": "Waterfront Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Toronto",
+   "parentAreaId": "ca-division-toronto-toronto",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Toronto, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "7th Concession",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "7th Heaven Downhill",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "All Ages",
+   "parent": "Toronto",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Altercut",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Angry Ted",
+   "parent": "Toronto",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Arboretum Side Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bat Boxes",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bayside Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Bayview Connector",
+   "parent": "Toronto",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bayview Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Before Berms",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Behemoth",
+   "parent": "Toronto",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Bennis",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Betty Sutherland Road",
+   "parent": "Toronto",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Black Drop",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Black Jump Line",
+   "parent": "Toronto",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Drop",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Blue Jump Line",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Bond Park Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Boomerang Connector",
+   "parent": "Toronto",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Brickworks Vista",
+   "parent": "Toronto",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Catalyst Climb",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chain Reaction",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Christmas Trail - Easy",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Cibola Avenue",
+   "parent": "Toronto",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Clark Avenue West",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Clifford Perry Boardwalk",
+   "parent": "Toronto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Colonel William Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Connecting Path",
+   "parent": "Toronto",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Connector",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Cooksville Creek Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Cottonwood Flats Access Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Culham Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Dante's trail",
+   "parent": "Toronto",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Darlington Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Dave Money Hill",
+   "parent": "Toronto",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "David Culham Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Declined - Bruce Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Deer Run - Bruce Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Deer Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Devil's Hill",
+   "parent": "Toronto",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Done Like Dinner Trail",
+   "parent": "Jefferson Forest YMBA",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Double Black Jump Line",
+   "parent": "Toronto",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Downtown",
+   "parent": "Toronto",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Dry Marsh Jumpline",
+   "parent": "Toronto",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Earl's Upper Flats Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "East Don Parkland",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "East Don Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Epic Ride shortcut",
+   "parent": "Toronto",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Erin Mills Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Finch Corridor Recreational Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Fire - Bruce Trail Iroquoia Section",
+   "parent": "Toronto",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Flank Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Flower City Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Run",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Forest Therapy Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fourth Line",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Fruitloop Alt Line",
+   "parent": "Toronto",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Gap Bypass",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Garrison Crossing",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Garry's Grind 2",
+   "parent": "Toronto",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Gateway to Heaven - Bruce Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Gelato",
+   "parent": "Toronto",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Glen Abbey Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Glen Erin Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Gnarly Berns",
+   "parent": "Toronto",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Gorewood Drive",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Grassland",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Gravel Cut",
+   "parent": "Toronto",
+   "lengthKm": 0.65,
+   "reason": "same name as Jefferson Forest YMBA"
+  },
+  {
+   "name": "Green Drop",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Green Jump Line",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Greenbelt Route",
+   "parent": "Toronto",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Grinder",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Habitat Ponds Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Handle With Care shortcut",
+   "parent": "Toronto",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Happy Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Harmony Creek Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Heaven",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Heron Access",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hot August Nights",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Humber CX",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Humber Waste",
+   "parent": "Toronto",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "IMBA Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Bridge",
+   "parent": "Toronto",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Isabella Avenue",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Island Run Bypass",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "J-Train",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "John Smith Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Joseph Kolodzie Oshawa Creek Bike Path",
+   "parent": "Toronto",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Jump the Gundy",
+   "parent": "Don Valley",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Junior Pump Track",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kelvedon Mews",
+   "parent": "Toronto",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lac Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Lake Wilcox Park boardwalk",
+   "parent": "Toronto",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lake to Lake Route",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Lighthouse Climb",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lime Kiln Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Lions Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Logging Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Lost Guy",
+   "parent": "Toronto",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Riparian",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Lunarctic Way",
+   "parent": "Durham Forest DMBA",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "MOC Connector",
+   "parent": "Toronto",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Manor Ridge Trail Access",
+   "parent": "Toronto",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Martin's Mayham",
+   "parent": "Toronto",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "McCowan District Park Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "McCraney Creek Trail East Side",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Milkman's Lane",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Modular Pump Track",
+   "parent": "Toronto",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Momentum Flow",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mulch Run",
+   "parent": "Toronto",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Nokiidaa Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Outer Xanadu",
+   "parent": "Toronto",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Outta Gas",
+   "parent": "Toronto",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Overland Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Oxbow Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pine Ridge",
+   "parent": "Toronto",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Pitcairn Hill Access",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Porky's",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Portage",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Raf's Revenge",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rehabilitation",
+   "parent": "Toronto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Revolver",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Rexleigh Gravel Climb",
+   "parent": "Toronto",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Ridge Connection",
+   "parent": "Toronto",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ridge Run",
+   "parent": "Toronto",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "River Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Road to Ruin",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Rock Wall",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rocky Road - Bruce Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rough Ride",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Saigeon Trail Extension",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Sandy Descent",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Screwdriver",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Sherwood Park Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Snake Bite",
+   "parent": "Toronto",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "South Farm Road",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "South Richvale Greenway",
+   "parent": "Toronto",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Staff Area Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Stage One",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Starting Loop Alt Connector",
+   "parent": "Toronto",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Stubby",
+   "parent": "Toronto",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Sumac Spin",
+   "parent": "Toronto",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Summer School Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sun Valley Access Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Taplow Creek Trail West Side",
+   "parent": "Toronto",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Taplow Creek West Side",
+   "parent": "Toronto",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Teapot Connector",
+   "parent": "Toronto",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Teleline Lane",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "The Boardwalk",
+   "parent": "Toronto",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "The Flats",
+   "parent": "Toronto",
+   "lengthKm": 0.73,
+   "reason": "same name as Don Valley"
+  },
+  {
+   "name": "The Narrow",
+   "parent": "Toronto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "The Pines (B)",
+   "parent": "Toronto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "The Pines (C)",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "The Pines (D)",
+   "parent": "Toronto",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "The Ridge",
+   "parent": "Toronto",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Third Floor",
+   "parent": "Toronto",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Thomas H. Thompson Nature Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "To Etobicoke Creek Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Tom Taylor Trail/Nokiidaa Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Trail 1",
+   "parent": "Toronto",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Trail 2",
+   "parent": "Toronto",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Trail 3",
+   "parent": "Toronto",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Trail 4",
+   "parent": "Toronto",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Trail 7",
+   "parent": "Toronto",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Trans-Canada Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tree Frog Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ugly Up",
+   "parent": "Toronto",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Unsanctioned Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Ridge Access",
+   "parent": "Jefferson Forest YMBA",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Victoria Rail Trail (North Corridor)",
+   "parent": "Toronto",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Vietnam",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "WL2",
+   "parent": "Toronto",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "West Don River Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "West Humber Recreational Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Wexford Hydro Corridor Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Wexford Park Path",
+   "parent": "Toronto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Whoop De Doo",
+   "parent": "Toronto",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Woodland Trail",
+   "parent": "Toronto",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "X-treem",
+   "parent": "Toronto",
+   "lengthKm": 0.36,
+   "reason": "same name as Lake Kelso"
+  },
+  {
+   "name": "community connecting path",
+   "parent": "Toronto",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "3 Roxx to Post G11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "401 Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "5 Bridges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7th Line E",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Accessible Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albion Witch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Appleby Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ardagh Ring Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ascension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B.T. Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BC Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "BMBC Twister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrie-Collingwood Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barry's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bartley Smith Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bartley Smith Greenway South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Greenway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bell Ringer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bell School Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bent Rim 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bent Rim 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Meany Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blythwood Alta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobo's Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bog'd Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boomerang Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Border Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary A Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary B Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brickworks X-ing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Britton Tract Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Broken Down Snowmobile (BDS)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Broken Spokes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bronte Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruce Trail - Iroquoia section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bunny Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "C.M. Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caledon Trailway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caledon Trailway / Oak Ridges Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carly Patterson Memorial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catalyst",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Ridge Switchbacks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Central Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chevy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chinguacousy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chorley Park Switchbacks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Christmas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Claireville Conservation Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Claireville North Multi-Use Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clearview Collingwood Train Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cold Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cool Hollow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Courtice Millenium Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creekbank",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creekpath Woods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crothers Woods DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crothers Woods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cry Baby",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Danny's Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Darlington Nuclear Waterfront Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Darryl's Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dave Kerwin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dawg Leash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digger Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Don Valley Brick Works Park Ponds Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Donaconda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Down'n'Dirty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dranoel Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dre's Sketchy Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Durham South Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Bank Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Point Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East ravine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East-West Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ellis Leuschner Challenge Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emergency Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Energy Damping Field",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Epic Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Etobicoke Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Etobicoke Creek West Side",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Explorer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farmer Peter’s Field",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fast and Furious",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Field and Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fiveplay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forestry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Former Lake Simcoe Junction Railway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foundation 50 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fourplay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frank's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fruitloop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garry's Grind",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gateway Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Get Groen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glenorchy Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gnarly Berms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goat Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Going Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grapes of Wrath",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gravel Cut Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grovewood Park Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hammerhead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Handle With Care",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Happy Hour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hawthorn Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Gem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Park West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Roller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hilton Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hockley Heights Side Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Humber CX Run Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Humber Valley Heritage Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Humber Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huntington Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "I Will Allow It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "IMBA Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "In Speed We Trust",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Innovation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Island Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jefferson Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jefferson SideRd Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ken's Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kingshill Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeview Park Pedestrian Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Live and Learn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lookout Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lora's Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maiden's Blush Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maple Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marilyn Bell Park Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marko's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marshland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Matheson Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Max Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Max Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McCowan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McCraney Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moartown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Momentum Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Park Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monarch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mono Tract Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mono Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moraine Momentum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moreau Trail Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Motown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Motown North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mudd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Tecumseth Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Newtonbrook Creek Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Shore Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Shore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northern Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Ridges Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Ridges Trail / Old Swamp Road Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oak Ridges Trail Association side trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Dump Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Jay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "One Gee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orono Crown Lands Linton Orange Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orono Crown Lands Linton Red Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orono Crown Lands Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oshawa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osprey Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Over The Rainbow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palgrave Side Trail (Oak Ridges Trail)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Park Drive Reservation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Party Atmosphere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pet Cemetery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pete's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinecone Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pines",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pining for More",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pipehill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Portuguese Lunchbox",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pottery Road Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pottery Road Downhill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Private Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Queensway-Humber Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R'n'R",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rated P.G.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravine Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reesor Way/Monarch Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Richvale Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riverwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road Apples",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Robbie's Challenge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Robertson Tract Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Garden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Coaster to 3 Roxx Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Flowster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rouge Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rough Trade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saigeon Extension Woodchip Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saigeon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Samuel Wilmot Nature Area",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sanitation Plant \"Easy Line\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sanitation Plant \"Hard Line\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sec 5a: Sarah's Choice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serena Gundy Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sixplay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skin and Bones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skunk Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sliders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snakes'n'Ladders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soper Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Boundary Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South-East Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spectrum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Speed-o-Rama",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squeeler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Standard Deviation",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starting Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stephens Gulch Conservation Area",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strangler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stumpy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stunt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Rush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Shack Shuffle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summer Solstice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summer Solstice Light Tunnel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sun Dial Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sun Valley Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sun Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Switchbacks and Ladders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sylvan Park Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TJ's Way Part 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tate Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Beaton Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Den",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Flats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Gauntlet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Grind",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Lafarge 2000 Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Lollipop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Pines (A)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Rotweiller Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Southern Edge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Stick",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Wheel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Timber's Tract",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Too Schloppy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toyota Recreational Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Training Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trash Panda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkey Shoot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkey Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turner Tract Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "UTM Nature Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vicki's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wally and the Beav",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wandering Lynx Backcountry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Warden Woods Riparian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterfront Recreational Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Weaver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Ravine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wetland Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilbur Latimer Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Farm / Lakeview Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilson 13th Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wizard's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woo Wu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "X-treem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Xanadu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yo Moma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yukon Striker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "designated park path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "leash free trail (campground side)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

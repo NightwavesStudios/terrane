@@ -1,0 +1,51 @@
+{
+ "regionId": "ca-division-red-deer",
+ "region": "Red Deer",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.88177,
+  -114.65596,
+  52.88788,
+  -112.90685
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Devonian Trail",
+   "parent": "Red Deer",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Henner's Lake Trail",
+   "parent": "Red Deer",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Heritage Ranch Trail",
+   "parent": "Red Deer",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bower Woods Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Bank Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
