@@ -1,0 +1,71 @@
+{
+ "regionId": "ch-district-unterklettgau",
+ "region": "Unterklettgau",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.63831,
+  8.40443,
+  47.73613,
+  8.53158
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Breitestrasse",
+   "parent": "Unterklettgau",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Erzinger Hardweg",
+   "parent": "Unterklettgau",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Langfeldweg",
+   "parent": "Unterklettgau",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Oberwiesenstrasse",
+   "parent": "Unterklettgau",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Trottenweg",
+   "parent": "Unterklettgau",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chloosterstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teufelsküchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Buelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

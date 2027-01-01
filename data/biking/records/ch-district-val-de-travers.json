@@ -1,0 +1,73 @@
+{
+ "regionId": "ch-district-val-de-travers",
+ "region": "Val-de-Travers",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.84205,
+  6.43301,
+  46.98018,
+  6.74996
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Chemin des Brenets aux Granges de Germinand",
+   "parent": "Val-de-Travers",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Grèves",
+   "parent": "Val-de-Travers",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Ilettes",
+   "parent": "Val-de-Travers",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Mont-Aubert",
+   "parent": "Val-de-Travers",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin des Bruyères",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Déracinées",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Glissements",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Creux Coi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Py",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin forestier La Citerne",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

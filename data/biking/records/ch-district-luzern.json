@@ -1,0 +1,385 @@
+{
+ "regionId": "ch-district-luzern",
+ "region": "Luzern",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.9507,
+  8.12948,
+  47.14477,
+  8.52143
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 34 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-luzern-luzern",
+   "slug": "ch-district-luzern-luzern",
+   "name": "Luzern",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-luzern-chneustrasse",
+   "slug": "chneustrasse",
+   "name": "Chneustrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Luzern",
+   "parentAreaId": "ch-district-luzern-luzern",
+   "routes": [
+    "Rigi Bike Tour"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.19,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Luzern, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bahnhofstrasse",
+   "parent": "Luzern",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bannwaldstrasse",
+   "parent": "Luzern",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Brücke",
+   "parent": "Luzern",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Burg",
+   "parent": "Luzern",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Dammweg",
+   "parent": "Luzern",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Ernst-Zahn-Weg",
+   "parent": "Luzern",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Fadenbrücke",
+   "parent": "Luzern",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Firstweg",
+   "parent": "Luzern",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Grosshirselen",
+   "parent": "Luzern",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Güterstrasse",
+   "parent": "Luzern",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Hans-Schaller-Steg",
+   "parent": "Luzern",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Heiterbühl",
+   "parent": "Luzern",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kapuzinerbrüggli",
+   "parent": "Luzern",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Kolbenstrasse",
+   "parent": "Luzern",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Lindenfeldweg",
+   "parent": "Luzern",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Müseralpweg",
+   "parent": "Luzern",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Reusszopfbrücke Nord",
+   "parent": "Luzern",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Reusszopfbrücke Süd",
+   "parent": "Luzern",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Reusszopfweg",
+   "parent": "Luzern",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Richard-Wagner-Weg",
+   "parent": "Luzern",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Rotzschlucht-Tunnel",
+   "parent": "Luzern",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Rüti",
+   "parent": "Luzern",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Schachenstrasse",
+   "parent": "Luzern",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnhaldenstrasse",
+   "parent": "Luzern",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Stirnrütiweg",
+   "parent": "Luzern",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Unterrüti",
+   "parent": "Luzern",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Vitaparcours",
+   "parent": "Luzern",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Xylofonweg",
+   "parent": "Luzern",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Ziegeleiweg",
+   "parent": "Luzern",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Chretzentrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felsenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fluhmattstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flurhofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gigeliwald Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gitzitritt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guggähürliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterriesenenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klösterliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mussistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mättlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlemässtrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nauenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neualp-Schiltalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuhasli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberbodenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Halten",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Firstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilatustrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rehlöcherstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheideggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwyzerhüsliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seebodenalp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staffelhöheweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Staffelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stächpalmeggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stösstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tönihof",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Firstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldrandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Würzenbachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Xylophon-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,635 @@
+{
+ "regionId": "ch-district-werdenberg",
+ "region": "Werdenberg",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.06641,
+  9.31677,
+  47.28405,
+  9.53131
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 78 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-werdenberg-werdenberg",
+   "slug": "ch-district-werdenberg-werdenberg",
+   "name": "Werdenberg",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-werdenberg-rheindammstrasse",
+   "slug": "rheindammstrasse",
+   "name": "Rheindammstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Werdenberg",
+   "parentAreaId": "ch-district-werdenberg-werdenberg",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Werdenberg, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-werdenberg-valtiosweg",
+   "slug": "valtiosweg",
+   "name": "Valtiosweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Werdenberg",
+   "parentAreaId": "ch-district-werdenberg-werdenberg",
+   "routes": [
+    "Alp Fursch Bike",
+    "ex. Heidiland Bike Etappe 2"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.82,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Werdenberg, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alte Pass-Strasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Schollbergstrasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Altsässobersäss Glanna",
+   "parent": "Werdenberg",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Alvierweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Chliberggass",
+   "parent": "Werdenberg",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chobelbachstrasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Edelweissweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Eichlendohlenweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gartnetschweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Geienberg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Gramsegg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Halbmilrietstrasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Herrenfeldweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Hostet Hüseren",
+   "parent": "Werdenberg",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kanalweg Ost",
+   "parent": "Werdenberg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Karin Tunnel",
+   "parent": "Werdenberg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Kleine Schwägalp",
+   "parent": "Werdenberg",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Lavadarsch",
+   "parent": "Werdenberg",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Lochgass",
+   "parent": "Werdenberg",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Nausweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Tobelbrücke",
+   "parent": "Werdenberg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Plans",
+   "parent": "Werdenberg",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Platteholz-Gästeleweide",
+   "parent": "Werdenberg",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Portlerstrasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Radweg Fluka",
+   "parent": "Werdenberg",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Schlosswaldstrasse Nord",
+   "parent": "Werdenberg",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Schlossweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Schnarenweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Simmitobelstrasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Steili-Vetscheweid",
+   "parent": "Werdenberg",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Stiegengässli",
+   "parent": "Werdenberg",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sägengasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Termweg",
+   "parent": "Werdenberg",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Under Rüttigass",
+   "parent": "Werdenberg",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Unterkamm",
+   "parent": "Werdenberg",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Wisstrasse",
+   "parent": "Werdenberg",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Alpli-Thurwis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Landstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Atschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berschner Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechboden-Altweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buechwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chlegrüti Wisliboden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chrinnepassweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dörnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eigentobel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farnboden Grashaldenbrugg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flammenastweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forggelswaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frümsnerbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamplüt-Chreialp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamplüt-Säntis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gamplütstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gastilunweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gletiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossrüti-Oberdorf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haggenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterspinaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hübschewaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hüseren Morgenweid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kanalstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lauiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lüsisstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maienbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Malschüel-Obersäss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maltinaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Naturweg/Laternliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neufeldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberansaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Gufalonsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberplätsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberrütiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pardelaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Petersguet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pravizinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ragnatscher Rietstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ragnatscherrietstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheinau-Erlenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheindamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheindammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheintal Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütenestrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saxer-Sibere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saxerbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schanerbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schibenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schollbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwägalp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seezstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stangenbüel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stei-Alplihals",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stralrüfiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tesel-Gruebe-Zwinglipass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tobelbrugg Malschüel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trattstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Rainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valaschgastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valcupp Untere Tobelbrugg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valcuppweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valschnäraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walenbrandstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wisliboden Chuesäss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Witteli Valcupp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfsloch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äusserer Schollbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Östliche RBK-Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

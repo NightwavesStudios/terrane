@@ -1,0 +1,69 @@
+{
+ "regionId": "ch-district-les-franches-montagnes",
+ "region": "Les Franches-Montagnes",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.15344,
+  6.84341,
+  47.36048,
+  7.17829
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Chemin Bertrand Piccard",
+   "parent": "Les Franches-Montagnes",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chez Sémon",
+   "parent": "Les Franches-Montagnes",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Les Vacheries",
+   "parent": "Les Franches-Montagnes",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Passerelle de la Charbonnière",
+   "parent": "Les Franches-Montagnes",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Césai",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Péché",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Combes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue des Pontins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sous les Craux",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
