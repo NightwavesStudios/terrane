@@ -1,0 +1,65 @@
+{
+ "regionId": "pl-powiat-strzelecko-drezdenecki",
+ "region": "powiat strzelecko-drezdenecki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.7004,
+  15.28286,
+  53.12395,
+  15.99825
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Forteczna-Południowa",
+   "parent": "powiat strzelecko-drezdenecki",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Okrężna",
+   "parent": "powiat strzelecko-drezdenecki",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "droga pożarowa 16",
+   "parent": "powiat strzelecko-drezdenecki",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "most Pojednania",
+   "parent": "powiat strzelecko-drezdenecki",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dębowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spacerowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Drezdeński",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

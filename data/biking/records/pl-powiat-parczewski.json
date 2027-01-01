@@ -1,0 +1,59 @@
+{
+ "regionId": "pl-powiat-parczewski",
+ "region": "powiat parczewski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.40894,
+  22.66906,
+  51.7907,
+  23.32315
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ścieżka Dydaktyczna",
+   "parent": "powiat parczewski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd Pożarowy 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 13",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Bielińska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parczewska Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka Edukacyjna „Jezioro Obradowskie\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka Edukacyjno-Przyrodnicza „Jezioro Miejskie\"",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

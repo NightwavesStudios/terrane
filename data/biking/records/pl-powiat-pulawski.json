@@ -1,0 +1,41 @@
+{
+ "regionId": "pl-powiat-pulawski",
+ "region": "powiat puławski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.25212,
+  21.76096,
+  51.5849,
+  22.31408
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Droga Pozarowa nr 21",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szutrówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wąwóz na Wiktora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wąwóz Łukoszyński",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

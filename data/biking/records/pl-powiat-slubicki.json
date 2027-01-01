@@ -1,0 +1,55 @@
+{
+ "regionId": "pl-powiat-slubicki",
+ "region": "powiat słubicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.06964,
+  14.53407,
+  52.57586,
+  15.04405
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kuhaue",
+   "parent": "powiat słubicki",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Mittelweg",
+   "parent": "powiat słubicki",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Poetensteig",
+   "parent": "powiat słubicki",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Droga za Stacją",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herrmann-Weingärtner-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powiatówka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

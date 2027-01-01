@@ -1,0 +1,151 @@
+{
+ "regionId": "pl-powiat-lubartowski",
+ "region": "powiat lubartowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.35612,
+  22.18727,
+  51.71381,
+  23.02436
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-lubartowski-powiat-lubartowski",
+   "slug": "pl-powiat-lubartowski-powiat-lubartowski",
+   "name": "powiat lubartowski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-lubartowski-sciezka-edukacyjno-przyrodnicza-jezioro-miejskie",
+   "slug": "sciezka-edukacyjno-przyrodnicza-jezioro-miejskie",
+   "name": "Ścieżka Edukacyjno-Przyrodnicza „Jezioro Miejskie\"",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat lubartowski",
+   "parentAreaId": "pl-powiat-lubartowski-powiat-lubartowski",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 1.27,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "wood",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in powiat lubartowski, IMBA 0, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Krańcowa",
+   "parent": "powiat lubartowski",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Północna",
+   "parent": "powiat lubartowski",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Wspólna",
+   "parent": "powiat lubartowski",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ścieżka Dydaktyczna",
+   "parent": "powiat lubartowski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Bobroć",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Bielińska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga na Marksową",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga przez Góry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leśna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meszniańska Poprzecznica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parczewska Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piaskowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podgóry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka Edukacyjna „Jezioro Obradowskie\"",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "regionId": "pl-powiat-lublin",
+ "region": "powiat Lublin",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.13981,
+  22.45379,
+  51.29656,
+  22.67354
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Miast Partnerskich",
+   "parent": "powiat Lublin",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bulwar im. Stanisława Zalewskiego",
+   "parent": "powiat Lublin",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Jaksy z Miechowa",
+   "parent": "powiat Lublin",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Bolesława Liszkowskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ptasia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wądolna",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

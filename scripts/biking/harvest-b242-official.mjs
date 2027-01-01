@@ -9,7 +9,7 @@
  * The crawl is map-only unless a source is found. Official-first check: no
  * national, regional or powiat open-licensed bulk feed of named mountain-bike
  * route lines was found for these 30 powiats. The parent voivodeship records
- * (kujawsko-pomorskie and lubelskie, official) already hold the mapped trails
+ * (kujawsko-pomorskie and lubelskie, map-only) already hold the mapped trails
  * from the same extracts, so the overlap filter withholds duplicates at the
  * same name and first point.
  */
@@ -63,7 +63,7 @@ const POL_CHECK = {
   licence: "government-work-attribution",
   licenceUrl: "https://www.geoportal.gov.pl/pl/dane/baza-danych-obiektow-topograficznych-bdot10k",
   reason:
-    "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Kujawsko-Pomorskie and Lubelskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (Dolnośląska Cyklostrada cycle network, Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (kujawsko-pomorskie, 64 trails, official; lubelskie, 55 trails, official) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
+    "no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found for these 30 powiats in Kujawsko-Pomorskie and Lubelskie; GUGiK BDOT10k is an open base topography layer (roads, tracks, land cover) with no named MTB route lines, dane.gov.pl municipality datasets cover cycle paths rather than named MTB trails, voivodeship tourism portals (Dolnośląska Cyklostrada cycle network, Pomorskie EuroVelo GPX) give road cycle routes or have no open bulk licence, PTTK regional trail portals publish marked hiking and cycling trails without an open bulk licence, and Lasy Państwowe BDL trail information is partly sourced from a non-open private portal (mapa-turystyczna.pl); the parent voivodeship state records (kujawsko-pomorskie, 64 trails, map-only; lubelskie, 55 trails, map-only) already hold the mapped trails from the same OSM extract and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent state records) at the same name and point, so heavy overlap with the state records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged",
   sourceType:
     "the parent voivodeship state records (kujawsko-pomorskie, lubelskie) already hold the mapped trails and are not republished; no powiat-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found",
 };
