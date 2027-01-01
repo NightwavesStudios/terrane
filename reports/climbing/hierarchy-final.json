@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57994,
-    "mapPointsBefore": 12573,
-    "mapPointsAfter": 12534,
-    "drawnBefore": 12573,
-    "drawnAfter": 12534,
-    "sectionsBefore": 44761,
-    "sectionsAfter": 44800,
-    "regions": 660,
-    "familiesChanged": 1,
-    "movedToSection": 39,
+    "publishedRows": 58034,
+    "mapPointsBefore": 12572,
+    "mapPointsAfter": 12546,
+    "drawnBefore": 12572,
+    "drawnAfter": 12546,
+    "sectionsBefore": 44800,
+    "sectionsAfter": 44826,
+    "regions": 662,
+    "familiesChanged": 3,
+    "movedToSection": 26,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 3,
-    "distinctCoordinateSections": 36
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 26
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,286 +57,209 @@
   "landManagerFamilies": [],
   "families": [
     {
+      "key": "107972521",
+      "name": "La Huasteca",
+      "beforeMapPoints": 24,
+      "afterMapPoints": 1,
+      "changedRows": 23
+    },
+    {
       "key": "105963765",
       "name": "El Salto",
-      "beforeMapPoints": 40,
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 39
+      "changedRows": 2
+    },
+    {
+      "key": "106152819",
+      "name": "Puente de Dios",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Carinos",
-      "key": "202278721",
+      "name": "Cañón de la Sandía",
+      "key": "118610954",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Cañón de las Sombras",
+      "key": "112554409",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Casa de Doctor",
+      "key": "203304531",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Cazuelas",
+      "key": "109964948",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Extremita",
+      "key": "110566542",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Independencia/Pirineos",
+      "key": "111598475",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Cocina",
+      "key": "112554538",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Lulu",
+      "key": "112798571",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Mano de Dios",
+      "key": "204335349",
       "cragKey": "105963765",
       "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Catlin's Wall",
-      "key": "120299977",
+      "name": "La Rampa",
+      "key": "112555109",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Ultima Pared",
+      "key": "112555152",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Los Gatos",
+      "key": "204345421",
       "cragKey": "105963765",
       "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cerro Banco de la Boca",
-      "key": "204335024",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Los Gatos",
+      "key": "120186958",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Álamo",
-      "key": "203022417",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Luche Libre Wall",
+      "key": "106364162",
+      "cragKey": "106152819",
+      "cragName": "Puente de Dios",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Álamo Wall",
-      "key": "203022470",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Médicos",
+      "key": "108430638",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Bloque",
-      "key": "204335043",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Navajas",
+      "key": "108256920",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Lado Oscuro",
-      "key": "200627113",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Pared de las Guacamayas",
+      "key": "118648051",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Masivo",
-      "key": "203238689",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Pepe Wall",
+      "key": "112554472",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Titán",
-      "key": "203238671",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Pico Negro",
+      "key": "124020984",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Explanada de El Salto",
-      "key": "204335032",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Ray Bar",
+      "key": "114073224",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "In-Trance Wall",
-      "key": "108031435",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Right side of Canyon",
+      "key": "125410488",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Jardín Secreto",
-      "key": "204273969",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Rompepicos",
+      "key": "125410477",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Boquita",
-      "key": "113663692",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Segundo Cañón",
+      "key": "112554983",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Escuelita",
-      "key": "120208629",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Toilet Bowl",
+      "key": "114340359",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Garganta",
-      "key": "114013102",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Torre Diablos",
+      "key": "114311611",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Gloria",
-      "key": "204335064",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
+      "name": "Zona Extrema",
+      "key": "107972525",
+      "cragKey": "107972521",
+      "cragName": "La Huasteca",
       "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Palma (The Palm) Sport",
-      "key": "114018235",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Psicodelia",
-      "key": "118647887",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Ranita",
-      "key": "204335050",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Sabrosa",
-      "key": "118611570",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Las Maquinitas/the Arcade",
-      "key": "118647931",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Los Chileros(San Isidro Canyon) at El salto",
-      "key": "118647419",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Los Inicios",
-      "key": "202117587",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Los Mortales",
-      "key": "203902296",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Lower Tier",
-      "key": "124098268",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Lower Tier (Main Wall)",
-      "key": "118611593",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Luminosidad",
-      "key": "204335007",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mano de Dios",
-      "key": "202166182",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Microclimático",
-      "key": "204335059",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Nebulosidad",
-      "key": "204335002",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pasillo de la Dualidad",
-      "key": "204335011",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Petite Comite",
-      "key": "203435823",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pico Norte",
-      "key": "124098371",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Quintessence",
-      "key": "114005415",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "SUIZALTO(EL TEJOCOTE VILLAGE)",
-      "key": "202444498",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Spire",
-      "key": "124098252",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tierra de Nadie",
-      "key": "203253033",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Upper Tier",
-      "key": "118611599",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Upper Tier",
-      "key": "124098258",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": true
     }
   ],
   "gained": []
