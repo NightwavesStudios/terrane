@@ -2,23 +2,3169 @@
  "updated": "2027-01-01",
  "note": "The crawl ledger. `done` is what each finished region produced, `failed` is what could not be read and why, `queued` is what is still to do. A run skips a region that is in `done`, so the crawl continues from here.",
  "queue": {
-  "file": "data/biking/crawl/queue-admin2.json",
+  "file": "data/biking/crawl/queue-admin2-europe.json",
   "updated": "2027-01-01",
-  "regions": 380
+  "regions": 659
  },
  "counts": {
-  "regions": 9220,
-  "done": 9220,
+  "regions": 9879,
+  "done": 9250,
   "failed": 0,
-  "queued": 0,
-  "trails": 144015,
+  "queued": 629,
+  "trails": 144960,
   "official": 10164,
-  "mapOnly": 133851,
-  "withheld": 408981,
-  "areas": 3558,
+  "mapOnly": 134796,
+  "withheld": 410981,
+  "areas": 3588,
   "empty": 6389
  },
- "queued": [],
+ "queued": [
+  {
+   "id": "at-district-jennersdorf",
+   "region": "Jennersdorf",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-kirchdorf-an-der-krems",
+   "region": "Kirchdorf an der Krems",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-kitzbuhel",
+   "region": "Kitzbühel",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-klagenfurt-land",
+   "region": "Klagenfurt Land",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-klagenfurt-stadt",
+   "region": "Klagenfurt(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-korneuburg",
+   "region": "Korneuburg",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-krems-an-der-donau-stadt",
+   "region": "Krems an der Donau(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-krems-land",
+   "region": "Krems(Land)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-kufstein",
+   "region": "Kufstein",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-landeck",
+   "region": "Landeck",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-leibnitz",
+   "region": "Leibnitz",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-leoben",
+   "region": "Leoben",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-lienz",
+   "region": "Lienz",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-liezen",
+   "region": "Liezen",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-lilienfeld",
+   "region": "Lilienfeld",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-linz-land",
+   "region": "Linz-Land",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-linz-stadt",
+   "region": "Linz(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-mattersburg",
+   "region": "Mattersburg",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-melk",
+   "region": "Melk",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-mistelbach",
+   "region": "Mistelbach",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-modling",
+   "region": "Mödling",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-murau",
+   "region": "Murau",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-murtal",
+   "region": "Murtal",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-neunkirchen",
+   "region": "Neunkirchen",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-neusiedl-am-see",
+   "region": "Neusiedl am See",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-oberpullendorf",
+   "region": "Oberpullendorf",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-oberwart",
+   "region": "Oberwart",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-perg",
+   "region": "Perg",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-reutte",
+   "region": "Reutte",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-ried-im-innkreis",
+   "region": "Ried im Innkreis",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-rohrbach",
+   "region": "Rohrbach",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-rust-stadt",
+   "region": "Rust(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-salzburg-umgebung",
+   "region": "Salzburg-Umgebung",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-salzburg-stadt",
+   "region": "Salzburg(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-sankt-johann-im-pongau",
+   "region": "Sankt Johann im Pongau",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-sankt-polten-land",
+   "region": "Sankt Pölten(Land)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-sankt-polten-stadt",
+   "region": "Sankt Pölten(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-sankt-veit-an-der-glan",
+   "region": "Sankt Veit an der Glan",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-scharding",
+   "region": "Schärding",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-scheibbs",
+   "region": "Scheibbs",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-schwaz",
+   "region": "Schwaz",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-spittal-an-der-drau",
+   "region": "Spittal an der Drau",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-steyr-land",
+   "region": "Steyr-Land",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-steyr-stadt",
+   "region": "Steyr(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-sudoststeiermark",
+   "region": "Südoststeiermark",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-tamsweg",
+   "region": "Tamsweg",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-tulln",
+   "region": "Tulln",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-urfahr-umgebung",
+   "region": "Urfahr-Umgebung",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-villach-land",
+   "region": "Villach Land",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-villach-stadt",
+   "region": "Villach(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-vocklabruck",
+   "region": "Vöcklabruck",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-voitsberg",
+   "region": "Voitsberg",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-volkermarkt",
+   "region": "Völkermarkt",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-waidhofen-an-der-thaya",
+   "region": "Waidhofen an der Thaya",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-waidhofen-an-der-ybbs-stadt",
+   "region": "Waidhofen an der Ybbs(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-weiz",
+   "region": "Weiz",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-wels-land",
+   "region": "Wels-Land",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-wels-stadt",
+   "region": "Wels(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-wiener-neustadt-land",
+   "region": "Wiener Neustadt(Land)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-wiener-neustadt-stadt",
+   "region": "Wiener Neustadt(Stadt)",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-wolfsberg",
+   "region": "Wolfsberg",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-zell-am-see",
+   "region": "Zell am See",
+   "country": "Austria"
+  },
+  {
+   "id": "at-district-zwettl",
+   "region": "Zwettl",
+   "country": "Austria"
+  },
+  {
+   "id": "ch-district-aarau",
+   "region": "Aarau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-baden-aargau",
+   "region": "Baden, Aargau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bremgarten",
+   "region": "Bremgarten",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-brugg",
+   "region": "Brugg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-kulm",
+   "region": "Kulm",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-laufenburg",
+   "region": "Laufenburg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-lenzburg",
+   "region": "Lenzburg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-muri",
+   "region": "Muri",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-rheinfelden",
+   "region": "Rheinfelden",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-zofingen",
+   "region": "Zofingen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-zurzach",
+   "region": "Zurzach",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-arlesheim",
+   "region": "Arlesheim",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-laufen",
+   "region": "Laufen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-liestal",
+   "region": "Liestal",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-sissach",
+   "region": "Sissach",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-waldenburg",
+   "region": "Waldenburg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-basel",
+   "region": "Basel",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bettingen",
+   "region": "Bettingen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-riehen",
+   "region": "Riehen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-aarberg",
+   "region": "Aarberg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-aarwangen",
+   "region": "Aarwangen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-buren",
+   "region": "Büren",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-biel",
+   "region": "Biel",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-burgdorf",
+   "region": "Burgdorf",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-courtelary",
+   "region": "Courtelary",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-erlach",
+   "region": "Erlach",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-fraubrunnen",
+   "region": "Fraubrunnen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-frutigen",
+   "region": "Frutigen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-interlaken",
+   "region": "Interlaken",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-konolfingen",
+   "region": "Konolfingen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-neuveville",
+   "region": "La Neuveville",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-laupen",
+   "region": "Laupen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-moutier",
+   "region": "Moutier",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-nidau",
+   "region": "Nidau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-niedersimmental",
+   "region": "Niedersimmental",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-oberhasli",
+   "region": "Oberhasli",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-obersimmental",
+   "region": "Obersimmental",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-saanen",
+   "region": "Saanen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-schwarzenburg",
+   "region": "Schwarzenburg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-seftigen",
+   "region": "Seftigen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-signau",
+   "region": "Signau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-thun",
+   "region": "Thun",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-trachselwald",
+   "region": "Trachselwald",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-wangen",
+   "region": "Wangen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-broye",
+   "region": "La Broye",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-glane",
+   "region": "La Glâne",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-gruyere",
+   "region": "La Gruyère",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-sarine",
+   "region": "La Sarine",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-veveyse",
+   "region": "La Veveyse",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-lac-fribourg",
+   "region": "Lac, Fribourg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-sense",
+   "region": "Sense",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-albula",
+   "region": "Albula",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bernina",
+   "region": "Bernina",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-hinterrhein",
+   "region": "Hinterrhein",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-imboden",
+   "region": "Imboden",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-inn",
+   "region": "Inn",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-landquart",
+   "region": "Landquart",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-maloja",
+   "region": "Maloja",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-moesa",
+   "region": "Moësa",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-plessur",
+   "region": "Plessur",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-prattigau-davos",
+   "region": "Prättigau/Davos",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-surselva",
+   "region": "Surselva",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-delemont",
+   "region": "Delémont",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-les-franches-montagnes",
+   "region": "Les Franches-Montagnes",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-porrentruy",
+   "region": "Porrentruy",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-entlebuch",
+   "region": "Entlebuch",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-hochdorf",
+   "region": "Hochdorf",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-luzern",
+   "region": "Luzern",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-sursee",
+   "region": "Sursee",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-willisau",
+   "region": "Willisau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-boudry",
+   "region": "Boudry",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-la-chaux-de-fonds",
+   "region": "La Chaux-de-Fonds",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-le-locle",
+   "region": "Le Locle",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-val-de-ruz",
+   "region": "Val-de-Ruz",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-val-de-travers",
+   "region": "Val-de-Travers",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-rheintal",
+   "region": "Rheintal",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-rorschach",
+   "region": "Rorschach",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-sarganserland",
+   "region": "Sarganserland",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-see-gaster",
+   "region": "See-Gaster",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-toggenburg",
+   "region": "Toggenburg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-werdenberg",
+   "region": "Werdenberg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-wil",
+   "region": "Wil",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-oberklettgau",
+   "region": "Oberklettgau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-reiat",
+   "region": "Reiat",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-schleitheim",
+   "region": "Schleitheim",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-stein",
+   "region": "Stein",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-unterklettgau",
+   "region": "Unterklettgau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-einsiedeln",
+   "region": "Einsiedeln",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-gersau",
+   "region": "Gersau",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-hofe",
+   "region": "Höfe",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-kussnacht",
+   "region": "Küssnacht",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-march",
+   "region": "March",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bucheggberg",
+   "region": "Bucheggberg",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-dorneck",
+   "region": "Dorneck",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-gau",
+   "region": "Gäu",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-gosgen",
+   "region": "Gösgen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-lebern",
+   "region": "Lebern",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-olten",
+   "region": "Olten",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-thal",
+   "region": "Thal",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-thierstein",
+   "region": "Thierstein",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-wasseramt",
+   "region": "Wasseramt",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-arbon",
+   "region": "Arbon",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bischofszell",
+   "region": "Bischofszell",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bodensee",
+   "region": "Bodensee",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-diessenhofen",
+   "region": "Diessenhofen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-frauenfeld",
+   "region": "Frauenfeld",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-kreuzlingen",
+   "region": "Kreuzlingen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-munchwilen",
+   "region": "Münchwilen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-steckborn",
+   "region": "Steckborn",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-weinfelden",
+   "region": "Weinfelden",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bellinzona",
+   "region": "Bellinzona",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-blenio",
+   "region": "Blenio",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-leventina",
+   "region": "Leventina",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-locarno",
+   "region": "Locarno",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-lugano",
+   "region": "Lugano",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-mendrisio",
+   "region": "Mendrisio",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-riviera",
+   "region": "Riviera",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-vallemaggia",
+   "region": "Vallemaggia",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-brig",
+   "region": "Brig",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-conthey",
+   "region": "Conthey",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-entremont",
+   "region": "Entremont",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-goms",
+   "region": "Goms",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-herens",
+   "region": "Hérens",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-leuk",
+   "region": "Leuk",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-martigny",
+   "region": "Martigny",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-monthey",
+   "region": "Monthey",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-raron",
+   "region": "Raron",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-saint-maurice",
+   "region": "Saint-Maurice",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-sierre",
+   "region": "Sierre",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-sion",
+   "region": "Sion",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-visp",
+   "region": "Visp",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-west-raron",
+   "region": "West Raron",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-aigle",
+   "region": "Aigle",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-broye-vully",
+   "region": "Broye-Vully",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-gros-de-vaud",
+   "region": "Gros-de-Vaud",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-jura-north-vaudois",
+   "region": "Jura-North Vaudois",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-lausanne",
+   "region": "Lausanne",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-lavaux-oron",
+   "region": "Lavaux-Oron",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-morges",
+   "region": "Morges",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-nyon",
+   "region": "Nyon",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-ouest-lausannois",
+   "region": "Ouest lausannois",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-pays-d-enhaut",
+   "region": "Pays-d'Enhaut",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-affoltern",
+   "region": "Affoltern",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-andelfingen",
+   "region": "Andelfingen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-bulach",
+   "region": "Bülach",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-dielsdorf",
+   "region": "Dielsdorf",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-dietikon",
+   "region": "Dietikon",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-hinwil",
+   "region": "Hinwil",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-horgen",
+   "region": "Horgen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-meilen",
+   "region": "Meilen",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-pfaffikon",
+   "region": "Pfäffikon",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-uster",
+   "region": "Uster",
+   "country": "Switzerland"
+  },
+  {
+   "id": "ch-district-winterthur",
+   "region": "Winterthur",
+   "country": "Switzerland"
+  },
+  {
+   "id": "be-arrondissement-alost",
+   "region": "Alost",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-anvers",
+   "region": "Anvers",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-arlon",
+   "region": "Arlon",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-ath",
+   "region": "Ath",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-audenarde",
+   "region": "Audenarde",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-bastogne",
+   "region": "Bastogne",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-bruges",
+   "region": "Bruges",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-charleroi",
+   "region": "Charleroi",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-courtrai",
+   "region": "Courtrai",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-dinant",
+   "region": "Dinant",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-dixmude",
+   "region": "Dixmude",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-eeklo",
+   "region": "Eeklo",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-furnes",
+   "region": "Furnes",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-gand",
+   "region": "Gand",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-hal-vilvorde",
+   "region": "Hal-Vilvorde",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-hasselt",
+   "region": "Hasselt",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-huy",
+   "region": "Huy",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-louvain",
+   "region": "Louvain",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-maaseik",
+   "region": "Maaseik",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-malines",
+   "region": "Malines",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-marche-en-famenne",
+   "region": "Marche-en-Famenne",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-mons",
+   "region": "Mons",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-mouscron",
+   "region": "Mouscron",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-neufchateau",
+   "region": "Neufchâteau",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-ostende",
+   "region": "Ostende",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-philippeville",
+   "region": "Philippeville",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-roulers",
+   "region": "Roulers",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-saint-nicolas",
+   "region": "Saint-Nicolas",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-soignies",
+   "region": "Soignies",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-termonde",
+   "region": "Termonde",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-thuin",
+   "region": "Thuin",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-tielt",
+   "region": "Tielt",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-tongres",
+   "region": "Tongres",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-tournai",
+   "region": "Tournai",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-turnhout",
+   "region": "Turnhout",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-verviers",
+   "region": "Verviers",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-virton",
+   "region": "Virton",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-waremme",
+   "region": "Waremme",
+   "country": "Belgium"
+  },
+  {
+   "id": "be-arrondissement-ypres",
+   "region": "Ypres",
+   "country": "Belgium"
+  },
+  {
+   "id": "sk-okres-bratislava-i",
+   "region": "Bratislava I",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-bratislava-ii",
+   "region": "Bratislava II",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-bratislava-iii",
+   "region": "Bratislava III",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-bratislava-iv",
+   "region": "Bratislava IV",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-bratislava-v",
+   "region": "Bratislava V",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-malacky",
+   "region": "Malacky",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-pezinok",
+   "region": "Pezinok",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-senec",
+   "region": "Senec",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-dunajska-streda",
+   "region": "Dunajská Streda",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-galanta",
+   "region": "Galanta",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-hlohovec",
+   "region": "Hlohovec",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-piestany",
+   "region": "Piešťany",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-senica",
+   "region": "Senica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-skalica",
+   "region": "Skalica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-trnava",
+   "region": "Trnava",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-banovce-nad-bebravou",
+   "region": "Bánovce nad Bebravou",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-ilava",
+   "region": "Ilava",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-myjava",
+   "region": "Myjava",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-nove-mesto-nad-vahom",
+   "region": "Nové Mesto nad Váhom",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-partizanske",
+   "region": "Partizánske",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-povazska-bystrica",
+   "region": "Považská Bystrica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-prievidza",
+   "region": "Prievidza",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-puchov",
+   "region": "Púchov",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-trencin",
+   "region": "Trenčín",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-komarno",
+   "region": "Komárno",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-levice",
+   "region": "Levice",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-nitra",
+   "region": "Nitra",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-nove-zamky",
+   "region": "Nové Zámky",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-sala",
+   "region": "Šaľa",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-topolcany",
+   "region": "Topoľčany",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-zlate-moravce",
+   "region": "Zlaté Moravce",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-bytca",
+   "region": "Bytča",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-cadca",
+   "region": "Čadca",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-dolny-kubin",
+   "region": "Dolný Kubín",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kysucke-nove-mesto",
+   "region": "Kysucké Nové Mesto",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-liptovsky-mikulas",
+   "region": "Liptovský Mikuláš",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-martin",
+   "region": "Martin",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-namestovo",
+   "region": "Námestovo",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-ruzomberok",
+   "region": "Ružomberok",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-turcianske-teplice",
+   "region": "Turčianske Teplice",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-tvrdosin",
+   "region": "Tvrdošín",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-zilina",
+   "region": "Žilina",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-banska-bystrica",
+   "region": "Banská Bystrica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-banska-stiavnica",
+   "region": "Banská Štiavnica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-brezno",
+   "region": "Brezno",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-detva",
+   "region": "Detva",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-krupina",
+   "region": "Krupina",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-lucenec",
+   "region": "Lučenec",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-poltar",
+   "region": "Poltár",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-revuca",
+   "region": "Revúca",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-rimavska-sobota",
+   "region": "Rimavská Sobota",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-velky-krtis",
+   "region": "Veľký Krtíš",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-zvolen",
+   "region": "Zvolen",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-zarnovica",
+   "region": "Žarnovica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-ziar-nad-hronom",
+   "region": "Žiar nad Hronom",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-bardejov",
+   "region": "Bardejov",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-humenne",
+   "region": "Humenné",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kezmarok",
+   "region": "Kežmarok",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-levoca",
+   "region": "Levoča",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-medzilaborce",
+   "region": "Medzilaborce",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-poprad",
+   "region": "Poprad",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-sabinov",
+   "region": "Sabinov",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-snina",
+   "region": "Snina",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-stara-lubovna",
+   "region": "Stará Ľubovňa",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-stropkov",
+   "region": "Stropkov",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-svidnik",
+   "region": "Svidník",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-vranov-nad-toplou",
+   "region": "Vranov nad Topľou",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-gelnica",
+   "region": "Gelnica",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kosice-i",
+   "region": "Košice I",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kosice-ii",
+   "region": "Košice II",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kosice-iii",
+   "region": "Košice III",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kosice-iv",
+   "region": "Košice IV",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-kosice-okolie",
+   "region": "Košice - okolie",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-michalovce",
+   "region": "Michalovce",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-roznava",
+   "region": "Rožňava",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-sobrance",
+   "region": "Sobrance",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-spisska-nova-ves",
+   "region": "Spišská Nová Ves",
+   "country": "Slovakia"
+  },
+  {
+   "id": "sk-okres-trebisov",
+   "region": "Trebišov",
+   "country": "Slovakia"
+  },
+  {
+   "id": "hu-jaras-budapest-01-kerulet",
+   "region": "Budapest 01. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-02-kerulet",
+   "region": "Budapest 02. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-03-kerulet",
+   "region": "Budapest 03. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-04-kerulet",
+   "region": "Budapest 04. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-05-kerulet",
+   "region": "Budapest 05. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-06-kerulet",
+   "region": "Budapest 06. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-07-kerulet",
+   "region": "Budapest 07. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-08-kerulet",
+   "region": "Budapest 08. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-09-kerulet",
+   "region": "Budapest 09. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-10-kerulet",
+   "region": "Budapest 10. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-11-kerulet",
+   "region": "Budapest 11. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-12-kerulet",
+   "region": "Budapest 12. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-13-kerulet",
+   "region": "Budapest 13. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-14-kerulet",
+   "region": "Budapest 14. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-15-kerulet",
+   "region": "Budapest 15. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-16-kerulet",
+   "region": "Budapest 16. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-17-kerulet",
+   "region": "Budapest 17. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-18-kerulet",
+   "region": "Budapest 18. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-19-kerulet",
+   "region": "Budapest 19. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-20-kerulet",
+   "region": "Budapest 20. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-21-kerulet",
+   "region": "Budapest 21. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-22-kerulet",
+   "region": "Budapest 22. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budapest-23-kerulet",
+   "region": "Budapest 23. kerület",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bolyi-jaras",
+   "region": "Bólyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hegyhati-jaras",
+   "region": "Hegyháti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-komloi-jaras",
+   "region": "Komlói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mohacsi-jaras",
+   "region": "Mohácsi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-pecsi-jaras",
+   "region": "Pécsi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-pecsvaradi-jaras",
+   "region": "Pécsváradi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-sellyei-jaras",
+   "region": "Sellyei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-siklosi-jaras",
+   "region": "Siklósi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szentlorinci-jaras",
+   "region": "Szentlőrinci járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szigetvari-jaras",
+   "region": "Szigetvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bacsalmasi-jaras",
+   "region": "Bácsalmási járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bajai-jaras",
+   "region": "Bajai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-janoshalmai-jaras",
+   "region": "Jánoshalmai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kalocsai-jaras",
+   "region": "Kalocsai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kecskemeti-jaras",
+   "region": "Kecskeméti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kiskorosi-jaras",
+   "region": "Kiskőrösi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kiskunfelegyhazi-jaras",
+   "region": "Kiskunfélegyházi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kiskunhalasi-jaras",
+   "region": "Kiskunhalasi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kiskunmajsai-jaras",
+   "region": "Kiskunmajsai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kunszentmiklosi-jaras",
+   "region": "Kunszentmiklósi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tiszakecskei-jaras",
+   "region": "Tiszakécskei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bekesi-jaras",
+   "region": "Békési járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bekescsabai-jaras",
+   "region": "Békéscsabai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gyomaendrodi-jaras",
+   "region": "Gyomaendrődi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gyulai-jaras",
+   "region": "Gyulai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mezokovacshazai-jaras",
+   "region": "Mezőkovácsházai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-oroshazi-jaras",
+   "region": "Orosházi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-sarkadi-jaras",
+   "region": "Sarkadi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szarvasi-jaras",
+   "region": "Szarvasi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szeghalmi-jaras",
+   "region": "Szeghalmi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-cigandi-jaras",
+   "region": "Cigándi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-edelenyi-jaras",
+   "region": "Edelényi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-encsi-jaras",
+   "region": "Encsi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gonci-jaras",
+   "region": "Gönci járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kazincbarcikai-jaras",
+   "region": "Kazincbarcikai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mezocsati-jaras",
+   "region": "Mezőcsáti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mezokovesdi-jaras",
+   "region": "Mezőkövesdi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-miskolci-jaras",
+   "region": "Miskolci járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-ozdi-jaras",
+   "region": "Ózdi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-putnoki-jaras",
+   "region": "Putnoki járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-sarospataki-jaras",
+   "region": "Sárospataki járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-satoraljaujhelyi-jaras",
+   "region": "Sátoraljaújhelyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szerencsi-jaras",
+   "region": "Szerencsi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szikszoi-jaras",
+   "region": "Szikszói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tiszaujvarosi-jaras",
+   "region": "Tiszaújvárosi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tokaji-jaras",
+   "region": "Tokaji járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-csongradi-jaras",
+   "region": "Csongrádi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kisteleki-jaras",
+   "region": "Kisteleki járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-makoi-jaras",
+   "region": "Makói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-morahalmi-jaras",
+   "region": "Mórahalmi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szegedi-jaras",
+   "region": "Szegedi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szentesi-jaras",
+   "region": "Szentesi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bicskei-jaras",
+   "region": "Bicskei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-dunaujvarosi-jaras",
+   "region": "Dunaújvárosi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-enyingi-jaras",
+   "region": "Enyingi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gardonyi-jaras",
+   "region": "Gárdonyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-martonvasari-jaras",
+   "region": "Martonvásári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mori-jaras",
+   "region": "Móri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-sarbogardi-jaras",
+   "region": "Sárbogárdi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szekesfehervari-jaras",
+   "region": "Székesfehérvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-csornai-jaras",
+   "region": "Csornai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gyori-jaras",
+   "region": "Győri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kapuvari-jaras",
+   "region": "Kapuvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mosonmagyarovari-jaras",
+   "region": "Mosonmagyaróvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-pannonhalmi-jaras",
+   "region": "Pannonhalmi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-soproni-jaras",
+   "region": "Soproni járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-teti-jaras",
+   "region": "Téti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-balmazujvarosi-jaras",
+   "region": "Balmazújvárosi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-berettyoujfalui-jaras",
+   "region": "Berettyóújfalui járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-derecskei-jaras",
+   "region": "Derecskei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hajduboszormenyi-jaras",
+   "region": "Hajdúböszörményi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hajduhadhazi-jaras",
+   "region": "Hajdúhadházi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hajdunanasi-jaras",
+   "region": "Hajdúnánási járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hajduszoboszloi-jaras",
+   "region": "Hajdúszoboszlói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nyiradonyi-jaras",
+   "region": "Nyíradonyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-puspokladanyi-jaras",
+   "region": "Püspökladányi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-belapatfalvai-jaras",
+   "region": "Bélapátfalvai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-egri-jaras",
+   "region": "Egri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-fuzesabonyi-jaras",
+   "region": "Füzesabonyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gyongyosi-jaras",
+   "region": "Gyöngyösi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hatvani-jaras",
+   "region": "Hatvani járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-hevesi-jaras",
+   "region": "Hevesi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-petervasarai-jaras",
+   "region": "Pétervásárai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-esztergomi-jaras",
+   "region": "Esztergomi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kisberi-jaras",
+   "region": "Kisbéri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-komaromi-jaras",
+   "region": "Komáromi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-oroszlanyi-jaras",
+   "region": "Oroszlányi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tatai-jaras",
+   "region": "Tatai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tatabanyai-jaras",
+   "region": "Tatabányai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-balassagyarmati-jaras",
+   "region": "Balassagyarmati járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-batonyterenyei-jaras",
+   "region": "Bátonyterenyei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-pasztoi-jaras",
+   "region": "Pásztói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-retsagi-jaras",
+   "region": "Rétsági járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-salgotarjani-jaras",
+   "region": "Salgótarjáni járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szecsenyi-jaras",
+   "region": "Szécsényi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-aszodi-jaras",
+   "region": "Aszódi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-budakeszi-jaras",
+   "region": "Budakeszi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-cegledi-jaras",
+   "region": "Ceglédi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-dabasi-jaras",
+   "region": "Dabasi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-dunakeszi-jaras",
+   "region": "Dunakeszi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-erdi-jaras",
+   "region": "Érdi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-godolloi-jaras",
+   "region": "Gödöllői járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-gyali-jaras",
+   "region": "Gyáli járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-monori-jaras",
+   "region": "Monori járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nagykatai-jaras",
+   "region": "Nagykátai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nagykorosi-jaras",
+   "region": "Nagykőrösi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-pilisvorosvari-jaras",
+   "region": "Pilisvörösvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-rackevei-jaras",
+   "region": "Ráckevei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szentendrei-jaras",
+   "region": "Szentendrei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szigetszentmiklosi-jaras",
+   "region": "Szigetszentmiklósi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szobi-jaras",
+   "region": "Szobi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-vaci-jaras",
+   "region": "Váci járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-vecsesi-jaras",
+   "region": "Vecsési járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-barcsi-jaras",
+   "region": "Barcsi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-csurgoi-jaras",
+   "region": "Csurgói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-fonyodi-jaras",
+   "region": "Fonyódi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kaposvari-jaras",
+   "region": "Kaposvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-marcali-jaras",
+   "region": "Marcali járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nagyatadi-jaras",
+   "region": "Nagyatádi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-siofoki-jaras",
+   "region": "Siófoki járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tabi-jaras",
+   "region": "Tabi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-baktaloranthazai-jaras",
+   "region": "Baktalórántházai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-csengeri-jaras",
+   "region": "Csengeri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-fehergyarmati-jaras",
+   "region": "Fehérgyarmati járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-ibranyi-jaras",
+   "region": "Ibrányi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kemecsei-jaras",
+   "region": "Kemecsei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kisvardai-jaras",
+   "region": "Kisvárdai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mateszalkai-jaras",
+   "region": "Mátészalkai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nagykalloi-jaras",
+   "region": "Nagykállói járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nyirbatori-jaras",
+   "region": "Nyírbátori járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nyiregyhazi-jaras",
+   "region": "Nyíregyházi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tiszavasvari-jaras",
+   "region": "Tiszavasvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-vasarosnamenyi-jaras",
+   "region": "Vásárosnaményi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-zahonyi-jaras",
+   "region": "Záhonyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-jaszapati-jaras",
+   "region": "Jászapáti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-jaszberenyi-jaras",
+   "region": "Jászberényi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-karcagi-jaras",
+   "region": "Karcagi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kunhegyesi-jaras",
+   "region": "Kunhegyesi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kunszentmartoni-jaras",
+   "region": "Kunszentmártoni járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-mezoturi-jaras",
+   "region": "Mezőtúri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szolnoki-jaras",
+   "region": "Szolnoki járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tiszafuredi-jaras",
+   "region": "Tiszafüredi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-torokszentmiklosi-jaras",
+   "region": "Törökszentmiklósi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-bonyhadi-jaras",
+   "region": "Bonyhádi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-dombovari-jaras",
+   "region": "Dombóvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-paksi-jaras",
+   "region": "Paksi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szekszardi-jaras",
+   "region": "Szekszárdi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tamasi-jaras",
+   "region": "Tamási járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tolnai-jaras",
+   "region": "Tolnai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-celldomolki-jaras",
+   "region": "Celldömölki járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-kormendi-jaras",
+   "region": "Körmendi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-koszegi-jaras",
+   "region": "Kőszegi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-sarvari-jaras",
+   "region": "Sárvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szentgotthardi-jaras",
+   "region": "Szentgotthárdi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-szombathelyi-jaras",
+   "region": "Szombathelyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-vasvari-jaras",
+   "region": "Vasvári járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-ajkai-jaras",
+   "region": "Ajkai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-balatonalmadi-jaras",
+   "region": "Balatonalmádi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-balatonfuredi-jaras",
+   "region": "Balatonfüredi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-devecseri-jaras",
+   "region": "Devecseri járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-papai-jaras",
+   "region": "Pápai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-sumegi-jaras",
+   "region": "Sümegi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-tapolcai-jaras",
+   "region": "Tapolcai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-varpalotai-jaras",
+   "region": "Várpalotai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-veszpremi-jaras",
+   "region": "Veszprémi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-zirci-jaras",
+   "region": "Zirci járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-keszthelyi-jaras",
+   "region": "Keszthelyi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-lenti-jaras",
+   "region": "Lenti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-letenyei-jaras",
+   "region": "Letenyei járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-nagykanizsai-jaras",
+   "region": "Nagykanizsai járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-zalaegerszegi-jaras",
+   "region": "Zalaegerszegi járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "hu-jaras-zalaszentgroti-jaras",
+   "region": "Zalaszentgróti járás",
+   "country": "Hungary"
+  },
+  {
+   "id": "ie-municipal-district-galway-city",
+   "region": "Galway City",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-cork-city",
+   "region": "Cork City",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-conamara",
+   "region": "Conamara",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-mullingar-kinnegad",
+   "region": "Mullingar—Kinnegad",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-thurles",
+   "region": "Thurles",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ballina",
+   "region": "Ballina",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ashbourne",
+   "region": "Ashbourne",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-rosslare",
+   "region": "Rosslare",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-piltown",
+   "region": "Piltown",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-graiguecullen-portarlington",
+   "region": "Graiguecullen—Portarlington",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-west-cork",
+   "region": "West Cork",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-carrick-on-suir",
+   "region": "Carrick-on-Suir",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-tullow",
+   "region": "Tullow",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-tralee",
+   "region": "Tralee",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-granard",
+   "region": "Granard",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-killarney",
+   "region": "Killarney",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-naas",
+   "region": "Naas",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-an-daingean-castleisland",
+   "region": "An Daingean—Castleisland",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-kilkenny-city",
+   "region": "Kilkenny City",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-athlone-moate",
+   "region": "Athlone-Moate",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-clonmel",
+   "region": "Clonmel",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-celbridge-leixlip",
+   "region": "Celbridge-Leixlip",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-loughrea",
+   "region": "Loughrea",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-cappamore-kilmallock",
+   "region": "Cappamore—Kilmallock",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-macroom",
+   "region": "Macroom",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-waterford-city",
+   "region": "Waterford City",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-new-ross",
+   "region": "New Ross",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-dungarvan-lismore",
+   "region": "Dungarvan—Lismore",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ardee",
+   "region": "Ardee",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ballinamore",
+   "region": "Ballinamore",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-cavan-belturbet",
+   "region": "Cavan-Belturbet",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-edenderry",
+   "region": "Edenderry",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-callan-thomastown",
+   "region": "Callan—Thomastown",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-kenmare",
+   "region": "Kenmare",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-bailieborough-cootehill",
+   "region": "Bailieborough—Cootehill",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-kildare-newbridge",
+   "region": "Kildare—Newbridge",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-nenagh",
+   "region": "Nenagh",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-claremorris-swinford",
+   "region": "Claremorris—Swinford",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ennis",
+   "region": "Ennis",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-athy",
+   "region": "Athy",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-carrigaline",
+   "region": "Carrigaline",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-clane-maynooth",
+   "region": "Clane-Maynooth",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-bray",
+   "region": "Bray",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-dundalk",
+   "region": "Dundalk",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-birr",
+   "region": "Birr",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-shannon",
+   "region": "Shannon",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ballinasloe",
+   "region": "Ballinasloe",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-listowel",
+   "region": "Listowel",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-fermoy",
+   "region": "Fermoy",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-tullamore",
+   "region": "Tullamore",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-limerick-city",
+   "region": "Limerick City",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-east-cork",
+   "region": "East Cork",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-muinebeag",
+   "region": "Muinebeag",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-castlecomer",
+   "region": "Castlecomer",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-killaloe",
+   "region": "Killaloe",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ballyjamesduff",
+   "region": "Ballyjamesduff",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-tipperary-cahir-cashel",
+   "region": "Tipperary—Cahir—Cashel",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-westport-belmullet",
+   "region": "Westport—Belmullet",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ballybay-clones",
+   "region": "Ballybay—Clones",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-inishowen",
+   "region": "Inishowen",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-athlone",
+   "region": "Athlone",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-manorhamilton",
+   "region": "Manorhamilton",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ratoath",
+   "region": "Ratoath",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-carrick-on-shannon",
+   "region": "Carrick-on-Shannon",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-kells",
+   "region": "Kells",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-trim",
+   "region": "Trim",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-letterkenny-milford",
+   "region": "Letterkenny—Milford",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-drogheda",
+   "region": "Drogheda",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-kanturk-mallow",
+   "region": "Kanturk—Mallow",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-newcastle-west",
+   "region": "Newcastle West",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-portlaoise",
+   "region": "Portlaoise",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-comeragh",
+   "region": "Comeragh",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-gorey-kilmuckridge",
+   "region": "Gorey—Kilmuckridge",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-athenry",
+   "region": "Athenry",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-tuam",
+   "region": "Tuam",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-ballymahon",
+   "region": "Ballymahon",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-greystones",
+   "region": "Greystones",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-boyle",
+   "region": "Boyle",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-arklow",
+   "region": "Arklow",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-sligo-drumcliff",
+   "region": "Sligo—Drumcliff",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-enniscorthy",
+   "region": "Enniscorthy",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-baltinglass",
+   "region": "Baltinglass",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-adare-rathkeale",
+   "region": "Adare—Rathkeale",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-lifford-stranorlar",
+   "region": "Lifford-Stranorlar",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-cobh",
+   "region": "Cobh",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-bandon-kinsale",
+   "region": "Bandon—Kinsale",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-glenties",
+   "region": "Glenties",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-navan",
+   "region": "Navan",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-castlebar",
+   "region": "Castlebar",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-carrickmacross-castleblayney",
+   "region": "Carrickmacross—Castleblayney",
+   "country": "Ireland"
+  },
+  {
+   "id": "ie-municipal-district-laytown-bettystown",
+   "region": "Laytown—Bettystown",
+   "country": "Ireland"
+  },
+  {
+   "id": "gb-district-kingston-upon-hull-city-of",
+   "region": "Kingston upon Hull, City of",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-southampton-england",
+   "region": "Southampton, England",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-bournemouth-christchurch-and-poole",
+   "region": "Bournemouth, Christchurch and Poole",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-city-of-london",
+   "region": "City of London",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-armagh-city-banbridge-and-craigavon",
+   "region": "Armagh City, Banbridge and Craigavon",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-causeway-coast-and-glens",
+   "region": "Causeway Coast and Glens",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-mid-and-east-antrim",
+   "region": "Mid and East Antrim",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-newry-mourne-and-down",
+   "region": "Newry, Mourne and Down",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-na-h-eileanan-siar",
+   "region": "Na h-Eileanan Siar",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "gb-district-north-ayrshire",
+   "region": "North Ayrshire",
+   "country": "United Kingdom"
+  }
+ ],
  "done": [
   {
    "id": "act",
@@ -3964,6 +7110,726 @@
    "withheld": 304,
    "areas": 1,
    "note": "Official GIP.at OGD Bikeroutes cover Burgenland with 27 published official MTB route(s); all OpenStreetMap map-only fill was withheld because the region has an official source."
+  },
+  {
+   "id": "at-district-amstetten",
+   "region": "Amstetten",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.72681,
+    14.45357,
+    48.23851,
+    15.01688
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 15 mapped trails stay map-only.",
+   "source": null,
+   "trails": 15,
+   "official": 0,
+   "mapOnly": 15,
+   "withheld": 37,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 15 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-baden",
+   "region": "Baden",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.87557,
+    15.86728,
+    48.14622,
+    16.56153
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 105 mapped trails stay map-only.",
+   "source": null,
+   "trails": 105,
+   "official": 0,
+   "mapOnly": 105,
+   "withheld": 90,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 105 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-bludenz",
+   "region": "Bludenz",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.8414,
+    9.60728,
+    47.2953,
+    10.22233
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 144 mapped trails stay map-only.",
+   "source": null,
+   "trails": 144,
+   "official": 0,
+   "mapOnly": 144,
+   "withheld": 105,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 144 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-braunau-am-inn",
+   "region": "Braunau am Inn",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.97045,
+    12.74994,
+    48.29623,
+    13.36061
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 14 mapped trails stay map-only.",
+   "source": null,
+   "trails": 14,
+   "official": 0,
+   "mapOnly": 14,
+   "withheld": 16,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 14 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-bregenz",
+   "region": "Bregenz",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.22668,
+    9.5615,
+    47.59673,
+    10.23748
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 127 mapped trails stay map-only.",
+   "source": null,
+   "trails": 127,
+   "official": 0,
+   "mapOnly": 127,
+   "withheld": 204,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 127 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-bruck-an-der-leitha",
+   "region": "Bruck an der Leitha",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.88673,
+    16.37654,
+    48.17709,
+    17.07013
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 24 mapped trails stay map-only.",
+   "source": null,
+   "trails": 24,
+   "official": 0,
+   "mapOnly": 24,
+   "withheld": 55,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 24 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-bruck-murzzuschlag",
+   "region": "Bruck-Mürzzuschlag",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.30819,
+    14.93245,
+    47.82838,
+    15.86343
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 95 mapped trails stay map-only.",
+   "source": null,
+   "trails": 95,
+   "official": 0,
+   "mapOnly": 95,
+   "withheld": 31,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 95 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-deutschlandsberg",
+   "region": "Deutschlandsberg",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.63974,
+    14.97718,
+    46.97317,
+    15.43141
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "source": null,
+   "trails": 12,
+   "official": 0,
+   "mapOnly": 12,
+   "withheld": 10,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-dornbirn",
+   "region": "Dornbirn",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.28495,
+    9.64454,
+    47.46352,
+    9.84886
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 114,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-eferding",
+   "region": "Eferding",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.23488,
+    13.8521,
+    48.45541,
+    14.1654
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 5,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-eisenstadt-stadt",
+   "region": "Eisenstadt(Stadt)",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.79393,
+    16.48503,
+    47.88442,
+    16.58675
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 1,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-eisenstadt-umgebung",
+   "region": "Eisenstadt-Umgebung",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.73577,
+    16.34913,
+    47.97427,
+    16.80542
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 27 mapped trails stay map-only.",
+   "source": null,
+   "trails": 27,
+   "official": 0,
+   "mapOnly": 27,
+   "withheld": 35,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 27 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-feldkirch",
+   "region": "Feldkirch",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.14796,
+    9.53095,
+    47.36811,
+    9.85014
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "source": null,
+   "trails": 7,
+   "official": 0,
+   "mapOnly": 7,
+   "withheld": 218,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-feldkirchen",
+   "region": "Feldkirchen",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.64711,
+    13.78874,
+    46.94605,
+    14.26327
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 21 mapped trails stay map-only.",
+   "source": null,
+   "trails": 21,
+   "official": 0,
+   "mapOnly": 21,
+   "withheld": 25,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 21 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-freistadt",
+   "region": "Freistadt",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.29799,
+    14.37123,
+    48.64911,
+    14.93606
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 30 mapped trails stay map-only.",
+   "source": null,
+   "trails": 30,
+   "official": 0,
+   "mapOnly": 30,
+   "withheld": 38,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 30 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-ganserndorf",
+   "region": "Gänserndorf",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.11558,
+    16.50342,
+    48.64539,
+    16.97872
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 10 mapped trails stay map-only.",
+   "source": null,
+   "trails": 10,
+   "official": 0,
+   "mapOnly": 10,
+   "withheld": 41,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 10 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-gmund",
+   "region": "Gmünd",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.55204,
+    14.69123,
+    49.02117,
+    15.18898
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "source": null,
+   "trails": 12,
+   "official": 0,
+   "mapOnly": 12,
+   "withheld": 12,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 12 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-gmunden",
+   "region": "Gmunden",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.46161,
+    13.43686,
+    48.05609,
+    14.09866
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 97 mapped trails stay map-only.",
+   "source": null,
+   "trails": 97,
+   "official": 0,
+   "mapOnly": 97,
+   "withheld": 70,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 97 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-graz-stadt",
+   "region": "Graz(Stadt)",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.01228,
+    15.3507,
+    47.13491,
+    15.53521
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "source": null,
+   "trails": 20,
+   "official": 0,
+   "mapOnly": 20,
+   "withheld": 37,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-graz-umgebung",
+   "region": "Graz-Umgebung",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.87634,
+    15.04936,
+    47.34405,
+    15.73176
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 57 mapped trails stay map-only.",
+   "source": null,
+   "trails": 57,
+   "official": 0,
+   "mapOnly": 57,
+   "withheld": 126,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 57 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-grieskirchen",
+   "region": "Grieskirchen",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.11094,
+    13.56786,
+    48.44963,
+    14.00087
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "source": null,
+   "trails": 9,
+   "official": 0,
+   "mapOnly": 9,
+   "withheld": 15,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-gussing",
+   "region": "Güssing",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.99303,
+    16.08036,
+    47.23529,
+    16.53047
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 2,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-hallein",
+   "region": "Hallein",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.45891,
+    13.03164,
+    47.76815,
+    13.52407
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 44 mapped trails stay map-only.",
+   "source": null,
+   "trails": 44,
+   "official": 0,
+   "mapOnly": 44,
+   "withheld": 42,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 44 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-hartberg-furstenfeld",
+   "region": "Hartberg-Fürstenfeld",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.96569,
+    15.71143,
+    47.53086,
+    16.17289
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 16 mapped trails stay map-only.",
+   "source": null,
+   "trails": 16,
+   "official": 0,
+   "mapOnly": 16,
+   "withheld": 29,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 16 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-hermagor",
+   "region": "Hermagor",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.55163,
+    12.68433,
+    46.75712,
+    13.57821
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 13 mapped trails stay map-only.",
+   "source": null,
+   "trails": 13,
+   "official": 0,
+   "mapOnly": 13,
+   "withheld": 27,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 13 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-hollabrunn",
+   "region": "Hollabrunn",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.46368,
+    15.73447,
+    48.87815,
+    16.30552
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 4,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-horn",
+   "region": "Horn",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    48.56179,
+    15.42529,
+    48.89886,
+    15.94212
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 4,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-imst",
+   "region": "Imst",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.76335,
+    10.53871,
+    47.39703,
+    11.16853
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "source": null,
+   "trails": 7,
+   "official": 0,
+   "mapOnly": 7,
+   "withheld": 271,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 7 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-innsbruck-land",
+   "region": "Innsbruck-Land",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    46.963,
+    10.9901,
+    47.45049,
+    11.70567
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "source": null,
+   "trails": 6,
+   "official": 0,
+   "mapOnly": 6,
+   "withheld": 260,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 6 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "at-district-innsbruck-stadt",
+   "region": "Innsbruck-Stadt",
+   "country": "Austria",
+   "extract": "europe/austria/austria",
+   "bbox": [
+    47.21132,
+    11.3021,
+    47.36068,
+    11.45643
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 76,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found for these 30 districts in Austria; national mapping and open-data portals publish base maps, roads and land cover rather than named MTB route lines, regional tourism and cycling portals give road cycle routes or have no open bulk licence, and private trail sites with GPX are not official; the parent admin1 records (Niederösterreich (242 trails, official); Vorarlberg (194 trails, official); Oberösterreich (2 trails, official); Steiermark (230 trails, official); Burgenland (27 trails, official); Kärnten (242 trails, official); Salzburg (386 trails, official); Tirol (744 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and are not republished; no district-level open-licensed MTB route-line feed was found; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "at-karnten",

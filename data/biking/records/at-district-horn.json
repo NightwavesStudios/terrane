@@ -1,0 +1,170 @@
+{
+ "regionId": "at-district-horn",
+ "region": "Horn",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.56179,
+  15.42529,
+  48.89886,
+  15.94212
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-horn-horn",
+   "slug": "at-district-horn-horn",
+   "name": "Horn",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-horn-auwiesenweg",
+   "slug": "auwiesenweg",
+   "name": "Auwiesenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horn",
+   "parentAreaId": "at-district-horn-horn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horn, difficulty not published, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-horn-kamptaler-rundwanderweg",
+   "slug": "kamptaler-rundwanderweg",
+   "name": "Kamptaler Rundwanderweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horn",
+   "parentAreaId": "at-district-horn-horn",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Horn, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-horn-modsiedler-steig",
+   "slug": "modsiedler-steig",
+   "name": "Modsiedler Steig",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horn",
+   "parentAreaId": "at-district-horn-horn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horn, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-horn-muhlweg",
+   "slug": "muhlweg",
+   "name": "Mühlweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Horn",
+   "parentAreaId": "at-district-horn-horn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.89,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Horn, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Hamerlingstraße",
+   "parent": "Horn",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Rosenburger Straße",
+   "parent": "Horn",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Stadtsee-Promenade",
+   "parent": "Horn",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hrádecká cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

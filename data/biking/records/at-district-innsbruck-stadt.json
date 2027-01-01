@@ -1,0 +1,486 @@
+{
+ "regionId": "at-district-innsbruck-stadt",
+ "region": "Innsbruck-Stadt",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.21132,
+  11.3021,
+  47.36068,
+  11.45643
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 53 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-innsbruck-stadt-innsbruck-stadt",
+   "slug": "at-district-innsbruck-stadt-innsbruck-stadt",
+   "name": "Innsbruck-Stadt",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-innsbruck-stadt-almenweg",
+   "slug": "almenweg",
+   "name": "Almenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Innsbruck-Stadt",
+   "parentAreaId": "at-district-innsbruck-stadt-innsbruck-stadt",
+   "routes": [
+    "Bike Trail Tirol Etappe 23: Mieders - Mutters",
+    "Mutterer Alm - Kreither Alm"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Innsbruck-Stadt, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-innsbruck-stadt-burgfeldweg",
+   "slug": "burgfeldweg",
+   "name": "Burgfeldweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Innsbruck-Stadt",
+   "parentAreaId": "at-district-innsbruck-stadt-innsbruck-stadt",
+   "routes": [
+    "Nasses Tal"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Innsbruck-Stadt, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-innsbruck-stadt-the-wild-one",
+   "slug": "the-wild-one",
+   "name": "The Wild One",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Innsbruck-Stadt",
+   "parentAreaId": "at-district-innsbruck-stadt-innsbruck-stadt",
+   "routes": [
+    "The Wild One"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Innsbruck-Stadt, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Amarellerweg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Amtssägenweg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bachgangweg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bichl Trail Uphill (shared)",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bildstöcklweg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Dr.-Sigismund-Epp-Weg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Dual Slalom",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Eisensteckenweg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Franz-Greiter-Promenade",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Fuß- und Radwegbrücke - Unterführung Grenobler Brücke",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Herzog-Siegmund-Ufer",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Karwendelbrücke",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Nisslsteig",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Perlstainsteig",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rauschbrunnenweg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Romuald-Raoul-Niescher-Promenade",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Sepp Grünbacher Promenade",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Sieglangersteg",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "The Shot One 1",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "The Shot One II",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "The Simple One (Bike Trail)",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Verbrennt",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Winkelfeldsteig",
+   "parent": "Innsbruck-Stadt",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Achselwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Adolf-Pichler-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bobbahn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Am Lansersee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arzler Alm Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arzler Alm-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badhausstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodenstein-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärfallweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erlerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Garneid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gleirschtalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Großkristenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Götzner Bergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hans-Flöckinger-Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harterhofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hegnerstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heiligwasserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herzwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hungerburg Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höttinger-Alm-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höttinger-Bild-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johannesweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kochholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lackenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moserfeldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nockhofweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Plumes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ochsensteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paschbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosnerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotentalweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumer-Alm-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runstweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schillerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Speckbacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadtwaldtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinbruchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thaurer-Alm-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Chainless One",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Crazy One",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The First One",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Jump Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Naughty One",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Rough One",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Straight One",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Umbrückleralmweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Plumes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindungsweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verl. Oberer Berg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -2,12 +2,14 @@
 /**
  * Work the world queue for the mountain-biking crawl.
  *
- * The crawl is a queue, not a one-off. `data/biking/crawl/queue-admin2.json` lists
- * the current riding regions (the district layer: Polish powiats), each one a
- * bbox inside a Geofabrik OpenStreetMap extract. The drained world queue stays
- * in `data/biking/crawl/queue.json` and the drained France/Germany admin-3
- * queue stays in `data/biking/crawl/queue-admin3.json`; both are kept as they
- * are. This runner takes the next `--batch` regions, runs the collector on
+ * The crawl is a queue, not a one-off. `data/biking/crawl/queue-admin2-europe.json`
+ * lists the current riding regions (the district layer for European countries
+ * that had only admin1/state/country records), each one a bbox inside a
+ * Geofabrik OpenStreetMap extract. The drained world queue stays in
+ * `data/biking/crawl/queue.json`, the drained France/Germany admin-3 queue in
+ * `data/biking/crawl/queue-admin3.json` and the drained admin-2 Polish powiat
+ * queue in `data/biking/crawl/queue-admin2.json`; all are kept as they are.
+ * This runner takes the next `--batch` regions, runs the collector on
  * each, and writes what it did to `data/biking/crawl/ledger.json` after every
  * region. A later run therefore starts where the last one stopped: a region is
  * skipped when the ledger says it is done, unless `--retry` names it.
@@ -57,8 +59,8 @@ import path from "node:path";
 import process from "node:process";
 
 const ROOT = process.cwd();
-const QUEUE_FILE = path.join(ROOT, "data", "biking", "crawl", "queue-admin2.json");
-const QUEUE_REL = "data/biking/crawl/queue-admin2.json";
+const QUEUE_FILE = path.join(ROOT, "data", "biking", "crawl", "queue-admin2-europe.json");
+const QUEUE_REL = "data/biking/crawl/queue-admin2-europe.json";
 const LEDGER_FILE = path.join(ROOT, "data", "biking", "crawl", "ledger.json");
 const ACCESS_FILE = path.join(ROOT, "data", "biking", "crawl", "access.json");
 const CACHE_DIR = path.join(ROOT, ".cache", "biking", "crawl");
