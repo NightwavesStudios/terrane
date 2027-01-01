@@ -1,0 +1,51 @@
+{
+ "regionId": "hu-jaras-budapest-12-kerulet",
+ "region": "Budapest 12. kerület",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.47613,
+  18.92675,
+  47.53341,
+  19.03027
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Dániel út",
+   "parent": "Budapest 12. kerület",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Hegyhát út",
+   "parent": "Budapest 12. kerület",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Hárshegyi út",
+   "parent": "Budapest 12. kerület",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Schüller út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tearózsa utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

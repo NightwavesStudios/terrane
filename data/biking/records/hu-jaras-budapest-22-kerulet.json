@@ -1,0 +1,45 @@
+{
+ "regionId": "hu-jaras-budapest-22-kerulet",
+ "region": "Budapest 22. kerület",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.37262,
+  18.95134,
+  47.44851,
+  19.04792
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Nyél utca",
+   "parent": "Budapest 22. kerület",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Szomjas Gáspár utca",
+   "parent": "Budapest 22. kerület",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Fennsík utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kamaraerdei út",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "regionId": "hu-jaras-budapest-10-kerulet",
+ "region": "Budapest 10. kerület",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.45786,
+  19.09849,
+  47.50672,
+  19.22166
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kenderike tanösvény",
+   "parent": "Budapest 10. kerület",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Sárgarigó tanösvény",
+   "parent": "Budapest 10. kerület",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Süvöltő tanösvény",
+   "parent": "Budapest 10. kerület",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ökörszem tanösvény",
+   "parent": "Budapest 10. kerület",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Eszterlánc utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fűz utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Korányi Frigyes erdősor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarkarét utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "regionId": "hu-jaras-budapest-17-kerulet",
+ "region": "Budapest 17. kerület",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.4361,
+  19.19591,
+  47.51535,
+  19.3345
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "hu-jaras-budapest-17-kerulet-budapest-17-kerulet",
+   "slug": "hu-jaras-budapest-17-kerulet-budapest-17-kerulet",
+   "name": "Budapest 17. kerület",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-jaras-budapest-17-kerulet-eszterlanc-utca",
+   "slug": "eszterlanc-utca",
+   "name": "Eszterlánc utca",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Budapest 17. kerület",
+   "parentAreaId": "hu-jaras-budapest-17-kerulet-budapest-17-kerulet",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.8,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Budapest 17. kerület, MTB scale 0, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Kenderike tanösvény",
+   "parent": "Budapest 17. kerület",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Orgoványiszőlő dűlő",
+   "parent": "Budapest 17. kerület",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Sárgarigó tanösvény",
+   "parent": "Budapest 17. kerület",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Süvöltő tanösvény",
+   "parent": "Budapest 17. kerület",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Ökörszem tanösvény",
+   "parent": "Budapest 17. kerület",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Merzse tanösvény",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rétvége utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Újmajori dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
