@@ -6589,3 +6589,25 @@ Totals after batch 252 (from `data/biking/meta.json` and `npm run validate:bikin
 **Build.** `free -m` before the build showed 15,988 MB total and 15109 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 27 s and was **not killed** for memory; the peak node memory seen by the monitor was **8643780 KB (about 8.24 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
 
 **Push.** Push is held because main was pushed at 05:10 UTC and only one push is allowed this turn; the commit stays local for the next batch.
+
+## Batch 253: next 20 Polish powiats (queue-admin2)
+
+**Box check and names.** Before the crawl, all 20 entries (`pl-powiat-choszczenski` through `pl-powiat-swinoujscie`) were checked against Geofabrik `poland.poly`: all 20 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region.
+
+**Crawl.** The crawl worked the next 20 queued regions of `data/biking/crawl/queue-admin2.json`: 20 powiats in Zachodniopomorskie, from `pl-powiat-choszczenski` to `pl-powiat-swinoujscie`. It started at 05:27 UTC on 2027-01-01 with 3 workers; the extracts (europe/poland/zachodniopomorskie) passed their MD5 checks and were deleted at the end. **20 of 20 done, 0 failed**; no runner restart was needed. The crawl finished at 05:27 UTC; the round from the first check to the last gate took about 05:26 to 05:27 UTC.
+
+**Official-first check and access.** All 20 entries publish as **map-only** (0 official trails), same check as batch 241: no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found; the parent voivodeship state records (`zachodniopomorskie`, 119 trails, map-only) already hold the mapped trails from the same extracts and are not republished. Each entry has a tier-3 official-check source (20 new sources; `data/biking/sources.json` now has 9117).
+
+**Overlap filter and results.** The overlap filter withheld **222** candidates as duplicates of an existing region record (mostly the parent voivodeship records), and **89** candidates were under the 0.35 km minimum. That left **39 new published trails (all map-only) and 13 riding areas**; **13 of the 20 entries published at least one trail and 7 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 13 entries with trails: goleniowski 7 (1 area), gryfiński 7 (1 area), drawski 5 (1 area), gryficki 5 (1 area), szczecinecki 4 (1 area), koszaliński 2 (1 area), policki 2 (1 area), Szczecin 2 (1 area), choszczeński 1 (1 area), kamieński 1 (1 area), łobeski 1 (1 area), myśliborski 1 (1 area), stargardzki 1 (1 area) — 39 trails and 13 areas in total.
+- 7 entries with none: kołobrzeski, Koszalin, pyrzycki, sławieński, świdwiński, Świnoujście, wałecki.
+- Existing trail slugs changed: **0** (checked with `git status` on `data/biking/trails`; only `index.json` changed among existing files).
+
+Withheld entries for this batch, split by reason: **duplicates 222, under 0.35 km 89, over 60 km 0, other 0** (311 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 253 (from `data/biking/meta.json` and `npm run validate:biking`): **142778 published trails** (10273 official, 132505 map-only), **3573 riding areas**, **410925 withheld**, **9117 sources**, **331376.5 km**. The batch adds 39 trails, 13 areas, 20 sources. Queue: **380 regions — 380 done, 0 failed, 0 queued**; the ledger records **9220 done regions in total**, and the next queued region is none (queue finished).
+
+**Build.** `free -m` before the build showed 15,988 MB total and 14973 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 40 s and was **not killed** for memory; the peak node memory seen by the monitor was **8873640 KB (about 8.46 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+**Push.** All 380 powiats are now crawled. This final commit is held because main was pushed at 05:10 UTC and only one push is allowed this turn; it pushes with the held commits of batches 250 to 253 when the hour is open (after 06:10 UTC).

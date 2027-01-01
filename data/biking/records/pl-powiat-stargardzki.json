@@ -1,0 +1,115 @@
+{
+ "regionId": "pl-powiat-stargardzki",
+ "region": "powiat stargardzki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.08187,
+  14.73198,
+  53.5485,
+  15.72171
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-stargardzki-powiat-stargardzki",
+   "slug": "pl-powiat-stargardzki-powiat-stargardzki",
+   "name": "powiat stargardzki",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-stargardzki-stara-droga-bieszczadzka-d-poz-2",
+   "slug": "stara-droga-bieszczadzka-d-poz-2",
+   "name": "Stara Droga Bieszczadzka (d.poż.2)",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat stargardzki",
+   "parentAreaId": "pl-powiat-stargardzki-powiat-stargardzki",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat stargardzki, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ogrodowa",
+   "parent": "powiat stargardzki",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Bieszczadzka Droga (d.poż.1)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 19",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lawendowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Przemysłowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 20",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 30",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 31",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 36",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

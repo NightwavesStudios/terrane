@@ -1,0 +1,105 @@
+{
+ "regionId": "pl-powiat-mysliborski",
+ "region": "powiat myśliborski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.62445,
+  14.43638,
+  53.08515,
+  15.33269
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-mysliborski-powiat-mysliborski",
+   "slug": "pl-powiat-mysliborski-powiat-mysliborski",
+   "name": "powiat myśliborski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-mysliborski-dojazd-pozarowy-1",
+   "slug": "dojazd-pozarowy-1",
+   "name": "Dojazd pożarowy 1",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat myśliborski",
+   "parentAreaId": "pl-powiat-mysliborski-powiat-mysliborski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.87,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat myśliborski, difficulty not published, 2.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Ludwika Waryńskiego",
+   "parent": "powiat myśliborski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Osiedle Słowiańskie",
+   "parent": "powiat myśliborski",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Do jeziora Duszatyń",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 13",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 17",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy nr 23",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Namyślińska",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "regionId": "pl-powiat-koszalinski",
+ "region": "powiat koszaliński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.8854,
+  15.79115,
+  54.33401,
+  16.81265
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-koszalinski-powiat-koszalinski",
+   "slug": "pl-powiat-koszalinski-powiat-koszalinski",
+   "name": "powiat koszaliński",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-koszalinski-dojazd-pozarowy-7",
+   "slug": "dojazd-pozarowy-7",
+   "name": "Dojazd pożarowy 7",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat koszaliński",
+   "parentAreaId": "pl-powiat-koszalinski-powiat-koszalinski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.77,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat koszaliński, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pl-powiat-koszalinski-dojazd-pozarowy-45",
+   "slug": "dojazd-pozarowy-45",
+   "name": "dojazd pożarowy 45",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat koszaliński",
+   "parentAreaId": "pl-powiat-koszalinski-powiat-koszalinski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.76,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat koszaliński, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "4 Marca",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bałtycka",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy 4",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Morska",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Mostek w Dębczynie",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 43C",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 43D",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 43E",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 43H",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 56",
+   "parent": "powiat koszaliński",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa nr 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "p-poż. 10",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

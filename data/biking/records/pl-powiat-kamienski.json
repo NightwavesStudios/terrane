@@ -1,0 +1,141 @@
+{
+ "regionId": "pl-powiat-kamienski",
+ "region": "powiat kamieński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.7673,
+  14.39099,
+  54.0557,
+  15.0967
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 14 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-kamienski-powiat-kamienski",
+   "slug": "pl-powiat-kamienski-powiat-kamienski",
+   "name": "powiat kamieński",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-kamienski-dojazd-pozarowy-46",
+   "slug": "dojazd-pozarowy-46",
+   "name": "dojazd pożarowy 46",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat kamieński",
+   "parentAreaId": "pl-powiat-kamienski-powiat-kamienski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat kamieński, difficulty not published, 2.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Elizy Orzeszkowej",
+   "parent": "powiat kamieński",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Spacerowa",
+   "parent": "powiat kamieński",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy nr 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Żubrowa (12)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frontowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 45",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 47",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 48",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 49",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazdo pożarowy 10",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

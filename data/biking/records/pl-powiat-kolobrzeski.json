@@ -1,0 +1,53 @@
+{
+ "regionId": "pl-powiat-kolobrzeski",
+ "region": "powiat kołobrzeski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.87304,
+  15.34736,
+  54.22781,
+  15.88056
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Mieczysława Karłowicza",
+   "parent": "powiat kołobrzeski",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Turkusowa",
+   "parent": "powiat kołobrzeski",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bulwar Marynarzy Okrętów Pogranicza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wydmy cross",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

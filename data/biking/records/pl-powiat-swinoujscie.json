@@ -1,0 +1,41 @@
+{
+ "regionId": "pl-powiat-swinoujscie",
+ "region": "powiat Świnoujście",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.76863,
+  14.18533,
+  53.93759,
+  14.44095
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "1/A2",
+   "parent": "powiat Świnoujście",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Zamkowa",
+   "parent": "powiat Świnoujście",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Dünenstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

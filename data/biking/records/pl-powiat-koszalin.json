@@ -1,0 +1,47 @@
+{
+ "regionId": "pl-powiat-koszalin",
+ "region": "powiat Koszalin",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.13737,
+  16.08053,
+  54.27699,
+  16.32321
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "4 Marca",
+   "parent": "powiat Koszalin",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy 4",
+   "parent": "powiat Koszalin",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Morska",
+   "parent": "powiat Koszalin",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
