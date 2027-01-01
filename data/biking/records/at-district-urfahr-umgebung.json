@@ -1,0 +1,518 @@
+{
+ "regionId": "at-district-urfahr-umgebung",
+ "region": "Urfahr-Umgebung",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.25764,
+  14.02229,
+  48.58754,
+  14.48541
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 22 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-urfahr-umgebung-urfahr-umgebung",
+   "slug": "at-district-urfahr-umgebung-urfahr-umgebung",
+   "name": "Urfahr-Umgebung",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-urfahr-umgebung-lebzelterstra-e",
+   "slug": "lebzelterstra-e",
+   "name": "Lebzelterstraße",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Urfahr-Umgebung",
+   "parentAreaId": "at-district-urfahr-umgebung-urfahr-umgebung",
+   "routes": [
+    "Sterngartl Mitte"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Urfahr-Umgebung, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-urfahr-umgebung-wilheringer-weg",
+   "slug": "wilheringer-weg",
+   "name": "Wilheringer Weg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Urfahr-Umgebung",
+   "parentAreaId": "at-district-urfahr-umgebung-urfahr-umgebung",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Urfahr-Umgebung, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Am Anger",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Aufobitrail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Bachnerweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bahnweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Bockgasse",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Breitwögerstraße",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Chickentrail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "DI Ferdinand-Karl-Weg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Dirt-Hupferl",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ernst-Koref-Promenade",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Fit- und Kneipp-Weg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Forststrasse Hollerberger",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Franz-Vogl-Straße",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Gendarmerieweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gries",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Güterweg Hofer",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Haghoferweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Heinrich-Gleißner Promenade",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hohenfeldstraße",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "In der Au",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Kirchenweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kraft Quelle Baum Weg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kratertrail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Leistungsklassen-Line",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Matura-Line",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Melicharweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Palettentrail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rehsteigtrail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Reiterrast Bockauwirt",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Roadlduro 2.0-Trail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Roadlflow Trail Einstieg Alternative",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Roadlpartie-Trail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Schatzweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Schererstraße",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Schiffmannstraße",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Schleppbahnbrücke",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Spazenhofstraße",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Stadlergutweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Stegmühle",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Supplierstunden-Line",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Supplierstunden-Line (Alternative)",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Taferlklassen-Line",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Techniktrail",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Uferweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Unterführung Untergaumberg mit freier Graffitifläche",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Urnenhainweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Verbindungstrail Roadlduro 2.0-Roadlpartie",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Verbindungsweg - Uphill",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wanderweg 160 der Naturfreunde",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Weg der Begegnung",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Weikerlseebrücke",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Wendenstein Wanderung Wanderweg",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Wohnpark",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Zwickltag-Line",
+   "parent": "Urfahr-Umgebung",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Am Damm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachlbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Biesenfeldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Donaupromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Donauradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Donauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geh- und Radweg R18",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geierschlag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hochwasserschutzdamm",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hofbauerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hornissen-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höllmühlstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klaus-Hamberger-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obermursberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roadlcross-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roadlflow-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salamander-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traunradweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treppelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ur-Mugltrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zufahrt Atzmühle",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "regionId": "at-district-sankt-polten-stadt",
+ "region": "Sankt Pölten(Stadt)",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.119,
+  15.55699,
+  48.26883,
+  15.74031
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Brückenabgang",
+   "parent": "Sankt Pölten(Stadt)",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Kiwanis Steg",
+   "parent": "Sankt Pölten(Stadt)",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lackenbauerstraße",
+   "parent": "Sankt Pölten(Stadt)",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rupert Grünzweig-Gasse",
+   "parent": "Sankt Pölten(Stadt)",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Franz-Josef-Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hafinger Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "regionId": "at-district-rust-stadt",
+ "region": "Rust(Stadt)",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.78221,
+  16.64325,
+  47.82631,
+  16.733
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Güterweg Rust - Hotterröhre",
+   "parent": "Rust(Stadt)",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Güterweg Mörbisch-Wasserweg I",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güterweg Rust - Umriß",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güterweg Rust-Satz-Örtl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güterweg Rust-Waldumriß",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

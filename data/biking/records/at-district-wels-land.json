@@ -1,0 +1,236 @@
+{
+ "regionId": "at-district-wels-land",
+ "region": "Wels-Land",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.00318,
+  13.75455,
+  48.25613,
+  14.17206
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-wels-land-wels-land",
+   "slug": "at-district-wels-land-wels-land",
+   "name": "Wels-Land",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-wels-land-preissholz",
+   "slug": "preissholz",
+   "name": "Preissholz",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wels-Land",
+   "parentAreaId": "at-district-wels-land-wels-land",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.45,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Wels-Land, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "at-district-wels-land-traunreiter-weg",
+   "slug": "traunreiter-weg",
+   "name": "Traunreiter-Weg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Wels-Land",
+   "parentAreaId": "at-district-wels-land-wels-land",
+   "routes": [
+    "Traunweg"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Wels-Land, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Blumenachse",
+   "parent": "Wels-Land",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Connector Moby Dick - Flow Trail",
+   "parent": "Wels-Land",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Flachbergerweg",
+   "parent": "Wels-Land",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Flying Wheels - Jump Trail",
+   "parent": "Wels-Land",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Fußweg Kirchberg",
+   "parent": "Wels-Land",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Gramme-Allee",
+   "parent": "Wels-Land",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "LandLoop",
+   "parent": "Wels-Land",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Maderspergerstraße",
+   "parent": "Wels-Land",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Moby Dick - Flow Trail",
+   "parent": "Wels-Land",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Museumssteg",
+   "parent": "Wels-Land",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Penninger Steg",
+   "parent": "Wels-Land",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Red Mamba - Tech Trail",
+   "parent": "Wels-Land",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Rocky - Tech Trail",
+   "parent": "Wels-Land",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Römerbrücke",
+   "parent": "Wels-Land",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Traunuferallee",
+   "parent": "Wels-Land",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Traunweg",
+   "parent": "Wels-Land",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Uphill Trail",
+   "parent": "Wels-Land",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Wanderweg 45",
+   "parent": "Wels-Land",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Haid",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaisersteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Primelstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwanenstadt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wagnleithnerstraße",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg 41",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg 43",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "regionId": "at-district-waidhofen-an-der-thaya",
+ "region": "Waidhofen an der Thaya",
+ "country": "Austria",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.70102,
+  15.11816,
+  48.9953,
+  15.61108
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "at-district-waidhofen-an-der-thaya-waidhofen-an-der-thaya",
+   "slug": "at-district-waidhofen-an-der-thaya-waidhofen-an-der-thaya",
+   "name": "Waidhofen an der Thaya",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "at-district-waidhofen-an-der-thaya-ev13",
+   "slug": "ev13",
+   "name": "EV13",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Waidhofen an der Thaya",
+   "parentAreaId": "at-district-waidhofen-an-der-thaya-waidhofen-an-der-thaya",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Waidhofen an der Thaya, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Gartenweg",
+   "parent": "Waidhofen an der Thaya",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Hamerlingstraße",
+   "parent": "Waidhofen an der Thaya",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "U Maurera",
+   "parent": "Waidhofen an der Thaya",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Auwiesenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erlebnisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Modsiedler Steig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mühlweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Titus-Appel-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldweg Eulenbach-Gebharts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Českomoravská cesta",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
