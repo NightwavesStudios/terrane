@@ -7748,3 +7748,23 @@ Totals after batch 293 (from `data/biking/meta.json` and `npm run validate:bikin
 
 **Build.** `free -m` before the build showed 15988 MB total and 14816 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 53 s and was **not killed** for memory; the peak node memory seen by the monitor was **8825972 KB (about 8.42 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
 
+## Batch 294: next 30 Argentina districts (queue-admin2-world)
+
+**Box check and names.** Before the crawl, all 30 entries (`ar-departamento-san-nicolas` through `ar-departamento-general-villegas`) were checked against the Geofabrik country polygons (Argentina: `AR.poly`): 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region (duplicate and colliding names in the queue were qualified with the parent district/region name when the queue was built).
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2-world.json`: 30 districts in Argentina (parents: Buenos Aires, Salta, Neuquén, La Pampa, Jujuy, Corrientes, Santa Fe, Mendoza, Tucumán, Ciudad de Buenos Aires, Formosa, Río Negro, Chubut, Santiago del Estero, Córdoba), from `ar-departamento-san-nicolas` to `ar-departamento-general-villegas`. It started at 22:10 UTC on 2027-01-01 with 4 workers; the extracts (south-america/argentina/argentina) passed their MD5 checks; an extract with regions still queued stays cached for the next batch and is deleted when its last queued region is done. **30 of 30 done, 0 failed**. The crawl finished at 22:16 UTC; the round from the first check to the last gate took about 22:10 to 22:16 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails): no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Argentina; Administracion de Parques Nacionales publishes trails only as maps, and datos.gob.ar and IDECOR hold road/base layers, not MTB trails. The parent admin1 records (Buenos Aires, Salta, Neuquén, La Pampa, Jujuy, Corrientes, Santa Fe, Mendoza, Tucumán, Ciudad de Buenos Aires, Formosa, Río Negro, Chubut, Santiago del Estero, Córdoba) already hold the mapped trails from the same extracts and are not republished, so the published trails are OpenStreetMap map-only candidates. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 10343).
+
+**Overlap filter and results.** The overlap filter withheld **18** candidates as duplicates of an existing region record (mostly the parent admin1 records), and **25** candidates were under the 0.35 km minimum. That left **0 new published trails (all map-only) and 0 riding areas**; **0 of the 30 entries published at least one trail and 30 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 0 entries with trails: none — 0 trails and 0 areas in total.
+- 30 entries with none: San Nicolás, La Caldera, Santa Victoria, Chos Malal, Confluencia, Guatraché, Catriló, Yaví, Capital, Corrientes, Puelén, San Lorenzo, Santa Fe, Luján de Cuyo, Trancas, Vera, Humahuaca, Famallá, Comuna 3, Coronel de Marina L. Rosales, Matacos, San Antonio, Río Negro, Rawson, Chubut, Ensenada, Lincoln, Loreto, Santiago del Estero, Berisso, Pilar, Chapaleufú, Unión, Campana, General Villegas.
+- Existing trail files changed: **0**.
+
+Withheld entries for this batch, split by reason: **duplicates 18, under 0.35 km 25, over 60 km 0, other 0** (43 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 294 (from `data/biking/meta.json` and `npm run validate:biking`): **146934 published trails** (10272 official, 136662 map-only), **3898 riding areas**, **466410 withheld**, **10343 sources**, **338155.3 km**. The batch adds 0 trails, 0 areas, 30 sources. Queue: **8168 regions — 570 done, 0 failed, 7598 queued**; the ledger records **10449 done regions in total**, and the next queued region is `ar-departamento-trenel` (Trenel, La Pampa).
+
+**Build.** `free -m` before the build showed 15988 MB total and 14793 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 50 s and was **not killed** for memory; the peak node memory seen by the monitor was **8803532 KB (about 8.40 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
