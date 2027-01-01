@@ -1,0 +1,51 @@
+{
+ "regionId": "ie-municipal-district-limerick-city",
+ "region": "Limerick City",
+ "country": "Ireland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.57214,
+  -8.80701,
+  52.7574,
+  -8.44271
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Groody Bridge",
+   "parent": "Limerick City",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Gut Bridge",
+   "parent": "Limerick City",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Terminator",
+   "parent": "Limerick City",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Corbally loop walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

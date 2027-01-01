@@ -1,0 +1,67 @@
+{
+ "regionId": "ie-municipal-district-kells",
+ "region": "Kells",
+ "country": "Ireland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.57886,
+  -7.34367,
+  53.91767,
+  -6.59164
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Red Blue",
+   "parent": "Kells",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Red Blue white",
+   "parent": "Kells",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Yellow Trail",
+   "parent": "Kells",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Girley Bog Eco Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Killyconny Bog Walk Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Red",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Red Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
