@@ -1,0 +1,43 @@
+{
+ "regionId": "ie-municipal-district-west-cork",
+ "region": "West Cork",
+ "country": "Ireland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.38898,
+  -10.24864,
+  51.8368,
+  -8.69869
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Carpark Access Road",
+   "parent": "West Cork",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kilbrittain Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Running Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Butter Road",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

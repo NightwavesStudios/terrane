@@ -1,0 +1,43 @@
+{
+ "regionId": "hu-jaras-zalaszentgroti-jaras",
+ "region": "Zalaszentgróti járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.81493,
+  16.96854,
+  47.04871,
+  17.24932
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Faképi útja",
+   "parent": "Zalaszentgróti járás",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Almakuti dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Világosvár",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "vadlán út",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

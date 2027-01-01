@@ -1,0 +1,75 @@
+{
+ "regionId": "hu-jaras-tapolcai-jaras",
+ "region": "Tapolcai járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.74779,
+  17.29584,
+  47.01568,
+  17.66733
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "409",
+   "parent": "Tapolcai járás",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Csarabos tanösvény",
+   "parent": "Tapolcai járás",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Gátorja dűlő",
+   "parent": "Tapolcai járás",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Major út",
+   "parent": "Tapolcai járás",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Öreghegy út",
+   "parent": "Tapolcai járás",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Csarabos tanösvény (piros U)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erdőalja utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felső út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Radosi utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szentimre puszta",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

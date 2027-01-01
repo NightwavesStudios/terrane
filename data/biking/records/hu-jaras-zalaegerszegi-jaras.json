@@ -1,0 +1,53 @@
+{
+ "regionId": "hu-jaras-zalaegerszegi-jaras",
+ "region": "Zalaegerszegi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.59301,
+  16.50138,
+  46.9806,
+  17.07203
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kossuth utca",
+   "parent": "Zalaegerszegi járás",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ritás utca",
+   "parent": "Zalaegerszegi járás",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Alsó dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iskolaköz utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sántaszer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ótemető útja",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

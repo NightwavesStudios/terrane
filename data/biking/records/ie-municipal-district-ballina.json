@@ -1,0 +1,41 @@
+{
+ "regionId": "ie-municipal-district-ballina",
+ "region": "Ballina",
+ "country": "Ireland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.0012,
+  -9.58084,
+  54.328,
+  -8.91692
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Elm Trail",
+   "parent": "Ballina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Jay Trail",
+   "parent": "Ballina",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pine Avenue",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

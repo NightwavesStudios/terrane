@@ -1,0 +1,39 @@
+{
+ "regionId": "hu-jaras-sumegi-jaras",
+ "region": "Sümegi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.91373,
+  17.07298,
+  47.11461,
+  17.41345
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Csarabos tanösvény",
+   "parent": "Sümegi járás",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Benőtt!",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Csarabos tanösvény (piros U)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
