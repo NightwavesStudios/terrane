@@ -2,10 +2,10 @@
   "region": "Chūgoku",
   "regionId": "japan-chugoku",
   "country": "Japan",
-  "note": "Official tourism pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
-  "method": "Japan National Tourism Organization page for Iwami Seaside Park names surf and links its Google Maps point. No OpenStreetMap node is used.",
-  "retrieved": "2026-12-16",
-  "checkedAt": "2026-12-16",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Nagato City tourism page for Oohama Beach says waves peculiar to the Sea of Japan roll in and the beach is also popular with surfers, gives 34.413305,131.009817 in its Google Maps link, and links Site Policy which loads over HTTPS. The pass-1 Iwami Seaside Park break is kept. Publish Oohama Beach. Region is thin with 2 breaks.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
   "osmSnapshot": null,
   "osmUrl": null,
   "audit": {
@@ -16,7 +16,7 @@
     "relations": 0,
     "culled": {},
     "duplicates": 0,
-    "published": 1
+    "published": 2
   },
   "licences": [
     {
@@ -30,6 +30,18 @@
       "obligation": "Attribution. Facts only; no page text or images are reproduced.",
       "role": "Break name, map point and surf statement.",
       "retrieved": "2026-12-16"
+    },
+    {
+      "id": "nanavi-oohama-beach",
+      "name": "Nagato City Tourism Convention Association (ななび) — Oohama Beach (大浜海水浴場)",
+      "url": "https://nanavi.jp/activities/oohama",
+      "tier": "authority",
+      "licence": "Official Nagato City tourism site run by the Nagato City Tourism Convention Association; Site Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://nanavi.jp/site-policy/",
+      "attribution": "Nagato City Tourism Convention Association (長門市観光コンベンション協会)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
     }
   ],
   "breaks": [
@@ -56,6 +68,40 @@
       "breakType": null,
       "fieldSources": {},
       "retrieved": "2026-12-16",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    },
+    {
+      "id": "jp-chugoku-oohama-beach",
+      "slug": "oohama-beach",
+      "name": "Oohama Beach",
+      "country": "Japan",
+      "region": "Chūgoku",
+      "official": {
+        "id": "nanavi-oohama-beach",
+        "name": "Nagato City Tourism Convention Association (ななび) — Oohama Beach (大浜海水浴場)",
+        "url": "https://nanavi.jp/activities/oohama",
+        "tier": "authority",
+        "licence": "Official Nagato City tourism site run by the Nagato City Tourism Convention Association; Site Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://nanavi.jp/site-policy/",
+        "attribution": "Nagato City Tourism Convention Association (長門市観光コンベンション協会)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 34.413305,
+        "lon": 131.009817,
+        "basis": "Google Maps link on the official Nagato City tourism page (q=34.413305190968,131.00981675344), pin for Oohama Beach (大浜海水浴場)"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
       "bestSwell": null,
       "bestWind": null,
       "bestTide": null,

@@ -1,50 +1,97 @@
 {
- "region": "Sud",
- "regionId": "italy-sud",
- "country": "Italy",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf. Region from the geoBoundaries ITA ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-15",
- "checkedAt": "2026-12-15",
- "osmSnapshot": "2026-12-14",
- "osmUrl": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf",
- "audit": {
-  "osmNodes": 1,
-  "inRegion": 1,
-  "outsideRegion": 0,
-  "ways": 2,
-  "relations": 0,
-  "culled": {
-   "another water sport Campi School Windsurf Kayak canoa": 1
+  "region": "Sud",
+  "regionId": "italy-sud",
+  "country": "Italy",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Arbus Turismo page for Spiaggia di Piscinas says the wind makes the beach a favourite of surfers who can practise their sport on long high waves; its map data gives 39.541507,8.449734 and Note legali and Privacy linked on the page load over HTTPS. Publish Spiaggia di Piscinas. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-14",
+  "osmUrl": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 1,
+    "inRegion": 1,
+    "outsideRegion": 0,
+    "ways": 2,
+    "relations": 0,
+    "culled": {
+      "another water sport Campi School Windsurf Kayak canoa": 1
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-15"
-  },
-  {
-   "id": "geoboundaries-ita-adm1",
-   "name": "geoBoundaries ITA ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
-   "tier": "map-data",
-   "licence": "CC BY 3.0",
-   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
-   "attribution": "geoBoundaries, boundaries from ISTAT, National Institute of Statistics",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-15"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "geoboundaries-ita-adm1",
+      "name": "geoBoundaries ITA ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/",
+      "tier": "map-data",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "geoBoundaries, boundaries from ISTAT, National Institute of Statistics",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "arbusturismo-piscinas",
+      "name": "Arbus Turismo (Comune di Arbus) — Spiaggia di Piscinas",
+      "url": "https://www.arbusturismo.it/it/territorio/da-vedere/luoghi/Spiaggia-di-Piscinas",
+      "tier": "authority",
+      "licence": "Official Comune di Arbus tourism portal page; Note legali and Privacy linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.arbusturismo.it/it/utilita/note-legali/",
+      "attribution": "Comune di Arbus / Arbus Turismo",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "it-sud-piscinas",
+      "slug": "spiaggia-di-piscinas",
+      "name": "Spiaggia di Piscinas",
+      "country": "Italy",
+      "region": "Sud",
+      "official": {
+        "id": "arbusturismo-piscinas",
+        "name": "Arbus Turismo (Comune di Arbus) — Spiaggia di Piscinas",
+        "url": "https://www.arbusturismo.it/it/territorio/da-vedere/luoghi/Spiaggia-di-Piscinas",
+        "tier": "authority",
+        "licence": "Official Comune di Arbus tourism portal page; Note legali and Privacy linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.arbusturismo.it/it/utilita/note-legali/",
+        "attribution": "Comune di Arbus / Arbus Turismo",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 39.541507,
+        "lon": 8.449734,
+        "basis": "Embedded Google map coordinates LatLng 39.541507,8.449734 for Spiaggia di Piscinas on the official Arbus Turismo page (the page also links a Google Street View panorama at 39.540709,8.45051)"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

@@ -1,50 +1,97 @@
 {
- "region": "Chūbu",
- "regionId": "japan-chubu",
- "country": "Japan",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf. Region from the geoBoundaries JPN ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-15",
- "checkedAt": "2026-12-15",
- "osmSnapshot": "2026-12-14",
- "osmUrl": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf",
- "audit": {
-  "osmNodes": 3,
-  "inRegion": 3,
-  "outsideRegion": 0,
-  "ways": 4,
-  "relations": 0,
-  "culled": {
-   "business tag shop=sports": 3
+  "region": "Chūbu",
+  "regionId": "japan-chubu",
+  "country": "Japan",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Tahara City page \"サーフィンを楽しもう\" says \"田原市にはサーフィンを楽しめるポイントがたくさんあります\" (Tahara City has many surfing points) and lists Long Beach (ロングビーチ) among them; its map link gives 34.614674,137.217180 and the footer site-information page with terms loads over HTTPS. Publish Long Beach (Tahara). Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-14",
+  "osmUrl": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 3,
+    "inRegion": 3,
+    "outsideRegion": 0,
+    "ways": 4,
+    "relations": 0,
+    "culled": {
+      "business tag shop=sports": 3
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-15"
-  },
-  {
-   "id": "geoboundaries-jpn-adm1",
-   "name": "geoBoundaries JPN ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-15"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "geoboundaries-jpn-adm1",
+      "name": "geoBoundaries JPN ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "tahara-long-beach-surf",
+      "name": "Tahara City — Long Beach (ロングビーチ), surfing points in Tahara",
+      "url": "https://www.city.tahara.aichi.jp/kosodate/kyoikubunka/1001141/1003165/1003170.html",
+      "tier": "authority",
+      "licence": "Official Tahara City page; site information page linked in the footer and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.city.tahara.aichi.jp/site/1002165.html",
+      "attribution": "Tahara City, Aichi Prefecture",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "jp-chubu-long-beach",
+      "slug": "long-beach-tahara",
+      "name": "Long Beach (Tahara)",
+      "country": "Japan",
+      "region": "Chūbu",
+      "official": {
+        "id": "tahara-long-beach-surf",
+        "name": "Tahara City — Long Beach (ロングビーチ), surfing points in Tahara",
+        "url": "https://www.city.tahara.aichi.jp/kosodate/kyoikubunka/1001141/1003165/1003170.html",
+        "tier": "authority",
+        "licence": "Official Tahara City page; site information page linked in the footer and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.city.tahara.aichi.jp/site/1002165.html",
+        "attribution": "Tahara City, Aichi Prefecture",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 34.614674,
+        "lon": 137.21718,
+        "basis": "Google Maps link on the official Tahara City surfing page (q=34.614674,137.217180), pin for Long Beach (ロングビーチ)"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

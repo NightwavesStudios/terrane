@@ -1,23 +1,117 @@
 {
- "region": "Guadeloupe",
- "regionId": "guadeloupe",
- "country": "Guadeloupe",
- "note": "No official tourism page for a named surf break with a locatable point was found. Surf schools, shops and other water sports are not recorded.",
- "method": "Official Guadeloupe Tourism page (https://en.guadeloupe-tourisme.com/105/spot-de-damencourt-le-moule) names Damencourt as the most consistent surf spot but gives no coordinates. What would work: an official Guadeloupe Tourism page with a map point for Damencourt, or municipal or ONF coordinates.",
- "retrieved": "2026-12-16",
- "checkedAt": "2026-12-16",
- "osmSnapshot": null,
- "osmUrl": null,
- "audit": {
-  "osmNodes": 0,
-  "inRegion": 0,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {},
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [],
- "breaks": []
+  "region": "Guadeloupe",
+  "regionId": "guadeloupe",
+  "country": "Guadeloupe",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Guadeloupe Islands Tourism Board (CTIG) page for Gros Sable Beach at Helleux says it is known as one of the island's main surf spots with two reef breaks and gives 16.241584,-61.339217 in its Google Maps link; the CTIG page for Coulée Beach says it is loved by surfers for its spectacular waves and gives 16.251927,-61.26444; the CTIG legal notice and privacy policy load over HTTPS. Publish Gros Sable Beach (Helleux) and Coulée Beach. Region is thin with 2 breaks.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 2
+  },
+  "licences": [
+    {
+      "id": "ctig-gros-sable-beach",
+      "name": "Comité du Tourisme des Îles de Guadeloupe — Gros Sable Beach (Helleux)",
+      "url": "https://www.lesilesdeguadeloupe.com/en/natural-heritage/gros-sable-beach",
+      "tier": "authority",
+      "licence": "Official Guadeloupe Islands Tourism Board (CTIG) page; Legal notice and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.lesilesdeguadeloupe.com/en/legales-mentions",
+      "attribution": "Comité du Tourisme des Îles de Guadeloupe (CTIG)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "ctig-coulee-beach",
+      "name": "Comité du Tourisme des Îles de Guadeloupe — Coulée Beach",
+      "url": "https://www.lesilesdeguadeloupe.com/en/natural-heritage/coulee-beach",
+      "tier": "authority",
+      "licence": "Official Guadeloupe Islands Tourism Board (CTIG) page; Legal notice and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.lesilesdeguadeloupe.com/en/legales-mentions",
+      "attribution": "Comité du Tourisme des Îles de Guadeloupe (CTIG)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "gp-gros-sable-beach",
+      "slug": "gros-sable-beach",
+      "name": "Gros Sable Beach (Helleux)",
+      "country": "Guadeloupe",
+      "region": "Guadeloupe",
+      "official": {
+        "id": "ctig-gros-sable-beach",
+        "name": "Comité du Tourisme des Îles de Guadeloupe — Gros Sable Beach (Helleux)",
+        "url": "https://www.lesilesdeguadeloupe.com/en/natural-heritage/gros-sable-beach",
+        "tier": "authority",
+        "licence": "Official Guadeloupe Islands Tourism Board (CTIG) page; Legal notice and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.lesilesdeguadeloupe.com/en/legales-mentions",
+        "attribution": "Comité du Tourisme des Îles de Guadeloupe (CTIG)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 16.241584,
+        "lon": -61.339217,
+        "basis": "Google Maps itinerary link on the official Guadeloupe Islands Tourism Board page (daddr=16.241584,-61.339217), pin for Gros Sable Beach at Helleux, Sainte-Anne"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    },
+    {
+      "id": "gp-coulee-beach",
+      "slug": "coulee-beach",
+      "name": "Coulée Beach",
+      "country": "Guadeloupe",
+      "region": "Guadeloupe",
+      "official": {
+        "id": "ctig-coulee-beach",
+        "name": "Comité du Tourisme des Îles de Guadeloupe — Coulée Beach",
+        "url": "https://www.lesilesdeguadeloupe.com/en/natural-heritage/coulee-beach",
+        "tier": "authority",
+        "licence": "Official Guadeloupe Islands Tourism Board (CTIG) page; Legal notice and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.lesilesdeguadeloupe.com/en/legales-mentions",
+        "attribution": "Comité du Tourisme des Îles de Guadeloupe (CTIG)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 16.251927,
+        "lon": -61.26444,
+        "basis": "Google Maps itinerary link on the official Guadeloupe Islands Tourism Board page (daddr=16.251927,-61.26444), pin for Plage de la Coulée, Saint-François"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

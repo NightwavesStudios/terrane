@@ -1,48 +1,95 @@
 {
- "region": "Kansai",
- "regionId": "japan-kansai",
- "country": "Japan",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf. Region from the geoBoundaries JPN ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-15",
- "checkedAt": "2026-12-15",
- "osmSnapshot": "2026-12-14",
- "osmUrl": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
- "audit": {
-  "osmNodes": 0,
-  "inRegion": 0,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {},
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-15"
+  "region": "Kansai",
+  "regionId": "japan-kansai",
+  "country": "Japan",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Wakayama tourism page for Hamanomiya Beach says that outside the swimming area visitors can enjoy surfing, windsurfing, SUP and other marine activities, gives 34.1628639,135.1829666 in its Google Maps links, and links a Privacy Policy that loads over HTTPS. Publish Hamanomiya Beach. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-14",
+  "osmUrl": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
   },
-  {
-   "id": "geoboundaries-jpn-adm1",
-   "name": "geoBoundaries JPN ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-15"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "geoboundaries-jpn-adm1",
+      "name": "geoBoundaries JPN ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/JPN/ADM1/",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "geoBoundaries, boundaries from OpenStreetMap, Wambacher",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "wakayama-hamanomiya-beach",
+      "name": "Wakayama Prefectural Tourism Federation — Hamanomiya Beach (浜の宮ビーチ)",
+      "url": "https://www.wakayama-kanko.or.jp/spots/detail_3316.html",
+      "tier": "authority",
+      "licence": "Official Wakayama Prefecture tourism site run by the Wakayama Prefectural Tourism Federation; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.wakayama-kanko.or.jp/features/terms_of_service",
+      "attribution": "Wakayama Prefectural Tourism Federation (和歌山県観光連盟)",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "jp-kansai-hamanomiya-beach",
+      "slug": "hamanomiya-beach",
+      "name": "Hamanomiya Beach",
+      "country": "Japan",
+      "region": "Kansai",
+      "official": {
+        "id": "wakayama-hamanomiya-beach",
+        "name": "Wakayama Prefectural Tourism Federation — Hamanomiya Beach (浜の宮ビーチ)",
+        "url": "https://www.wakayama-kanko.or.jp/spots/detail_3316.html",
+        "tier": "authority",
+        "licence": "Official Wakayama Prefecture tourism site run by the Wakayama Prefectural Tourism Federation; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.wakayama-kanko.or.jp/features/terms_of_service",
+        "attribution": "Wakayama Prefectural Tourism Federation (和歌山県観光連盟)",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 34.1628639,
+        "lon": 135.1829666,
+        "basis": "Google Maps directions and embed links on the official Wakayama tourism page (34.1628639,135.1829666), pin for Hamanomiya Beach (浜の宮ビーチ)"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

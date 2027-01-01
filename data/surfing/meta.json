@@ -1,12 +1,12 @@
 {
  "generated": "2027-01-01",
- "region": "Australia, Spain, Portugal, France, United States, United Kingdom, Brazil, Japan, Indonesia, South Africa, Ireland, New Zealand, Morocco, French Polynesia, Mexico, Canada, El Salvador, Dominican Republic, Italy, Thailand, Taiwan, Peru, South Korea, Uruguay, Barbados, Costa Rica, Denmark, Faroe Islands, Norway, Panama, Philippines, Chile, Colombia, Estonia, India, Netherlands, New Caledonia, Seychelles, Sweden, Channel Islands, Greece, Madagascar, Maldives, Puerto Rico, Samoa, Aruba, Bangladesh, Cabo Verde, China, Christmas Island, Croatia, Ecuador, Fiji, Finland, Germany, Guatemala, Jamaica, Kenya, Latvia, Lithuania, Martinique, Mauritius, Qatar, Russia, Saint Martin, Senegal, Sierra Leone, Türkiye and United Arab Emirates",
- "published": 784,
- "records": 784,
+ "region": "Australia, Spain, Portugal, France, United States, United Kingdom, Brazil, Japan, Indonesia, South Africa, Ireland, New Zealand, Morocco, French Polynesia, Mexico, Canada, El Salvador, Italy, Dominican Republic, Thailand, Taiwan, Peru, South Korea, Uruguay, Barbados, Costa Rica, Denmark, Faroe Islands, Norway, Panama, Philippines, Chile, Colombia, Estonia, India, Netherlands, New Caledonia, Seychelles, Sweden, Channel Islands, Greece, Guadeloupe, Madagascar, Maldives, Puerto Rico, Samoa, Aruba, Bangladesh, Cabo Verde, China, Christmas Island, Croatia, Ecuador, Fiji, Finland, Germany, Guatemala, Jamaica, Kenya, Latvia, Lithuania, Martinique, Mauritius, Qatar, Russia, Saint Martin, Senegal, Sierra Leone, Türkiye and United Arab Emirates",
+ "published": 792,
+ "records": 792,
  "breakTypes": [
   {
    "id": "not-recorded",
-   "total": 758
+   "total": 766
   },
   {
    "id": "reef",
@@ -231,6 +231,10 @@
    "published": 2
   },
   {
+   "region": "Chūgoku",
+   "published": 2
+  },
+  {
    "region": "Denbighshire",
    "published": 2
   },
@@ -256,6 +260,10 @@
   },
   {
    "region": "Gran Canaria",
+   "published": 2
+  },
+  {
+   "region": "Guadeloupe",
    "published": 2
   },
   {
@@ -304,6 +312,10 @@
   },
   {
    "region": "New South Wales",
+   "published": 2
+  },
+  {
+   "region": "Nord-Ovest",
    "published": 2
   },
   {
@@ -719,7 +731,7 @@
    "published": 1
   },
   {
-   "region": "Chūgoku",
+   "region": "Chūbu",
    "published": 1
   },
   {
@@ -1099,6 +1111,10 @@
    "published": 1
   },
   {
+   "region": "Kansai",
+   "published": 1
+  },
+  {
    "region": "Kaohsiung City",
    "published": 1
   },
@@ -1447,10 +1463,6 @@
    "published": 1
   },
   {
-   "region": "Nord-Ovest",
-   "published": 1
-  },
-  {
    "region": "Norfolk",
    "published": 1
   },
@@ -1560,6 +1572,10 @@
   },
   {
    "region": "Pismo Beach",
+   "published": 1
+  },
+  {
+   "region": "Poitou-Charentes",
    "published": 1
   },
   {
@@ -1891,6 +1907,10 @@
    "published": 1
   },
   {
+   "region": "Sud",
+   "published": 1
+  },
+  {
    "region": "Sumbawa",
    "published": 1
   },
@@ -2194,7 +2214,7 @@
   },
   {
    "country": "France",
-   "published": 67
+   "published": 68
   },
   {
    "country": "United States",
@@ -2210,7 +2230,7 @@
   },
   {
    "country": "Japan",
-   "published": 31
+   "published": 34
   },
   {
    "country": "Indonesia",
@@ -2249,11 +2269,11 @@
    "published": 10
   },
   {
-   "country": "Dominican Republic",
-   "published": 8
+   "country": "Italy",
+   "published": 10
   },
   {
-   "country": "Italy",
+   "country": "Dominican Republic",
    "published": 8
   },
   {
@@ -2342,6 +2362,10 @@
   },
   {
    "country": "Greece",
+   "published": 2
+  },
+  {
+   "country": "Guadeloupe",
    "published": 2
   },
   {
@@ -14536,6 +14560,21 @@
    "decision": "published"
   },
   {
+   "region": "Chūgoku",
+   "regionId": "japan-chugoku",
+   "country": "Japan",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 2,
+   "decision": "published"
+  },
+  {
    "region": "Denbighshire",
    "regionId": "uk-denbighshire",
    "country": "United Kingdom",
@@ -14629,6 +14668,21 @@
    "region": "Gran Canaria",
    "regionId": "spain-gran-canaria",
    "country": "Spain",
+   "osmUrl": null,
+   "osmSnapshot": null,
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 2,
+   "decision": "published"
+  },
+  {
+   "region": "Guadeloupe",
+   "regionId": "guadeloupe",
+   "country": "Guadeloupe",
    "osmUrl": null,
    "osmSnapshot": null,
    "osmNodes": 0,
@@ -14815,6 +14869,21 @@
    "inRegion": 24,
    "outsideRegion": 11,
    "ways": 32,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 2,
+   "decision": "published"
+  },
+  {
+   "region": "Nord-Ovest",
+   "regionId": "italy-nord-ovest",
+   "country": "Italy",
+   "osmUrl": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
+   "osmSnapshot": "2026-12-15",
+   "osmNodes": 3,
+   "inRegion": 3,
+   "outsideRegion": 0,
+   "ways": 3,
    "relations": 0,
    "duplicates": 0,
    "published": 2,
@@ -16336,15 +16405,15 @@
    "decision": "published"
   },
   {
-   "region": "Chūgoku",
-   "regionId": "japan-chugoku",
+   "region": "Chūbu",
+   "regionId": "japan-chubu",
    "country": "Japan",
-   "osmUrl": null,
-   "osmSnapshot": null,
-   "osmNodes": 0,
-   "inRegion": 0,
+   "osmUrl": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 3,
+   "inRegion": 3,
    "outsideRegion": 0,
-   "ways": 0,
+   "ways": 4,
    "relations": 0,
    "duplicates": 0,
    "published": 1,
@@ -17761,6 +17830,21 @@
    "decision": "published"
   },
   {
+   "region": "Kansai",
+   "regionId": "japan-kansai",
+   "country": "Japan",
+   "osmUrl": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 0,
+   "inRegion": 0,
+   "outsideRegion": 0,
+   "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
    "region": "Kaohsiung City",
    "regionId": "taiwan-kaohsiung-city",
    "country": "Taiwan",
@@ -19141,21 +19225,6 @@
    "decision": "published"
   },
   {
-   "region": "Nord-Ovest",
-   "regionId": "italy-nord-ovest",
-   "country": "Italy",
-   "osmUrl": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
-   "osmSnapshot": "2026-12-15",
-   "osmNodes": 3,
-   "inRegion": 3,
-   "outsideRegion": 0,
-   "ways": 3,
-   "relations": 0,
-   "duplicates": 0,
-   "published": 1,
-   "decision": "published"
-  },
-  {
    "region": "Norfolk",
    "regionId": "england-norfolk",
    "country": "United Kingdom",
@@ -19570,6 +19639,21 @@
    "inRegion": 0,
    "outsideRegion": 0,
    "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Poitou-Charentes",
+   "regionId": "france-poitou-charentes",
+   "country": "France",
+   "osmUrl": "https://download.geofabrik.de/europe/france/poitou-charentes/poitou-charentes-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 4,
+   "inRegion": 4,
+   "outsideRegion": 0,
+   "ways": 2,
    "relations": 0,
    "duplicates": 0,
    "published": 1,
@@ -20845,6 +20929,21 @@
    "inRegion": 0,
    "outsideRegion": 0,
    "ways": 0,
+   "relations": 0,
+   "duplicates": 0,
+   "published": 1,
+   "decision": "published"
+  },
+  {
+   "region": "Sud",
+   "regionId": "italy-sud",
+   "country": "Italy",
+   "osmUrl": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf",
+   "osmSnapshot": "2026-12-14",
+   "osmNodes": 1,
+   "inRegion": 1,
+   "outsideRegion": 0,
+   "ways": 2,
    "relations": 0,
    "duplicates": 0,
    "published": 1,
@@ -28606,21 +28705,6 @@
    "decision": "no clean breaks"
   },
   {
-   "region": "Chūbu",
-   "regionId": "japan-chubu",
-   "country": "Japan",
-   "osmUrl": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf",
-   "osmSnapshot": "2026-12-14",
-   "osmNodes": 3,
-   "inRegion": 3,
-   "outsideRegion": 0,
-   "ways": 4,
-   "relations": 0,
-   "duplicates": 0,
-   "published": 0,
-   "decision": "no clean breaks"
-  },
-  {
    "region": "Chubut",
    "regionId": "argentina-chubut",
    "country": "Argentina",
@@ -33076,21 +33160,6 @@
    "decision": "no clean breaks"
   },
   {
-   "region": "Guadeloupe",
-   "regionId": "guadeloupe",
-   "country": "Guadeloupe",
-   "osmUrl": null,
-   "osmSnapshot": null,
-   "osmNodes": 0,
-   "inRegion": 0,
-   "outsideRegion": 0,
-   "ways": 0,
-   "relations": 0,
-   "duplicates": 0,
-   "published": 0,
-   "decision": "no clean breaks"
-  },
-  {
    "region": "Guam",
    "regionId": "guam",
    "country": "Guam",
@@ -35856,21 +35925,6 @@
    "country": "North Korea",
    "osmUrl": null,
    "osmSnapshot": null,
-   "osmNodes": 0,
-   "inRegion": 0,
-   "outsideRegion": 0,
-   "ways": 0,
-   "relations": 0,
-   "duplicates": 0,
-   "published": 0,
-   "decision": "no clean breaks"
-  },
-  {
-   "region": "Kansai",
-   "regionId": "japan-kansai",
-   "country": "Japan",
-   "osmUrl": "https://download.geofabrik.de/asia/japan/kansai/kansai-latest.osm.pbf",
-   "osmSnapshot": "2026-12-14",
    "osmNodes": 0,
    "inRegion": 0,
    "outsideRegion": 0,
@@ -45376,21 +45430,6 @@
    "decision": "no clean breaks"
   },
   {
-   "region": "Poitou-Charentes",
-   "regionId": "france-poitou-charentes",
-   "country": "France",
-   "osmUrl": "https://download.geofabrik.de/europe/france/poitou-charentes/poitou-charentes-latest.osm.pbf",
-   "osmSnapshot": "2026-12-14",
-   "osmNodes": 4,
-   "inRegion": 4,
-   "outsideRegion": 0,
-   "ways": 2,
-   "relations": 0,
-   "duplicates": 0,
-   "published": 0,
-   "decision": "no clean breaks"
-  },
-  {
    "region": "Poland",
    "regionId": "poland",
    "country": "Poland",
@@ -51961,21 +52000,6 @@
    "decision": "no clean breaks"
   },
   {
-   "region": "Sud",
-   "regionId": "italy-sud",
-   "country": "Italy",
-   "osmUrl": "https://download.geofabrik.de/europe/italy/sud/sud-latest.osm.pbf",
-   "osmSnapshot": "2026-12-14",
-   "osmNodes": 1,
-   "inRegion": 1,
-   "outsideRegion": 0,
-   "ways": 2,
-   "relations": 0,
-   "duplicates": 0,
-   "published": 0,
-   "decision": "no clean breaks"
-  },
-  {
    "region": "Sud-Bandama",
    "regionId": "cote-d-ivoire-sud-bandama",
    "country": "Côte d'Ivoire",
@@ -56328,8 +56352,8 @@
  ],
  "queue": {
   "total": 2817,
-  "pending": 2674,
-  "done": 129,
+  "pending": 2624,
+  "done": 179,
   "skipped": 14,
   "error": 0,
   "thin": 2772
@@ -57563,7 +57587,7 @@
    "region": "Bahrain",
    "country": "Bahrain",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Bahrain Tourism beach pages carry coordinates but no surfing statement; Bahrain surfing pages name a private indoor venue and a hotel kite operator without coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Baía Formosa",
@@ -57851,7 +57875,7 @@
    "region": "Basse-Normandie",
    "country": "France",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Normandie Tourisme page for Plage de Siouville-Hague has surfing text, coordinates and legal pages, but Plage de Siouville-Hague is already published (fr-siouville-hague) in Manche; Cotentin pages split the surf statement and coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Bataan",
@@ -58085,7 +58109,7 @@
    "region": "Bermuda",
    "country": "Bermuda",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Go To Bermuda articles name Horseshoe Bay, Southlands and Tucker's Town as wave beaches but print no coordinates or coordinate-bearing map link; profile pages do not state surfing and give no coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Berry Islands",
@@ -58481,7 +58505,7 @@
    "region": "Brunei",
    "country": "Brunei",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Brunei Tourism Serasa and Muara pages have coordinates but no surfing statements (jet-skiing and windsurfing only); no official Brunei page with an explicit surfing statement was found. No qualifying new break. Do not retry."
   },
   {
    "region": "Brunei-Muara",
@@ -59327,7 +59351,7 @@
    "region": "Centro",
    "country": "Italy",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Tuscany, Abruzzo and Marche pages name Pontile, Il Sale, Perelli and Portonovo with surfing text and terms but give no printed coordinates or coordinate-bearing map link; town and beach pages lack surfing statements. No qualifying new break. Do not retry."
   },
   {
    "region": "Ceredigion",
@@ -59518,8 +59542,8 @@
   {
    "region": "Chūbu",
    "country": "Japan",
-   "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 1,
+   "reason": "Pass 2 (new official sources): the official Tahara City page \"サーフィンを楽しもう\" says \"田原市にはサーフィンを楽しめるポイントがたくさんあります\" (Tahara City has many surfing points) and lists Long Beach (ロングビーチ) among them; its map link gives 34.614674,137.217180 and the footer site-information page with terms loads over HTTPS. Publish Long Beach (Tahara). Region is thin with 1 break."
   },
   {
    "region": "Chubut",
@@ -59530,8 +59554,8 @@
   {
    "region": "Chūgoku",
    "country": "Japan",
-   "published": 1,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 2,
+   "reason": "Pass 2 (new official sources): the official Nagato City tourism page for Oohama Beach says waves peculiar to the Sea of Japan roll in and the beach is also popular with surfers, gives 34.413305,131.009817 in its Google Maps link, and links Site Policy which loads over HTTPS. The pass-1 Iwami Seaside Park break is kept. Publish Oohama Beach. Region is thin with 2 breaks."
   },
   {
    "region": "Chukchi Autonomous Okrug",
@@ -60353,7 +60377,7 @@
    "region": "Dominican Republic",
    "country": "Dominican Republic",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Ministry of Tourism pages name Playa Encuentro and Patos Beach with surfing text, coordinates and privacy policy, but both are already published (do-encuentro and do-patos); the second Encuentro page has a conflicting longitude and duplicates the same break. No qualifying new break. Do not retry."
   },
   {
    "region": "Donegal",
@@ -60989,7 +61013,7 @@
    "region": "Far Eastern",
    "country": "Russia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): official Visit Kamchatka pages name Khalaktyrsky Beach for surfing and link legal PDFs, but give no printed coordinates or coordinate-bearing map link; route-passport PDF coordinates are for a SUP itinerary without a terms page. No qualifying new break. Do not retry."
   },
   {
    "region": "Far North District",
@@ -61325,7 +61349,7 @@
    "region": "Gambia",
    "country": "Gambia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Visit The Gambia West Coast page names Kololi, Kotu and Sanyang for surfers with terms and privacy pages but gives no coordinates; the Kotu Beach page has no surfing statement or coordinates; the official guide PDF lists only private surf operators. No qualifying new break. Do not retry."
   },
   {
    "region": "Gampaha",
@@ -61685,7 +61709,7 @@
    "region": "Greenland",
    "country": "Greenland",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Greenland has no surfing break page; only metaphorical underwater surfing and surf old viking joints wording appears, with no named break or coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Grenadines",
@@ -61726,8 +61750,8 @@
   {
    "region": "Guadeloupe",
    "country": "Guadeloupe",
-   "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 2,
+   "reason": "Pass 2 (new official sources): the official Guadeloupe Islands Tourism Board (CTIG) page for Gros Sable Beach at Helleux says it is known as one of the island's main surf spots with two reef breaks and gives 16.241584,-61.339217 in its Google Maps link; the CTIG page for Coulée Beach says it is loved by surfers for its spectacular waves and gives 16.251927,-61.26444; the CTIG legal notice and privacy policy load over HTTPS. Publish Gros Sable Beach (Helleux) and Coulée Beach. Region is thin with 2 breaks."
   },
   {
    "region": "Guam",
@@ -61949,7 +61973,7 @@
    "region": "Haiti",
    "country": "Haiti",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): visithaiti.com is private media (Mawozo Media Network) with affiliate links, not an official body; no official Haitian government or tourism page was found with a named surf break, surfing statement and coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Hajjah",
@@ -62093,7 +62117,7 @@
    "region": "Haute-Normandie",
    "country": "France",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Seine-Maritime pages split the surfing statement for the Côte d'Albâtre near Pourville and the coordinates on a separate beach fiche; the fiche combining coordinates and surf wording is a private surf-school listing. No qualifying new break. Do not retry."
   },
   {
    "region": "Havana",
@@ -62219,7 +62243,7 @@
    "region": "Hokkaidō",
    "country": "Japan",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the official Hokkaido Love beach feature names Golden Beach Rumoi for surfing but gives no coordinates or map link; Atsuma town and its tourism association name Hama-Atsuma coast with coordinates but no visible working HTTPS privacy, terms or legal page. No qualifying new break. Do not retry."
   },
   {
    "region": "Holguín",
@@ -62711,7 +62735,7 @@
    "region": "Israel",
    "country": "Israel",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Tel Aviv municipality beach pages name Hilton and Charles Clore with surfing text and terms but give no coordinates; Nahariya and Israel tourism pages lack coordinates or terms; coordinate sources found are third-party. No qualifying new break. Do not retry."
   },
   {
    "region": "Istanbul",
@@ -63046,8 +63070,8 @@
   {
    "region": "Kansai",
    "country": "Japan",
-   "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 1,
+   "reason": "Pass 2 (new official sources): the official Wakayama tourism page for Hamanomiya Beach says that outside the swimming area visitors can enjoy surfing, windsurfing, SUP and other marine activities, gives 34.1628639,135.1829666 in its Google Maps links, and links a Privacy Policy that loads over HTTPS. Publish Hamanomiya Beach. Region is thin with 1 break."
   },
   {
    "region": "Kaohsiung City",
@@ -63437,7 +63461,7 @@
    "region": "Kuwait",
    "country": "Kuwait",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): e.gov.kw tourism pages list boats, windsurfing, jet-skiing, water-skiing and scuba diving without surfing and give no coordinates; no official Kuwaiti surfing break page was found. No qualifying new break. Do not retry."
   },
   {
    "region": "KwaDukuza",
@@ -63473,7 +63497,7 @@
    "region": "Kyūshū",
    "country": "Japan",
    "published": 1,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Amakusa tourism page for Shiratsuruhama has surfing text and coordinates, but Shiratsuruhama is already published (jp-kum-shiratsuruhama-kaisuiyokujo); Miyazaki and Kagoshima official pages list breaks without coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "La Altagracia",
@@ -64487,7 +64511,7 @@
    "region": "Malaysia",
    "country": "Malaysia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Tourism Malaysia, Pahang and Sabah pages name Cherating and Kudat with surfing text, but give no printed coordinates or coordinate-bearing map link (only a shortened goo.gl link or a degree-band label). No qualifying new break. Do not retry."
   },
   {
    "region": "Maldives",
@@ -64835,7 +64859,7 @@
    "region": "Martinique",
    "country": "Martinique",
    "published": 1,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): martinique.org pages name Anse Couleuvre and Anse l'Étang for surfing but give no coordinates; the coordinate-bearing surf page is on martinique-tour.com, edited by private agency Agence MDES. The pass-1 Anse Bonneville break is kept. No qualifying new break. Do not retry."
   },
   {
    "region": "Maryland",
@@ -64955,7 +64979,7 @@
    "region": "Mayotte",
    "country": "Mayotte",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Mayotte tourism pages give no surfing statement or coordinates; only a 2020 SRDTL PDF says surfing is anecdotal at Moya with no coordinates or terms page. No qualifying new break. Do not retry."
   },
   {
    "region": "Mazandaran",
@@ -65891,7 +65915,7 @@
    "region": "New Caledonia",
    "country": "New Caledonia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): New Caledonia Tourism and Sud Tourisme pages for Roche Percée have surfing text, coordinates and terms, but Roche Percée is already published (nc-roche-percee and nc-sou-roche-percee). No qualifying new break. Do not retry."
   },
   {
    "region": "New Hampshire",
@@ -66155,7 +66179,7 @@
    "region": "Nord-Est",
    "country": "Italy",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Garda Trentino page for Spiaggia dei Pini gives coordinates and a privacy page but only says an area is reserved for surfers in a lake wind/kite beach context, without an explicit surfing activity statement; other pages checked describe kitesurfing or lack coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Nord-Est",
@@ -66167,7 +66191,7 @@
    "region": "Nord-Norge",
    "country": "Norway",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Northern Norway's Unstad page has strong surfing text and a privacy page but no coordinates; lofoten.com has coordinates but is owned by a private company (Aurora Borealis Multimedia AS), not an official body; official Visit Lofoten has no coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Nord-Ouest",
@@ -66178,14 +66202,14 @@
   {
    "region": "Nord-Ovest",
    "country": "Italy",
-   "published": 1,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 2,
+   "reason": "Pass 2 (new official sources): the official Città Metropolitana di Genova FuoriGenova page for the Bogliasco shoreline says the long high waves brought by the Libeccio break on the nearby beach \"cavalcate con audacia dagli amanti del surf e del windsurf\", prints Lat 44.3779 Long 9.06821, and links Note legali which loads over HTTPS. The pass-1 Secca break is kept. Publish Spiaggia di Bogliasco. Region is thin with 2 breaks."
   },
   {
    "region": "Nord-Pas-de-Calais",
    "country": "France",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): official pages name Wissant and Sangatte for kitesurfing and windsurfing, or Wimereux as a Ville de Surf without coordinates; the departmental surfing quote exists only on a staging host and its live path returns 404. No qualifying new break. Do not retry."
   },
   {
    "region": "Nordland",
@@ -66269,7 +66293,7 @@
    "region": "North Caucasus",
    "country": "Russia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Dagestan tourism ministry pages describe kitesurfing only and list beach zones without surfing statements or coordinates; Caspian surf content is from third-party media. No qualifying new break. Do not retry."
   },
   {
    "region": "North Denmark",
@@ -66491,7 +66515,7 @@
    "region": "Northern Ireland",
    "country": "United Kingdom",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Causeway Coast & Glens and destination pages name Whiterocks and East Strand with surfing text but have no printed coordinates or coordinate-bearing map link and no terms page; DAERA bathing-water PDFs do not confirm surfing text and coordinates on the same sheet with terms. No qualifying new break. Do not retry."
   },
   {
    "region": "Northern Mariana Islands",
@@ -66545,7 +66569,7 @@
    "region": "Northwestern",
    "country": "Russia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Kaliningrad official pages only list surf clubs and schools with street addresses and empty map links; Murmansk travel pages mention winter surfing in Teriberka without coordinates and the site is an SME-support project. No qualifying new break. Do not retry."
   },
   {
    "region": "Northwestern",
@@ -66803,7 +66827,7 @@
    "region": "Oman",
    "country": "Oman",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Experience Oman's Ashkharah Beach page mentions surfing without coordinates or a map link; Fath Al Khair has map coordinates but no surfing statement; official PDFs pair coordinates with sea-state wording and have no terms page. No qualifying new break. Do not retry."
   },
   {
    "region": "Ondarroa",
@@ -66953,7 +66977,7 @@
    "region": "Østlandet",
    "country": "Norway",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Vestfold's Oddane Sand page has a surfing statement for Nevlungstranda and a privacy page but only an address and hidden map control, no coordinates; Visit Norway's Nevlunghavn listing has coordinates but no surfing statement. No qualifying new break. Do not retry."
   },
   {
    "region": "Ostrobothnia",
@@ -67079,7 +67103,7 @@
    "region": "Palestine",
    "country": "Palestine",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): no official Palestinian government, municipal or tourism page was found with a named surf break, an explicit surfing statement and coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Palhoça",
@@ -67457,7 +67481,7 @@
    "region": "Picardie",
    "country": "France",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Somme Tourisme and Le Tréport-Mers pages name Mers-les-Bains for surfing with legal pages but give no printed coordinates or coordinate-bearing map link; coordinate-bearing fiches are private surf businesses. No qualifying new break. Do not retry."
   },
   {
    "region": "Pichilemu",
@@ -67588,8 +67612,8 @@
   {
    "region": "Poitou-Charentes",
    "country": "France",
-   "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 1,
+   "reason": "Pass 2 (new official sources): the official Royan Atlantique page for Plage de Pontaillac says the family beach offers surf, bodyboard and windsurf enthusiasts a spot renowned for board-riding, gives 45.626553,-1.052198 in its Google Maps itinerary link, and links Mentions légales which loads over HTTPS. Publish Plage de Pontaillac. Region is thin with 1 break."
   },
   {
    "region": "Poland",
@@ -67919,7 +67943,7 @@
    "region": "Puerto Rico",
    "country": "Puerto Rico",
    "published": 2,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Discover Puerto Rico pages for Domes, Steps, Middles, Tres Palmas, Bridges and Little Malibu have surfing text but only street addresses and JS maps without coordinates; DRNA PDFs give reserve boundary coordinates, not a break point, and no terms page. The two pass-1 breaks are kept. No qualifying new break. Do not retry."
   },
   {
    "region": "Puerto Vallarta",
@@ -67991,7 +68015,7 @@
    "region": "Qatar",
    "country": "Qatar",
    "published": 1,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Qatar's Dukhan Beach page has surfing text, coordinates and terms and privacy pages, but Dukhan Beach is already published (qa-dukhan-beach); no other qualifying new break was found. No qualifying new break. Do not retry."
   },
   {
    "region": "Qeqqata",
@@ -68771,7 +68795,7 @@
    "region": "Saint Helena, Ascension and Tristan da Cunha",
    "country": "Saint Helena, Ascension and Tristan da Cunha",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): St Helena, Ascension and Tristan tourism pages and PDFs mention swimming, snorkelling and diving or surf is up rollers, not surfing at a named break, and give no break coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Saint James",
@@ -69749,7 +69773,7 @@
    "region": "Saudi Arabia",
    "country": "Saudi Arabia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Saudi's ADRENA page has surfing and wakeboarding text, map coordinates and terms, but ADRENA is a man-made surf pool and private Red Sea Global attraction, not a natural surf break; the surfing federation site uses shortened map links. No qualifying new break. Do not retry."
   },
   {
    "region": "Saulkrasti",
@@ -69959,7 +69983,7 @@
    "region": "Shikoku",
    "country": "Japan",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Kochi tourism page for Ikumi Surf Beach has surfing text, coordinates and a policy page, but Ikumi is already published (jp-koc-ikumi); other official pages checked gave no coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Shimane",
@@ -70085,7 +70109,7 @@
    "region": "Singapore",
    "country": "Singapore",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): NParks East Coast Park has coordinates but no surfing statement; Sentosa Siloso Beach mentions a man-made wave venue but gives no coordinates or named break; Singapore surf content found is private media. No qualifying new break. Do not retry."
   },
   {
    "region": "Sinoe",
@@ -70301,7 +70325,7 @@
    "region": "Sørlandet",
    "country": "Norway",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Norway's Lista beaches page describes windsurfing and kiting in English without explicit surfing; Region Lister's surfing page names spots but gives no coordinates; Visit Sørlandet pages have surfing text without coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Sorsogon",
@@ -70565,7 +70589,7 @@
    "region": "Southern",
    "country": "Russia",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Krasnodar tourism article names Khosta, Adler, Lazarevskoye, Riviera and Cape Yuzhny for surfing but gives no coordinates; Sochi's municipal beach register has coordinates but no surfing statements. No qualifying new break. Do not retry."
   },
   {
    "region": "Southern",
@@ -70756,8 +70780,8 @@
   {
    "region": "Sud",
    "country": "Italy",
-   "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "published": 1,
+   "reason": "Pass 2 (new official sources): the official Arbus Turismo page for Spiaggia di Piscinas says the wind makes the beach a favourite of surfers who can practise their sport on long high waves; its map data gives 39.541507,8.449734 and Note legali and Privacy linked on the page load over HTTPS. Publish Spiaggia di Piscinas. Region is thin with 1 break."
   },
   {
    "region": "Sud",
@@ -71381,7 +71405,7 @@
    "region": "Timor-Leste",
    "country": "Timor-Leste",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Timor-Leste tourism pages mention wild surf beaches without naming a break or giving coordinates; beach pages use place_id map links without coordinates and the Atauro surf mention is a photo caption. No qualifying new break. Do not retry."
   },
   {
    "region": "Timor-Leste",
@@ -71447,7 +71471,7 @@
    "region": "Tōhoku",
    "country": "Japan",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): the Miyagi tourism page for Shobuta Beach has surfing text, coordinates and a site policy, but Shobuta Beach is already published (jp-miy-shobuta-kaisuiyokujo); other official pages checked gave no coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "Tokushima",
@@ -71651,7 +71675,7 @@
    "region": "Trøndelag",
    "country": "Norway",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Explore Trøndelag coast pages name Stokkøya only for sea kayaking, windsurfing and swimming, with no surfing statement or coordinates; Visit Norway Stokkøya records are commercial hotel and surf-school listings. No qualifying new break. Do not retry."
   },
   {
    "region": "Trujillo",
@@ -71795,7 +71819,7 @@
    "region": "United Arab Emirates",
    "country": "United Arab Emirates",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Sharjah's Al Luluyah Beach page has surfing text, coordinates and a privacy policy, but Al Luluyah Beach is already published (ae-shj-al-luluyah-beach) in Emirate of Sharjah; Abu Dhabi and Dubai pages checked gave no coordinates. No qualifying new break. Do not retry."
   },
   {
    "region": "United States Minor Outlying Islands",
@@ -71807,7 +71831,7 @@
    "region": "United States Virgin Islands",
    "country": "United States Virgin Islands",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit USVI names Hull Bay for surfing but uses address-only map links without coordinates; NPS pages print coordinates for Cinnamon Bay, Salt Pond and Trunk Bay but give no surfing statement. No qualifying new break. Do not retry."
   },
   {
    "region": "Upper Takutu-Upper Essequibo",
@@ -72095,7 +72119,7 @@
    "region": "Vestlandet",
    "country": "Norway",
    "published": 0,
-   "reason": "Pass 2 pending: rebuilt from the ledger to retest with new official sources; pass 1 result is in priorReason."
+   "reason": "Pass 2 (new official sources): Visit Norway listings for Ervik and Hoddevik have surfing text and JSON-LD geo fields, but no printed coordinates or coordinate-bearing map link (View in Map uses a place-name query); Hoddevik is already published (no-ves-hoddevik). No qualifying new break. Do not retry."
   },
   {
    "region": "Viana do Castelo",
@@ -72982,6 +73006,18 @@
    "retrieved": "2026-12-19"
   },
   {
+   "id": "arbusturismo-piscinas",
+   "name": "Arbus Turismo (Comune di Arbus) — Spiaggia di Piscinas",
+   "url": "https://www.arbusturismo.it/it/territorio/da-vedere/luoghi/Spiaggia-di-Piscinas",
+   "tier": "authority",
+   "licence": "Official Comune di Arbus tourism portal page; Note legali and Privacy linked and load over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.arbusturismo.it/it/utilita/note-legali/",
+   "attribution": "Comune di Arbus / Arbus Turismo",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
+  },
+  {
    "id": "aruba-tourism-dos-playa",
    "name": "Aruba Tourism Authority — Dos Playa",
    "url": "https://www.aruba.com/us/explore/dos-playa",
@@ -73522,6 +73558,18 @@
    "retrieved": "2026-12-17"
   },
   {
+   "id": "genova-bogliasco",
+   "name": "Città Metropolitana di Genova (FuoriGenova) — Lungomare di Bogliasco",
+   "url": "https://fuorigenova.cittametropolitana.genova.it/content/poi/lungomare-di-bogliasco",
+   "tier": "authority",
+   "licence": "Official Città Metropolitana di Genova territorial portal page; Note legali and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://fuorigenova.cittametropolitana.genova.it/content/note-legali",
+   "attribution": "Città Metropolitana di Genova",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
+  },
+  {
    "id": "clarence-clifton-beach",
    "name": "City of Clarence — Clifton Beach",
    "url": "https://www.ccc.tas.gov.au/facility/clifton-beach/",
@@ -73685,6 +73733,30 @@
    "licence": "Official City of Virginia Beach page; Website Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
    "licenceUrl": "https://virginiabeach.gov/website-policy",
    "attribution": "City of Virginia Beach, Virginia",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "ctig-coulee-beach",
+   "name": "Comité du Tourisme des Îles de Guadeloupe — Coulée Beach",
+   "url": "https://www.lesilesdeguadeloupe.com/en/natural-heritage/coulee-beach",
+   "tier": "authority",
+   "licence": "Official Guadeloupe Islands Tourism Board (CTIG) page; Legal notice and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.lesilesdeguadeloupe.com/en/legales-mentions",
+   "attribution": "Comité du Tourisme des Îles de Guadeloupe (CTIG)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
+  },
+  {
+   "id": "ctig-gros-sable-beach",
+   "name": "Comité du Tourisme des Îles de Guadeloupe — Gros Sable Beach (Helleux)",
+   "url": "https://www.lesilesdeguadeloupe.com/en/natural-heritage/gros-sable-beach",
+   "tier": "authority",
+   "licence": "Official Guadeloupe Islands Tourism Board (CTIG) page; Legal notice and Privacy policy linked and load over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.lesilesdeguadeloupe.com/en/legales-mentions",
+   "attribution": "Comité du Tourisme des Îles de Guadeloupe (CTIG)",
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, break map point and wave-surfing statement.",
    "retrieved": "2027-01-01"
@@ -75946,6 +76018,18 @@
    "retrieved": "2026-12-17"
   },
   {
+   "id": "nanavi-oohama-beach",
+   "name": "Nagato City Tourism Convention Association (ななび) — Oohama Beach (大浜海水浴場)",
+   "url": "https://nanavi.jp/activities/oohama",
+   "tier": "authority",
+   "licence": "Official Nagato City tourism site run by the Nagato City Tourism Convention Association; Site Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://nanavi.jp/site-policy/",
+   "attribution": "Nagato City Tourism Convention Association (長門市観光コンベンション協会)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
+  },
+  {
    "id": "sa-parks-newland-head",
    "name": "National Parks and Wildlife Service South Australia — Newland Head Conservation Park",
    "url": "https://www.parks.sa.gov.au/parks/newland-head-conservation-park",
@@ -76978,6 +77062,18 @@
    "retrieved": "2026-12-19"
   },
   {
+   "id": "royanatlantique-pontaillac",
+   "name": "Office de Tourisme Communautaire Royan Atlantique — Plage de Pontaillac",
+   "url": "https://www.royanatlantique.fr/plages-charente-maritime/plage-de-pontaillac-royan/",
+   "tier": "authority",
+   "licence": "Official Royan Atlantique tourist office page; Mentions légales linked and loads over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.royanatlantique.fr/mentions-legales",
+   "attribution": "Office de Tourisme Communautaire Royan Atlantique",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
+  },
+  {
    "id": "stmartin-le-galion",
    "name": "Office de Tourisme de Saint-Martin — Le Galion",
    "url": "https://www.st-martin.org/us/activity/le-galion/",
@@ -77528,6 +77624,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location and coordinates.",
    "retrieved": "2026-12-15"
+  },
+  {
+   "id": "tahara-long-beach-surf",
+   "name": "Tahara City — Long Beach (ロングビーチ), surfing points in Tahara",
+   "url": "https://www.city.tahara.aichi.jp/kosodate/kyoikubunka/1001141/1003165/1003170.html",
+   "tier": "authority",
+   "licence": "Official Tahara City page; site information page linked in the footer and loads over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.city.tahara.aichi.jp/site/1002165.html",
+   "attribution": "Tahara City, Aichi Prefecture",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
   },
   {
    "id": "tahiti-tourisme-atiha",
@@ -80612,6 +80720,18 @@
    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
    "role": "Break name, location, map point and surfing statement.",
    "retrieved": "2026-12-17"
+  },
+  {
+   "id": "wakayama-hamanomiya-beach",
+   "name": "Wakayama Prefectural Tourism Federation — Hamanomiya Beach (浜の宮ビーチ)",
+   "url": "https://www.wakayama-kanko.or.jp/spots/detail_3316.html",
+   "tier": "authority",
+   "licence": "Official Wakayama Prefecture tourism site run by the Wakayama Prefectural Tourism Federation; Privacy Policy linked and loads over HTTPS; facts only, no page text or images reproduced.",
+   "licenceUrl": "https://www.wakayama-kanko.or.jp/features/terms_of_service",
+   "attribution": "Wakayama Prefectural Tourism Federation (和歌山県観光連盟)",
+   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+   "role": "Break name, break map point and wave-surfing statement.",
+   "retrieved": "2027-01-01"
   },
   {
    "id": "parkswa-westport-light",
