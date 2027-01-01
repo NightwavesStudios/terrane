@@ -1,0 +1,51 @@
+{
+ "regionId": "sk-okres-rimavska-sobota",
+ "region": "Rimavská Sobota",
+ "country": "Slovakia",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.12413,
+  19.72801,
+  48.76958,
+  20.42062
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kercsegi út",
+   "parent": "Rimavská Sobota",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Havrilovo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Háj",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kőbánya utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Somoskői kőszállító vasút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sütö pustatina",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

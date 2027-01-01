@@ -1,0 +1,47 @@
+{
+ "regionId": "sk-okres-kosice-okolie",
+ "region": "Košice - okolie",
+ "country": "Slovakia",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.49106,
+  20.73673,
+  48.90569,
+  21.57882
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Hriešny - Mravenisko",
+   "parent": "Košice - okolie",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "dlhogúňový",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "garabošský",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "kamennohorsky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "sekáčový",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

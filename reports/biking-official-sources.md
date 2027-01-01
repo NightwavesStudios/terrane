@@ -7159,3 +7159,23 @@ Withheld entries for this batch, split by reason: **duplicates 33, under 0.35 km
 Totals after batch 264 (from `data/biking/meta.json` and `npm run validate:biking`): **144805 published trails** (10273 official, 134532 map-only), **3761 riding areas**, **439430 withheld**, **9447 sources**, **334129.7 km**. The batch adds 1 trails, 1 areas, 30 sources. Queue: **659 regions — 330 done, 0 failed, 329 queued**; the ledger records **9550 done regions in total**, and the next queued region is `sk-okres-detva` (Detva, Banská Bystrica).
 
 **Build.** `free -m` before the build showed 15,988 MB total and 15128 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 28 s and was **not killed** for memory; the peak node memory seen by the monitor was **8786092 KB (about 8.38 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+## Batch 265: next 30 Slovakia districts (queue-admin2-europe)
+
+**Box check and names.** Before the crawl, all 30 entries (`sk-okres-detva` through `sk-okres-roznava`) were checked against the Geofabrik country polygons (Slovakia: `SK.poly`): all 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region (duplicate and colliding names in the queue were qualified with the parent district/region name when the queue was built).
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2-europe.json`: 30 districts in Slovakia (parents: Banská Bystrica, Prešov, Košice), from `sk-okres-detva` to `sk-okres-roznava`. It started at 07:47 UTC on 2027-01-01 with 3 workers; the extracts (europe/slovakia/slovakia) passed their MD5 checks and were deleted at the end. **30 of 30 done, 0 failed**; no runner restart was needed. The crawl finished at 07:52 UTC; the round from the first check to the last gate took about 07:47 to 07:52 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails): no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia. The parent admin1 records (Banská Bystrica, Prešov, Košice) already hold the mapped trails from the same extracts and are not republished, so the published trails are OpenStreetMap map-only candidates. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 9477).
+
+**Overlap filter and results.** The overlap filter withheld **33** candidates as duplicates of an existing region record (mostly the parent admin1 records), and **11** candidates were under the 0.35 km minimum. That left **0 new published trails (all map-only) and 0 riding areas**; **0 of the 30 entries published at least one trail and 30 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 0 entries with trails:  — 0 trails and 0 areas in total.
+- 30 entries with none: Bardejov, Detva, Gelnica, Humenné, Kežmarok, Košice I, Košice II, Košice III, Košice IV, Košice - okolie, Krupina, Levoča, Lučenec, Medzilaborce, Michalovce, Poltár, Poprad, Revúca, Rimavská Sobota, Rožňava, Sabinov, Snina, Stará Ľubovňa, Stropkov, Svidník, Veľký Krtíš, Vranov nad Topľou, Žarnovica, Žiar nad Hronom, Zvolen.
+- Existing trail files changed: **0** (checked with `git status` on `data/biking/trails`).
+
+Withheld entries for this batch, split by reason: **duplicates 33, under 0.35 km 11, over 60 km 0, other 0** (44 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 265 (from `data/biking/meta.json` and `npm run validate:biking`): **144805 published trails** (10273 official, 134532 map-only), **3761 riding areas**, **439474 withheld**, **9477 sources**, **334129.7 km**. The batch adds 0 trails, 0 areas, 30 sources. Queue: **659 regions — 360 done, 0 failed, 299 queued**; the ledger records **9580 done regions in total**, and the next queued region is `sk-okres-sobrance` (Sobrance, Košice).
+
+**Build.** `free -m` before the build showed 15,988 MB total and 15018 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 34 s and was **not killed** for memory; the peak node memory seen by the monitor was **9047472 KB (about 8.63 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
