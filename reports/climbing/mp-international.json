@@ -2,12 +2,12 @@
   "generatedAt": "2027-01-01",
   "source": "Mountain Project public area directory pages in the International branch. Directory fields only; no route, grade, description, photograph or topo.",
   "method": "Depth-first crawl from a continent root, robots.txt Crawl-delay obeyed, cached under .cache/mp-international/. Each area becomes a normal row or matches an existing crag by MP id, then by name within 200 m. The shared fold, near-duplicate merge, audit and count scripts do the rest.",
-  "areasSeen": 10310,
-  "directoryAreas": 10258,
-  "queueRemaining": 289,
-  "batchesSoFar": 338,
+  "areasSeen": 10350,
+  "directoryAreas": 10298,
+  "queueRemaining": 276,
+  "batchesSoFar": 339,
   "lastBatch": {
-    "number": 338,
+    "number": 339,
     "roots": [
       "106135596",
       "106660030",
@@ -17,26 +17,26 @@
       "107833406",
       "113864722"
     ],
-    "startedAt": "2027-01-01T12:45:24.437Z",
-    "finishedAt": "2027-01-01T13:25:41.411Z",
-    "durationSeconds": 2417,
-    "pagesProcessed": 40,
-    "networkFetches": 40,
+    "startedAt": "2027-01-01T13:55:43.250Z",
+    "finishedAt": "2027-01-01T14:06:48.737Z",
+    "durationSeconds": 665,
+    "pagesProcessed": 11,
+    "networkFetches": 11,
     "cacheHits": 0,
     "failures": 0,
-    "areasWithFacts": 40,
+    "areasWithFacts": 11,
     "countriesTouched": [
       "Mexico"
     ],
-    "queueRemaining": 290
+    "queueRemaining": 277
   },
   "coverage": {
-    "directoryIdsWithRow": 10252,
-    "rowsAdded": 8242,
+    "directoryIdsWithRow": 10292,
+    "rowsAdded": 8282,
     "matchedByMpIdOrLocation": 2016,
-    "addedRowsStillPresent": 8242,
-    "addedRowsWithMapPoint": 3280,
-    "addedRowsMergedOrBlocked": 4962,
+    "addedRowsStillPresent": 8282,
+    "addedRowsWithMapPoint": 3286,
+    "addedRowsMergedOrBlocked": 4996,
     "addedThisPass": 0,
     "matchedThisPass": 0
   },
@@ -119,6 +119,13 @@
       "added": 132
     },
     {
+      "country": "Mexico",
+      "directoryAreas": 101,
+      "rows": 101,
+      "mapPoints": 17,
+      "added": 101
+    },
+    {
       "country": "Slovenia",
       "directoryAreas": 97,
       "rows": 97,
@@ -145,13 +152,6 @@
       "rows": 75,
       "mapPoints": 49,
       "added": 71
-    },
-    {
-      "country": "Mexico",
-      "directoryAreas": 61,
-      "rows": 61,
-      "mapPoints": 11,
-      "added": 61
     },
     {
       "country": "Poland",
@@ -2498,6 +2498,16 @@
       "at": "2027-01-01T13:26:55.770Z",
       "batch": 338,
       "directoryAreas": 10258,
+      "added": 40,
+      "matched": 6,
+      "addedCountries": {
+        "Mexico": 40
+      }
+    },
+    {
+      "at": "2027-01-01T14:07:50.834Z",
+      "batch": 339,
+      "directoryAreas": 10298,
       "added": 40,
       "matched": 6,
       "addedCountries": {
