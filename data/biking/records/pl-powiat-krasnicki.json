@@ -1,0 +1,47 @@
+{
+ "regionId": "pl-powiat-krasnicki",
+ "region": "powiat kraśnicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.77142,
+  21.81185,
+  51.0593,
+  22.47988
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Uliczka",
+   "parent": "powiat kraśnicki",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Brukówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kościelna Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Przewłoka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rzeczycka Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

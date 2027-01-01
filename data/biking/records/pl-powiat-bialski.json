@@ -1,0 +1,57 @@
+{
+ "regionId": "pl-powiat-bialski",
+ "region": "powiat bialski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.65625,
+  22.61752,
+  52.28784,
+  23.68885
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Przepust wodny",
+   "parent": "powiat bialski",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Twarda",
+   "parent": "powiat bialski",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy 12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Wojskowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pożarowa nr 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "droga pożarowa nr 11",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

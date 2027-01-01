@@ -1,0 +1,53 @@
+{
+ "regionId": "pl-powiat-grudziadz",
+ "region": "powiat Grudziądz",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.42077,
+  18.68607,
+  53.52415,
+  18.87091
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alejka harcmistrza Tadeusza Maślonkowskiego",
+   "parent": "powiat Grudziądz",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Młyńska",
+   "parent": "powiat Grudziądz",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Czarna Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack Wisła",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spacerowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Za basenem",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

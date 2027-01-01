@@ -1,0 +1,51 @@
+{
+ "regionId": "pl-powiat-wloclawski",
+ "region": "powiat włocławski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.33064,
+  18.67706,
+  52.78262,
+  19.42501
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "do Marysieńki",
+   "parent": "powiat włocławski",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Cienista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 20",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Przyleśna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tornówka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "droga pożarowa nr 17",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

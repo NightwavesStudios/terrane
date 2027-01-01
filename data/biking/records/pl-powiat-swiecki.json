@@ -1,0 +1,53 @@
+{
+ "regionId": "pl-powiat-swiecki",
+ "region": "powiat świecki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.25309,
+  18.03366,
+  53.70947,
+  18.78897
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alejka harcmistrza Tadeusza Maślonkowskiego",
+   "parent": "powiat świecki",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Młyńska",
+   "parent": "powiat świecki",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Czarna Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack Wisła",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spacerowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Za basenem",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "regionId": "pl-powiat-chelmski",
+ "region": "powiat chełmski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.86982,
+  23.03748,
+  51.3741,
+  23.94397
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-chelmski-powiat-che-mski",
+   "slug": "pl-powiat-chelmski-powiat-che-mski",
+   "name": "powiat chełmski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-chelmski-lesna",
+   "slug": "lesna",
+   "name": "Leśna",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat chełmski",
+   "parentAreaId": "pl-powiat-chelmski-powiat-che-mski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.66,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat chełmski, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bulwar nad Uherką",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chełmska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skowronkowa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

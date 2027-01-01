@@ -1,0 +1,73 @@
+{
+ "regionId": "pl-powiat-mogilenski",
+ "region": "powiat mogileński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.48117,
+  17.78547,
+  52.84209,
+  18.36192
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alejka Harcerska",
+   "parent": "powiat mogileński",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Lipowa",
+   "parent": "powiat mogileński",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Lotnicza",
+   "parent": "powiat mogileński",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Maksymiliana Gruszczyńskiego",
+   "parent": "powiat mogileński",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pakoska",
+   "parent": "powiat mogileński",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Popiela",
+   "parent": "powiat mogileński",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Okrężna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zapadłe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zofiówka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
