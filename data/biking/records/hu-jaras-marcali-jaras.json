@@ -1,0 +1,65 @@
+{
+ "regionId": "hu-jaras-marcali-jaras",
+ "region": "Marcali járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.34187,
+  17.18754,
+  46.75065,
+  17.64157
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ciframalom utca",
+   "parent": "Marcali járás",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Fő utca",
+   "parent": "Marcali járás",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Iglói utca",
+   "parent": "Marcali járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kanizsai utca",
+   "parent": "Marcali járás",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Május 1. utca",
+   "parent": "Marcali járás",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "fahíd",
+   "parent": "Marcali járás",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Fenyves allé",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

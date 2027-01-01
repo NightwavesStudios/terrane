@@ -1,0 +1,63 @@
+{
+ "regionId": "hu-jaras-monori-jaras",
+ "region": "Monori járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.23246,
+  19.32288,
+  47.44374,
+  19.6609
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Dóra Tivadar utca",
+   "parent": "Monori járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Régi Úri út",
+   "parent": "Monori járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Wekerle-ösvény",
+   "parent": "Monori járás",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Dolina utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Határ utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monori dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sás út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wekerle-kúria köz",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

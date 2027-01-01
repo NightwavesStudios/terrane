@@ -1,0 +1,35 @@
+{
+ "regionId": "hu-jaras-dunakeszi-jaras",
+ "region": "Dunakeszi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.56424,
+  19.09897,
+  47.71951,
+  19.2428
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Vadvirág utca",
+   "parent": "Dunakeszi járás",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Somlyó dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

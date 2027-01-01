@@ -1,0 +1,73 @@
+{
+ "regionId": "hu-jaras-szigetszentmiklosi-jaras",
+ "region": "Szigetszentmiklósi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.20828,
+  18.91584,
+  47.40485,
+  19.14983
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gyáros utca",
+   "parent": "Szigetszentmiklósi járás",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Leadó utca",
+   "parent": "Szigetszentmiklósi járás",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Ribizli utca",
+   "parent": "Szigetszentmiklósi járás",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Szilva utca",
+   "parent": "Szigetszentmiklósi járás",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Gyümölcsös utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Közöslegelő dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lugas utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mogyoró utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ond utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szüret utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

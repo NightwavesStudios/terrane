@@ -1,0 +1,45 @@
+{
+ "regionId": "hu-jaras-nagykatai-jaras",
+ "region": "Nagykátai járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.26907,
+  19.40224,
+  47.54784,
+  20.01759
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Régi Úri út",
+   "parent": "Nagykátai járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Wekerle-ösvény",
+   "parent": "Nagykátai járás",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Határ utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wekerle-kúria köz",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "regionId": "hu-jaras-szobi-jaras",
+ "region": "Szobi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.76447,
+  18.75471,
+  48.05868,
+  19.08705
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 27 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "hu-jaras-szobi-jaras-szobi-jaras",
+   "slug": "hu-jaras-szobi-jaras-szobi-jaras",
+   "name": "Szobi járás",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "hu-jaras-szobi-jaras-sas-ut",
+   "slug": "sas-ut",
+   "name": "Sas-út",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Szobi járás",
+   "parentAreaId": "hu-jaras-szobi-jaras-szobi-jaras",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.3,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Szobi járás, MTB scale 1, 1.3 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bajdázói tanösvény",
+   "parent": "Szobi járás",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Berényi Róbert utca",
+   "parent": "Szobi járás",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Csehvár",
+   "parent": "Szobi járás",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dombalja utca",
+   "parent": "Szobi járás",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Első-árok",
+   "parent": "Szobi járás",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Grófi út",
+   "parent": "Szobi járás",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Hadiút (Síút)",
+   "parent": "Szobi járás",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kálvária",
+   "parent": "Szobi járás",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Panoráma út",
+   "parent": "Szobi járás",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Pazeller Jakab sétány",
+   "parent": "Szobi járás",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Páfrány út",
+   "parent": "Szobi járás",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Szarkaláb utca",
+   "parent": "Szobi járás",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Almáskert utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beatrix királynő kerékpárút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Búbosbanka utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diófás utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erzsike út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Farkas-völgyi út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fárikúti út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hadiút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hangyásbérci makadámút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hegyestetői út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horváth József útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inóci vágás",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kittenberger út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuruc út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Liliom utca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luczenbacher út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magastaxi erdészeti út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nagyhideghegyi szervizút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Német út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Régi kisvasút: Brjeska-bányai nyomvonal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Régi vasút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Síút",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tótok útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vizes-árok",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Váci út",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vízkelety László útja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ág utca",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
