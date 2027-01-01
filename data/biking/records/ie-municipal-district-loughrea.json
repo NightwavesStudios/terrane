@@ -1,0 +1,51 @@
+{
+ "regionId": "ie-municipal-district-loughrea",
+ "region": "Loughrea",
+ "country": "Ireland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.96815,
+  -9.05428,
+  53.3307,
+  -8.06229
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gortavrulla track",
+   "parent": "Loughrea",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bog Road (SAC)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Derrycrag Wood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Derrycrag Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinmaher Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Line",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

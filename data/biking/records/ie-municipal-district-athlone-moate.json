@@ -1,0 +1,41 @@
+{
+ "regionId": "ie-municipal-district-athlone-moate",
+ "region": "Athlone-Moate",
+ "country": "Ireland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.31796,
+  -7.97296,
+  53.68725,
+  -7.29572
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Center Parcs Lonford Footpath",
+   "parent": "Athlone-Moate",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Royal Canal Way",
+   "parent": "Athlone-Moate",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Center Parcs Longford Footpath",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
