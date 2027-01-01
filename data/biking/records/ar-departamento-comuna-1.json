@@ -1,0 +1,51 @@
+{
+ "regionId": "ar-departamento-comuna-1",
+ "region": "Comuna 1",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -34.63414,
+  -58.3929,
+  -34.57813,
+  -58.33977
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Acceso Viamonte",
+   "parent": "Comuna 1",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Camino de los Alisos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Lagartos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Plumerillos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino de los Sauces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Camino del Medio",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
