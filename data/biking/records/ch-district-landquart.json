@@ -1,0 +1,666 @@
+{
+ "regionId": "ch-district-landquart",
+ "region": "Landquart",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.85983,
+  9.46364,
+  47.06374,
+  9.6547
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 66 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-landquart-landquart",
+   "slug": "ch-district-landquart-landquart",
+   "name": "Landquart",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-landquart-alpweg",
+   "slug": "alpweg",
+   "name": "Alpweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Landquart",
+   "parentAreaId": "ch-district-landquart-landquart",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Landquart, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-landquart-danusastrasse",
+   "slug": "danusastrasse",
+   "name": "Danusastrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Landquart",
+   "parentAreaId": "ch-district-landquart-landquart",
+   "routes": [
+    "Graubünden Bike - Etappe 3 (Untervaz–Küblis)"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.06,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Landquart, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-landquart-rivabordweg",
+   "slug": "rivabordweg",
+   "name": "Rivabordweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Landquart",
+   "parentAreaId": "ch-district-landquart-landquart",
+   "routes": [
+    "Salginatobelbrücke"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Landquart, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-landquart-waldstrasse",
+   "slug": "waldstrasse",
+   "name": "Waldstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Landquart",
+   "parentAreaId": "ch-district-landquart-landquart",
+   "routes": [
+    "Alp Gamidaur Bike",
+    "Pizol Pardiel Bike",
+    "ex. Heidiland Bike Etappe 2"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 2.18,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Landquart, MTB scale 0, 2.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Almeiliweg",
+   "parent": "Landquart",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Tschennerbrücke",
+   "parent": "Landquart",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Alti Schwellenaweg",
+   "parent": "Landquart",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bremstallgasse",
+   "parent": "Landquart",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Cello Trail",
+   "parent": "Landquart",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Chriesiweg",
+   "parent": "Landquart",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chrinasträsschen",
+   "parent": "Landquart",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chrinnen",
+   "parent": "Landquart",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Falladagasse",
+   "parent": "Landquart",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Fläscherweg",
+   "parent": "Landquart",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Fritz Trail",
+   "parent": "Landquart",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Föhrenwaldweg",
+   "parent": "Landquart",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Giessenseeweg",
+   "parent": "Landquart",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Guschasattelweg",
+   "parent": "Landquart",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Hanfländerweg",
+   "parent": "Landquart",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hängebrücke Feldrüfi",
+   "parent": "Landquart",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kabisgartenweg",
+   "parent": "Landquart",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kieswerkweg",
+   "parent": "Landquart",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Marnei",
+   "parent": "Landquart",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Mungga Trail",
+   "parent": "Landquart",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Padadurisbrücke",
+   "parent": "Landquart",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Panxwiesenweg",
+   "parent": "Landquart",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Pardislabrücke",
+   "parent": "Landquart",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Porta Romana",
+   "parent": "Landquart",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Porta Romanaweg",
+   "parent": "Landquart",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Pricawalli",
+   "parent": "Landquart",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Rheindamm",
+   "parent": "Landquart",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Ruchegg",
+   "parent": "Landquart",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Saltinisstrass",
+   "parent": "Landquart",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Salätschisstrasse",
+   "parent": "Landquart",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Scärastrasse",
+   "parent": "Landquart",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Stafflisweg",
+   "parent": "Landquart",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Strittaberg",
+   "parent": "Landquart",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Sunnibodaweg",
+   "parent": "Landquart",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tanafreidaweg",
+   "parent": "Landquart",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Technik Pfad",
+   "parent": "Landquart",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Truvaschinaweg",
+   "parent": "Landquart",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Vitaparcourstrasse",
+   "parent": "Landquart",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Zuzischanaweg",
+   "parent": "Landquart",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Überm Bach",
+   "parent": "Landquart",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Alpenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Mittenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alti Sagaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ans Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bartümeljochweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chatschlag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimmispitz Flowtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chimmispitz Singletrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clavadätschstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dalfazzaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dürrwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elltal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eschwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fadellaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fadärastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Falschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frumaschanpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchsenwinkel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fullistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fürgglistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glattrütistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gratweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guschaköpfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guschaturm Snake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güeterastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haldenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heuteilerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jägeri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kuhweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laubazugweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laubenzugstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martinsbrunnen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meta von Salis Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muttweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Neuwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Kohlrieserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obertritt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ochsenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pardielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheindammstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rheindammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ronaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rufinäraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rüfibündtli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütenenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sadreinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salazerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sprecherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spundätschaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stafflisstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steipfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tarlanastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trimmiserweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tschennerwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unter Ellstein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vitaparcours Mels - Sargans - Vilters",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vorder Ochsenberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zanutschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zufahrtsweg Serris",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "regionId": "ch-district-frutigen",
+ "region": "Frutigen",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.41258,
+  7.49584,
+  46.66676,
+  7.8491
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-frutigen-frutigen",
+   "slug": "ch-district-frutigen-frutigen",
+   "name": "Frutigen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-frutigen-loichitrail",
+   "slug": "loichitrail",
+   "name": "Loichitrail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Frutigen",
+   "parentAreaId": "ch-district-frutigen-frutigen",
+   "routes": [
+    "Flowtrail Loichi Trail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Frutigen, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chrattiggraben Weg",
+   "parent": "Frutigen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Fitzerweg",
+   "parent": "Frutigen",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hahnenmoosweg",
+   "parent": "Frutigen",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Hubelhausweg",
+   "parent": "Frutigen",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lindenstrasse",
+   "parent": "Frutigen",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Oberes Hirzboden",
+   "parent": "Frutigen",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Oeschiweg",
+   "parent": "Frutigen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Waldäruweg",
+   "parent": "Frutigen",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wildwasserweg",
+   "parent": "Frutigen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Alte Gasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Krattigenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bifigweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blattacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eymätteliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geissbodenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnbüel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trogstutzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ueschenestrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

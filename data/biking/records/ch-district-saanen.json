@@ -1,0 +1,169 @@
+{
+ "regionId": "ch-district-saanen",
+ "region": "Saanen",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.32789,
+  7.19699,
+  46.58477,
+  7.39497
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 15 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-saanen-saanen",
+   "slug": "ch-district-saanen-saanen",
+   "name": "Saanen",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-saanen-route-des-moilles",
+   "slug": "route-des-moilles",
+   "name": "Route des Moilles",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Saanen",
+   "parentAreaId": "ch-district-saanen-saanen",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.88,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Saanen, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Berner Voralpenweg",
+   "parent": "Saanen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Chalet Vieux",
+   "parent": "Saanen",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kuhstall Trail",
+   "parent": "Saanen",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Nathalie von Siebenthal",
+   "parent": "Saanen",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pont de la Scie",
+   "parent": "Saanen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Stützli-Weg",
+   "parent": "Saanen",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Berner Voralpenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bireweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Brévalle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Grand Moille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Rard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grubenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinterseestrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horevorschessweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hornbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hornybar Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parwengeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenadenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reulisenmeder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trüttlisbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zwitzereggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,751 @@
+{
+ "regionId": "ch-district-imboden",
+ "region": "Imboden",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.76669,
+  9.21461,
+  46.91799,
+  9.49982
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 74 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-imboden-imboden",
+   "slug": "ch-district-imboden-imboden",
+   "name": "Imboden",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 6,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ch-district-imboden-lcn",
+   "slug": "ch-district-imboden-lcn",
+   "name": "lcn",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-imboden-burgweg",
+   "slug": "burgweg",
+   "name": "Burgweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Imboden",
+   "parentAreaId": "ch-district-imboden-imboden",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.57,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Imboden, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-imboden-sogn-martin",
+   "slug": "sogn-martin",
+   "name": "Sogn Martin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "lcn",
+   "parentAreaId": "ch-district-imboden-lcn",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.61,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in lcn, MTB scale 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-imboden-via-bual",
+   "slug": "via-bual",
+   "name": "Via Bual",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Imboden",
+   "parentAreaId": "ch-district-imboden-imboden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.62,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Imboden, MTB scale 1, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-imboden-via-cafegns",
+   "slug": "via-cafegns",
+   "name": "Via Cafegns",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Imboden",
+   "parentAreaId": "ch-district-imboden-imboden",
+   "routes": [
+    "Graubünden Bike - Etappe 1 (Trun - Laax)"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Imboden, difficulty not published, 0.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-imboden-via-prada",
+   "slug": "via-prada",
+   "name": "Via Prada",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Imboden",
+   "parentAreaId": "ch-district-imboden-imboden",
+   "routes": [
+    "Graubünden Bike - Etappe 2 (Laax - Untervaz)",
+    "Rheinschluchttour"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.05,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Imboden, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-imboden-via-sogn-martin",
+   "slug": "via-sogn-martin",
+   "name": "Via Sogn Martin",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Imboden",
+   "parentAreaId": "ch-district-imboden-imboden",
+   "routes": [
+    "Vorab Trail"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Imboden, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-imboden-via-tschentaneras",
+   "slug": "via-tschentaneras",
+   "name": "Via Tschentaneras",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Imboden",
+   "parentAreaId": "ch-district-imboden-imboden",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete:lanes",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Imboden, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bullisweg",
+   "parent": "Imboden",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Büel",
+   "parent": "Imboden",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Crest la Siala",
+   "parent": "lcn",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Cresta Plidera",
+   "parent": "Imboden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Dalagn",
+   "parent": "Imboden",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Gadastättlistrasse",
+   "parent": "Imboden",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Isla Davos",
+   "parent": "Imboden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Islabordweg",
+   "parent": "Imboden",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kunkelsstrasse",
+   "parent": "Imboden",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Lösliweg",
+   "parent": "Imboden",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Panoramaweg",
+   "parent": "Imboden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Prau Cadenga",
+   "parent": "Imboden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Reuns",
+   "parent": "Imboden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Runca Trail",
+   "parent": "Imboden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Salums",
+   "parent": "Imboden",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Saulzas",
+   "parent": "Imboden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Segnes",
+   "parent": "Imboden",
+   "lengthKm": 1.64,
+   "reason": "same name as lcn"
+  },
+  {
+   "name": "Senda Alp Mora",
+   "parent": "Imboden",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Raschaglius Sura",
+   "parent": "lwn",
+   "lengthKm": 0.49,
+   "reason": "same name as Imboden"
+  },
+  {
+   "name": "Senda Sursilvana",
+   "parent": "Imboden",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sterna",
+   "parent": "Imboden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Taleumas",
+   "parent": "Imboden",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Tarmuz Bass",
+   "parent": "Imboden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tit",
+   "parent": "Imboden",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Via Bagliel",
+   "parent": "Imboden",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via Calanca",
+   "parent": "Imboden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Lag la Cresta",
+   "parent": "Imboden",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Via Larnags",
+   "parent": "Imboden",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via Mulin",
+   "parent": "Imboden",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Via Schamuirs",
+   "parent": "Imboden",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Veulden",
+   "parent": "Imboden",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "alte Versamertobelbrücke",
+   "parent": "Imboden",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahnhofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Schöneggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arezen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bikepark",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bödeliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calörtsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Caschligna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crap Ault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Durset",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fatschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Felsbergerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foppa Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gliemgnas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gronda Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juchserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lavoitobel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lengwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nagens Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Naraus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Never End Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parstogn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planign",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plong Vaschnaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polenweg Chur-Thusis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ransul",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Run Liung",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runca Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundwanderweg Cassons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Runtgauls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rütenaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Segnes Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Raschaglius Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sgaiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Starlaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taminserstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vaia da Domat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Mulingas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Bargaus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cazzettas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Coma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Conn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Culm Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Culms da Domat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Isla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Juhi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lavadignas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Lurez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muletg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Nigluz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pardatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pasterval",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pitgogna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Platta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Prau Videun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ransun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ravanasc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Siel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sogn Gieri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Spinas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sur Crap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tuora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Uaul Sura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Buglina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Veglia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Planets",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via la Rusna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Älpliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

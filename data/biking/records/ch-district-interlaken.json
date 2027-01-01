@@ -1,0 +1,273 @@
+{
+ "regionId": "ch-district-interlaken",
+ "region": "Interlaken",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.47749,
+  7.7531,
+  46.79541,
+  8.14521
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 17 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-interlaken-interlaken",
+   "slug": "ch-district-interlaken-interlaken",
+   "name": "Interlaken",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-interlaken-dammweg",
+   "slug": "dammweg",
+   "name": "Dammweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Interlaken",
+   "parentAreaId": "ch-district-interlaken-interlaken",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Interlaken, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-interlaken-kirchweg",
+   "slug": "kirchweg",
+   "name": "Kirchweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Interlaken",
+   "parentAreaId": "ch-district-interlaken-interlaken",
+   "routes": [
+    "Alpine Bike - Etappe 12"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.64,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Interlaken, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-interlaken-waldstrasse",
+   "slug": "waldstrasse",
+   "name": "Waldstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Interlaken",
+   "parentAreaId": "ch-district-interlaken-interlaken",
+   "routes": [
+    "Brienzersee Bike"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.43,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Interlaken, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "51",
+   "parent": "Interlaken",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Aegertiweg",
+   "parent": "Interlaken",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Burgstollenweg",
+   "parent": "Interlaken",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bächlischwendi süd",
+   "parent": "Interlaken",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Forstweg Oberhaus",
+   "parent": "Interlaken",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Gumm",
+   "parent": "Interlaken",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Junfrau-Marathon Teil Wixi–Haaregg (Strecke Nord)",
+   "parent": "Interlaken",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Lanzenen",
+   "parent": "Interlaken",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Schwanderbärglistrasse",
+   "parent": "Interlaken",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sulzweg",
+   "parent": "Interlaken",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Unter Eigerweg",
+   "parent": "Interlaken",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Wyssechenstrasse",
+   "parent": "Interlaken",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "öffentlicher Gemeindeweg 11 Stapfe - Beunde",
+   "parent": "Interlaken",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "50",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blattacherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eigertrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forststrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldswilhubelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grütsch-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haltenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mendelssohnweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pfingsteggstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruchenbühlstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schafeyweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schybergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trachsellauenenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterhäusernweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wilerhorn II",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

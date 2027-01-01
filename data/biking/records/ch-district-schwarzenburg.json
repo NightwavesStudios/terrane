@@ -1,0 +1,85 @@
+{
+ "regionId": "ch-district-schwarzenburg",
+ "region": "Schwarzenburg",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.67297,
+  7.29494,
+  46.86618,
+  7.45454
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bambergstrasse",
+   "parent": "Schwarzenburg",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Burgbachsteg",
+   "parent": "Schwarzenburg",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bühlholz",
+   "parent": "Schwarzenburg",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Nüchteren",
+   "parent": "Schwarzenburg",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Schluechtweg",
+   "parent": "Schwarzenburg",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Schwarzwasser",
+   "parent": "Schwarzenburg",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chrigus Verbinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dorfmattenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fultigenegg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grön",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muscherental",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

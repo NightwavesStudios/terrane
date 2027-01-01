@@ -1,0 +1,193 @@
+{
+ "regionId": "ch-district-trachselwald",
+ "region": "Trachselwald",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.96199,
+  7.58551,
+  47.1343,
+  7.9078
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-trachselwald-trachselwald",
+   "slug": "ch-district-trachselwald-trachselwald",
+   "name": "Trachselwald",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-trachselwald-eyschachenweg",
+   "slug": "eyschachenweg",
+   "name": "Eyschachenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Trachselwald",
+   "parentAreaId": "ch-district-trachselwald-trachselwald",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Trachselwald, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Funny Downhill Biking",
+   "parent": "Trachselwald",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Kombinierter MTB & Wanderweg Färnstuwald-Sommerhaus",
+   "parent": "Trachselwald",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Leuenhohle",
+   "parent": "Trachselwald",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "MTB Trail",
+   "parent": "Trachselwald",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Neumattschacheweg",
+   "parent": "Trachselwald",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Pfaffenweg",
+   "parent": "Trachselwald",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Steinereweg",
+   "parent": "Trachselwald",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Strausacktrail",
+   "parent": "Trachselwald",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Strausaktrail",
+   "parent": "Trachselwald",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Ume Napf dür Gräbe",
+   "parent": "Trachselwald",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Waldweg",
+   "parent": "Trachselwald",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Wanderweg Färnstuwald-Sommerhaus",
+   "parent": "Trachselwald",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Chilchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burdlefschacheweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emmenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hinter Sonnberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höchfeldwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lauelenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powermanhole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schacherrütiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sportplatzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steingrube Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldweg Färnstuwald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zimmerberg Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

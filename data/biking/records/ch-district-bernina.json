@@ -1,0 +1,71 @@
+{
+ "regionId": "ch-district-bernina",
+ "region": "Bernina",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.22314,
+  9.9517,
+  46.44627,
+  10.17551
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 7 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alp Bondo Trail",
+   "parent": "Bernina",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Alp da Buond Sur",
+   "parent": "Bernina",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sentiero del contrabbando e della memoria",
+   "parent": "Bernina",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Arlas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Col d'Anzana supertrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lagüzzon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monti Sponda Sinistra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Alp dal Fain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Resena",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wertical San Romerio",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

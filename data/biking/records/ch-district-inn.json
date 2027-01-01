@@ -1,0 +1,849 @@
+{
+ "regionId": "ch-district-inn",
+ "region": "Inn",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.53556,
+  9.93316,
+  47.00055,
+  10.49511
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 119 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-inn-inn",
+   "slug": "ch-district-inn-inn",
+   "name": "Inn",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-inn-alp-funtauna",
+   "slug": "alp-funtauna",
+   "name": "Alp Funtauna",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Inn",
+   "parentAreaId": "ch-district-inn-inn",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 5.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Inn, MTB scale 0, 5.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-inn-alpstrasse",
+   "slug": "alpstrasse",
+   "name": "Alpstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Inn",
+   "parentAreaId": "ch-district-inn-inn",
+   "routes": [
+    "Alp Garfiun"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.67,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Inn, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-inn-rissweg",
+   "slug": "rissweg",
+   "name": "Rissweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Inn",
+   "parentAreaId": "ch-district-inn-inn",
+   "routes": [
+    "Alp Garfiun"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.55,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Inn, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "9B, Naturlehrpfad",
+   "parent": "Inn",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Archas Sura",
+   "parent": "Inn",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chöglias",
+   "parent": "Inn",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Crusch Salet",
+   "parent": "Inn",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Daint",
+   "parent": "Inn",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Davo Plattas",
+   "parent": "Inn",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Favgia",
+   "parent": "Inn",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Greiner Trail",
+   "parent": "Inn",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Güstizia",
+   "parent": "Inn",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Ischla Sura",
+   "parent": "Inn",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Jalmèr",
+   "parent": "Inn",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Malatz",
+   "parent": "Inn",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Musella Uphill Challenge",
+   "parent": "Inn",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Musellaweg",
+   "parent": "Inn",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Obergarfiunweg",
+   "parent": "Inn",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pachific Uphill",
+   "parent": "Inn",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Pflanzgarten",
+   "parent": "Inn",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Pra Da Punt",
+   "parent": "Inn",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Punt da Gurlaina",
+   "parent": "Inn",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "S-charl",
+   "parent": "Inn",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Saglias Lungias",
+   "parent": "Inn",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Salaaser Eckweg",
+   "parent": "Inn",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "San Plasch",
+   "parent": "Inn",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Senda Trafögl",
+   "parent": "Inn",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sivü",
+   "parent": "Inn",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Spinatscha",
+   "parent": "Inn",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Sur En",
+   "parent": "Inn",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Val Prüna",
+   "parent": "Inn",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Via Alp Champatsch",
+   "parent": "Inn",
+   "lengthKm": 0.64,
+   "reason": "same name as mtb"
+  },
+  {
+   "name": "Via Faschabella",
+   "parent": "Inn",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via God Pignait",
+   "parent": "Inn",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Via Pezzas",
+   "parent": "Inn",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Via Vegliatscha",
+   "parent": "Inn",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Via d'Alp Sura",
+   "parent": "Inn",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Champatsch",
+   "parent": "Inn",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Via da Lü",
+   "parent": "mtb",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Via dal Paradies",
+   "parent": "Inn",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Via veglia da S-charl",
+   "parent": "Inn",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Vichava",
+   "parent": "Inn",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zitateweg",
+   "parent": "Inn",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "15",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "3-Länder Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Chaschauna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alp Griatschouls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alptriderstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aschèra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergwald Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centrala OEE/EKW - Ischla Dadoura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chasuot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Che d`Mot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Craistas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Enduro Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fergenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Filosofenpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flimjochtrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flimsattelstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foppas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "God Cumün",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grialetsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischla Dadaint - Ischla Dadoura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ischla Dadoura - Sur En",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mot Grond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munt Baselgia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Munt da Marti",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Münstertal Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pachific",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Palinkopf - Palinkopfbahn valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planer Salaasstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raschvella",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riva dal Rom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saalaser Kopf Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salaaser Wisaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salantinasstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmuggler Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schmuggler Trail (alternative)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Chöglias",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Cler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda da Lischana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spärra Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stammer Joch Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suorns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sur En Suot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sur Savuogn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surpunt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surücha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tschischanaderstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twinliner Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Val Fenga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valatscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallainas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vellil-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vereina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Champatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp Tea",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Alp da Munt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Cauogls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chant Zuort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Chilcheras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Costainas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Faschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Flin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Flütnas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Griosch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ischla Sclamischot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Jufplaun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mot da Lita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Muglin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Mundaditschas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Munt Terza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Palü d'Alp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plan da Gisep",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun da Müs-chel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Plaun da l'Aua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pradatsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Pradè",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Rom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Ruinatscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Runc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Saloms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Sielva",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Stablatschs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Surrom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Tablà Nair",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Trupchun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Mora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Val Vau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via Veglia vers Scuol",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via d'Alp Laret",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via d'Uina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Charetsch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Clünas",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Clüs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Flöna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Funtanatscha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Gonda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Lavèr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Lidorna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Mot Morel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Munclü",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Munt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Munts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Murtera d'Ardez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Naluns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Pazos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Plavna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Prui",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Rachögna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Sesvenna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Sur En",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Tamangur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Taslaina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Vastur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Via da Zuort",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zandersweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zeblasstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zeblastrail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

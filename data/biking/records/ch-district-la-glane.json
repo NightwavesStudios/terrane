@@ -1,0 +1,53 @@
+{
+ "regionId": "ch-district-la-glane",
+ "region": "La Glâne",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.57555,
+  6.79704,
+  46.79038,
+  7.03989
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Chemin du Pont-Levis",
+   "parent": "La Glâne",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Route sous l'Hôpital",
+   "parent": "La Glâne",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Champ Dessus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Refuge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Moille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Plan",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
