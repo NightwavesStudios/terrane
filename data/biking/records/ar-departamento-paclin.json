@@ -1,0 +1,75 @@
+{
+ "regionId": "ar-departamento-paclin",
+ "region": "Paclin",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -28.42109,
+  -65.80703,
+  -27.76997,
+  -65.55042
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Cuesta de La Bajada",
+   "parent": "Paclin",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "MTB Rally",
+   "parent": "Paclin",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Mountainbike",
+   "parent": "Paclin",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Senda al Via Crusis",
+   "parent": "Paclin",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tarimas MTB RALLY",
+   "parent": "Paclin",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Camino viejo al Rodeo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Senda Fray",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero La Roca",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trekking Camino viejo al Rodeo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "XC Monte Potrero",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
