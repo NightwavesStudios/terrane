@@ -1,48 +1,95 @@
 {
- "region": "Maine",
- "regionId": "us-maine",
- "country": "United States",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/north-america/us/maine/maine-latest.osm.pbf. Region from the geoBoundaries USA ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-15",
- "checkedAt": "2026-12-15",
- "osmSnapshot": "2026-12-14",
- "osmUrl": "https://download.geofabrik.de/north-america/us/maine/maine-latest.osm.pbf",
- "audit": {
-  "osmNodes": 0,
-  "inRegion": 0,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {},
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-15"
+  "region": "Maine",
+  "regionId": "us-maine",
+  "country": "United States",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Maine Coastal Public Access Guide (Maine Coastal Program, site 107) says \"Many people consider Higgins to be the best surfing beach in Maine, as waves set up far offshore and crest near land\", prints \"Lat/Long: 43.5602, -70.2791\" for Higgins Beach, Scarborough, and the Maine.gov policies page loads over HTTPS. No other Maine official page checked gave a qualifying break. Publish Higgins Beach. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-14",
+  "osmUrl": "https://download.geofabrik.de/north-america/us/maine/maine-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
   },
-  {
-   "id": "geoboundaries-usa-adm1",
-   "name": "geoBoundaries USA ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
-   "tier": "map-data",
-   "licence": "Public domain (US Government work)",
-   "licenceUrl": "https://www.usa.gov/government-copyright",
-   "attribution": "geoBoundaries, boundaries from United States Census Bureau",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-15"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "geoboundaries-usa-adm1",
+      "name": "geoBoundaries USA ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+      "tier": "map-data",
+      "licence": "Public domain (US Government work)",
+      "licenceUrl": "https://www.usa.gov/government-copyright",
+      "attribution": "geoBoundaries, boundaries from United States Census Bureau",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "maine-coastal-higgins-beach",
+      "name": "Maine Coastal Program (State of Maine) — Maine Coastal Public Access Guide: Higgins Beach",
+      "url": "https://www1.maine.gov/moca/sites/maine.gov.moca/files/maine-coastal-public-access-guide-5scarborough-to-south-portland_may2026.pdf",
+      "tier": "authority",
+      "licence": "Official State of Maine Coastal Program PDF guide; Maine.gov policies page (privacy, content disclaimer) linked and loads over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://www.maine.gov/portal/policies",
+      "attribution": "Maine Coastal Program, Department of Marine Resources, State of Maine",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "us-me-higgins-beach",
+      "slug": "higgins-beach",
+      "name": "Higgins Beach",
+      "country": "United States",
+      "region": "Maine",
+      "official": {
+        "id": "maine-coastal-higgins-beach",
+        "name": "Maine Coastal Program (State of Maine) — Maine Coastal Public Access Guide: Higgins Beach",
+        "url": "https://www1.maine.gov/moca/sites/maine.gov.moca/files/maine-coastal-public-access-guide-5scarborough-to-south-portland_may2026.pdf",
+        "tier": "authority",
+        "licence": "Official State of Maine Coastal Program PDF guide; Maine.gov policies page (privacy, content disclaimer) linked and loads over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://www.maine.gov/portal/policies",
+        "attribution": "Maine Coastal Program, Department of Marine Resources, State of Maine",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 43.5602,
+        "lon": -70.2791,
+        "basis": "Printed \"Lat/Long: 43.5602, -70.2791\" for Higgins Beach, Scarborough, in the official Maine Coastal Public Access Guide (site 107)"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }

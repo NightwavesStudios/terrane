@@ -1,48 +1,48 @@
 {
- "region": "Mississippi",
- "regionId": "us-mississippi",
- "country": "United States",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf. Region from the geoBoundaries USA ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-15",
- "checkedAt": "2026-12-15",
- "osmSnapshot": "2026-12-14",
- "osmUrl": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf",
- "audit": {
-  "osmNodes": 0,
-  "inRegion": 0,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {},
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-15"
+  "region": "Mississippi",
+  "regionId": "us-mississippi",
+  "country": "United States",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): Visit Mississippi Biloxi Beach and NPS Ship Island pages give no explicit surfing statement and have address-only map links; Buccaneer State Park body surfing refers to a wave pool, not an ocean break. No qualifying new break. Do not retry.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-14",
+  "osmUrl": "https://download.geofabrik.de/north-america/us/mississippi/mississippi-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 0
   },
-  {
-   "id": "geoboundaries-usa-adm1",
-   "name": "geoBoundaries USA ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
-   "tier": "map-data",
-   "licence": "Public domain (US Government work)",
-   "licenceUrl": "https://www.usa.gov/government-copyright",
-   "attribution": "geoBoundaries, boundaries from United States Census Bureau",
-   "obligation": "Attribution. No share-alike.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-15"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "geoboundaries-usa-adm1",
+      "name": "geoBoundaries USA ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/",
+      "tier": "map-data",
+      "licence": "Public domain (US Government work)",
+      "licenceUrl": "https://www.usa.gov/government-copyright",
+      "attribution": "geoBoundaries, boundaries from United States Census Bureau",
+      "obligation": "Attribution. No share-alike.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-15"
+    }
+  ],
+  "breaks": []
 }
