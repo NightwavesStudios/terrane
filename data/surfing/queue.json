@@ -1,6 +1,6 @@
 {
   "note": "The coastal queue for the surfing catalogue. The runner takes pending entries in this order, tests each region, and marks it done or skipped. A run continues from the first pending entry, so any batch resumes where the last one stopped.",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "batch": 1,
   "regions": [
     {
@@ -50593,10 +50593,17 @@
       "shapes": null,
       "prefix": "es-dhe",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "GOV.UK's withdrawn Dhekelia posting page lists windsurfing, kite surfing and other watersports but no wave surfing or bodyboarding; British Forces Cyprus Dhekelia amenities lists paddle boards and sailing with no named surf break or coordinates. Visit Cyprus's Pyla Beach page is the nearest official beach page with printed coordinates (Lat 34.97923, Lon 33.69947) but says only 'water sports' and does not place the beach in Dhekelia SBA; Visit Cyprus's Water Sports page names bodyboarding only generically with no beach or point; the SBA Administration has no surfing content. No single official page combines a named wave-riding break, a break point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "somaliland-somaliland",
@@ -50607,10 +50614,17 @@
       "shapes": null,
       "prefix": "so-som",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Visit Somaliland (Ministry of Trade and Tourism) names Berbera and prints city coordinates 10.439600,45.014300 but has no surfing statement and no visible terms/legal page; the ministry site has terms and privacy pages but no surfing content, and the Ministry of Information tourism page lists swimming, snorkelling, fishing and scuba diving only. The only official channel linking surfing to Berbera Beach is a 2024 Visit Somaliland X post, which is not a government web page with a break point or terms. Caveat: Berbera Beach is a known local surf location, but no official web page states it with coordinates and reuse terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "kazakhstan-kazakhstan",
@@ -50621,10 +50635,17 @@
       "shapes": null,
       "prefix": "ka-kaz",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Kazakhstan tourism pages for the Caspian coast (kazakhstan.travel Caspian Sea attraction 512 with 41.73044,50.83271; Blue Bay 301 with 44.17131,50.85130) describe beaches and generic 'water sports' but never wave surfing or bodyboarding; other official hits are hotels or wave pools. Editorial surf-forecast sites list Aktau and Fort Shevchenko but are excluded. No official page names a surf break with a point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "azerbaijan-azerbaijan",
@@ -50635,10 +50656,17 @@
       "shapes": null,
       "prefix": "az-aze",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Azerbaijan.travel (Azerbaijan Tourism Bureau) has windsurfing at Ramada private beach, kitesurfing at Shorabad, and Caspian beach lists (Bilgah, Mardakan, Pirshagi, Nardaran, Zagulba) but no wave-surfing statement, no break name and no coordinates. AZERTAC mentions 'SUP surfing' at Shuraabad (stand-up paddling, not wave surfing, no coordinates). The only wave-surfing claims are the private Sea Breeze artificial wave park and private editorial spot lists. No official page combines a named wave break, break point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "us-naval-base-guantanamo-bay-guantanamo-bay-usnb",
@@ -50649,10 +50677,17 @@
       "shapes": null,
       "prefix": "us-gua",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "U.S. Naval Station Guantanamo Bay instruction NSGBINST 1710.10D (16 May 2025, cnrse.cnic.navy.mil) is official and lists Windmill Beach in its Beach and Park Directory with surfing and boogie boarding permitted (the 1710.10C revision names Windmill Beach explicitly for surfing and boogie boarding), but neither revision prints coordinates or a coordinate-bearing map link for the beach; the only coordinates are range boundaries. The official MWR site's trail map shows Windmill Beach as a map graphic with no coordinates, and the MWR pages have no surfing or break-point content. Editorial Surfline gives 19.8984,-75.1182 for Windmills but is excluded. No official page states the surfing break with a break point. Caveat: the beach is inside a restricted naval base, open only to authorised residents and guests. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "turkmenistan-turkmenistan",
@@ -50663,10 +50698,17 @@
       "shapes": null,
       "prefix": "tk-tur",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Turkmen pages (turkmenistan.gov.tm, tdh.gov.tm, mfa.gov.tm) describe the Avaza tourist zone with an aqua-park 'simulator-pool for surfing', windsurfing school and generic water sports, but no wave-surfing statement at a named natural break and no coordinates. No official page gives a surf break name, point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "northern-cyprus-northern-cyprus",
@@ -50677,10 +50719,17 @@
       "shapes": null,
       "prefix": "cy-nor",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Visit North Cyprus (Ministry of Tourism) names beaches including Golden Beach, Glapsides and Alagadi but does not mention wave surfing or bodyboarding and prints no coordinates; its water-sports brochure mentions surfing only at country level with no beach or point. The TRNC Tourism Master Plan identifies Akdeniz, Gaziveren, Güzelyalı and Glapsides as kitesurfing areas, not wave breaks, with no coordinates. Visit North Cyprus terms and privacy pages work, but the content fails; no official page names a wave break with a break point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "cyprus-no-mans-area-cyprus-no-mans-area",
@@ -50691,10 +50740,17 @@
       "shapes": null,
       "prefix": "cn-cyp",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "UNFICYP pages for the buffer zone (about-buffer-zone, sector-4, operations fact sheet) describe access rules with no surfing statement, named break or coordinates. Pyla Community Council and Visit Cyprus's Pyla Beach page mention an organised beach and generic water sports but do not identify a surf break inside the buffer zone; Visit Cyprus gives coordinates but no surfing statement. No official page places a named wave break inside the UN buffer zone. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "akrotiri-sovereign-base-area-akrotiri",
@@ -50705,10 +50761,17 @@
       "shapes": null,
       "prefix": "ws-akr",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Visit Akrotiri's Swimming & Water Sports page names Kadjimuttala Beach (Turtle/Sand dunes Beach) and says it attracts surfers and kite surfers, but it prints no coordinates and its area map is an image without a coordinate link; the site is owned by BirdLife Cyprus (NGO), not a government body, so it fails both the official-source and break-point gates. Visit Cyprus's official Kourion Beach page prints coordinates 34.663057,32.882584 but says only windsurfing; other official pages name bodyboarding only generically; the SBA Administration has no surfing content. No qualifying official page. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "antarctica-antarctica",
@@ -50719,10 +50782,17 @@
       "shapes": null,
       "prefix": "at-ant",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Antarctic Treaty Secretariat visitor-site guidelines (e.g. Baily Head, Deception Island, coordinates 62°58'S,60°30'W) and a visitor site guide describe heavy swell/surf as a landing hazard, not surfing; the Australian Antarctic Program outdoor recreation policy lists surfboard riding among activities not permitted for recreation; TAAF and other official pages have no surfing content. No official page states a named wave-riding break with a point and terms. Caveat: official surf references are hazards or prohibitions. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "french-southern-and-antarctic-lands-french-southern-and-antarctic-lands",
@@ -50733,10 +50803,17 @@
       "shapes": null,
       "prefix": "at-fre",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "TAAF (taaf.fr) official pages for the Austral Islands, Kerguelen, Crozet, Amsterdam/St-Paul and the Scattered Islands give only archipelago or anchorage coordinates and visit rules; the nature-reserve management plan lists authorised visitor sites with no surfing content. No official page mentions surfing or bodyboarding at a named break. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "united-states-minor-outlying-islands-united-states-minor-outlying-islands",
@@ -50747,10 +50824,17 @@
       "shapes": null,
       "prefix": "um-uni",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "The U.S. Fish and Wildlife Service refuge pages state that Johnston, Baker, Howland, Jarvis, Wake, Kingman and Navassa are closed or permit-only and not open to the public; Midway Atoll is currently closed to public visitation; Palmyra Atoll allows limited recreational access by permit but its activities and compatibility determination exclude surfing. None of these official pages states a named surfing break with coordinates. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "heard-island-and-mcdonald-islands-heard-island-and-mcdonald-islands",
@@ -50761,10 +50845,17 @@
       "shapes": null,
       "prefix": "hm-hea",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "The Australian Antarctic Division pages for Heard Island and McDonald Islands state the territory is uninhabited, has no permanent facilities or residents, and all activity requires an environmental permit at least five months in advance within specified visitor zones; they mention no surfing, named break or coordinates. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "jersey-jersey",
@@ -50796,10 +50887,17 @@
       "shapes": null,
       "prefix": "al-ala",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Visit Åland's sports page lists 'surfing' only as one word in a list of sports with no break name and no coordinates; its privacy policy and booking terms exist. Geta municipality's 2025 guide and official pages and Visit Finland mention no surfing; Åland.com is not the official tourism body and gives no break point. No official Åland page names a wave break with a break point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "british-indian-ocean-territory-british-indian-ocean-territory",
@@ -50810,10 +50908,17 @@
       "shapes": null,
       "prefix": "io-bri",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "The BIOT Administration site (biot.gov.io) states the territory is not a tourist destination, access requires a permit, outer islands are isolated and uninhabited, and Diego Garcia access is only for pre-authorised official duty; there is no surfing content, named break or coordinates, and no tourism authority. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "south-georgia-and-the-islands-south-georgia-and-the-south-sandwich-islands",
@@ -50824,10 +50929,17 @@
       "shapes": null,
       "prefix": "sg-sout",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Government of South Georgia & the South Sandwich Islands pages (gov.gs) state access is by sea only with an Entry Permit and landings only at 42 authorised visitor sites; site guides carry coordinates but the official visitor content lists wildlife watching, walks, kayaking and diving and never mentions surfing or bodyboarding. No official page names a surf break with coordinates and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "spratly-islands-spratly-islands",
@@ -50838,10 +50950,17 @@
       "shapes": null,
       "prefix": "pg-spr",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "No single official government or tourism body covers the Spratly Islands; official pages checked—Kalayaan municipality (kalayaanpalawan.gov.ph), Philippine tourism, Malaysia tourism's Pulau Layang-Layang brochure, and a Philippine government gazette coordinate list—contain no surfing statement at a named Spratly break. Malaysia's tourist brochure covers diving only, and the resort licence was cancelled. No qualifying official page. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "argentina-entre-rios",
@@ -50852,10 +50971,17 @@
       "shapes": null,
       "prefix": "ar-ent",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Entre Ríos tourism pages (entrerios.tur.ar) for its beaches and microregions list fishing, windsurfing, kitesurfing, sailing, kayaking and SUP, never wave surfing; beach pages give addresses without coordinates. Argentina.travel and Paraná municipal pages list river activities with no surf break or point. No official page names a Paraná river surf break with coordinates and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "uruguay-paysandu",
@@ -50866,10 +50992,17 @@
       "shapes": null,
       "prefix": "uy-pay",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Paysandú pages (descubripaysandu.gub.uy guide, paysandu.gub.uy, gub.uy tourism) list rowing, swimming, fishing, sailing, water skiing, windsurfing and canoeing on the Uruguay River with no surfing; uruguaynatural.com has no surf content. Uruguay.uy mentions surf only nationwide and generically without a break name or coordinates; the official surf-reserve programme covers Maldonado/Rocha, not Paysandú. No official page names a Paysandú break with a point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "palestine-gaza-strip",
@@ -50880,10 +51013,17 @@
       "shapes": null,
       "prefix": "ps-gaz",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Palestinian Ministry of Tourism pages (tourism.ps, travelpalestine.ps, visitpalestine.ps) and Gaza Municipality's beach-management service describe beaches, lifeguards and restaurants but contain no surfing statement or coordinates; the Gaza Surf Club is a private NGO/outreach project and is excluded. No official page names a surfing break with a break point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "south-korea-gyeonggi",
@@ -50915,10 +51055,17 @@
       "shapes": null,
       "prefix": "ni-rio",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "INTUR's official mapanicaragua.com Rio San Juan pages describe the Caribbean coast at San Juan de Nicaragua with a coordinate map link (10.944865,-83.71577) but no surfing statement; the department activity lists cover fishing, boats, birdwatching, hiking and bathing, and mapanicaragua's national surf list assigns surfing to other departments, none in Río San Juan. No official page combines a named surf break, break point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "norway-akershus",
@@ -50950,10 +51097,17 @@
       "shapes": null,
       "prefix": "vn-lon",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Vietnam National Authority of Tourism pages (vietnamtourism.vn, vietnamtourism.gov.vn) describe Long An as a Mekong Delta province of the Vàm Cỏ rivers with river and eco-tourism and no sea or surfing; the authority's national sea-tourism brochure bounds Vietnamese surfing from Vũng Tàu to the central coast, excluding Long An. No official page names a surf break with coordinates and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "vietnam-kien-giang",
@@ -50964,10 +51118,17 @@
       "shapes": null,
       "prefix": "vn-kie",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Phú Quốc and An Giang tourism portals (dulich.phuquoc.gov.vn, phuquoc.angiang.gov.vn, vietnamtourism.gov.vn) describe Phú Quốc beaches and Kiên Giang sea sports as swimming, snorkelling, kayaking, parasailing and boat rides, never wave surfing, and no page gives a surf break point. The private visitphuquoc.com.vn FAQ mentions surfing generically but names no break and is run by a private media company; surf claims with coordinates come only from private sites. No qualifying official page. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "russia-krasnodar",
@@ -50978,10 +51139,17 @@
       "shapes": null,
       "prefix": "ru-kra",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Krasnodar Krai's official tourism portal kurortkuban.ru (Ministry of Resorts, Tourism and Olympic Heritage) has a surfing article naming Мыс Южный in Anapa, Хоста, Адлер, Лазаревское, пляж «Ривьера», пляж «Сады морей» in Gelendzhik and Коса Долгая in Yeysk, with a working policy page, but the article and its object pages print no coordinates and have no coordinate-bearing map link. Other official pages mention only windsurfing/kitesurfing competitions or generic surfing with no break or point. No official page combines a named wave break with a break point. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "russia-dagestan",
@@ -50992,10 +51160,17 @@
       "shapes": null,
       "prefix": "ru-dag",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Dagestan's Ministry of Tourism page describes kitesurfing on the Caspian coast with no wave-surfing statement or coordinates. The official kavkaz.travel article prints coordinates 42.052772,48.303868 for Derbent city beaches but for SUP rental, not wave surfing and with no named break. The official RUSSPASS article mentions wave riding at Kaspiysk city beach but gives no coordinates; caspian.travel prints GPS for Kaspiysk beach but is a private tour operator. No qualifying official page. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "spain-ceuta",
@@ -51048,10 +51223,17 @@
       "shapes": null,
       "prefix": "ru-mur",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "The official Murmansk Oblast tourism portal murmansk.travel journal states winter surfing at Teriberka in the Barents Sea, and the regional government's English page states the same, but neither names a beach or break point and neither prints coordinates; the portal also has no visible on-site privacy/terms page (only a PDF via another domain). Other official pages mention no surfing. No qualifying official page. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "russia-karelia",
@@ -51062,10 +51244,17 @@
       "shapes": null,
       "prefix": "ru-kar",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Karelia's official tourism portal ticrk.ru lists a surf station 'Пески' on Lake Onega at Petrozavodsk but describes only stand-up paddle surfing (SUP) and states that SUP does not need waves; the portal's White Sea page has no surfing content and no coordinates. No official Karelia page states wave surfing at a named break with a point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "russia-leningrad",
@@ -51076,10 +51265,17 @@
       "shapes": null,
       "prefix": "ru-len",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "The official RUSSPASS journal (Moscow Government project) names мыс Флотский and пляж «Ласковый» for surfing in Leningrad Oblast/St Petersburg but prints no coordinates or map link; Leningrad Oblast's official tourism portal lentravel.lenobl.ru has a page for мыс Флотский with no surfing statement and no coordinates, and its site search returns no surfing page. No official page combines a named wave break with a break point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "azerbaijan-xacmaz",
@@ -51090,10 +51286,17 @@
       "shapes": null,
       "prefix": "az-xac",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Official Xaçmaz District Executive Power and state regional pages describe the Yalama–Nabran coastal zone and its tourism objects with no surfing statement and no coordinates; Azerbaijan.travel's Nabran pages cover birdwatching only. Nabran surf claims appear only in private editorial listings. No qualifying official page. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "thailand-trat",
@@ -51167,10 +51370,17 @@
       "shapes": null,
       "prefix": "ma-ori",
       "extract": null,
-      "status": "pending",
-      "reason": null,
-      "counts": null,
-      "thin": false
+      "status": "done",
+      "reason": "Morocco's official tourism site visitmorocco.com (with working terms) names Saidia's beach and water sports but lists windsurfing, kitesurfing, diving and water skiing, not wave surfing; its surf/bodyboard pages and brochure cover Atlantic spots (Dakhla, Safi, Essaouira, Taghazout, El Jadida), none in Oriental. Regional pages visitoriental.ma and oriental.ma mention generic water sports with no surf break or coordinates, and visitoriental.ma has no terms page. No official page names an Oriental surf break with a point and terms. Do not retry.",
+      "counts": {
+        "osmNodes": 0,
+        "inRegion": 0,
+        "outsideRegion": 0,
+        "published": 0
+      },
+      "thin": true,
+      "testedAt": "2027-01-01",
+      "boundarySource": null
     },
     {
       "id": "thailand-satun",
