@@ -1,0 +1,47 @@
+{
+ "regionId": "ar-departamento-cushamen",
+ "region": "Cushamen",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -42.94681,
+  -72.18826,
+  -41.99984,
+  -69.42811
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Camino a Puerto Chucao",
+   "parent": "Cushamen",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Lezana",
+   "parent": "Cushamen",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Pasarela Arroyo Esquel del Barrio Badén 1",
+   "parent": "Cushamen",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Sendero a los Hitos por Gendarmería",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

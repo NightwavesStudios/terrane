@@ -1,0 +1,97 @@
+{
+ "regionId": "ar-departamento-rio-cuarto",
+ "region": "R\u00edo Cuarto",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -34.23918,
+  -65.14273,
+  -32.30286,
+  -63.88538
+ ],
+ "method": "OpenStreetMap ways grouped by name.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ar-departamento-rio-cuarto-rio-cuarto",
+   "slug": "ar-departamento-rio-cuarto-rio-cuarto",
+   "name": "R\u00edo Cuarto",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ar-departamento-rio-cuarto-ciclovia",
+   "slug": "ciclovia",
+   "name": "Ciclov\u00eda",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "R\u00edo Cuarto",
+   "parentAreaId": "ar-departamento-rio-cuarto-rio-cuarto",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in R\u00edo Cuarto, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Avenida Rivadavia",
+   "parent": "R\u00edo Cuarto",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Consejal Eizmendi",
+   "parent": "R\u00edo Cuarto",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Junin",
+   "parent": "R\u00edo Cuarto",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "mirador del tala",
+   "parent": "R\u00edo Cuarto",
+   "lengthKm": 0.27,
+   "reason": "length"
+  }
+ ]
+}

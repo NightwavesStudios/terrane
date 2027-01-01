@@ -1,0 +1,47 @@
+{
+ "regionId": "ar-departamento-san-fernando",
+ "region": "San Fernando, Buenos Aires",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -34.48944,
+  -58.80501,
+  -34.00189,
+  -58.2503
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alberdi",
+   "parent": "San Fernando, Buenos Aires",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Castelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Central",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Norte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Sur",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
