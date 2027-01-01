@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57677,
-    "mapPointsBefore": 12499,
-    "mapPointsAfter": 12465,
-    "drawnBefore": 12499,
-    "drawnAfter": 12465,
-    "sectionsBefore": 44535,
-    "sectionsAfter": 44569,
-    "regions": 643,
-    "familiesChanged": 5,
-    "movedToSection": 34,
+    "publishedRows": 57716,
+    "mapPointsBefore": 12498,
+    "mapPointsAfter": 12483,
+    "drawnBefore": 12498,
+    "drawnAfter": 12483,
+    "sectionsBefore": 44569,
+    "sectionsAfter": 44584,
+    "regions": 649,
+    "familiesChanged": 4,
+    "movedToSection": 15,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 34
+    "distinctCoordinateSections": 15
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,278 +57,138 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "200340902",
-      "name": "Cataviña",
-      "beforeMapPoints": 22,
-      "afterMapPoints": 1,
-      "changedRows": 21
-    },
-    {
-      "key": "202336256",
-      "name": "Los Acueductos",
+      "key": "202703438",
+      "name": "Autopista Mexicali-Tecate(La rumorosa)",
       "beforeMapPoints": 7,
       "afterMapPoints": 1,
       "changedRows": 6
     },
     {
-      "key": "201337338",
-      "name": "Cascada Arroyo de Guadalupe",
+      "key": "112465485",
+      "name": "Playa Pedregal y Fin de Tierras",
+      "beforeMapPoints": 5,
+      "afterMapPoints": 1,
+      "changedRows": 4
+    },
+    {
+      "key": "126221866",
+      "name": "Cabo Frailes",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
     },
     {
-      "key": "202183265",
-      "name": "Cerro bufa-Colmillo del diablo",
-      "beforeMapPoints": 4,
+      "key": "107102906",
+      "name": "Todos Santos",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 3
-    },
-    {
-      "key": "202703438",
-      "name": "Autopista Mexicali-Tecate(La rumorosa)",
-      "beforeMapPoints": 2,
-      "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "7 days rain",
-      "key": "202703681",
+      "name": "Aquarium of the World Area",
+      "key": "126234044",
+      "cragKey": "126221866",
+      "cragName": "Cabo Frailes",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Bad Omen",
+      "key": "202893522",
       "cragKey": "202703438",
       "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Boulders of the area",
-      "key": "201337483",
-      "cragKey": "201337338",
-      "cragName": "Cascada Arroyo de Guadalupe",
+      "name": "Beach Boulders",
+      "key": "107102927",
+      "cragKey": "107102906",
+      "cragName": "Todos Santos",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cañon Arroyo la Gloria",
-      "key": "202542628",
-      "cragKey": "202336256",
-      "cragName": "Los Acueductos",
+      "name": "Bishop Beach Area",
+      "key": "126232831",
+      "cragKey": "126221866",
+      "cragName": "Cabo Frailes",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cerro El Pedregoso",
-      "key": "201159857",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Cheaters Cove (aka Hidden Cove)",
+      "key": "112470427",
+      "cragKey": "112465485",
+      "cragName": "Playa Pedregal y Fin de Tierras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Dos Barras",
-      "key": "200359638",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Cove of Black Spotted Granite",
+      "key": "123855156",
+      "cragKey": "112465485",
+      "cragName": "Playa Pedregal y Fin de Tierras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "East Pile",
-      "key": "200341544",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Coyotes area",
+      "key": "202703741",
+      "cragKey": "202703438",
+      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "East wall",
-      "key": "202183270",
-      "cragKey": "202183265",
-      "cragName": "Cerro bufa-Colmillo del diablo",
+      "name": "El comerciante",
+      "key": "202911161",
+      "cragKey": "202703438",
+      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Escudo",
-      "key": "200359739",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "El sarcófago area",
+      "key": "202703718",
+      "cragKey": "202703438",
+      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Enlightened",
-      "key": "202421997",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "La Poza",
+      "key": "107102914",
+      "cragKey": "107102906",
+      "cragName": "Todos Santos",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Grimace",
-      "key": "200359839",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Los tres reyes magos",
+      "key": "202911138",
+      "cragKey": "202703438",
+      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Heckle & Jeckle Boulder",
-      "key": "200341483",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Playa Pedregal",
+      "key": "112470578",
+      "cragKey": "112465485",
+      "cragName": "Playa Pedregal y Fin de Tierras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Kevin's Boulder",
-      "key": "200345681",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Siren area",
+      "key": "126233151",
+      "cragKey": "126221866",
+      "cragName": "Cabo Frailes",
       "exactCoordinateSibling": false
     },
     {
-      "name": "KM 165",
-      "key": "200359617",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
+      "name": "Solmar Beach",
+      "key": "112470561",
+      "cragKey": "112465485",
+      "cragName": "Playa Pedregal y Fin de Tierras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La cara",
-      "key": "203968905",
-      "cragKey": "202336256",
-      "cragName": "Los Acueductos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Garra Carnosa",
-      "key": "200359792",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Señorita de Aviñón",
-      "key": "200359890",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "MAIN WALL (waterfall)",
-      "key": "201337356",
-      "cragKey": "201337338",
-      "cragName": "Cascada Arroyo de Guadalupe",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mayan curse area",
-      "key": "202558069",
-      "cragKey": "202336256",
-      "cragName": "Los Acueductos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mean Camp Counselor",
-      "key": "200341292",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "North Pile",
-      "key": "200341474",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "North ridge",
-      "key": "204204145",
-      "cragKey": "202183265",
-      "cragName": "Cerro bufa-Colmillo del diablo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Original Bouldering Circuit",
-      "key": "200341667",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Parking Lot Boulder (La muela)",
-      "key": "201337493",
-      "cragKey": "201337338",
-      "cragName": "Cascada Arroyo de Guadalupe",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Profile Girl",
-      "key": "200341199",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Raven Roost",
-      "key": "200341511",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "South Pile",
-      "key": "200345812",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Sun Wall",
-      "key": "202364389",
-      "cragKey": "202336256",
-      "cragName": "Los Acueductos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tax Free Dome",
-      "key": "200341396",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "temple of fire",
-      "key": "202557897",
-      "cragKey": "202336256",
-      "cragName": "Los Acueductos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Charmers",
-      "key": "200341552",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Corridor",
-      "key": "200345832",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "The Original Bolted Boulder",
-      "key": "200341036",
-      "cragKey": "200340902",
-      "cragName": "Cataviña",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "West boulders of La cara",
-      "key": "203968916",
-      "cragKey": "202336256",
-      "cragName": "Los Acueductos",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "West face",
-      "key": "202186729",
-      "cragKey": "202183265",
-      "cragName": "Cerro bufa-Colmillo del diablo",
+      "name": "The turtle",
+      "key": "202893647",
+      "cragKey": "202703438",
+      "cragName": "Autopista Mexicali-Tecate(La rumorosa)",
       "exactCoordinateSibling": false
     }
   ],
