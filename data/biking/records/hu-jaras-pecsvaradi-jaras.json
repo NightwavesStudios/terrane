@@ -1,0 +1,55 @@
+{
+ "regionId": "hu-jaras-pecsvaradi-jaras",
+ "region": "Pécsváradi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.04418,
+  18.34866,
+  46.30079,
+  18.57158
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Link dűlő",
+   "parent": "Pécsváradi járás",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Nap utca",
+   "parent": "Pécsváradi járás",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Öreg híd",
+   "parent": "Pécsváradi járás",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Bodzás-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puszta hegy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skóciai Szent Margit út",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
