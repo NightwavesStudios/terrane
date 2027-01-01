@@ -1,0 +1,51 @@
+{
+ "regionId": "ar-departamento-capital-9",
+ "region": "Capital, Córdoba",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -31.52506,
+  -64.31011,
+  -31.3073,
+  -64.05606
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Old Bicicross path",
+   "parent": "Capital, Córdoba",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Santos Mártires del Río de la Plata",
+   "parent": "Capital, Córdoba",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Sin Nombre",
+   "parent": "Capital, Córdoba",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Int. Ramon B. Mestre (N)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Intendente Ramón Bautista Mestre (N)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

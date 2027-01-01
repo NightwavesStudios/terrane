@@ -1,0 +1,37 @@
+{
+ "regionId": "ar-departamento-el-cuy",
+ "region": "El Cuy",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -40.66513,
+  -69.80794,
+  -38.96723,
+  -66.56548
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Sendero al monte Tortuga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero de la Cruz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "recta antena",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
