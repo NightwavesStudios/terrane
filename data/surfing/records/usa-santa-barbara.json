@@ -1,71 +1,71 @@
 {
- "region": "Santa Barbara",
- "regionId": "usa-santa-barbara",
- "country": "United States",
- "note": "Official tourism, government or municipal pages only. Facts are limited to what the cited page states; no surf school, shop or other water sport is recorded.",
- "method": "The official Visit Santa Barbara page states: \"Surfing, boogie boarding, stand-up paddleboarding, and general beach lounging are some of the most popular things to do at Leadbetter Beach. The beach boasts a light surf, making it a great spot for beginners.\" Its \"Get Directions\" Google Maps link carries latitude 34.403239 and longitude -119.6977571, and the footer visibly links \"Privacy Policy\" and \"Terms of Use\". No boundary join and no OpenStreetMap node is used.",
- "retrieved": "2026-12-18",
- "checkedAt": "2026-12-18",
- "osmSnapshot": null,
- "osmUrl": null,
- "audit": {
-  "osmNodes": 0,
-  "inRegion": 0,
-  "outsideRegion": 0,
-  "ways": 0,
-  "relations": 0,
-  "culled": {},
-  "duplicates": 0,
-  "published": 1
- },
- "licences": [
-  {
-   "id": "visit-santa-barbara-leadbetter",
-   "name": "Visit Santa Barbara — Leadbetter Beach",
-   "url": "https://santabarbaraca.com/businesses/leadbetter-beach/",
-   "tier": "authority",
-   "licence": "Official Visit Santa Barbara destination marketing page; privacy policy and terms of use linked; facts only, no text or images reproduced",
-   "licenceUrl": "https://santabarbaraca.com/privacy",
-   "attribution": "Visit Santa Barbara",
-   "obligation": "Attribution. Facts only; no page text or images are reproduced.",
-   "role": "Break name, break map point and wave-surfing statement.",
-   "retrieved": "2026-12-18"
-  }
- ],
- "breaks": [
-  {
-   "id": "us-sb-leadbetter-beach",
-   "slug": "leadbetter-beach",
-   "name": "Leadbetter Beach",
-   "country": "United States",
-   "region": "Santa Barbara",
-   "official": {
-    "id": "visit-santa-barbara-leadbetter",
-    "name": "Visit Santa Barbara — Leadbetter Beach",
-    "url": "https://santabarbaraca.com/businesses/leadbetter-beach/",
-    "tier": "authority",
-    "licence": "Official Visit Santa Barbara destination marketing page; privacy policy and terms of use linked; facts only, no text or images reproduced",
-    "licenceUrl": "https://santabarbaraca.com/privacy",
-    "attribution": "Visit Santa Barbara",
-    "obligation": "Attribution. Facts only; no page text or images are reproduced.",
-    "role": "Break name, break map point and wave-surfing statement.",
-    "retrieved": "2026-12-18"
-   },
-   "coordinates": {
-    "lat": 34.403239,
-    "lon": -119.6977571,
-    "basis": "Get Directions Google Maps link on the official Visit Santa Barbara page"
-   },
-   "breakType": null,
-   "fieldSources": {},
-   "retrieved": "2026-12-18",
-   "bestSwell": null,
-   "bestWind": null,
-   "bestTide": null,
-   "bestSeason": null,
-   "difficulty": null,
-   "accessNote": null,
-   "hazards": []
-  }
- ]
+  "region": "Santa Barbara",
+  "regionId": "usa-santa-barbara",
+  "country": "United States",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap or official breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): Leadbetter Beach remains published (The official Visit Santa Barbara page states: \"Surfing, boogie boarding, stand-up paddleboarding, and general beach lounging are some of the most popular things to do at Leadbetter Beach. The beach boasts a light surf, making it a great spot for beginners.\"...); additional official tourism, municipal and park pages checked give no new distinct break with a printed coordinate-bearing point and a visible privacy/terms link. No qualifying new break. Do not retry.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": null,
+  "osmUrl": null,
+  "audit": {
+    "osmNodes": 0,
+    "inRegion": 0,
+    "outsideRegion": 0,
+    "ways": 0,
+    "relations": 0,
+    "culled": {},
+    "duplicates": 0,
+    "published": 1
+  },
+  "licences": [
+    {
+      "id": "visit-santa-barbara-leadbetter",
+      "name": "Visit Santa Barbara — Leadbetter Beach",
+      "url": "https://santabarbaraca.com/businesses/leadbetter-beach/",
+      "tier": "authority",
+      "licence": "Official Visit Santa Barbara destination marketing page; privacy policy and terms of use linked; facts only, no text or images reproduced",
+      "licenceUrl": "https://santabarbaraca.com/privacy",
+      "attribution": "Visit Santa Barbara",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2026-12-18"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "us-sb-leadbetter-beach",
+      "slug": "leadbetter-beach",
+      "name": "Leadbetter Beach",
+      "country": "United States",
+      "region": "Santa Barbara",
+      "official": {
+        "id": "visit-santa-barbara-leadbetter",
+        "name": "Visit Santa Barbara — Leadbetter Beach",
+        "url": "https://santabarbaraca.com/businesses/leadbetter-beach/",
+        "tier": "authority",
+        "licence": "Official Visit Santa Barbara destination marketing page; privacy policy and terms of use linked; facts only, no text or images reproduced",
+        "licenceUrl": "https://santabarbaraca.com/privacy",
+        "attribution": "Visit Santa Barbara",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2026-12-18"
+      },
+      "coordinates": {
+        "lat": 34.403239,
+        "lon": -119.6977571,
+        "basis": "Get Directions Google Maps link on the official Visit Santa Barbara page"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2026-12-18",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ]
 }
