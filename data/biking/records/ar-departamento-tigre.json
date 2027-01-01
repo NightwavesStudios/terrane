@@ -1,0 +1,47 @@
+{
+ "regionId": "ar-departamento-tigre",
+ "region": "Tigre",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -34.53442,
+  -58.73417,
+  -34.26622,
+  -58.43687
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Alberdi",
+   "parent": "Tigre",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Castelli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Central",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Norte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Sur",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
