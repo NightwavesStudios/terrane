@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57795,
-    "mapPointsBefore": 12533,
-    "mapPointsAfter": 12506,
-    "drawnBefore": 12533,
-    "drawnAfter": 12506,
-    "sectionsBefore": 44607,
-    "sectionsAfter": 44634,
-    "regions": 655,
-    "familiesChanged": 4,
+    "publishedRows": 57835,
+    "mapPointsBefore": 12545,
+    "mapPointsAfter": 12518,
+    "drawnBefore": 12545,
+    "drawnAfter": 12518,
+    "sectionsBefore": 44634,
+    "sectionsAfter": 44661,
+    "regions": 656,
+    "familiesChanged": 5,
     "movedToSection": 27,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 8,
-    "distinctCoordinateSections": 19
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 27
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,222 +57,229 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "109904127",
-      "name": "Mineral del Chico",
-      "beforeMapPoints": 12,
+      "key": "114411273",
+      "name": "Centro Ecológico Boulders",
+      "beforeMapPoints": 11,
       "afterMapPoints": 1,
-      "changedRows": 11
+      "changedRows": 10
     },
     {
-      "key": "119974811",
-      "name": "Cumbres de Majalca",
-      "beforeMapPoints": 10,
+      "key": "111759996",
+      "name": "El Reliz / Cerro de las Viboras",
+      "beforeMapPoints": 9,
       "afterMapPoints": 1,
-      "changedRows": 9
+      "changedRows": 8
     },
     {
-      "key": "119977655",
-      "name": "San Antonio el Grande",
+      "key": "122384408",
+      "name": "Tetakawi",
       "beforeMapPoints": 5,
       "afterMapPoints": 1,
       "changedRows": 4
     },
     {
-      "key": "119975651",
-      "name": "Nuevo Majalca",
+      "key": "122093801",
+      "name": "Choya Bay",
       "beforeMapPoints": 4,
       "afterMapPoints": 1,
       "changedRows": 3
+    },
+    {
+      "key": "123815418",
+      "name": "Pasada Nuñez",
+      "beforeMapPoints": 3,
+      "afterMapPoints": 1,
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Aurora",
-      "key": "119977736",
-      "cragKey": "119977655",
-      "cragName": "San Antonio el Grande",
+      "name": "Av. Xolotl",
+      "key": "117764497",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Aventura",
-      "key": "119975362",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Aventura Izquierda",
-      "key": "119975394",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Bajada de Agua",
-      "key": "121614698",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "Bat Cave",
+      "key": "114204498",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cabalgatas",
-      "key": "119975171",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Cabalgatas Izquierda",
-      "key": "119975200",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Colibri",
-      "key": "119974824",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
+      "name": "Behelit",
+      "key": "123580779",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cruce del Rio",
-      "key": "119975409",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "El Fistol del Diablo",
-      "key": "112484342",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "Bonsai del Desierto",
+      "key": "125612340",
+      "cragKey": "122384408",
+      "cragName": "Tetakawi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "El Indio",
-      "key": "119976461",
-      "cragKey": "119975651",
-      "cragName": "Nuevo Majalca",
+      "name": "Carretera Federal",
+      "key": "117764480",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Botella",
-      "key": "112852283",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "Crimpsonia",
+      "key": "123350091",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Muela",
-      "key": "122049160",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "East Side",
+      "key": "118143384",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Tanda",
-      "key": "121623381",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "Ecocidio",
+      "key": "122944369",
+      "cragKey": "122384408",
+      "cragName": "Tetakawi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Cortinas",
-      "key": "121614571",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "El comal",
+      "key": "122348276",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Monjas",
-      "key": "123818316",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "El Cubo",
+      "key": "118053697",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Muelas",
-      "key": "119975661",
-      "cragKey": "119975651",
-      "cragName": "Nuevo Majalca",
+      "name": "El Sugar",
+      "key": "118054163",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Ventanas",
-      "key": "112852487",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "Escuelita",
+      "key": "112137165",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Ventanas",
-      "key": "112484335",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "Half Eaten Hamburger",
+      "key": "122093813",
+      "cragKey": "122093801",
+      "cragName": "Choya Bay",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Madroño",
-      "key": "119974895",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Madroño Izquierda",
-      "key": "119975117",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Minas",
-      "key": "119977486",
-      "cragKey": "119977655",
-      "cragName": "San Antonio el Grande",
+      "name": "La hojuela",
+      "key": "122348233",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Nueva España",
-      "key": "119976595",
-      "cragKey": "119975651",
-      "cragName": "Nuevo Majalca",
+      "name": "La Lengua",
+      "key": "117764501",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Palmillas",
-      "key": "119975138",
-      "cragKey": "119974811",
-      "cragName": "Cumbres de Majalca",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "Rosendo de la Peña",
-      "key": "123818331",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "La pala",
+      "key": "118054130",
+      "cragKey": "114411273",
+      "cragName": "Centro Ecológico Boulders",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tarantula",
-      "key": "119977674",
-      "cragKey": "119977655",
-      "cragName": "San Antonio el Grande",
+      "name": "La plantita",
+      "key": "124273493",
+      "cragKey": "122384408",
+      "cragName": "Tetakawi",
       "exactCoordinateSibling": false
     },
     {
-      "name": "TRUCHA",
-      "key": "124033733",
-      "cragKey": "109904127",
-      "cragName": "Mineral del Chico",
+      "name": "La Puerta",
+      "key": "114377299",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Tufas",
-      "key": "119977940",
-      "cragKey": "119977655",
-      "cragName": "San Antonio el Grande",
+      "name": "La Rótula",
+      "key": "123815443",
+      "cragKey": "123815418",
+      "cragName": "Pasada Nuñez",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Los Mosqueteros",
+      "key": "112516813",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Los Pulmones",
+      "key": "123815568",
+      "cragKey": "123815418",
+      "cragName": "Pasada Nuñez",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Magno",
+      "key": "122384426",
+      "cragKey": "122384408",
+      "cragName": "Tetakawi",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Monasterio",
+      "key": "112136929",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Pared Principal",
+      "key": "112136938",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Trail Side",
+      "key": "122094037",
+      "cragKey": "122093801",
+      "cragName": "Choya Bay",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "W Side",
+      "key": "112136947",
+      "cragKey": "111759996",
+      "cragName": "El Reliz / Cerro de las Viboras",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Water Tower",
+      "key": "122093990",
+      "cragKey": "122093801",
+      "cragName": "Choya Bay",
       "exactCoordinateSibling": false
     }
   ],
