@@ -1,0 +1,139 @@
+{
+ "regionId": "pl-powiat-mikolowski",
+ "region": "powiat mikołowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.05387,
+  18.71977,
+  50.24844,
+  18.95585
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-mikolowski-powiat-miko-owski",
+   "slug": "pl-powiat-mikolowski-powiat-miko-owski",
+   "name": "powiat mikołowski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-mikolowski-sosnowa",
+   "slug": "sosnowa",
+   "name": "Sosnowa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat mikołowski",
+   "parentAreaId": "pl-powiat-mikolowski-powiat-miko-owski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat mikołowski, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Stanisława Lema",
+   "parent": "powiat mikołowski",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Torowa",
+   "parent": "powiat mikołowski",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Wierzysko",
+   "parent": "powiat mikołowski",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Branica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DP 21",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jana Kilińskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leśników",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Malinowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marii Skłodowskiej-Curie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Masztowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Myśliwska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poprzeczna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stawowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka przyrodnicza Śląskiego Ogrodu Botanicznego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Żwakowska Droga Pożarowa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -6501,3 +6501,23 @@ Withheld entries for this batch, split by reason: **duplicates 65, under 0.35 km
 Totals after batch 248 (from `data/biking/meta.json` and `npm run validate:biking`): **142683 published trails** (10273 official, 132410 map-only), **3527 riding areas**, **409111 withheld**, **8977 sources**, **331184.6 km**. The batch adds 2 trails, 1 areas, 30 sources. Queue: **380 regions — 240 done, 0 failed, 140 queued**; the ledger records **9080 done regions in total**, and the next queued region is `pl-powiat-leborski` (powiat lęborski, Pomorskie).
 
 **Build.** `free -m` before the build showed 15,988 MB total and 15080 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 27 s and was **not killed** for memory; the peak node memory seen by the monitor was **8803620 KB (about 8.40 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+
+## Batch 249: next 30 Polish powiats (queue-admin2)
+
+**Box check and names.** Before the crawl, all 30 entries (`pl-powiat-leborski` through `pl-powiat-zywiecki`) were checked against Geofabrik `poland.poly`: all 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region.
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2.json`: 30 powiats in Pomorskie, Śląskie, from `pl-powiat-leborski` to `pl-powiat-zywiecki`. It started at 05:06 UTC on 2027-01-01 with 3 workers; the extracts (europe/poland/pomorskie, europe/poland/slaskie) passed their MD5 checks and were deleted at the end. **30 of 30 done, 0 failed**; no runner restart was needed. The crawl finished at 05:06 UTC; the round from the first check to the last gate took about 05:02 to 05:07 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails), same check as batch 241: no national, regional or powiat open-licensed bulk feed of named mountain-bike route lines was found; the parent voivodeship state records (`pomorskie`, 71 trails, map-only; `slaskie`, 301 trails, official) already hold the mapped trails from the same extracts and are not republished. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 9007).
+
+**Overlap filter and results.** The overlap filter withheld **564** candidates as duplicates of an existing region record (mostly the parent voivodeship records), and **282** candidates were under the 0.35 km minimum. That left **28 new published trails (all map-only) and 14 riding areas**; **14 of the 30 entries published at least one trail and 16 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 14 entries with trails: gliwicki 10 (1 area), raciborski 4 (1 area), rybnicki 2 (1 area), tarnogórski 2 (1 area), bielski, Śląskie 1 (1 area), cieszyński 1 (1 area), częstochowski 1 (1 area), lubliniecki 1 (1 area), mikołowski 1 (1 area), pszczyński 1 (1 area), słupski 1 (1 area), Sopot 1 (1 area), wejherowski 1 (1 area), żywiecki 1 (1 area) — 28 trails and 14 areas in total.
+- 16 entries with none: będziński, bieruńsko-lędziński, Gdańsk, Gdynia, kłobucki, lęborski, malborski, myszkowski, nowodworski, Pomorskie, pucki, Słupsk, starogardzki, sztumski, tczewski, wodzisławski, zawierciański.
+- Existing trail slugs changed: **0** (checked with `git status` on `data/biking/trails`; only `index.json` changed among existing files).
+
+Withheld entries for this batch, split by reason: **duplicates 564, under 0.35 km 282, over 60 km 0, other 0** (846 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 249 (from `data/biking/meta.json` and `npm run validate:biking`): **142711 published trails** (10273 official, 132438 map-only), **3541 riding areas**, **409957 withheld**, **9007 sources**, **331208.9 km**. The batch adds 28 trails, 14 areas, 30 sources. Queue: **380 regions — 270 done, 0 failed, 110 queued**; the ledger records **9110 done regions in total**, and the next queued region is `pl-powiat-bielsko-biala` (powiat Bielsko-Biała, Śląskie).
+
+**Build.** `free -m` before the build showed 15,988 MB total and 15122 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 39 s and was **not killed** for memory; the peak node memory seen by the monitor was **8671248 KB (about 8.27 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.

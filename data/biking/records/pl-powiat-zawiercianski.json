@@ -1,0 +1,77 @@
+{
+ "regionId": "pl-powiat-zawiercianski",
+ "region": "powiat zawierciański",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.35933,
+  19.24978,
+  50.72915,
+  19.974
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ogrodowa",
+   "parent": "powiat zawierciański",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ostrężnicka",
+   "parent": "powiat zawierciański",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Klonów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Lipowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Długa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirowski Gościniec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podgajowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siedlecka Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suliny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szczepkowa droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widokowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Źródlana",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

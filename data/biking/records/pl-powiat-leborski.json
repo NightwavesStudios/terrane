@@ -1,0 +1,57 @@
+{
+ "regionId": "pl-powiat-leborski",
+ "region": "powiat lęborski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.35336,
+  17.41675,
+  54.78334,
+  17.88682
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Długa",
+   "parent": "powiat lęborski",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście nr 2",
+   "parent": "powiat lęborski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Droga pożarowa nr 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kartuska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pomorska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wejście 21",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

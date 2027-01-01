@@ -1,0 +1,139 @@
+{
+ "regionId": "pl-powiat-slupski",
+ "region": "powiat słupski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.08455,
+  16.69852,
+  54.76059,
+  17.61927
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-slupski-powiat-s-upski",
+   "slug": "pl-powiat-slupski-powiat-s-upski",
+   "name": "powiat słupski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-slupski-spacerowa",
+   "slug": "spacerowa",
+   "name": "Spacerowa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat słupski",
+   "parentAreaId": "pl-powiat-slupski-powiat-s-upski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.58,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat słupski, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cicha",
+   "parent": "powiat słupski",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Krótka",
+   "parent": "powiat słupski",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Na Wzgórzu",
+   "parent": "powiat słupski",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Osiedle Letniskowe",
+   "parent": "powiat słupski",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Trakt Młyński",
+   "parent": "powiat słupski",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Trakt Solidarności",
+   "parent": "powiat słupski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 18",
+   "parent": "powiat słupski",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Droga pożarowa nr 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grunwaldzka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jodłowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wejście 16",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zielona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 6",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

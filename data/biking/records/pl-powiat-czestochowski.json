@@ -1,0 +1,271 @@
+{
+ "regionId": "pl-powiat-czestochowski",
+ "region": "powiat częstochowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.63464,
+  18.84837,
+  51.04772,
+  19.83211
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 24 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-czestochowski-powiat-czestochowski",
+   "slug": "pl-powiat-czestochowski-powiat-czestochowski",
+   "name": "powiat częstochowski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-czestochowski-sosnowa",
+   "slug": "sosnowa",
+   "name": "Sosnowa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat częstochowski",
+   "parentAreaId": "pl-powiat-czestochowski-powiat-czestochowski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat częstochowski, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cicha",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Dworska",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Dąbrowskiego - Sądy",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Hala Polonia",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "I Aleja Najświętszej Maryi Panny",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Jęczmienna",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Kazimierza Pułaskiego",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Lipowa",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Nad Warta",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ostrężnicka",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Partyzantów",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Pasaż ks. Zenona Raczyńskiego",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Podstowiec",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Rondo Trzech Krzyży",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Szlak Królewski",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Wiatrakowa",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ścieżka pieszo-rowerowa Zalew Tasarki - Źródło Stoki",
+   "parent": "powiat częstochowski",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Klonów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Lipowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bolesława Prusa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bukowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 11",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 24",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 34",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa nr 1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa nr 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa nr 6",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Generała Tadeusza Komorowskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kamyk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Konwaliowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kościelna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Księdza Stanisława Boreckiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leśna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podgajowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siedlecka Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stawowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Szybowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widokowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka zdrowia",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

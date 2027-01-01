@@ -1,0 +1,61 @@
+{
+ "regionId": "pl-powiat-myszkowski",
+ "region": "powiat myszkowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.50661,
+  19.07336,
+  50.70442,
+  19.62915
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ogrodowa",
+   "parent": "powiat myszkowski",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Ostrężnicka",
+   "parent": "powiat myszkowski",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Lipowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirowski Gościniec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Podgajowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Siedlecka Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widokowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Źródlana",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

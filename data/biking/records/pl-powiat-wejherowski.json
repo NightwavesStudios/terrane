@@ -1,0 +1,117 @@
+{
+ "regionId": "pl-powiat-wejherowski",
+ "region": "powiat wejherowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.4082,
+  17.66653,
+  54.82742,
+  18.43116
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-wejherowski-powiat-wejherowski",
+   "slug": "pl-powiat-wejherowski-powiat-wejherowski",
+   "name": "powiat wejherowski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-wejherowski-droga-pozarowa-nr-6",
+   "slug": "droga-pozarowa-nr-6",
+   "name": "Droga Pożarowa Nr 6",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat wejherowski",
+   "parentAreaId": "pl-powiat-wejherowski-powiat-wejherowski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat wejherowski, difficulty not published, 1.2 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Leśna",
+   "parent": "powiat wejherowski",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Wejście 37",
+   "parent": "powiat wejherowski",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Bike Park Chłapowo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Czerwona Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "DH Motocross",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Do elektrowni.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 12",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kartuska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pomorska",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
