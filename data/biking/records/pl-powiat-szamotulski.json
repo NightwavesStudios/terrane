@@ -1,0 +1,75 @@
+{
+ "regionId": "pl-powiat-szamotulski",
+ "region": "powiat szamotulski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.37375,
+  16.01377,
+  52.79406,
+  16.74077
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 8 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kościelna",
+   "parent": "powiat szamotulski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Szkolna",
+   "parent": "powiat szamotulski",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Świętego Floriana",
+   "parent": "powiat szamotulski",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "47 dojazd pożarowy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "48 dojazd pożarowy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Tajemnic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Gogolecka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Leśna 33",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack - Trasa Mistrzostw Wielkopolski W Kolarstwie Górskim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Drezdeński",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Wieleński",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

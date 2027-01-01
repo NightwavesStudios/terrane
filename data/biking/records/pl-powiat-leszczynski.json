@@ -1,0 +1,65 @@
+{
+ "regionId": "pl-powiat-leszczynski",
+ "region": "powiat leszczyński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.70488,
+  16.09821,
+  51.99519,
+  16.90439
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja 21 Października",
+   "parent": "powiat leszczyński",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Leśna",
+   "parent": "powiat leszczyński",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Magazynowa",
+   "parent": "powiat leszczyński",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Zapłocie",
+   "parent": "powiat leszczyński",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Juliusza Słowackiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gołanicka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spółdzielcza",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka Życzliwości",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

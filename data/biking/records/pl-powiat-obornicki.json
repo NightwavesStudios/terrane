@@ -1,0 +1,49 @@
+{
+ "regionId": "pl-powiat-obornicki",
+ "region": "powiat obornicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.54454,
+  16.57623,
+  52.88885,
+  17.1325
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Bracka",
+   "parent": "powiat obornicki",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Szkolna",
+   "parent": "powiat obornicki",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Leśna 33",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spacerowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Włókna",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "regionId": "pl-powiat-sredzki-wielkopolskie",
+ "region": "powiat średzki, Wielkopolskie",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.01062,
+  17.09118,
+  52.34972,
+  17.52283
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Promenada im. Wisławy Szymborskiej",
+   "parent": "powiat średzki, Wielkopolskie",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Sportowa",
+   "parent": "powiat średzki, Wielkopolskie",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Promenada imienia Wisławy Szymborskiej",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

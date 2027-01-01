@@ -1,0 +1,105 @@
+{
+ "regionId": "pl-powiat-pilski",
+ "region": "powiat pilski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.95173,
+  16.39053,
+  53.36383,
+  17.43879
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-pilski-powiat-pilski",
+   "slug": "pl-powiat-pilski-powiat-pilski",
+   "name": "powiat pilski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-pilski-dojazd-pozarowy-12",
+   "slug": "dojazd-pozarowy-12",
+   "name": "Dojazd pożarowy 12",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat pilski",
+   "parentAreaId": "pl-powiat-pilski-powiat-pilski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat pilski, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bulwary Chatellerault",
+   "parent": "powiat pilski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Most Władysława Łokietka",
+   "parent": "powiat pilski",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Pantaleona Szumana",
+   "parent": "powiat pilski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Promenada Logo",
+   "parent": "powiat pilski",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Promenada Miejska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ścieżka rowerowa \"Światowego Dnia Roweru\"",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

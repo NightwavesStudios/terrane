@@ -1,0 +1,45 @@
+{
+ "regionId": "pl-powiat-kepinski",
+ "region": "powiat kępiński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.10365,
+  17.73823,
+  51.39338,
+  18.18029
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Henryka Sienkiewicza",
+   "parent": "powiat kępiński",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Kręta",
+   "parent": "powiat kępiński",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd Pożarowy 50",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 51",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

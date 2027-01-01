@@ -1,0 +1,45 @@
+{
+ "regionId": "pl-powiat-sremski",
+ "region": "powiat śremski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.92478,
+  16.79025,
+  52.19801,
+  17.32704
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Katyńska",
+   "parent": "powiat śremski",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Most Daniela Kęszyckiego",
+   "parent": "powiat śremski",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lipowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada nadwarciańska",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

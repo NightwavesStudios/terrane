@@ -1,0 +1,141 @@
+{
+ "regionId": "pl-powiat-koninski",
+ "region": "powiat koniński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.9757,
+  17.93464,
+  52.54337,
+  18.65768
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-koninski-powiat-koninski",
+   "slug": "pl-powiat-koninski-powiat-koninski",
+   "name": "powiat koniński",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-koninski-polna",
+   "slug": "polna",
+   "name": "Polna",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat koniński",
+   "parentAreaId": "pl-powiat-koninski-powiat-koninski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat koniński, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Cegielnia-Sompolno (Most nad Kanałem Ślesińskim)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Składowa",
+   "parent": "powiat koniński",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 12a (trudna)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 12b cz. południowa (trudna)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 12b cz. północna (trudna)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 13 (średnio-trudna)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 19 (b. łatwa)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 6 (łatwa)",
+   "parent": "powiat koniński",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Aroniowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cegielnia-Sompolno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa 10 (łatwa)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa 18 (łatwa)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa 5 (łatwa)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

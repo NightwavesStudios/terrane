@@ -1,0 +1,95 @@
+{
+ "regionId": "pl-powiat-miedzychodzki",
+ "region": "powiat międzychodzki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.44826,
+  15.77635,
+  52.75541,
+  16.33854
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-miedzychodzki-powiat-miedzychodzki",
+   "slug": "pl-powiat-miedzychodzki-powiat-miedzychodzki",
+   "name": "powiat międzychodzki",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-miedzychodzki-trakt-drezdenski",
+   "slug": "trakt-drezdenski",
+   "name": "Trakt Drezdeński",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat międzychodzki",
+   "parentAreaId": "pl-powiat-miedzychodzki-powiat-miedzychodzki",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 15.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat międzychodzki, difficulty not published, 15.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Świętego Floriana",
+   "parent": "powiat międzychodzki",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Błocka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Gogolecka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Singletrack - Trasa Mistrzostw Wielkopolski W Kolarstwie Górskim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Wieleński",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "regionId": "pl-powiat-konin",
+ "region": "powiat Konin",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.18226,
+  18.19261,
+  52.32999,
+  18.33269
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Trasa 12a (trudna)",
+   "parent": "powiat Konin",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 12b cz. południowa (trudna)",
+   "parent": "powiat Konin",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 12b cz. północna (trudna)",
+   "parent": "powiat Konin",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 13 (średnio-trudna)",
+   "parent": "powiat Konin",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 19 (b. łatwa)",
+   "parent": "powiat Konin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Trasa 6 (łatwa)",
+   "parent": "powiat Konin",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Aroniowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa 10 (łatwa)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa 18 (łatwa)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasa 5 (łatwa)",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

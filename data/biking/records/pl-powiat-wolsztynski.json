@@ -1,0 +1,39 @@
+{
+ "regionId": "pl-powiat-wolsztynski",
+ "region": "powiat wolsztyński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.92922,
+  15.8333,
+  52.24666,
+  16.46592
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Klasztorna",
+   "parent": "powiat wolsztyński",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy 24",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa 35",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
