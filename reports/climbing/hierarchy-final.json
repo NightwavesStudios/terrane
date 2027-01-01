@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57955,
+    "publishedRows": 57994,
     "mapPointsBefore": 12573,
     "mapPointsAfter": 12534,
     "drawnBefore": 12573,
     "drawnAfter": 12534,
-    "sectionsBefore": 44722,
-    "sectionsAfter": 44761,
+    "sectionsBefore": 44761,
+    "sectionsAfter": 44800,
     "regions": 660,
-    "familiesChanged": 2,
+    "familiesChanged": 1,
     "movedToSection": 39,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 1,
-    "distinctCoordinateSections": 38
+    "exactCoordinateSiblings": 3,
+    "distinctCoordinateSections": 36
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,293 +57,286 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "105910764",
-      "name": "El Potrero Chico",
-      "beforeMapPoints": 37,
-      "afterMapPoints": 1,
-      "changedRows": 36
-    },
-    {
       "key": "105963765",
       "name": "El Salto",
-      "beforeMapPoints": 4,
+      "beforeMapPoints": 40,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 39
     }
   ],
   "moved": [
     {
-      "name": "Avenida de la Revolución",
-      "key": "111409029",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Blubber Wall",
-      "key": "114093719",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Breakfast Club Peak",
-      "key": "111780315",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Club Mex Wall",
-      "key": "106265807",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Culo de Cholo",
-      "key": "120167094",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ecology station for long term research (LTER)",
-      "key": "121979503",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Edén (The Garden of Eden)",
-      "key": "123830578",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "El buho",
-      "key": "202415272",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "El Mirador",
-      "key": "109858489",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Fitness Cave",
-      "key": "106394963",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Fitness Cave",
-      "key": "106398804",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Boca",
-      "key": "106339184",
+      "name": "Carinos",
+      "key": "202278721",
       "cragKey": "105963765",
       "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Fortaleza Escondida",
-      "key": "114034507",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Primera Plancha",
-      "key": "106198833",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Las Animas Wall",
-      "key": "106339165",
+      "name": "Catlin's Wall",
+      "key": "120299977",
       "cragKey": "105963765",
       "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Estrellas Canyon",
-      "key": "113942655",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Cerro Banco de la Boca",
+      "key": "204335024",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Estrellas Main Wall",
-      "key": "105939451",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "El Álamo",
+      "key": "203022417",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Estrellas South",
-      "key": "113942663",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "El Álamo Wall",
+      "key": "203022470",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Los Lobos Canyon",
-      "key": "111401938",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "El Bloque",
+      "key": "204335043",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Los Lobos Wall",
-      "key": "105906011",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "El Lado Oscuro",
+      "key": "200627113",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Mojo Slabs",
-      "key": "109922315",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "El Masivo",
+      "key": "203238689",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Narnia",
-      "key": "112418048",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "El Titán",
+      "key": "203238671",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Nomad Wall",
-      "key": "111402046",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Explanada de El Salto",
+      "key": "204335032",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Plum Wall",
-      "key": "106610095",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "In-Trance Wall",
+      "key": "108031435",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Ripped Wall",
-      "key": "106373396",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Jardín Secreto",
+      "key": "204273969",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sentinel Spire",
-      "key": "202296087",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "La Boquita",
+      "key": "113663692",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Smurf Bowl",
-      "key": "108012547",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "La Escuelita",
+      "key": "120208629",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Sotol Ecology Station",
-      "key": "123848364",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "La Garganta",
+      "key": "114013102",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Super Nova Wall",
-      "key": "202239013",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "La Gloria",
+      "key": "204335064",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Palma (The Palm) Sport",
+      "key": "114018235",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Psicodelia",
+      "key": "118647887",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Ranita",
+      "key": "204335050",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Sabrosa",
+      "key": "118611570",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Las Maquinitas/the Arcade",
+      "key": "118647931",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Los Chileros(San Isidro Canyon) at El salto",
+      "key": "118647419",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Los Inicios",
+      "key": "202117587",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Los Mortales",
+      "key": "203902296",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lower Tier",
+      "key": "124098268",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": true
     },
     {
-      "name": "Tarahumara Pass",
-      "key": "111780302",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Tecolote Cave",
-      "key": "106345219",
+      "name": "Lower Tier (Main Wall)",
+      "key": "118611593",
       "cragKey": "105963765",
       "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Lion",
-      "key": "112567426",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Luminosidad",
+      "key": "204335007",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Mine Shaft",
-      "key": "125601062",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Mano de Dios",
+      "key": "202166182",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Microclimático",
+      "key": "204335059",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Vatican",
-      "key": "111301220",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Nebulosidad",
+      "key": "204335002",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Wardrobe",
-      "key": "112567473",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Pasillo de la Dualidad",
+      "key": "204335011",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "The Witch",
-      "key": "112567411",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Petite Comite",
+      "key": "203435823",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Upper Tarahumara",
-      "key": "116513666",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Pico Norte",
+      "key": "124098371",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Venom Wall",
-      "key": "123627337",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "Quintessence",
+      "key": "114005415",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wonder Wall",
-      "key": "106309582",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
+      "name": "SUIZALTO(EL TEJOCOTE VILLAGE)",
+      "key": "202444498",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
       "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Spire",
+      "key": "124098252",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tierra de Nadie",
+      "key": "203253033",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Tier",
+      "key": "118611599",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Tier",
+      "key": "124098258",
+      "cragKey": "105963765",
+      "cragName": "El Salto",
+      "exactCoordinateSibling": true
     }
   ],
   "gained": []
