@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 58034,
-    "mapPointsBefore": 12572,
-    "mapPointsAfter": 12546,
-    "drawnBefore": 12572,
-    "drawnAfter": 12546,
-    "sectionsBefore": 44800,
-    "sectionsAfter": 44826,
-    "regions": 662,
+    "publishedRows": 58072,
+    "mapPointsBefore": 12583,
+    "mapPointsAfter": 12574,
+    "drawnBefore": 12583,
+    "drawnAfter": 12574,
+    "sectionsBefore": 44826,
+    "sectionsAfter": 44835,
+    "regions": 663,
     "familiesChanged": 3,
-    "movedToSection": 26,
+    "movedToSection": 9,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
     "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 26
+    "distinctCoordinateSections": 9
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,208 +57,89 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "107972521",
-      "name": "La Huasteca",
-      "beforeMapPoints": 24,
+      "key": "112789947",
+      "name": "San Isidro Canyon",
+      "beforeMapPoints": 6,
       "afterMapPoints": 1,
-      "changedRows": 23
+      "changedRows": 5
     },
     {
-      "key": "105963765",
-      "name": "El Salto",
+      "key": "114019417",
+      "name": "Canon del Alamo",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
     },
     {
-      "key": "106152819",
-      "name": "Puente de Dios",
-      "beforeMapPoints": 2,
+      "key": "114306417",
+      "name": "Las Ventanas De Mina",
+      "beforeMapPoints": 3,
       "afterMapPoints": 1,
-      "changedRows": 1
+      "changedRows": 2
     }
   ],
   "moved": [
     {
-      "name": "Cañón de la Sandía",
-      "key": "118610954",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Crescent Moon Buttress",
+      "key": "114306503",
+      "cragKey": "114306417",
+      "cragName": "Las Ventanas De Mina",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cañón de las Sombras",
-      "key": "112554409",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Culo De Gato",
+      "key": "106351409",
+      "cragKey": "114306417",
+      "cragName": "Las Ventanas De Mina",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Casa de Doctor",
-      "key": "203304531",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Dedo Gordo",
+      "key": "114229684",
+      "cragKey": "112789947",
+      "cragName": "San Isidro Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Cazuelas",
-      "key": "109964948",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "El Titán de San Isídro",
+      "key": "203811255",
+      "cragKey": "112789947",
+      "cragName": "San Isidro Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Extremita",
-      "key": "110566542",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "La Pared de Los Gatos",
+      "key": "114229720",
+      "cragKey": "112789947",
+      "cragName": "San Isidro Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Independencia/Pirineos",
-      "key": "111598475",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Los Chileros",
+      "key": "113985059",
+      "cragKey": "112789947",
+      "cragName": "San Isidro Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Cocina",
-      "key": "112554538",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Pared Promesa",
+      "key": "202442283",
+      "cragKey": "112789947",
+      "cragName": "San Isidro Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Lulu",
-      "key": "112798571",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Plasma Naranja",
+      "key": "114223124",
+      "cragKey": "114019417",
+      "cragName": "Canon del Alamo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "La Mano de Dios",
-      "key": "204335349",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Rampa",
-      "key": "112555109",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Ultima Pared",
-      "key": "112555152",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Los Gatos",
-      "key": "204345421",
-      "cragKey": "105963765",
-      "cragName": "El Salto",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Los Gatos",
-      "key": "120186958",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Luche Libre Wall",
-      "key": "106364162",
-      "cragKey": "106152819",
-      "cragName": "Puente de Dios",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Médicos",
-      "key": "108430638",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Navajas",
-      "key": "108256920",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pared de las Guacamayas",
-      "key": "118648051",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pepe Wall",
-      "key": "112554472",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Pico Negro",
-      "key": "124020984",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Ray Bar",
-      "key": "114073224",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Right side of Canyon",
-      "key": "125410488",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Rompepicos",
-      "key": "125410477",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Segundo Cañón",
-      "key": "112554983",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Toilet Bowl",
-      "key": "114340359",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Torre Diablos",
-      "key": "114311611",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Zona Extrema",
-      "key": "107972525",
-      "cragKey": "107972521",
-      "cragName": "La Huasteca",
+      "name": "Tierra de Nadie",
+      "key": "202169312",
+      "cragKey": "114019417",
+      "cragName": "Canon del Alamo",
       "exactCoordinateSibling": false
     }
   ],
