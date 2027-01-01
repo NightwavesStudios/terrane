@@ -1,52 +1,100 @@
 {
- "region": "Região Autónoma dos Açores",
- "regionId": "azores",
- "country": "Portugal",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf. Region from the geoBoundaries PRT ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
- "audit": {
-  "osmNodes": 65,
-  "inRegion": 3,
-  "outsideRegion": 62,
-  "ways": 27,
-  "relations": 1,
-  "culled": {
-   "placeholder name Spot de Surf": 1,
-   "business tag shop=surf": 1,
-   "business name Santa Bárbara Surft School": 1
+  "region": "Região Autónoma dos Açores",
+  "regionId": "azores",
+  "country": "Portugal",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): the official Azores Tourism portal (Direção Regional do Turismo) surf page for Porto Martins describes it as a surf spot with long powerful lefts, point break and how to enter and exit, gives \"Coordenadas 38.675413,-27.062972\" and a Google Maps place link, and links Termos e Condições de Uso and Política de Privacidade which load over HTTPS. Publish Porto Martins. Region is thin with 1 break.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 65,
+    "inRegion": 3,
+    "outsideRegion": 62,
+    "ways": 27,
+    "relations": 1,
+    "culled": {
+      "placeholder name Spot de Surf": 1,
+      "business tag shop=surf": 1,
+      "business name Santa Bárbara Surft School": 1
+    },
+    "duplicates": 0,
+    "published": 1
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-prt-adm1",
-   "name": "geoBoundaries PRT ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "geoBoundaries, boundaries from DG Territory",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-prt-adm1",
+      "name": "geoBoundaries PRT ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "geoBoundaries, boundaries from DG Territory",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "azores-tourism-porto-martins",
+      "name": "Portal do Turismo dos Açores (Direção Regional do Turismo) — Porto Martins",
+      "url": "https://turismo.azores.gov.pt/pin/porto-martins",
+      "tier": "authority",
+      "licence": "Official Azores Regional Government tourism page; Termos e Condições de Uso and Política de Privacidade linked and load over HTTPS; facts only, no page text or images reproduced.",
+      "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+      "attribution": "Governo dos Açores — Direção Regional do Turismo",
+      "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+      "role": "Break name, break map point and wave-surfing statement.",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "breaks": [
+    {
+      "id": "pt-az-porto-martins",
+      "slug": "porto-martins",
+      "name": "Porto Martins",
+      "country": "Portugal",
+      "region": "Região Autónoma dos Açores",
+      "official": {
+        "id": "azores-tourism-porto-martins",
+        "name": "Portal do Turismo dos Açores (Direção Regional do Turismo) — Porto Martins",
+        "url": "https://turismo.azores.gov.pt/pin/porto-martins",
+        "tier": "authority",
+        "licence": "Official Azores Regional Government tourism page; Termos e Condições de Uso and Política de Privacidade linked and load over HTTPS; facts only, no page text or images reproduced.",
+        "licenceUrl": "https://turismo.azores.gov.pt/termos-e-condicoes-de-uso/",
+        "attribution": "Governo dos Açores — Direção Regional do Turismo",
+        "obligation": "Attribution. Facts only; no page text or images are reproduced.",
+        "role": "Break name, break map point and wave-surfing statement.",
+        "retrieved": "2027-01-01"
+      },
+      "coordinates": {
+        "lat": 38.675413,
+        "lon": -27.062972,
+        "basis": "Coordenadas printed on the official Azores Tourism page for Porto Martins, Praia da Vitória, Terceira"
+      },
+      "breakType": null,
+      "fieldSources": {},
+      "retrieved": "2027-01-01",
+      "bestSwell": null,
+      "bestWind": null,
+      "bestTide": null,
+      "bestSeason": null,
+      "difficulty": null,
+      "accessNote": null,
+      "hazards": []
+    }
+  ],
+  "methodPass1": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf. Region from the geoBoundaries PRT ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred."
 }

@@ -1,56 +1,57 @@
 {
- "region": "Faro",
- "regionId": "faro",
- "country": "Portugal",
- "note": "OpenStreetMap sport=surfing nodes only. Surf schools, shops, clubs, camps and rentals are culled, and so is any element that also carries kitesurfing, diving, freediving or swimming. Ways and relations are not published: a break is a point.",
- "method": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf. Region from the geoBoundaries PRT ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred.",
- "retrieved": "2026-12-14",
- "checkedAt": "2026-12-14",
- "osmSnapshot": "2026-12-13",
- "osmUrl": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
- "audit": {
-  "osmNodes": 65,
-  "inRegion": 8,
-  "outsideRegion": 57,
-  "ways": 27,
-  "relations": 1,
-  "culled": {
-   "business tag shop=sports": 2,
-   "business tag tourism=guest_house": 1,
-   "business tag shop=water_sports": 1,
-   "business tag shop=surf": 1,
-   "business name xflow SurfSpotPortugal": 1,
-   "business tag tourism=hostel": 1,
-   "business tag shop=outdoor": 1
+  "region": "Faro",
+  "regionId": "faro",
+  "country": "Portugal",
+  "note": "Pass 2 uses official tourism, government, municipal or park pages only. Facts are limited to what each cited page states; no surf school, shop or other water sport is recorded. Pass-1 OpenStreetMap breaks, where present, are kept.",
+  "method": "Pass 2 (new official sources): Câmara Municipal de Aljezur page for Praia do Amado states surfing, prints GPS and has an HTTPS privacy page, but Praia do Amado and Praia da Arrifana are already published; Praia de Vale Figueiras prints GPS but has no surfing statement; Sesimbra pages state surf but give no coordinates. No qualifying new break. Do not retry.",
+  "retrieved": "2027-01-01",
+  "checkedAt": "2027-01-01",
+  "osmSnapshot": "2026-12-13",
+  "osmUrl": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+  "audit": {
+    "osmNodes": 65,
+    "inRegion": 8,
+    "outsideRegion": 57,
+    "ways": 27,
+    "relations": 1,
+    "culled": {
+      "business tag shop=sports": 2,
+      "business tag tourism=guest_house": 1,
+      "business tag shop=water_sports": 1,
+      "business tag shop=surf": 1,
+      "business name xflow SurfSpotPortugal": 1,
+      "business tag tourism=hostel": 1,
+      "business tag shop=outdoor": 1
+    },
+    "duplicates": 0,
+    "published": 0
   },
-  "duplicates": 0,
-  "published": 0
- },
- "licences": [
-  {
-   "id": "osm",
-   "name": "OpenStreetMap",
-   "url": "https://www.openstreetmap.org/copyright",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "© OpenStreetMap contributors",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
-   "role": "Break name and takeoff point.",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "id": "geoboundaries-prt-adm1",
-   "name": "geoBoundaries PRT ADM1",
-   "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
-   "tier": "map-data",
-   "licence": "ODbL 1.0",
-   "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "attribution": "geoBoundaries, boundaries from DG Territory",
-   "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
-   "role": "Boundary join for the region field.",
-   "retrieved": "2026-12-14"
-  }
- ],
- "breaks": []
+  "licences": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database; this catalogue is offered under the ODbL.",
+      "role": "Break name and takeoff point.",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "geoboundaries-prt-adm1",
+      "name": "geoBoundaries PRT ADM1",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/PRT/ADM1/",
+      "tier": "map-data",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "geoBoundaries, boundaries from DG Territory",
+      "obligation": "Attribution. Share-alike applies to a publicly used derivative database.",
+      "role": "Boundary join for the region field.",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "breaks": [],
+  "methodPass1": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf. Region from the geoBoundaries PRT ADM1 polygon that contains the point, or the nearest polygon for a point just offshore. No break type, swell, tide, season, difficulty or access fact is inferred."
 }
