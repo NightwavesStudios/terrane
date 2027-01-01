@@ -1,0 +1,47 @@
+{
+ "regionId": "nz-territorial-authority-invercargill-city",
+ "region": "Invercargill City",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -46.65346,
+  168.19565,
+  -46.32217,
+  168.54281
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Foveaux Walkway",
+   "parent": "Invercargill City",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Otatara - Invercargil Shared Path",
+   "parent": "Invercargill City",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Victoria Avenue wake",
+   "parent": "Invercargill City",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Genesis",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

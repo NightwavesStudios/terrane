@@ -1,0 +1,43 @@
+{
+ "regionId": "nz-territorial-authority-waitakere-ranges-local-board-area",
+ "region": "Waitākere Ranges Local Board Area",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -37.05284,
+  174.43006,
+  -36.8329,
+  174.67363
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Old Coach Road",
+   "parent": "Waitākere Ranges Local Board Area",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Beveridge Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Exhibition Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pararaha Coastal Route",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

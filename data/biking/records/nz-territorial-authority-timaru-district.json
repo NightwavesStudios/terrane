@@ -1,0 +1,111 @@
+{
+ "regionId": "nz-territorial-authority-timaru-district",
+ "region": "Timaru District",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -44.50103,
+  170.58229,
+  -43.45148,
+  171.50675
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 9 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "nz-territorial-authority-timaru-district-timaru-district",
+   "slug": "nz-territorial-authority-timaru-district-timaru-district",
+   "name": "Timaru District",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "nz-territorial-authority-timaru-district-te-araroa-trail",
+   "slug": "te-araroa-trail",
+   "name": "Te Araroa Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Timaru District",
+   "parentAreaId": "nz-territorial-authority-timaru-district-timaru-district",
+   "routes": [
+    "MTB route 17080650"
+   ],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 6.9,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Timaru District, difficulty not published, 6.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Double Hut Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Emma Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake Opuha Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moa Road Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Gig Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otipua Creek Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pareora River Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stour Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swin River Track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

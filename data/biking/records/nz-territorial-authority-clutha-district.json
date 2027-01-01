@@ -1,0 +1,47 @@
+{
+ "regionId": "nz-territorial-authority-clutha-district",
+ "region": "Clutha District",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -46.63812,
+  168.99337,
+  -45.43953,
+  170.21897
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Gabriel’s Gully - Interpretive Track",
+   "parent": "Clutha District",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Clutha Gold Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Millennium Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pollard's Dam Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taieri River Millenium Track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
