@@ -8,152 +8,17 @@
  },
  "counts": {
   "regions": 18047,
-  "done": 9942,
+  "done": 9969,
   "failed": 0,
-  "queued": 8105,
-  "trails": 148160,
+  "queued": 8078,
+  "trails": 148292,
   "official": 10164,
-  "mapOnly": 137996,
-  "withheld": 451275,
-  "areas": 3847,
-  "empty": 6856
+  "mapOnly": 138128,
+  "withheld": 460551,
+  "areas": 3866,
+  "empty": 6873
  },
  "queued": [
-  {
-   "id": "ca-division-wood-buffalo-cold-lake",
-   "region": "Wood Buffalo-Cold Lake",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-vancouver-island-and-coast",
-   "region": "Vancouver Island and Coast /",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-lower-mainland-southwest-l",
-   "region": "Lower Mainland-Southwest / L",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-thompson-okanagan",
-   "region": "Thompson-Okanagan",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-kootenay",
-   "region": "Kootenay",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-cariboo",
-   "region": "Cariboo",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-north-coast-cote-nord",
-   "region": "North Coast / Côte-nord",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-nechako",
-   "region": "Nechako",
-   "country": "Canada"
-  },
-  {
-   "id": "ca-division-northeast-nord-est-2",
-   "region": "Northeast / Nord-est, British Columbia",
-   "country": "Canada"
-  },
-  {
-   "id": "nz-territorial-authority-far-north-district",
-   "region": "Far North District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-whangarei-district",
-   "region": "Whangarei District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-kaipara-district",
-   "region": "Kaipara District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-thames-coromandel-district",
-   "region": "Thames-Coromandel District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-hauraki-district",
-   "region": "Hauraki District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-waikato-district",
-   "region": "Waikato District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-matamata-piako-district",
-   "region": "Matamata-Piako District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-hamilton-city",
-   "region": "Hamilton City",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-waipa-district",
-   "region": "Waipa District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-otorohanga-district",
-   "region": "Ōtorohanga District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-south-waikato-district",
-   "region": "South Waikato District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-waitomo-district",
-   "region": "Waitomo District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-taupo-district",
-   "region": "Taupo District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-western-bay-of-plenty-district",
-   "region": "Western Bay of Plenty District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-tauranga-city",
-   "region": "Tauranga City",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-rotorua-district",
-   "region": "Rotorua District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-whakatane-district",
-   "region": "Whakatane District",
-   "country": "New Zealand"
-  },
-  {
-   "id": "nz-territorial-authority-masterton-district",
-   "region": "Masterton District",
-   "country": "New Zealand"
-  },
   {
    "id": "nz-territorial-authority-carterton-district",
    "region": "Carterton District",
@@ -57951,6 +57816,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-cariboo",
+   "region": "Cariboo",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    50.87694,
+    -126.64606,
+    55.98328,
+    -118.19335
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "source": null,
+   "trails": 9,
+   "official": 0,
+   "mapOnly": 9,
+   "withheld": 357,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 9 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-centre-du-quebec",
    "region": "Centre-du-Québec",
    "country": "Canada",
@@ -58262,6 +58151,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-kootenay",
+   "region": "Kootenay",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    48.99885,
+    -119.37591,
+    51.3315,
+    -114.05376
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 11 mapped trails stay map-only.",
+   "source": null,
+   "trails": 11,
+   "official": 0,
+   "mapOnly": 11,
+   "withheld": 1560,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 11 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-lanaudiere",
    "region": "Lanaudière",
    "country": "Canada",
@@ -58379,6 +58292,30 @@
    "withheld": 70,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-lower-mainland-southwest-l",
+   "region": "Lower Mainland-Southwest / L",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49,
+    -124.22845,
+    51.22007,
+    -120.81207
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 55 mapped trails stay map-only.",
+   "source": null,
+   "trails": 55,
+   "official": 0,
+   "mapOnly": 55,
+   "withheld": 2472,
+   "areas": 2,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 55 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58502,6 +58439,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-nechako",
+   "region": "Nechako",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    52.99256,
+    -139.0522,
+    60.00006,
+    -123.27775
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 18,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-nord-du-quebec",
    "region": "Nord-du-Québec",
    "country": "Canada",
@@ -58546,6 +58507,30 @@
    "withheld": 14,
    "areas": 0,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-north-coast-cote-nord",
+   "region": "North Coast / Côte-nord",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    51.92695,
+    -133.19901,
+    59.00225,
+    -126.6447
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 14,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -58594,6 +58579,30 @@
    "withheld": 135,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-northeast-nord-est-2",
+   "region": "Northeast / Nord-est, British Columbia",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    53.79535,
+    -127.81059,
+    60.00006,
+    -119.99974
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 107,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -59076,6 +59085,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ca-division-thompson-okanagan",
+   "region": "Thompson-Okanagan",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    49,
+    -122.67731,
+    52.87787,
+    -116.25645
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "source": null,
+   "trails": 20,
+   "official": 0,
+   "mapOnly": 20,
+   "withheld": 2055,
+   "areas": 4,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 20 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ca-division-toronto",
    "region": "Toronto",
    "country": "Canada",
@@ -59097,6 +59130,30 @@
    "withheld": 469,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-vancouver-island-and-coast",
+   "region": "Vancouver Island and Coast /",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    48.30893,
+    -129.09557,
+    53.30903,
+    -123.04439
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 30 mapped trails stay map-only.",
+   "source": null,
+   "trails": 30,
+   "official": 0,
+   "mapOnly": 30,
+   "withheld": 2089,
+   "areas": 5,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 30 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -59169,6 +59226,30 @@
    "withheld": 9,
    "areas": 1,
    "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; private trail sites with GPX are not official; the parent records (Ontario (972 trails, map-only); Manitoba (94 trails, official); Saskatchewan (197 trails, official); Alberta (1086 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ca-division-wood-buffalo-cold-lake",
+   "region": "Wood Buffalo-Cold Lake",
+   "country": "Canada",
+   "extract": "north-america/canada/canada",
+   "bbox": [
+    53.71496,
+    -115.56921,
+    60.00006,
+    -109.99964
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 32,
+   "areas": 2,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -149884,6 +149965,438 @@
    "areas": 0,
    "note": "no separate dedicated official open MTB route-line feed was harvested for these 17 New Zealand admin-1 regions, apart from official routes already held in existing records: the existing parent `new-zealand` record already holds the national DOC Tracks Open Data MTB-graded route lines (306 official DOC tracks, 1,504 trails, 10 areas) and is not changed or republished; the existing city records `wellington-new-zealand` (48 official trails), `queenstown-new-zealand` (31 official) and `rotorua-new-zealand` (86 official) already hold the local official trails; several councils publish open CC BY track layers (Wellington City Council WCC Tracks, Greater Wellington Regional Council Regional Tracks MTB Routes layer, Christchurch City Council Walking and Mountain Bike Route, Canterbury Maps Bike Tracks, Marlborough District Council Walking and Cycling Tracks, Western Bay of Plenty Tracks and Queenstown Lakes QLDC Parks Assets tracks), but these are mixed walking/cycling/MTB infrastructure layers, partly derived from DOC and other councils, with city or district coverage only, and are not a separate dedicated open MTB route-line feed for the admin-1 regions; LINZ NZ Track Centrelines and the Herenga ā Nuku National Tracks dataset include DOC and generic tracks; the outlying island territories have no marked MTB network; OSM map-only candidates for these regions stay map-only unless the overlap filter matches the parent, city or another existing record at the same name and point; no duplicate slugs; HDX layers are OSM roads only; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "The parent new-zealand record already holds the 306 official DOC MTB-graded tracks and city records already hold local official trails; council track layers are mixed walking/cycling/MTB infrastructure, partly DOC-derived and district-only; LINZ and Herenga ā Nuku tracks are generic; outlying islands have no MTB network; OSM map-only trails stay map-only unless a parent, city or existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-far-north-district",
+   "region": "Far North District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -35.67454,
+    172.63524,
+    -34.39263,
+    174.34158
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 14,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-hamilton-city",
+   "region": "Hamilton City",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.84604,
+    175.1843,
+    -37.69933,
+    175.34487
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-hauraki-district",
+   "region": "Hauraki District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.56427,
+    175.21715,
+    -37.02404,
+    175.94344
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 13,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-kaipara-district",
+   "region": "Kaipara District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -36.39634,
+    173.47713,
+    -35.59458,
+    174.61678
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-masterton-district",
+   "region": "Masterton District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -41.19632,
+    175.43507,
+    -40.67292,
+    176.27156
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 0,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-matamata-piako-district",
+   "region": "Matamata-Piako District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.95214,
+    175.37323,
+    -37.41877,
+    175.97183
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 23,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-otorohanga-district",
+   "region": "Ōtorohanga District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.49453,
+    174.77749,
+    -37.96264,
+    175.69892
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 34,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-rotorua-district",
+   "region": "Rotorua District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.56869,
+    175.98175,
+    -37.93696,
+    176.61517
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 132,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-south-waikato-district",
+   "region": "South Waikato District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.43982,
+    175.62214,
+    -37.89612,
+    176.15033
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 42,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-taupo-district",
+   "region": "Taupo District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -39.30033,
+    175.51835,
+    -38.30103,
+    176.69771
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 56,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-tauranga-city",
+   "region": "Tauranga City",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.77056,
+    176.07203,
+    -37.62511,
+    176.4149
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 40,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-thames-coromandel-district",
+   "region": "Thames-Coromandel District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -37.29842,
+    175.32563,
+    -36.42134,
+    176.10688
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 12,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-waikato-district",
+   "region": "Waikato District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.01589,
+    174.65774,
+    -37.01567,
+    175.54417
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 67,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-waipa-district",
+   "region": "Waipa District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.19868,
+    175.0559,
+    -37.76901,
+    175.66046
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 49,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-waitomo-district",
+   "region": "Waitomo District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.77458,
+    174.61341,
+    -38.08755,
+    175.63112
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 6,
+   "areas": 1,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-western-bay-of-plenty-district",
+   "region": "Western Bay of Plenty District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.02682,
+    175.80592,
+    -37.37324,
+    176.60295
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 51,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-whakatane-district",
+   "region": "Whakatane District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -38.85596,
+    176.47628,
+    -37.82979,
+    177.2395
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 19,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "nz-territorial-authority-whangarei-district",
+   "region": "Whangarei District",
+   "country": "New Zealand",
+   "extract": "australia-oceania/new-zealand/new-zealand",
+   "bbox": [
+    -36.08662,
+    173.75009,
+    -35.30172,
+    174.78358
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "official Canadian trail-line datasets (Ontario Trail Network, Alberta Designated and Provincial Trails, Manitoba Parks Trails, NCC Recreational Paths and Trails, Parks Canada Trails) are already held in the parent admin1/country records where present and are not republished at district level; no single national mountain-bike-only bulk feed was found; New Zealand official trail data (Herenga a Nuku Mountain Biking tracks layer and National Tracks Dataset, DOC Tracks MTB-graded tracks) is already held in the parent new-zealand record and is not republished at district level; private trail sites with GPX are not official; the parent records (Alberta (1086 trails, map-only); British Columbia (3129 trails, map-only); Northland Region (? trails, map-only); Waikato Region (? trails, map-only); Bay of Plenty Region (? trails, map-only); Wellington Region (? trails, map-only); Canterbury Region (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "nz-the-snares",

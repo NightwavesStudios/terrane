@@ -1,0 +1,668 @@
+{
+ "regionId": "nz-territorial-authority-rotorua-district",
+ "region": "Rotorua District",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -38.56869,
+  175.98175,
+  -37.93696,
+  176.61517
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 114 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "nz-territorial-authority-rotorua-district-rotorua-district",
+   "slug": "nz-territorial-authority-rotorua-district-rotorua-district",
+   "name": "Rotorua District",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "nz-territorial-authority-rotorua-district-sandy-skid-road",
+   "slug": "sandy-skid-road",
+   "name": "Sandy Skid Road",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rotorua District",
+   "parentAreaId": "nz-territorial-authority-rotorua-district-rotorua-district",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.28,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Rotorua District, difficulty not published, 1.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "nz-territorial-authority-rotorua-district-temporary-trail",
+   "slug": "temporary-trail",
+   "name": "Temporary Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Rotorua District",
+   "parentAreaId": "nz-territorial-authority-rotorua-district-rotorua-district",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Rotorua District, MTB scale 3, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Branch Road",
+   "parent": "Rotorua District",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Bunny Jugs 1",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Challenge Exit",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Chestnut Link",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.58,
+   "reason": "same name as Rotorua District"
+  },
+  {
+   "name": "Connector Trail",
+   "parent": "Rotorua District",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Corridor Jumps Upper",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Divine Wind",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Down The Guts",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Gunna Gotta Early Exit",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "K2 Access",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Link to Tumeke",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Puarenga",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Shortcut onto Taui St",
+   "parent": "Rotorua District",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tahi Shortcut",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Te Ara Ahi",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Tickler Grade 4 Entrance",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Tumeke Connector",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Up to Minerals, Tumeke and Tuteata",
+   "parent": "Whakarewarewa Forest",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Anxiety",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Apumoana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arapa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "As You Do",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B Rude Not 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baja Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bakers Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ball & Chain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Billy T",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulderdash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Box Of Birds",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buffalo Girl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bunny Jugs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Challenge DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Challenge Roadside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Challenge Uphill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chestnut Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chop Suey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corners - Radius Of The Lost Arc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dipper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dragon's Tail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dump Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eastern Spice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feeder Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fern Drive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fool's Gold",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Loop | Feeder Grade 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Loop | Feeder Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Loop | Tangaroa-mihi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Loop | Te Pou Koropū",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frank n' Furter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "G Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Lake Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunna Gotta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hatupatu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heath Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heckle & Ride (Formally Jekyll & Hyde)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hemo Gorge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hot X Buns",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jeffs Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "K2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kataore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katore Jumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katore Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keyser Söze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kids Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kung Fu Walrus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lion Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lookout Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ma Te Wa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mad If You Don't",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Minerals",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mini DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mossy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NGT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Exit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Brains",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Chevy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Exit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Out Of Office",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paddy's Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pest Control (Formally Whaki Grade 4)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pig Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pigeon Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piglet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pond Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Popular Ave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porter Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rendalls Mill Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riff Raff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ring Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Drop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rock Drop Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Coaster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosebank",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidewinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soakhole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Some Brains",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Split Enz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "String Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet N Sour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taeda Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tahi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taniwha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taura",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ahi Manawa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ara Ahi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ara Puna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Huinga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Poaka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Pou Koropu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Ranga trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Te Rua",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Wash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tickler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tickler Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tihi O Tawa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tikitapu Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tim Tams",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Time Warp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tokorangi Pa Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tokorangi Pa Skid Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuhoto Ariki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tukonohi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tumeke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turkish Delight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tuteata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tītokorangi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Underbilly | Billy T",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verry Safe Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Western Okataina Track",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

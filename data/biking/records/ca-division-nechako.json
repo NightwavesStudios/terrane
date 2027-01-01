@@ -1,0 +1,157 @@
+{
+ "regionId": "ca-division-nechako",
+ "region": "Nechako",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.99256,
+  -139.0522,
+  60.00006,
+  -123.27775
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 12 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-nechako-nechako",
+   "slug": "ca-division-nechako-nechako",
+   "name": "Nechako",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-nechako-big-easy",
+   "slug": "big-easy",
+   "name": "Big Easy",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Nechako",
+   "parentAreaId": "ca-division-nechako-nechako",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Nechako, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "BC Rail Dease Lake Extension",
+   "parent": "Nechako",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Beach Trail",
+   "parent": "Nechako",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Gitwinksihlkw Suspension Bridge",
+   "parent": "Nechako",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Leftovers",
+   "parent": "Nechako",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Radley Park",
+   "parent": "Nechako",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Wade's World",
+   "parent": "Nechako",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Blue DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloudberry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Copper Estates Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hiking track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LickBike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lucky 7",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Microwave Tower Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Highway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Packhorse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teetering Rock Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Your Mom",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

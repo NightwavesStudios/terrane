@@ -1,0 +1,273 @@
+{
+ "regionId": "ca-division-wood-buffalo-cold-lake",
+ "region": "Wood Buffalo-Cold Lake",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.71496,
+  -115.56921,
+  60.00006,
+  -109.99964
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 20 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-wood-buffalo-cold-lake-mdmuriellakexc",
+   "slug": "ca-division-wood-buffalo-cold-lake-mdmuriellakexc",
+   "name": "MDMurielLakeXC",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  },
+  {
+   "id": "ca-division-wood-buffalo-cold-lake-ptarmigannordic",
+   "slug": "ca-division-wood-buffalo-cold-lake-ptarmigannordic",
+   "name": "PtarmiganNordic",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-wood-buffalo-cold-lake-beaver-trail",
+   "slug": "beaver-trail",
+   "name": "Beaver Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "PtarmiganNordic",
+   "parentAreaId": "ca-division-wood-buffalo-cold-lake-ptarmigannordic",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in PtarmiganNordic, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-wood-buffalo-cold-lake-home-run",
+   "slug": "home-run",
+   "name": "Home Run",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "MDMurielLakeXC",
+   "parentAreaId": "ca-division-wood-buffalo-cold-lake-mdmuriellakexc",
+   "routes": [
+    "Muriel Lake MD Park trails"
+   ],
+   "trailType": "bridleway",
+   "difficulty": null,
+   "lengthKm": 0.69,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Bridleway in MDMurielLakeXC, difficulty not published, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Beaver Trail",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.58,
+   "reason": "same name as PtarmiganNordic"
+  },
+  {
+   "name": "Chokecherry Pass",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Clover",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Deer Meadows",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Distant Woods",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Enchanted Thicket",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Home Run",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Horse Trail",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 183.24,
+   "reason": "length"
+  },
+  {
+   "name": "Muriel's View",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Strawberry",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Tawatinaw Bridge",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Tiger Lily",
+   "parent": "Wood Buffalo-Cold Lake",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Aspen Calling",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Athabasca Landing Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Horizon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centre of Alberta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clover",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Distant Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hope Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jessie Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klondike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martineau Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Millennium Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Lake Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Newcache",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wagon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Western Meadows",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yeehaw",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

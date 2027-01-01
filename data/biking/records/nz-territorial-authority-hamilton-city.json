@@ -1,0 +1,51 @@
+{
+ "regionId": "nz-territorial-authority-hamilton-city",
+ "region": "Hamilton City",
+ "country": "New Zealand",
+ "generated": "2027-01-01",
+ "bbox": [
+  -37.84604,
+  175.1843,
+  -37.69933,
+  175.34487
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Herrick Way",
+   "parent": "Hamilton City",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Carper Gully To Bottom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larko's path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poo Fence",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Poo Fence To Dolce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pukete Bottom",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

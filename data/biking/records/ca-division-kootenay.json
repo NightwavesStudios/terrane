@@ -1,0 +1,7202 @@
+{
+ "regionId": "ca-division-kootenay",
+ "region": "Kootenay",
+ "country": "Canada",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.99885,
+  -119.37591,
+  51.3315,
+  -114.05376
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1265 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ca-division-kootenay-kootenay",
+   "slug": "ca-division-kootenay-kootenay",
+   "name": "Kootenay",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 11,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ca-division-kootenay-access-trail",
+   "slug": "access-trail",
+   "name": "Access Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kootenay, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-bear-s-den",
+   "slug": "bear-s-den",
+   "name": "Bear's Den",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.83,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, IMBA 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-connector",
+   "slug": "connector",
+   "name": "Connector",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 0.63,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, IMBA 2, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-dragon-tail",
+   "slug": "dragon-tail",
+   "name": "Dragon Tail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Kootenay, IMBA 3, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-drifter",
+   "slug": "drifter",
+   "name": "Drifter",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.5,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, MTB scale 1, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-expresso",
+   "slug": "expresso",
+   "name": "Expresso",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, IMBA 3, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-home-run",
+   "slug": "home-run",
+   "name": "Home Run",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "3",
+    "values": [
+     "3"
+    ]
+   },
+   "lengthKm": 0.99,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, IMBA 3, 1.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-lesueur-creek-quad-trail",
+   "slug": "lesueur-creek-quad-trail",
+   "name": "Lesueur Creek Quad Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 4.4,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "unpaved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Kootenay, difficulty not published, 4.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-lookout",
+   "slug": "lookout",
+   "name": "Lookout",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale:imba",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 2.46,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, IMBA 2, 2.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-okanagan-rail-trail",
+   "slug": "okanagan-rail-trail",
+   "name": "Okanagan Rail Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 7.08,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "paved",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Kootenay, difficulty not published, 7.1 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ca-division-kootenay-snake",
+   "slug": "snake",
+   "name": "Snake",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Kootenay",
+   "parentAreaId": "ca-division-kootenay-kootenay",
+   "routes": [],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "5",
+    "values": [
+     "5"
+    ]
+   },
+   "lengthKm": 0.95,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Kootenay, MTB scale 5, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "1 Mo' Hill",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "12-Mile Coulee Trail System (Middle)",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "3rd Ave Highway Connect",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "6 Avenue",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "719",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "ASG",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Angry Dwarf",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Ante Up",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Artistic Merit",
+   "parent": "Kootenay",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Aspen Arete",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Aspen Cliff Path",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Aspen Drive Connector Path",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Aspen Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Atomic Speed Goat",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "BBQ Jello",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Back East",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Barking Dog",
+   "parent": "Kootenay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Bastion Bypass",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Beowulf - Lombard Street",
+   "parent": "Kootenay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Berma Grin option",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Biathlon Penalty Loop",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Biathlon Stadium",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Biathlon Stadium Loop",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Big Rock",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bigfoot",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Bike Skills/Cemetary Trail Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Bilbo's Bog",
+   "parent": "Central",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Black Bear",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Boardwalk",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bow River Pathway",
+   "parent": "Kootenay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Bow River Pathway (South)",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Bow River Pathway (bicycle)",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge 4 Fish Creek Pk",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge 5 Fish Creek Pk",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge 6 Fish Creek Pk",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge 7 Fish Creek Pk",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Bridge 8 Fish Creek Pk",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bruin Cub",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Buck-50 connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Buck-50 option",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Bunny Slope Slabs",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Buried Alive",
+   "parent": "Kootenay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "CMBA Link",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Carbine Alley",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Cemetery Bypass",
+   "parent": "Kootenay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Centennial",
+   "parent": "KimberleyNordic",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Centennial",
+   "parent": "Kootenay",
+   "lengthKm": 0.99,
+   "reason": "same name as Canmore Nordic"
+  },
+  {
+   "name": "Centennial Underpass",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chainsaw Massacre option",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Charlston Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Climb Trail",
+   "parent": "South Canoe",
+   "lengthKm": 0.64,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Coal Chutes Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Coal Road",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Conops Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Cougar",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Cougar Peak Route",
+   "parent": "Kootenay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Coulee Lane",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Coyote Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Country Stadium",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Country Stadium Connector",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Cross Mountain Trail",
+   "parent": "S2SS",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Crow Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Cutoff",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Dead Bear",
+   "parent": "South Canoe",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Death Valley",
+   "parent": "Sandy McNabb Skiing",
+   "lengthKm": 0.75,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Deer Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Deer Trail",
+   "parent": "South Canoe",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Devil's Lunge",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Devonian Drop",
+   "parent": "Kootenay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Dipped Cone",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Disc Gold Route",
+   "parent": "Kootenay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Don's Bypass",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Double Bubble",
+   "parent": "Kootenay",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Double Dirt-spresso (bypass)",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Double Jeopardy",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Double Trouble",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Down In the Jungle",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Down Right",
+   "parent": "Kootenay",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Downward Facing Duck",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "EKG Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "East Crystal Line",
+   "parent": "West Bragg Creek Nordic",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Eat my Brain",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Eazy Does It",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Elbow Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.43,
+   "reason": "same name as West Bragg Creek Nordic"
+  },
+  {
+   "name": "Elevator Shaft",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Eye Dropper",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Eye Dropper(B-Line)",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Fairy Creek Access",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Fenceline",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Field View Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Fisher Trail West",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Five Knuckle Huckle",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Galatea Lakes Tr",
+   "parent": "Kootenay",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Gateway Street",
+   "parent": "Kootenay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Georgetown Intepretive",
+   "parent": "Kootenay",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Get Down",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Get Down (B-Line)",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Get In",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Get Up",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Gin Ger Lee",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Grassi Lakes Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Great Northern Trail",
+   "parent": "Nelson Nordic Apex Trails",
+   "lengthKm": 5.01,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Great Northern Trail",
+   "parent": "Nelson Nordic Busk Trails",
+   "lengthKm": 1.42,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Grey Wolf - Upper",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Griffith Creek FSR",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Grotto Mountain Pond Path",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Grouse Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Gully",
+   "parent": "Kootenay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Haircut Rabbit",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hanna",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Harold Chapman Bridge",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Harry Boothman Bridge",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Hawkeye",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "High Road",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "High Voltage (shortcut)",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Highball",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Honey",
+   "parent": "Kootenay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Horizion East Alt",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Iron Colt",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Jackrabbit Lane",
+   "parent": "Central",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Jawbone",
+   "parent": "Kootenay",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Jiffy Pop option",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Judo Fish",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Jungle Run",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "KC Connector",
+   "parent": "South Canoe",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "KIY Connector Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Kaslo to Sandon Wagon Road",
+   "parent": "KasloNordic",
+   "lengthKm": 4.2,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Kicking Horse Pedestrian Bridge",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Koski",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kovach",
+   "parent": "Ribbon Creek Skiing",
+   "lengthKm": 1.08,
+   "reason": "same name as RibbonKananaskisVillage"
+  },
+  {
+   "name": "Kushier / Big Trouble Little Chainring",
+   "parent": "Kootenay",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kutcorners Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Landing",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Larch Loop",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "LeRoi Hollow",
+   "parent": "Kootenay",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Legacy Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Let's Get Adit",
+   "parent": "Kootenay",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Lidstone Connection",
+   "parent": "Southern",
+   "lengthKm": 0.47,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Lookout Trail",
+   "parent": "Peter Loughead Skiing",
+   "lengthKm": 1.69,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "Low Down",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Low Road",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Dole Dosser",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Expresso",
+   "parent": "Kootenay",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Lower Georgia Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Lund",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mad Cow / Mount Proctor Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Mad Handler",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Mad Man's Step",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Magic Line",
+   "parent": "KimberleyNordic",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Marathon Loop",
+   "parent": "Southern",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Mclean Hill Trail (Top Of The World)",
+   "parent": "Kootenay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Meadow Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Meh",
+   "parent": "Kootenay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Metford Road",
+   "parent": "Central",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Metford Road",
+   "parent": "Kootenay",
+   "lengthKm": 3.81,
+   "reason": "same name as Southern"
+  },
+  {
+   "name": "Millenium Walkway",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Mine Craft",
+   "parent": "Kootenay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Mine Your Line",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Minecraft",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Moose Trail",
+   "parent": "South Canoe",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Mountain Road",
+   "parent": "Kootenay",
+   "lengthKm": 1.66,
+   "reason": "same name as West Bragg Creek Nordic"
+  },
+  {
+   "name": "Mountain Station Access Path",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Nagano",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Narnia",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Narrows of the Forrest",
+   "parent": "Kootenay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Nector Noodle (Closed December 1 - June 15)",
+   "parent": "Kootenay",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "New XCO Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "No More Tears",
+   "parent": "South Canoe",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "North Loop",
+   "parent": "Kootenay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Nursery Trestle",
+   "parent": "Kootenay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Obverse",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Okanagan Rail Trail km 0 start",
+   "parent": "rcn",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Old Landfill",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Old Reservoir",
+   "parent": "Kootenay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Oldstock",
+   "parent": "Kootenay",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Ole Blue Eyes",
+   "parent": "Kootenay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Organ Donor",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Organ Donor (B-Line)",
+   "parent": "Kootenay",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Oven (Closed December 1 - June 15)",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "PPT Loopback",
+   "parent": "South Canoe",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "PPT2",
+   "parent": "South Canoe",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Pandamonium",
+   "parent": "Kootenay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Paradise",
+   "parent": "Kootenay",
+   "lengthKm": 0.97,
+   "reason": "same name as Silverstar Nordic Upper"
+  },
+  {
+   "name": "Paranoia Entry",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Paydirt (climb)",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Paydirt / dragon tail lower",
+   "parent": "Kootenay",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Paydirt / pilgrim upper (climb)",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Piita Rise SW",
+   "parent": "Kootenay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Playground",
+   "parent": "Kootenay",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Plunger",
+   "parent": "Kootenay",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Policeman's Creek Boardwalk",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Porcupine Alley",
+   "parent": "Southern",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Power Slave Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Puma Path",
+   "parent": "Kootenay",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Pump Track",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Quaite Creek Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "RMCC Staircase",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rails to Trails",
+   "parent": "Kootenay",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Rampage",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Ribbon Creek",
+   "parent": "Ribbon Creek Skiing",
+   "lengthKm": 0.88,
+   "reason": "same name as Kootenay"
+  },
+  {
+   "name": "River Crossing",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Roll Ups",
+   "parent": "Kootenay",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rollercoaster",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Root Canal",
+   "parent": "Kootenay",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Roots O'Hazard connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Roots O'Hazard option",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Ruth",
+   "parent": "Kootenay",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "SFD",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sarajevo",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Shasta",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Short Cake",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Shorty's Chute",
+   "parent": "Kootenay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Shrubbery",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ski Jump Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Sky View",
+   "parent": "Southern",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Slingshot",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Snowshoe Hare",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Snowshoe Trail Access",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Snowy Owl - 4h Tour",
+   "parent": "Kootenay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Spanberry",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Spare Change Option",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Sponge Bob",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Spongebog Switchbacks",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Spray Connector",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Spur Line Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Spur road",
+   "parent": "Kootenay",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Squirrely Dan",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Stable Genius",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Stoneworks Canyon Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Stormy D",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Sundog Loop",
+   "parent": "West Bragg Creek Nordic",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Super Deluxe",
+   "parent": "Kootenay",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Surprise Corner to Hoodoos - Alternate",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "T-Dub Alt Entry",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "TOWNSHIP RD 231A",
+   "parent": "Kootenay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Tannerite",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Techno Grind (old)",
+   "parent": "Kootenay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Temptation",
+   "parent": "Kootenay",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Tender Vittles",
+   "parent": "Kootenay",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Terrace",
+   "parent": "Ribbon Creek Skiing",
+   "lengthKm": 0.84,
+   "reason": "same name as RibbonKananaskisVillage"
+  },
+  {
+   "name": "Terrace Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "The Lovenest Connection",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "The Terminator (Black) / T2",
+   "parent": "Kootenay",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Three Rings",
+   "parent": "Kootenay",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Tiger Beef",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Tiny Camper",
+   "parent": "Kootenay",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Toad's Salami",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Toe Warmer",
+   "parent": "Kootenay",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Tonic",
+   "parent": "Kootenay",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Toothless Steeps",
+   "parent": "Kootenay",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Trail Sports",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 1",
+   "parent": "Kootenay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 10",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 11",
+   "parent": "Kootenay",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 12",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 13",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 14",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 15",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 16",
+   "parent": "Kootenay",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 17",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 18",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 2",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 3",
+   "parent": "Kootenay",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 4",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 5",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 6",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 7",
+   "parent": "Kootenay",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 8",
+   "parent": "Kootenay",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Trestle 9",
+   "parent": "Kootenay",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Trial & Error",
+   "parent": "Kootenay",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Trick or Tree option",
+   "parent": "Kootenay",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Turnup",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Turtle Soup",
+   "parent": "Kootenay",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "U-Ball",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Unity Bridge",
+   "parent": "Kootenay",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Up Up",
+   "parent": "Kootenay",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Dole Dosser",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Grassi Lakes Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Kutcorners",
+   "parent": "Kootenay",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Sky Captain",
+   "parent": "Kootenay",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Upper Whiskey",
+   "parent": "Kootenay",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Vye",
+   "parent": "Kootenay",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wardner Street Lookout",
+   "parent": "Kootenay",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Washed Up",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Washout",
+   "parent": "Kootenay",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Watered Down",
+   "parent": "Kootenay",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Watridge Lake Access",
+   "parent": "Mt Shark",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Wentworth Willows Walk",
+   "parent": "Kootenay",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Wilkinson Creek Bridge",
+   "parent": "Kootenay",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Windigo Chute",
+   "parent": "Kootenay",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Wooded Bliss",
+   "parent": "Canmore Nordic",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Woodlot Ramble",
+   "parent": "Central",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Zig Zag Trail",
+   "parent": "Kootenay",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Zues",
+   "parent": "Kootenay",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "12-Mile Coulee Trail System",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "12-Mile Coulee Trail System (North)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "12-Mile Coulee Trail System (Upper)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "12-Mile Coulee Trail System (West Middle)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "12-Mile Coulee Trail System (West)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "13 Steps to Doom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "2%",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "38DD",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "4 Play",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "48 Street W",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "49er",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "4th Horseman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7-27",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "7-Mile Creek FSR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "75-Cents",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "9 Point Cowbell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Frame",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "A Stone's Throw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "AA Option Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "AA Option Line 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abandoned Hwy 97",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Abiotic Factor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Acme",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Afternoon Commute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Afterthought",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Akamina Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Akamina Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alamo Wagon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Albertville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alder Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Allsmoke Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Along the Johnson",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpine Meadows",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alt Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alvin Come Alive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anderson Creek Forest Service Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Angel Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Antler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Area 51",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arm Pumper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Army Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Around the World Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arrowhead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aspen Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Association Peak Approach Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Attitude Adjustment",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Awesome",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Axel Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "B.S.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baby Beluga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baby Blanket",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Door",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Door (Closed December 1 - Jun 15)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Back Door (Closed December 1 - June 15)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Backdoor Man Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Backside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bacon Bits",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badfish",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Badger Bowl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldy Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baldy Trail (Snowshoe)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ball Diamond Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banff Avenue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Banjoo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barbwire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barrier Powerline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barwell First Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barwell Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barwell Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Barwell Second Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bastion-White Lake Cut-Off",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beacon Check",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Claw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Den",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bear Right",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bearback Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Basher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Fever",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beaver Lodge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bedframe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beer Bong",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Below The Gods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Benchlands-Benchlands",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beowulf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berm Donor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Berma Grin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Betanger Main",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Better than Boston",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bear Down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Bear Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Easy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Elbow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Elbow Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Timber",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Big Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bigwood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bilbo's Bog Snowshoe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Billy Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Birch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bjerkness Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Dog",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black Mountain Recreation Corridor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Black and Blue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blaudo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blood Sweat and Beers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bloody Merry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Betty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Chip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Elephant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Sky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blue Steel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluerock Knob Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bluffs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bobcat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bone Yard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boneyard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boot Camp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bottom Feeder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bottoms Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boulder Dash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boundary Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bowbend Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Braggin Rights",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brake Jack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brakeless",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bravo Tango",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Break-a-Leg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brewster Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brokeback Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brothers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruin's Ramble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchanan Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buck Knuckle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buck-50",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buckshot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buff Enuff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buffalo Jump",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bull Creek Hills Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buller Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bunny Slope",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Burn 'Er Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bush Party",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butter (Lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butter (Upper)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Butter Me Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bypass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bypass Tr.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "C'YA",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "C.O.G.",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "CBT Mainline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cadet's March",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cairn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Calaghan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canada Olympic Drive SW",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Candy Cane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canmore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Canyon Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Captain Kangaroo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carbine Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carlsbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Carry and Muley Ridge Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cascade Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cashmere",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catamount Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cataract Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cave and Basin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Camp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cedar Snag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centennial",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Center Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centre Star Gulch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Centre for Ants",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chain Smoker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chainsaw Massacre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chalet Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Champion Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Charlie's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cherry Poppins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chester Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chewbacca Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chewbacca Rocka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chief Isadore Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chipmunk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Choices",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Choker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Christmas Tree Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chute the Duck",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clearcut Connection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Climb Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloud Nine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cloudline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Clubouse Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Chutes (Black)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Chutes (Blue)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Cut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Discovery Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coal Mine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coastline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coffee Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coffee Time",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coffey's Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coffin Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cold Shoulder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Columbia & Western Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Columbia River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Columbia Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Columbia-Kootenay Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Concrete Jungle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conops North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conops South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Conops West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Corral Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cosens Beach Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cougar Corridor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cougar Creek Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cow Pie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cox Hill Tr (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cox Hill Trail (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Caper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Coyote Hills Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crackendale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crawford Creek Regional Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crazy Merry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crazy Train",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cress Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cross Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crowbar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crown Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crown Royal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Crows Nest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dairy Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Daisy Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dawn Trader",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadman's Drop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deadmans Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Death Valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Death's Head Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deer Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Deja View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Delmas Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dem Bones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Demi-Tel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Destiny Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Gap Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Devil's Slide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dewdney Frontside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Diamond-T Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirt Farmer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirty Climb - Descend Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirty Dreams",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dirty Dreams Climb Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Disc Golf Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Disconnect",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dog Patch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dog Patch Direct",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double D Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double D Upper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Double Dirt-spresso",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Douglas Fir Bench (Closed Dec 1 - May 15)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doukhobor Draw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doz Slabs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dragon Slayer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dragon Tail Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dragstrip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drake's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drake's Farm Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duderiffic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dusty Beaver",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dylans Diggs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "E61",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "EKG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ERDS Multi-User Trail #",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagle Hill Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eagle Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East EKG",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "East Shore View Point",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Easy Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eco-Terrorist",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eddie J",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow Falls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow Look Out",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow Pass/Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elbow View Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Electric Monkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elevator",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eli Sim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Pass Hydroline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Spine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Elk Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Emerald Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "End Mountain Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eric's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eric's Trip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ermine Frolic Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erratica",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Etherington Baril Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evelyn Falls Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Evening Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ewok Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ewok Village",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Exshaw Ridge Extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "FYI",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Factual Acts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fairly High",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faith Healer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Family Guy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fat Chance Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fault Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fifty Six Twenty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fir Creek Point Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fir Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fire Lookout Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Firewood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fish Creek Trail East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fish Creek Trail West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fisher Delight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fisher East Staging",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fisher Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fishtail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flight 66 - Lower Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flight 66 - Upper Section",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flipside",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flo's Diner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowdown",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flying Squirrel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Foran Grade Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ford Knoll Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ford Knoll Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fording River Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forget Me Not Lookout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forgetmenot Mt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forgetmenot Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fortress Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fortress Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forum Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fox Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fraser Hill Viewpoint Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freddie's Flip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Freefallin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "French Connection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Friendly Giant",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Frog Jam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fruit Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Full Monte",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fun Forrest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "G8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "G9",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Genesis GT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Georgetown Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Georgetown Interpretive",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Get Out",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glade Runner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glenmore Trail Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goat Creek Tr (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goat Creek Trail (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Digger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gold Rush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldie Heights",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goldmember",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goose Bumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorge Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorge Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gorge Link Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Vista",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grandiflorum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grandwazoo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grass Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grassy Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Great Northern",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Chicken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Door",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Goblin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Green Mnt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Greenways extension",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grey Wolf - Lower",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grizzly",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grouse Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grunty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gunnery Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guy Lafleur Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gypsy Tears",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "H Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hail Merry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Half Baked",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Happy Valley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hartley / Sulphur Snowmobile Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hartling Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Harvie Heights ridge traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hay Meadows Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Head-to-Toe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Headless Horseman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Headwall Lakes Alt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Healy Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Healy Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heavy Pedal",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hedonism",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Height of Land",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hellevator",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hemiptera",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hemlock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hemlock Glide",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hemlock Groove",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hertz so Good",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hey Macleod",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hidden Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Commander",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Rockies",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "High Roller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highballer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highline East Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highline West Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Highline West End",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hillbilly Music",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hippy Killer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Historic Busk Estate Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hitman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "HobGoblin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hollywood Hills",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holmes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homestead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homesteader",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Homonculus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hooch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoodoos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hop A Long",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hopeful",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horizion East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horizion South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horizon North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Horse Meadows Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoser",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hostel Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hot Wheels",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hoth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hotlaps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "House of Sky Decent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Huff & Puff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hummingbird Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hummingbird Plume Lookout Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "I'll Call Rusty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Illuminati",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Oils",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Indian Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Infinity Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Inner Looper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Interpretive Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Iron Creek Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ishouldn'ta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "It's Not Our Fault",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jackleg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jackrabbit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jay Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jean Guy on The Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jiffy Pop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jimi Crack Corn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jimmy Russell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnny Two Ski-Doos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnny's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnson Junior",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Johnson Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juliet Tango",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumping Pound Creek Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumpingpound Creek Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumpingpound Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumpingpound Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumpingpound Ridge Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumpingpound Ridge Tr (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jumpingpound Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Junction Mountain Fire Lookout trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Juniper Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KC Reloaded",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KC Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "KLO Canyon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kananaskis Integrated Forest Management Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kananaskis Peak Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kashmir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaslo River North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaslo River South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaslo River Trailway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaslo and Slocan (Railway)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaslo to Sandon Wagon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kestrel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kettle Valley Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Killer Bees (Closed December 1 - June 15)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "King of Sweden",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kissime Lookout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klahowya",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kloosifier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kloosifier - Johnson Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knight's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Knotty Flow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kobe's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kootenay Columbia",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kootenay Krusher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kootenay River Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kovach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kranky Pants",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Krokers Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kundalini",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kushier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LCSS Access",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lactic Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lake View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeside Shared Pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lakeview",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Hills Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Hills Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Hills Traverse - Ida View (Lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Hills Traverse - Ida View (Middle)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Hills Traverse - Ida View (Upper)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Lake Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larch Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Larry's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laundry Chutes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lazer Fade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leather",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ledges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lefty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Legacy Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Legalize It",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lemon Orchard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lesueur Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lesueur Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Let It Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lettrari Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lidstone Connection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lillehammer Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lindmark trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Link Creek Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lippy Punk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Elbow Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Elbow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Moab",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Mountain Park",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Little Shred Ridinghood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loamzilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Log Hopper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Log Jam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Log Roller",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Logging Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lone Ranger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Distance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Road to Ruin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Long Svoboda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Look Waaay Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lookout Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lookout Trail;Tyrwhitt Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loop Skywalker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Looper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost Boys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost in Time",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lost in the Woods",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Louie Joe Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Low Commander",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Low Voltage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Low Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lowballer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Army Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Bridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Cemetery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Dusty Panther",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Eco-Terrorist",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Elk Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Haulin' Daze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Hitman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Ledges",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Milky Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Schitzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sitkum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sky Captain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Songbird",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Spring Cleaning",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Strawberry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Sulphur Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lower Turn 'Er Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lucky Charms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lumpy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lumpy Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lunar Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lusk Pass Tr (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lusk Pass Tr (abandoned section)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lusk Pass Trail - Lower Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynx",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lynx Trot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mad Cow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magic Dragon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Magic Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Main Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mama Bear",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Many Hands",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mara Connection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mark Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Marl Lake Loop Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Matching Jerseys",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McCool Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McLean Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "McPherson Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mclean Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mclean Interpretive Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meadowview",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meander Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meatgrinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meaty Ogre",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Megasaurus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Memory Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merlin View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merry Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Merry Go Round",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Metford Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Microwave Drop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Middle Earth",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Midgard Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Migor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milk Man",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Milk Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Millennium Walkway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miller Time",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miner's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Minnewanka Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Minty Fresh",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miral Heights",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mirkwood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Misdirection",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missinglink Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missinglink Mtn S Ridge Rt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Missinglink Mtn SW Ridge Rt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mist Creek Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mist Ridge Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mister Slave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mo Betta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mo Buddha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moc - Assassin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moe's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moe's Canyon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mom's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montane Cutoff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Montane Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monte Christo Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Monticola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moon Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moonraker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Creek Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Loop / Tom Snow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Packers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moose Singletrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moosehead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moraine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "More Cowbell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "More More Cowbell",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Morning Sickness",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mosquito Bite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Barwell Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Cartier Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Fosthall Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Lipsett Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Proctor Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Revelstoke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mount Smutwood Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Goats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Shadows",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mountain Walk Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr Skinny",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr. Green Jeans",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr. Moose",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr. T",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mr. Toad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mt Head East Ascent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mt Lipsett Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mt Swansea Uptrack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mud Hole Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muffin Top",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mules Demise",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muscle Hamster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mushroom Fantasy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mushroom Head",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muskeg Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Muskeg Snow Machine trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mustang Hills East Summit Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Myra Bailout",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "N Zone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "NRA (lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Na'a Drive SW",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nakusp & Slocan Rail Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Natural Bridge Direct",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nector Noodle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Needatowie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New Green Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "New connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Newtsac",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ni Vu Ni Connu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nine Mile Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ninja Cow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Brakes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Homers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "No Respect",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nooner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Fork Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Star",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "North Warming Hut Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Northstar Rails to Trails",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nothing to Luge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nurse's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Odonata",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Odyssey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oil Can",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Age / Treachery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Baldy Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Grey Creek Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Mt Lipsett Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Powderface Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Sandon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Shell Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Stock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Old Wagon Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ole Buck Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olson Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Olympic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Opal Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Orchid Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oso Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Osprey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Otis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ottertail Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outer Limits",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outer Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Outlaw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Owls Prowl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "P2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PEPÈ",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "PPT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paddock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pandemic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paper Bag",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Parabola",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paradise Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paranoia Left",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paranoia Right",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Park Boundary Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Park N Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Party Zone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pasque Mountain Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pasque Mtn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Past Prez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pat's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paydirt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Payne's Bluff",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Peak To Park Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pecker Poles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedley Pass Recreation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedley Pass Recreation Trail to Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pedley Pass Recreation Trail to Tarn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Penelope's Cruz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Penstock Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perimeter Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Perrier Lane Active Transportation Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phat Bastard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phat Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Phillipps Pass Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Picklejar Lakes Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pika Cave Rt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pileated Promenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pilgrim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pinch and Roll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Flats",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine Woods Loop Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pine-Arches",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pineapple Express",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pipe Wrench",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pistolero",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Placenta Descenta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Placer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Placer/Alder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plateau Mountain Alternate Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plateau Mountain Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pneuma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Police and Fire Games",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pond Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porcupine Alley",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Porcupine Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Post Hole",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Post Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powderface Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powderface Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powderkeg-York Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power Outage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Power Wagon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerline Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Powerslave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Bluff Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Mountain PCMT Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prairie Mountain West Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pre Grunty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Priddis Creek Trail East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Priddis Creek Trail West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Priddis XC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Procter Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Proctologist",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prudential",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ptarmigan Trot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ptolemy Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Puma Grande",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pumphouse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Punce Cap",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Punisher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Purple Monkey Dishwasher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pussy Toe Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quadzilla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quaite Creek Trail (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quarry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Queen V",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quinton's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quirk Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quirk Mountain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quirk North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quirk Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "R-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Race of Hearts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Race of Spades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Racehorse Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Racoon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Railgrade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainer's Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ranger Summit",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Raven's Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravens Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ravine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ready Forest Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reclaimer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reconnect",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Riding Hood",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Shed Redemption",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Red Sonja",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redearth Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redtop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Redtop (lower)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reflection Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reino's Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Remembrance Day",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reservoir Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Return of the Jedi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rhy's Peaces",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rhythym and Blues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ribbon Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Richard Liqueur",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ride On",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riders of Rohan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridge Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeback - R1",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeback - R2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeback - R3",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgeback - R4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridgewalk route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rise N Fry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "River Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riverview",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Road to Gondor",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roberts Street",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rocking Horse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roger's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rolaids",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roller Bearing",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rolling Stones",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rolling Thunder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Romulus Campsite",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rooster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roots O'Hazard",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosco",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosebery Railway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotary Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotary Trail West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotary Way Path",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotary/Mattamy Greenway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rubberhead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumhead",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rumhead uptrail (east)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundle Forebay Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundle Riverside Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rundle Riverside Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rusty Chainsaw",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruthie's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "S'Marten Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SHAFT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SLF",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SMD",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SP-2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SRL",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "SRL to WLPP connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Safari",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salad Fingers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salmon River Parallel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Lake",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Salt Lake 3km Cut-off",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sansom",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sarcee Trail SW regional pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sassy Toe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sawmill Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scenic Acres Link regional pathway",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schacher",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "School of Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scrub Brush",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sea Doo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Stash",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Secret Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Selkirk Slacker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentinel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentinel Cut-Off",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentinel Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Serenity Now",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seven Bridges Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seven Sisters Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seven Summits Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seventy Buck Loop Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Seventy Buck Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sex on the Beach",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sham Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shannon Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shattered",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Basin Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep River",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sheep Trail West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sherwood Forest",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shhhhh!",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shinrin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shitacker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Short Butte Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Short Svoboda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Show and Shine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Shuswap North Okanagan Rail Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sibbald Forest Exhibit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidehill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sideshow Bob",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidetrax",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sidewinder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silver Shack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silvertip",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Silvester Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sin Caballos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sisyphus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ski Trail Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skid Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skirt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skogan Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skogan Pass",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Skogan Pass Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sleepy Hollow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Slunt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smallwood DH",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smallwood Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smiling Buddha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snagmore",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snakes and Ladders",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowbird",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowmanship",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowy Owl",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snowy Owl Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Snuffleupagus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soap Ridge Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Soft Yoghurt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sol Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Something Flumey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sooper Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sooper Trooper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sourdough",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Caribou Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "South Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Space Cadet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Space Junk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spanish Moss",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spare Change",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Special K",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Special Spades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spirit Trail Double Track",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Split Rock",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spoon Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spray Quarry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spray River East",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sproule Creek / Millsite Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce Lane",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spruce Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squaw's Tit Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squeeler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squirrel Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Squirrel Sh!t",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stallion Run Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stallions",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Star Wars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stardust",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steamboat Pedal Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stickler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stimulus Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stimulus South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinking Badger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinky",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stinky D",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stoke Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stone Free",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stove Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Straight Face",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Straight Face Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strange Brew",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Strawberry Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Studless",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stumpy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stunty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stupid Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Suck It Up Princess",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Daddy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Momma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugar Pony",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarloaf Mtn Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sugarloaf Shortcut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sulphur Springs Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summer Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Summit Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunburst Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sundowner",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunningdale",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnyside Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Super Happy Fun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Surprise Corner to Hoodoos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Svoboda Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swamp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swany's - Quirk Bypass Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swany's 1990",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swany's 2000",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swany's Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swany's Shortcut Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swany's West",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet Duanage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet Sally",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet Tears",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet and Salty",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sweet and Salty Part 2",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swine Flu",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swine Flu Access / Mount Proctor Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swine Flu Climb",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Swine Flu Climb / Mount Proctor Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T-Dub",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "T-Dub Gully Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "TNT",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Take It Easy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tam O Tiger",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamarack",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tamarack Tunpike",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tantrum FSR",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tantrum North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tantrum South",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tattle Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Taylor Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Techno Grind",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Techno Grind Plus",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teddy Bear's Picnic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telegraph Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telemarkers Choice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Telephone Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ten Years Gone",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tent Mountain Pass Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terrace",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Terrace Link",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thai Boy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "That",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "That 70's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The 5 Minuter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Albertan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Awakener",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Bodhi Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Bus Tour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Downlow",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Drive-In Access Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Flume",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Flying Nun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Gimp",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Kids are Back",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Mighty Quinn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Monster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Odyssey Continues",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Prestige",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Toe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Turn",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Vein",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Wagon Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thompson Pack Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Point Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Three Sisters Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Thunder Turkey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tiara Peak Descent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tibits Quarry Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tight Rope",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tin Tin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toad School",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toadstool",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toby Creek Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toe Jam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tom Snow Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tom Snow Trail (TCT)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tom's Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tomorrow We Ride",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tonight Tequila",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toothless",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toothless Grin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Top Gun",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Top down",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Topp Notch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tora Bora (Round the Mountain)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tower Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Town View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Town View Trek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Creek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail Hill Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail to Lille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trampled Under Foot",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trans Canada Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Transverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trapline",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trappers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treebeard's Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triangle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trick or Tree",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trickle Charge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troll Falls",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Troll Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tron Sauce",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tropic Thunder",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Truck Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turn 'Er Up",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turn 'Er Up (Almost Dunn)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turn 'Er Up More",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turnstyles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twin Towers Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Sister",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twisted Sister Connector",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ty's Ripper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "U Shoulda",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Una Canuma",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Undercut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unguided Fossicking",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unit Crewzer",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Up the Drain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Up to Whistling Post",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper BS",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Bottoms",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Cemetery",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Dusty Panther",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Goldmember",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Goosebumps",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Green Door",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Haulin' Daze",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Hitman",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Kananaskis Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Kranky Pants",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Milky Way",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Powerslave",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Redtop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Rolaids",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Roller Coster",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Schitzo",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Sitkum",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Skirt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Songbird",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Spring Cleaning",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Upper Switchback",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uptrack (singletrack)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valhalla",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vallelujah",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Run",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Valley Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veggie Delight",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Very High",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viagra Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Video Surveillance",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "View",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voodo Trees",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldorfian",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wall Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wapiti Ridge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wapta Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Washtub",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wasootch Creek Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Water Line",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterfall Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waterline Riondel Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Watridge Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Crystal Line Snowshoe Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Kokanee Creek Recreation Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "West Peak Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "WestHills",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wet Dream",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "What's Up?",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey Creek Hill",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whiskey on the Rocks",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whistling Post",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Lake Traverse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Pine Walk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "White Ridge Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whitetail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Whoopee North",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Widow Maker",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wigwam Rim",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wildhorse trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "William Fraser",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow / Indian Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Willow Creek Hills 2 Route",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windermere Lake Provinical Lake Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windy Bluff Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windy Point Tr",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wings for Merry",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolverine",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodlot Ramble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Woodlot Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "X-Cut",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Y'Eddy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yellow Brick Road",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yer Cheatin' Heart",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yew R Here",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yiiikes!",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Yodel Loop",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "York with a Fork",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ziggy's",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ziggy's (Closed December 1 - June 15)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "top up",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
