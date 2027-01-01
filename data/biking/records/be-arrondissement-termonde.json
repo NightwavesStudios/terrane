@@ -1,0 +1,2070 @@
+{
+ "regionId": "be-arrondissement-termonde",
+ "region": "Termonde",
+ "country": "Belgium",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.95126,
+  3.82049,
+  51.14643,
+  4.24099
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 142 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "be-arrondissement-termonde-termonde",
+   "slug": "be-arrondissement-termonde-termonde",
+   "name": "Termonde",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "be-arrondissement-termonde-olentgrachtweg",
+   "slug": "olentgrachtweg",
+   "name": "Olentgrachtweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Termonde",
+   "parentAreaId": "be-arrondissement-termonde-termonde",
+   "routes": [
+    "Puyenbroeck - Blauw",
+    "Puyenbroeck - Rood"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "concrete",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Termonde, difficulty not published, 1.9 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "be-arrondissement-termonde-voetweg-57",
+   "slug": "voetweg-57",
+   "name": "Voetweg 57",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Termonde",
+   "parentAreaId": "be-arrondissement-termonde-termonde",
+   "routes": [
+    "Feestroute Merchtem"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Termonde, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "be-arrondissement-termonde-zandstraat",
+   "slug": "zandstraat",
+   "name": "Zandstraat",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Termonde",
+   "parentAreaId": "be-arrondissement-termonde-termonde",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Termonde, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "'s Heereveldbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "'s Heereveldwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "'t Streek",
+   "parent": "Termonde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "2de Hulstgoedbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Achter De Boskapel",
+   "parent": "Termonde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Achterste Banhagenlos",
+   "parent": "Termonde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Ammeyewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Asselstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Aswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Baasrodeveerstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Baerdonckstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Baudelodreef",
+   "parent": "Termonde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Bautinkwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Bayaertwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Beekveldrede",
+   "parent": "Termonde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Beerweg",
+   "parent": "Termonde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Begijnestraat",
+   "parent": "Termonde",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Begijnrede",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Berglemstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Bergstraatje (T182)",
+   "parent": "Termonde",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Berkenstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Blakkewei",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Blancquaertsveld",
+   "parent": "Termonde",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Bookmolenwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Bosdam",
+   "parent": "Termonde",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Bosveldbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Boswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Braambosrede",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Braekenhaaggat",
+   "parent": "Termonde",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Branstsedreef",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Brulken",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Brusselsesteenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bruyninckwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Buekenboschweg",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Buurtweg 100",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Collegelaan",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "D'heer Vermeirenswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Dam",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Damwegelken",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Dommeldreef",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Donkstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Donkweg",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Dorenhofweg",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Dries",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Drieswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Drijhoekweg",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Eerste Vosakkerstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Erpseweg",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Galgenbergstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Galgenwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Galgewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Ganzenwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Geestbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Graskouterwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Gratiestraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Groeningweg",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Groot Ruiveld",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Grote Steenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hagelwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hagewijkpark",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Hauwboslos",
+   "parent": "Termonde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hazenpad",
+   "parent": "Termonde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hazenwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Heesterstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Heibaanweg",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Helststraat",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Hertstukweg",
+   "parent": "Termonde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Heuvelstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Heydewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Hof ter meirstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hof-ter-Burstbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hofkwartierweg",
+   "parent": "Termonde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Hofveldbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Hofveldstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Honegemmeersweg",
+   "parent": "Termonde",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Hoogakkerwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Hoogeroostraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Hoogeroowegelken",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Hooistraat",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Houtekruislos",
+   "parent": "Termonde",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Hulstbosbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Hulstboswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Impedorp",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Impseweg",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Isegremwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Jan Bootsenswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Jan Praetstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Jan Stallaertstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Juffrouw Van Heckewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Kaalstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Kamershoekwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Kapellerede",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kasteelveldbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kasteelwegelken",
+   "parent": "Termonde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Keibergkerkweg",
+   "parent": "Termonde",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Kelelos",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kerkenwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Kerkhofveldlos",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Kerkwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Kerregaverstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Ketelveldbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Klein Brabantwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Kleine Lokerwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Klokbeekweg",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kloosterstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kluisstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Koeweglos",
+   "parent": "Termonde",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Koning Albertdijk",
+   "parent": "Termonde",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Koningsebrug",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Kortenhoekstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kouterwegelken",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Kraanbroekweg",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Kramwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Krommeersweg",
+   "parent": "Termonde",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Kruisbocht",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Kruiswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Landegemweg",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lange Wegel",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Lange Wegel (T193)",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Lange Weversstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Langenbergweg",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Langenkantwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Langestraat",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Leedse Marktweg",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Legenweg (T39)",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Lijsterstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Macharisdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Madeliefjeslaan",
+   "parent": "Termonde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Meentochtdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Meersenpad",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Meerskantwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Meersstokweg",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Meerstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Meersveldweg",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Meester Van Assche-weg",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Meysveld",
+   "parent": "Termonde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Meysveldbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Meysveldwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Michelaersrede",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Middenste Banhagenlos",
+   "parent": "Termonde",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Molenbroekweg",
+   "parent": "Termonde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Molenkouterbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Molenveld",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Molenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Mottekensstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Muldersweg",
+   "parent": "Termonde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Museumstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Neerhofstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Nerenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Nettebroekdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Nieuwe wandeldijk",
+   "parent": "Termonde",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Nieuwstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Oude Gentweg",
+   "parent": "Termonde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Oude Marktweg",
+   "parent": "Termonde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Oudebaan",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Overimpse Kapellewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Paalweg",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Paalwegbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Pachtgoedweg",
+   "parent": "Termonde",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Pad nr. 51",
+   "parent": "Termonde",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Pauwmeersdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Penningdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Piet Pienter en Bert Bibberlaan",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ploegstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Polkawegel",
+   "parent": "Termonde",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Puitenputwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Putvoetwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Rebbewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Reymeirbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Rochterweg",
+   "parent": "Termonde",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rode-Kruisstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Rodeweg",
+   "parent": "Termonde",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Roelenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Roosenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Roostlos",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Rossevaalbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sailleweg",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sasbrug",
+   "parent": "Termonde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Schoolweg",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Schoorveldweg",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Siesmeersdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Slokstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Slotdreef",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Sluis",
+   "parent": "Termonde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Smesweg",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sneppenbekbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sparrendreef",
+   "parent": "Termonde",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Stampkotwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Steenbeekwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Steenstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Stokersbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Tienderede",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Trekstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Tsampenswegel (T199)",
+   "parent": "Termonde",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Tunisstraatje",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Tuniswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Turkewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Twaalfdagwandbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Tweehaag",
+   "parent": "Termonde",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Uilenberg",
+   "parent": "Termonde",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Varenbos",
+   "parent": "Termonde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Veerkauterbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Veerstraat",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Verlorenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Vijversweg",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Voetweg nr. 61",
+   "parent": "Termonde",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Volkershouw",
+   "parent": "Termonde",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Vuystermanswegel",
+   "parent": "Termonde",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Wachtputbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Wallekensweg",
+   "parent": "Termonde",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Wassenhovensweg",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Watermolenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Wiesbeekweg",
+   "parent": "Termonde",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Wiezedorpwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Wiezewegel",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wildekaaiweg",
+   "parent": "Termonde",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Willekooi",
+   "parent": "Termonde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Wolversveldwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Zavelbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Zouavenpad",
+   "parent": "Termonde",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Zwanennestweg",
+   "parent": "Termonde",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zwartegrachtbaan",
+   "parent": "Termonde",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Zwingelwegel",
+   "parent": "Termonde",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "de Guil",
+   "parent": "Termonde",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "de Lange Keeren",
+   "parent": "Termonde",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "den Bocht",
+   "parent": "Termonde",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "den Donkerenweg",
+   "parent": "Termonde",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "wegje naar vogelkijkhut",
+   "parent": "Termonde",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "'s-Graven Eke",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "'t Hofterhertwinkelstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bareldonkstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beekstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Beukendreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Biezengrachtwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Binnenbunt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boerenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bommel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Boschmansstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bosdamvijverdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bosstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bovenstraat (T96)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bredenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buntwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Capaenbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Catharinastraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "D'Hyerede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Daalbosbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Damweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "De Kastelen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Denderstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dijk Molsbroek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doorentbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doorgagngpad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Doornijkstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Drogeweirede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duivendreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Duytschenboslos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eerdegemkouterbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Everslaarbospad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gadijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gaendijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ganzendreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gemeentestraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gemenewegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gereedstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Groeneweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Groot Legaat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grootkruyswegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grote Kouterstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hamse Streek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heistraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heiveldlos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heydenwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hofveldstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holledreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hollewegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houtekruisweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houtmeersweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houtmuitstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Houtmuytstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hultgrachtdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kaaiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapelbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kasteeldreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kasteelstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kasterstraat (T12)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kattenbergwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Katteneekwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keerkensweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Keizersbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klein Gentwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kleine Aswegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klippelbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kloosterbosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Koedreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kouterwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kraaienhoek",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Krekelbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laerestraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "LangEverendreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lange Kantwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Langenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leedamdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leireken",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luipegemsedijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Luykenstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maandaghoekstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Maesputwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mardikbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meerveldbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mefseveldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Molenstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Molenveldstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Molenwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nonnenbos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Dreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Durmedijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Heerbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Heirbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Heirweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Hoppeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oude Tramroute",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oudedreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oudendam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oudenhofbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paardenkerkhofstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paardenputbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Paardeweidewegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pallulestraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Patmoeswegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plesbosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Polderlos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pontrave Dijk",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rampshouderede",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reepstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ridderstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rootweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rossevaalwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruggenenwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruilarewegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ruynenbergwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheldedijk (linkeroever)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sint-Annaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sluisdreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Smeierstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Speckaertweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spoorwegbedding",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steekweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steengelaagwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steenkouterbaan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Toleindestraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vaarschootstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Veldstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Viergemeetstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vispoelstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vlasbloemwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vleermuizendreef",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Voetweg 79",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vogelaerstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vosselweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vossendam",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vrouwbroekdijkwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waaitjesstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wafelijzerstraatje",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Walweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wijde Wereld",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Winningstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zevenkrommingenstraat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zijpwegel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zuydeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

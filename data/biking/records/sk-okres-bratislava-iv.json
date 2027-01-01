@@ -1,0 +1,47 @@
+{
+ "regionId": "sk-okres-bratislava-iv",
+ "region": "Bratislava IV",
+ "country": "Slovakia",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.13971,
+  16.94604,
+  48.26506,
+  17.1373
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Driver 8",
+   "parent": "Bratislava IV",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Kameňák",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Krivé Jarky Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kĺzavá",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rohatka",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

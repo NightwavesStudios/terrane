@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 9879,
-  "done": 9490,
+  "done": 9520,
   "failed": 0,
-  "queued": 389,
-  "trails": 146022,
+  "queued": 359,
+  "trails": 146041,
   "official": 10164,
-  "mapOnly": 135858,
-  "withheld": 434847,
-  "areas": 3735,
-  "empty": 6484
+  "mapOnly": 135877,
+  "withheld": 437428,
+  "areas": 3745,
+  "empty": 6504
  },
  "queued": [
-  {
-   "id": "be-arrondissement-ostende",
-   "region": "Ostende",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-philippeville",
-   "region": "Philippeville",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-roulers",
-   "region": "Roulers",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-saint-nicolas",
-   "region": "Saint-Nicolas",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-soignies",
-   "region": "Soignies",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-termonde",
-   "region": "Termonde",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-thuin",
-   "region": "Thuin",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-tielt",
-   "region": "Tielt",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-tongres",
-   "region": "Tongres",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-tournai",
-   "region": "Tournai",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-turnhout",
-   "region": "Turnhout",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-verviers",
-   "region": "Verviers",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-virton",
-   "region": "Virton",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-waremme",
-   "region": "Waremme",
-   "country": "Belgium"
-  },
-  {
-   "id": "be-arrondissement-ypres",
-   "region": "Ypres",
-   "country": "Belgium"
-  },
-  {
-   "id": "sk-okres-bratislava-i",
-   "region": "Bratislava I",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-bratislava-ii",
-   "region": "Bratislava II",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-bratislava-iii",
-   "region": "Bratislava III",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-bratislava-iv",
-   "region": "Bratislava IV",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-bratislava-v",
-   "region": "Bratislava V",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-malacky",
-   "region": "Malacky",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-pezinok",
-   "region": "Pezinok",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-senec",
-   "region": "Senec",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-dunajska-streda",
-   "region": "Dunajská Streda",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-galanta",
-   "region": "Galanta",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-hlohovec",
-   "region": "Hlohovec",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-piestany",
-   "region": "Piešťany",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-senica",
-   "region": "Senica",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-skalica",
-   "region": "Skalica",
-   "country": "Slovakia"
-  },
-  {
-   "id": "sk-okres-trnava",
-   "region": "Trnava",
-   "country": "Slovakia"
-  },
   {
    "id": "sk-okres-banovce-nad-bebravou",
    "region": "Bánovce nad Bebravou",
@@ -12268,6 +12118,366 @@
    "withheld": 72,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (Zürich (28 trails, map-only); Flemish Brabant (22 trails, map-only); Antwerp (22 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Hainaut (20 trails, map-only); East Flanders (24 trails, map-only); West Flanders (15 trails, map-only); Namur (3 trails, map-only); Brussels (8 trails, map-only); Limburg (Belgium) (11 trails, map-only); Liege (10 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-ostende",
+   "region": "Ostende",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    51.0549,
+    2.7484,
+    51.31308,
+    3.11524
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 55,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-philippeville",
+   "region": "Philippeville",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.93727,
+    4.28595,
+    50.32898,
+    4.79952
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 44,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-roulers",
+   "region": "Roulers",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.83705,
+    2.95898,
+    51.06875,
+    3.29744
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 95,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-saint-nicolas",
+   "region": "Saint-Nicolas",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    51.07133,
+    3.89664,
+    51.35296,
+    4.33017
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 201,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-soignies",
+   "region": "Soignies",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.43332,
+    3.74473,
+    50.75171,
+    4.25373
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 164,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-termonde",
+   "region": "Termonde",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.95126,
+    3.82049,
+    51.14643,
+    4.24099
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 370,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-thuin",
+   "region": "Thuin",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.94181,
+    4.02726,
+    50.47464,
+    4.47672
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 114,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-tielt",
+   "region": "Tielt",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.88019,
+    3.15767,
+    51.10447,
+    3.46151
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 55,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-tongres",
+   "region": "Tongres",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.71008,
+    5.23436,
+    51.01241,
+    5.91112
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 262,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-tournai",
+   "region": "Tournai",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.48673,
+    3.24011,
+    50.77127,
+    3.71378
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 131,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-turnhout",
+   "region": "Turnhout",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    51.01042,
+    4.66656,
+    51.50512,
+    5.26224
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 528,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-verviers",
+   "region": "Verviers",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.12967,
+    5.67017,
+    50.76243,
+    6.40794
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 303,
+   "areas": 1,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-virton",
+   "region": "Virton",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    49.49697,
+    5.14711,
+    49.79051,
+    5.74301
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 15,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-waremme",
+   "region": "Waremme",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.56071,
+    4.97954,
+    50.75097,
+    5.44049
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 92,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "be-arrondissement-ypres",
+   "region": "Ypres",
+   "country": "Belgium",
+   "extract": "europe/belgium/belgium",
+   "bbox": [
+    50.70828,
+    2.59869,
+    50.95741,
+    3.10683
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 109,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -131060,6 +131270,366 @@
    "areas": 0,
    "note": "no reusable official route-line feed under an open licence was found: cykloportal.sk offers GPX per marked cycle route, but the portal is run by the Slovak Cycling Club and states the data are its property, intended for non-commercial use only, with any further use and distribution requiring its written consent, so the GPX has no open reuse licence; slovakia.travel links to those cykloportal.sk GPX files and publishes route text; regional portals such as cyklo.trnava-vuc.sk publish route statistics in text; oma.sk is community-mapped; HDX layers are OSM roads only. No map-data trails were found.",
    "sourceType": "cykloportal.sk offers GPX per route under a restrictive notice (Slovak Cycling Club property, written consent required for reuse); slovakia.travel links to that portal and publishes text; regional portals are text; oma.sk is community data; HDX layers are OSM roads"
+  },
+  {
+   "id": "sk-okres-bratislava-i",
+   "region": "Bratislava I",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.13586,
+    17.07214,
+    48.1745,
+    17.13245
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-bratislava-ii",
+   "region": "Bratislava II",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.05379,
+    17.11736,
+    48.19175,
+    17.28453
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-bratislava-iii",
+   "region": "Bratislava III",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.15593,
+    17.06396,
+    48.24455,
+    17.2316
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-bratislava-iv",
+   "region": "Bratislava IV",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.13971,
+    16.94604,
+    48.26506,
+    17.1373
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-bratislava-v",
+   "region": "Bratislava V",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.00666,
+    17.05736,
+    48.14241,
+    17.24177
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 4,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-dunajska-streda",
+   "region": "Dunajská Streda",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    47.75899,
+    17.24743,
+    48.17412,
+    17.88892
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-galanta",
+   "region": "Galanta",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    47.96024,
+    17.46664,
+    48.35515,
+    17.88447
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 0,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-hlohovec",
+   "region": "Hlohovec",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.3222,
+    17.67943,
+    48.522,
+    17.96471
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-malacky",
+   "region": "Malacky",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.23562,
+    16.83319,
+    48.65403,
+    17.37675
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-pezinok",
+   "region": "Pezinok",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.20387,
+    17.13422,
+    48.45631,
+    17.47752
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-piestany",
+   "region": "Piešťany",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.47209,
+    17.55697,
+    48.6825,
+    17.98548
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 6,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-senec",
+   "region": "Senec",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.01201,
+    17.18737,
+    48.31054,
+    17.5292
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 3,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-senica",
+   "region": "Senica",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.50659,
+    16.93359,
+    48.78785,
+    17.53312
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-skalica",
+   "region": "Skalica",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.67095,
+    16.97847,
+    48.87815,
+    17.3994
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 2,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "sk-okres-trnava",
+   "region": "Trnava",
+   "country": "Slovakia",
+   "extract": "europe/slovakia/slovakia",
+   "bbox": [
+    48.23976,
+    17.30218,
+    48.64486,
+    17.758
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 1,
+   "areas": 0,
+   "note": "no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Belgium; data.gov.be and regional geoportals publish base maps and road data rather than named MTB route lines; no national, regional or district-level open-licensed bulk feed of named mountain-bike route lines was found in Slovakia; GKÚ ZBGIS and data.gov.sk publish base mapping rather than named MTB route lines; private trail sites with GPX are not official; the parent admin1 records (West Flanders (15 trails, map-only); Namur (3 trails, map-only); East Flanders (24 trails, map-only); Hainaut (20 trails, map-only); Flemish Brabant (22 trails, map-only); Limburg (Belgium) (11 trails, map-only); Antwerp (22 trails, map-only); Liege (10 trails, map-only); Luxembourg (Belgium) (3 trails, map-only); Bratislava (? trails, map-only); Trnava (? trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
    "id": "sk-presov",
