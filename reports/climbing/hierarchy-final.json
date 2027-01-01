@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57597,
-    "mapPointsBefore": 12470,
-    "mapPointsAfter": 12450,
-    "drawnBefore": 12470,
-    "drawnAfter": 12450,
-    "sectionsBefore": 44486,
-    "sectionsAfter": 44506,
-    "regions": 641,
-    "familiesChanged": 2,
-    "movedToSection": 20,
+    "publishedRows": 57637,
+    "mapPointsBefore": 12488,
+    "mapPointsAfter": 12459,
+    "drawnBefore": 12488,
+    "drawnAfter": 12459,
+    "sectionsBefore": 44506,
+    "sectionsAfter": 44535,
+    "regions": 643,
+    "familiesChanged": 6,
+    "movedToSection": 29,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 0,
-    "distinctCoordinateSections": 20
+    "exactCoordinateSiblings": 1,
+    "distinctCoordinateSections": 28
   },
   "suppressedRegionalDefaults": [
     {
@@ -59,155 +59,246 @@
     {
       "key": "110941305",
       "name": "Cañon El Tajo",
-      "beforeMapPoints": 19,
+      "beforeMapPoints": 16,
       "afterMapPoints": 1,
-      "changedRows": 18
+      "changedRows": 15
     },
     {
-      "key": "126509520",
-      "name": "Otter Lake",
+      "key": "123627482",
+      "name": "Cañon de Doña Petra",
+      "beforeMapPoints": 6,
+      "afterMapPoints": 1,
+      "changedRows": 5
+    },
+    {
+      "key": "120867679",
+      "name": "La Mision Hills",
+      "beforeMapPoints": 6,
+      "afterMapPoints": 1,
+      "changedRows": 5
+    },
+    {
+      "key": "125554191",
+      "name": "Coco's Corner Sur",
       "beforeMapPoints": 3,
       "afterMapPoints": 1,
       "changedRows": 2
+    },
+    {
+      "key": "200340902",
+      "name": "Cataviña",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
+    },
+    {
+      "key": "121554230",
+      "name": "Guadalupe Canyon",
+      "beforeMapPoints": 2,
+      "afterMapPoints": 1,
+      "changedRows": 1
     }
   ],
   "moved": [
     {
-      "name": "Balloon Dome",
-      "key": "124266829",
+      "name": "Cañón Negro",
+      "key": "121793767",
+      "cragKey": "120867679",
+      "cragName": "La Mision Hills",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Cantera Boulders",
+      "key": "120883703",
+      "cragKey": "120867679",
+      "cragName": "La Mision Hills",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Cerro Milla south slab",
+      "key": "125954208",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Beaver crag",
-      "key": "126509545",
-      "cragKey": "126509520",
-      "cragName": "Otter Lake",
+      "name": "Cerro Rasco",
+      "key": "121554256",
+      "cragKey": "121554230",
+      "cragName": "Guadalupe Canyon",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Bell Dome",
-      "key": "124266536",
+      "name": "Chaotic",
+      "key": "127002502",
+      "cragKey": "123627482",
+      "cragName": "Cañon de Doña Petra",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Chube Boulder",
+      "key": "120883725",
+      "cragKey": "120867679",
+      "cragName": "La Mision Hills",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Clastle Black",
+      "key": "203833154",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Chief Eagle Head",
-      "key": "124266701",
+      "name": "Conejo",
+      "key": "123636746",
+      "cragKey": "123627482",
+      "cragName": "Cañon de Doña Petra",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Crystal Unconsciousness Area",
+      "key": "124349687",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Desperado Wall",
-      "key": "124266619",
+      "name": "El Dedal (The Thimble)",
+      "key": "125554236",
+      "cragKey": "125554191",
+      "cragName": "Coco's Corner Sur",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "El Malillón",
+      "key": "203627261",
+      "cragKey": "123627482",
+      "cragName": "Cañon de Doña Petra",
+      "exactCoordinateSibling": true
+    },
+    {
+      "name": "Elevator",
+      "key": "127003777",
+      "cragKey": "123627482",
+      "cragName": "Cañon de Doña Petra",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Gerudo Valley",
+      "key": "203839674",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "East Wall",
-      "key": "124883389",
+      "name": "Humpty Dumpty Boulder",
+      "key": "120867758",
+      "cragKey": "120867679",
+      "cragName": "La Mision Hills",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Balena (The Whale)",
+      "key": "125554202",
+      "cragKey": "125554191",
+      "cragName": "Coco's Corner Sur",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Mision Hills",
+      "key": "120867730",
+      "cragKey": "120867679",
+      "cragName": "La Mision Hills",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Mini Dome",
+      "key": "202714812",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Freeway (Wall Street) upper part",
-      "key": "124893715",
+      "name": "No Gringos Wall",
+      "key": "124349725",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Gran Trono Blanco",
-      "key": "124266646",
+      "name": "Northwest wall",
+      "key": "124349693",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "North side",
-      "key": "125953312",
+      "name": "Orion's Belt",
+      "key": "200357326",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "North Wall",
-      "key": "124883395",
+      "name": "Primal Scream Area",
+      "key": "124349771",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "North Wall",
-      "key": "202398239",
+      "name": "Sacred Meadow",
+      "key": "203841148",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Northwest Wall",
-      "key": "125749475",
+      "name": "Southeast wall",
+      "key": "124349700",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Otter Crag",
-      "key": "126516842",
-      "cragKey": "126509520",
-      "cragName": "Otter Lake",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Punk Rock",
-      "key": "124266637",
+      "name": "Star Wars",
+      "key": "124349671",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "South Wall",
-      "key": "124266542",
+      "name": "Sticky Hulk",
+      "key": "127002488",
+      "cragKey": "123627482",
+      "cragName": "Cañon de Doña Petra",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Tajo Boulders",
+      "key": "203839661",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "South Wall",
-      "key": "124883386",
+      "name": "The Shrine",
+      "key": "200340998",
+      "cragKey": "200340902",
+      "cragName": "Cataviña",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Water Wall",
+      "key": "202714825",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Wall Street South face",
-      "key": "202737577",
-      "cragKey": "110941305",
-      "cragName": "Cañon El Tajo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Wall Street West Face",
-      "key": "124893706",
-      "cragKey": "110941305",
-      "cragName": "Cañon El Tajo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Wall-Street",
-      "key": "124266814",
-      "cragKey": "110941305",
-      "cragName": "Cañon El Tajo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "West Wall",
-      "key": "124894379",
+      "name": "White Dome",
+      "key": "202714793",
       "cragKey": "110941305",
       "cragName": "Cañon El Tajo",
       "exactCoordinateSibling": false
