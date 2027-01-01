@@ -1,0 +1,49 @@
+{
+ "regionId": "hu-jaras-bicskei-jaras",
+ "region": "Bicskei járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.30595,
+  18.31141,
+  47.57707,
+  18.7907
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Mihályvár utca",
+   "parent": "Bicskei járás",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Rossztemplom",
+   "parent": "Bicskei járás",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Brunszvik sétány",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hosszúréti dűlő",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Malom-út",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

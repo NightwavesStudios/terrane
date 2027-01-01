@@ -1,0 +1,61 @@
+{
+ "regionId": "hu-jaras-miskolci-jaras",
+ "region": "Miskolci járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.88151,
+  20.48177,
+  48.23817,
+  21.09834
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Fenyvesalja utca",
+   "parent": "Miskolci járás",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Kökény utca",
+   "parent": "Miskolci járás",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Török út",
+   "parent": "Miskolci járás",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "összekötő",
+   "parent": "Miskolci járás",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Kis-Répáskúti-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pénz-pataki-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vadász-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

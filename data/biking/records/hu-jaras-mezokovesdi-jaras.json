@@ -1,0 +1,51 @@
+{
+ "regionId": "hu-jaras-mezokovesdi-jaras",
+ "region": "Mezőkövesdi járás",
+ "country": "Hungary",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.65448,
+  20.44806,
+  48.06177,
+  20.86808
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Fenyvesalja utca",
+   "parent": "Mezőkövesdi járás",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Kökény utca",
+   "parent": "Mezőkövesdi járás",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Török út",
+   "parent": "Mezőkövesdi járás",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Kis-Répáskúti-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vadász-völgy",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
