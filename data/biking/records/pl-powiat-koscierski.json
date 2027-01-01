@@ -1,0 +1,126 @@
+{
+ "regionId": "pl-powiat-koscierski",
+ "region": "powiat kościerski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.83492,
+  17.6463,
+  54.20387,
+  18.36126
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-koscierski-powiat-koscierski",
+   "slug": "pl-powiat-koscierski-powiat-koscierski",
+   "name": "powiat kościerski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-koscierski-cicha",
+   "slug": "cicha",
+   "name": "Cicha",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat kościerski",
+   "parentAreaId": "pl-powiat-koscierski-powiat-koscierski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 2.21,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat kościerski, difficulty not published, 2.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "pl-powiat-koscierski-polna",
+   "slug": "polna",
+   "name": "Polna",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat kościerski",
+   "parentAreaId": "pl-powiat-koscierski-powiat-koscierski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 0.79,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat kościerski, MTB scale 1, 0.8 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Kociewska",
+   "parent": "powiat kościerski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Leśna",
+   "parent": "powiat kościerski",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Tadeusza Kościuszki",
+   "parent": "powiat kościerski",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Sambora",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

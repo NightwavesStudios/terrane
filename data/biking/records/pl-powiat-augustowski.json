@@ -1,0 +1,57 @@
+{
+ "regionId": "pl-powiat-augustowski",
+ "region": "powiat augustowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.57006,
+  22.6968,
+  54.02477,
+  23.58868
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Polna",
+   "parent": "powiat augustowski",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Suche Doły",
+   "parent": "powiat augustowski",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Bulwar Narodów Unii Europejskiej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bulwar Związku Nauczycielstwa Polskiego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Danowszczańska Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Krzyżykowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "ścieżka Księcia Druckiego Lubeckiego",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

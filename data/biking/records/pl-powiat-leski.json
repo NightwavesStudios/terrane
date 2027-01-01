@@ -1,0 +1,45 @@
+{
+ "regionId": "pl-powiat-leski",
+ "region": "powiat leski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.08579,
+  22.18713,
+  49.55358,
+  22.55306
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Droga miłości",
+   "parent": "powiat leski",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Zamkowa",
+   "parent": "powiat leski",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Singletrack pod Honem",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zielona",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

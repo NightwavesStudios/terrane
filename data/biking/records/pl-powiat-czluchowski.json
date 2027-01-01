@@ -1,0 +1,61 @@
+{
+ "regionId": "pl-powiat-czluchowski",
+ "region": "powiat człuchowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.49097,
+  16.85765,
+  54.01135,
+  17.52108
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Księdza Kardynała Stefana Wyszyńskiego",
+   "parent": "powiat człuchowski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Jeziorna",
+   "parent": "powiat człuchowski",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Kładka bagienna",
+   "parent": "powiat człuchowski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Słoneczna",
+   "parent": "powiat człuchowski",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bukowa Góra",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa nr 4",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Promenada",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "regionId": "pl-powiat-bytowski",
+ "region": "powiat bytowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.87113,
+  16.78277,
+  54.4431,
+  17.80019
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Długa",
+   "parent": "powiat bytowski",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Osiedle Letniskowe",
+   "parent": "powiat bytowski",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Trakt Młyński",
+   "parent": "powiat bytowski",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Zielona",
+   "parent": "powiat bytowski",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Polna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "dojazd pożarowy 6",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

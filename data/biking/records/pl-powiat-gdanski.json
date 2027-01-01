@@ -1,0 +1,77 @@
+{
+ "regionId": "pl-powiat-gdanski",
+ "region": "powiat gdański",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  54.10332,
+  18.21509,
+  54.34654,
+  18.94811
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 10 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Orłana",
+   "parent": "powiat gdański",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Polna",
+   "parent": "powiat gdański",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Belkowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Cicha",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga Jana Radthkego",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gruntowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Malinowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sambora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spacerowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stenwał",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stokrotki",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Truskawkowa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

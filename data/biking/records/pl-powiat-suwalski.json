@@ -1,0 +1,39 @@
+{
+ "regionId": "pl-powiat-suwalski",
+ "region": "powiat suwalski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  53.92269,
+  22.47656,
+  54.4104,
+  23.15976
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kładka Piaski",
+   "parent": "powiat suwalski",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Danowszczańska Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Łąkowa Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
