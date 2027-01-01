@@ -2,20 +2,20 @@
   "generatedAt": "2027-01-01",
   "rule": "The crag is the highest published ancestor whose own parent is a region, state or country. Every other published row in the family is a section: it keeps its page and its own styles and loses its map point. Exact-coordinate children fold into their parent. A crag with only a whole-degree or zero-decimal coordinate keeps its page and gets no point unless its source states that exact point. This pass runs after every pass that can add or re-parent rows.",
   "counts": {
-    "publishedRows": 57875,
-    "mapPointsBefore": 12554,
+    "publishedRows": 57915,
+    "mapPointsBefore": 12573,
     "mapPointsAfter": 12533,
-    "drawnBefore": 12554,
+    "drawnBefore": 12573,
     "drawnAfter": 12533,
-    "sectionsBefore": 44661,
-    "sectionsAfter": 44682,
+    "sectionsBefore": 44682,
+    "sectionsAfter": 44722,
     "regions": 660,
-    "familiesChanged": 4,
-    "movedToSection": 21,
+    "familiesChanged": 1,
+    "movedToSection": 40,
     "gainedPoint": 0,
     "suppressedRegionalDefaults": 5,
-    "exactCoordinateSiblings": 10,
-    "distinctCoordinateSections": 11
+    "exactCoordinateSiblings": 0,
+    "distinctCoordinateSections": 40
   },
   "suppressedRegionalDefaults": [
     {
@@ -57,180 +57,292 @@
   "landManagerFamilies": [],
   "families": [
     {
-      "key": "201943980",
-      "name": "Cementera Boulders",
-      "beforeMapPoints": 8,
-      "afterMapPoints": 1,
-      "changedRows": 7
-    },
-    {
-      "key": "107372600",
-      "name": "La Presa Francisco Zarco",
-      "beforeMapPoints": 8,
-      "afterMapPoints": 1,
-      "changedRows": 7
-    },
-    {
-      "key": "112498596",
-      "name": "Cañon de San Lorenzo",
-      "beforeMapPoints": 5,
-      "afterMapPoints": 1,
-      "changedRows": 4
-    },
-    {
       "key": "105910764",
       "name": "El Potrero Chico",
-      "beforeMapPoints": 4,
+      "beforeMapPoints": 41,
       "afterMapPoints": 1,
-      "changedRows": 3
+      "changedRows": 40
     }
   ],
   "moved": [
     {
-      "name": "Cabeza de Buitre",
-      "key": "201944400",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "East Side",
-      "key": "107373070",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "El Cañón del Castor",
-      "key": "108375245",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "El Juancito",
-      "key": "201944392",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "El Reliz de los Venados",
-      "key": "107372606",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "El Sacacorcho",
-      "key": "119725919",
-      "cragKey": "112498596",
-      "cragName": "Cañon de San Lorenzo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "El Toro (The Front Side)",
-      "key": "105914219",
-      "cragKey": "105910764",
-      "cragName": "El Potrero Chico",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "El Torote",
-      "key": "201944614",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "El Triángulo",
-      "key": "114061585",
-      "cragKey": "112498596",
-      "cragName": "Cañon de San Lorenzo",
-      "exactCoordinateSibling": true
-    },
-    {
-      "name": "La Enredadera",
-      "key": "119436648",
-      "cragKey": "112498596",
-      "cragName": "Cañon de San Lorenzo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "La Sinagoga",
-      "key": "108375073",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Las Agujas (The Spires)",
-      "key": "105914134",
+      "name": "Anarchy Wall",
+      "key": "200364227",
       "cragKey": "105910764",
       "cragName": "El Potrero Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Las Cascadas",
-      "key": "121532002",
-      "cragKey": "112498596",
-      "cragName": "Cañon de San Lorenzo",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Los Sabinos",
-      "key": "107372612",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
-      "exactCoordinateSibling": false
-    },
-    {
-      "name": "Mini Super Wall",
-      "key": "105906019",
+      "name": "Beyond Plutonia",
+      "key": "114074429",
       "cragKey": "105910764",
       "cragName": "El Potrero Chico",
       "exactCoordinateSibling": false
     },
     {
-      "name": "Nido de Buitres",
-      "key": "201944367",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
+      "name": "Beyond Ripped Wall",
+      "key": "106184501",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Parvada Estelar",
-      "key": "202161818",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
+      "name": "Buzz Rock",
+      "key": "106134162",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Roadside Fin",
-      "key": "106366185",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
-      "exactCoordinateSibling": true
+      "name": "Cat Wall",
+      "key": "106184471",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Roedores Nocturnos",
-      "key": "201944535",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
+      "name": "Central Scrutinizer",
+      "key": "105920232",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "Saberes del Monte",
-      "key": "201944527",
-      "cragKey": "201943980",
-      "cragName": "Cementera Boulders",
-      "exactCoordinateSibling": true
+      "name": "El Bobo/ The Dunce",
+      "key": "112514621",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
     },
     {
-      "name": "West Side",
-      "key": "107373074",
-      "cragKey": "107372600",
-      "cragName": "La Presa Francisco Zarco",
+      "name": "El Fin de Semana (Weekend Wall)",
+      "key": "105937403",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Flamingo Wall",
+      "key": "106184489",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Ivory Tower",
+      "key": "110054840",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Ola (The Wave)",
+      "key": "105920145",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Playa (The Beach)",
+      "key": "106175880",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Segunda Plancha",
+      "key": "106197675",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "La Selva (Jungle Wall)",
+      "key": "105920215",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Land Of The Free",
+      "key": "108605678",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Lower Virgin",
+      "key": "106184477",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Mota Wall",
+      "key": "105920171",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Nautilus Buttress",
+      "key": "112556360",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "New Sim City",
+      "key": "108587220",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Plutonia Cave",
+      "key": "106869188",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sendero Luminoso Wall",
+      "key": "108605683",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Suicide Overlook",
+      "key": "106197702",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Sunnyvale",
+      "key": "113942671",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Conundrums",
+      "key": "106037985",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Dihedrals",
+      "key": "106085465",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The High Life Wall",
+      "key": "106175940",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Mileski Wall",
+      "key": "106175935",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Outrage Wall",
+      "key": "106088100",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Pride Buttress",
+      "key": "106175931",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Pride Enclave",
+      "key": "106175922",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Surf Board",
+      "key": "106184467",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "The Surf Bowl",
+      "key": "106183117",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Timewave Buttress",
+      "key": "106088069",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "TNT Wall",
+      "key": "106177918",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Torre de Gato",
+      "key": "125684138",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Sense of Religion",
+      "key": "105920160",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Upper Virgin",
+      "key": "106184485",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Virgin Canyon",
+      "key": "106184460",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Wild Wall",
+      "key": "121955971",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
+      "exactCoordinateSibling": false
+    },
+    {
+      "name": "Zapatista Wall",
+      "key": "106198904",
+      "cragKey": "105910764",
+      "cragName": "El Potrero Chico",
       "exactCoordinateSibling": false
     }
   ],
