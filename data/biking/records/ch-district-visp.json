@@ -1,0 +1,1401 @@
+{
+ "regionId": "ch-district-visp",
+ "region": "Visp",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  45.92365,
+  7.57871,
+  46.41692,
+  8.0401
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 177 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-visp-visp",
+   "slug": "ch-district-visp-visp",
+   "name": "Visp",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-visp-blausee-trail",
+   "slug": "blausee-trail",
+   "name": "Blausee Trail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Visp",
+   "parentAreaId": "ch-district-visp-visp",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.85,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Visp, MTB scale 2, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-visp-route-de-prarion",
+   "slug": "route-de-prarion",
+   "name": "Route de Prarion",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Visp",
+   "parentAreaId": "ch-district-visp-visp",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Visp, difficulty not published, 0.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-visp-stockalperweg",
+   "slug": "stockalperweg",
+   "name": "Stockalperweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Visp",
+   "parentAreaId": "ch-district-visp-visp",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.51,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Visp, MTB scale 1, 1.5 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alpjen",
+   "parent": "Visp",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Talweg",
+   "parent": "Visp",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Aroleit",
+   "parent": "Visp",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtoli",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bergweg",
+   "parent": "Visp",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Blumattstrasse",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Bodo",
+   "parent": "Visp",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Brentjongweg",
+   "parent": "Visp",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Brentschen",
+   "parent": "Visp",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Bächmatte",
+   "parent": "Visp",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Carl-Zuckmayer-Weg",
+   "parent": "Visp",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bâ de la St-Jean",
+   "parent": "Visp",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chittumatta",
+   "parent": "Visp",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Choli",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Chorbacher",
+   "parent": "Visp",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chrumpferbodu",
+   "parent": "Visp",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Drosselbachweg",
+   "parent": "Visp",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Findelenbachviadukt",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Finilu",
+   "parent": "Visp",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Furenweg",
+   "parent": "Visp",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Furestrasse",
+   "parent": "Visp",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Furini",
+   "parent": "Visp",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Furuweg",
+   "parent": "Visp",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Gartenweg",
+   "parent": "Visp",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Geimen",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Gemmiweg",
+   "parent": "Visp",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Goopjini",
+   "parent": "Visp",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gspon",
+   "parent": "Visp",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Gsteistrasse",
+   "parent": "Visp",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Haguweg",
+   "parent": "Visp",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Harteweideweg",
+   "parent": "Visp",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Heimfahrtpiste Saas-Grund",
+   "parent": "Visp",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Innerer Milibachweg",
+   "parent": "Visp",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Jänischhüs",
+   "parent": "Visp",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Laldnerigasse",
+   "parent": "Visp",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lammerwangweg",
+   "parent": "Visp",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Larschy",
+   "parent": "Visp",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Le Poyo",
+   "parent": "Visp",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Leidbach",
+   "parent": "Visp",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Längenfluhbergweg",
+   "parent": "Visp",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lüegilwäg",
+   "parent": "Visp",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "MTB Freeride",
+   "parent": "Visp",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Massaweg",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Meidhornstrasse",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Meidmattenstrasse",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Meiggweg",
+   "parent": "Visp",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Meisustrasse",
+   "parent": "Visp",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Milibachweg",
+   "parent": "Visp",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Mittlenweg",
+   "parent": "Visp",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Mundgasse",
+   "parent": "Visp",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Müürini",
+   "parent": "Visp",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Naturbrücke",
+   "parent": "Visp",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Nässilbodeweg",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Nässilbodeweg / Lufu-Trail",
+   "parent": "Visp",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Abschlacht",
+   "parent": "Visp",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Oberlufu",
+   "parent": "Visp",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Obers Moos",
+   "parent": "Visp",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Parmili",
+   "parent": "Visp",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pfammatte",
+   "parent": "Visp",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Ranftweg",
+   "parent": "Visp",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Resilsteiweg",
+   "parent": "Visp",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Riederfurkaweg",
+   "parent": "Visp",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rooruhüs",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Chapelle",
+   "parent": "Visp",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Fortouna",
+   "parent": "Visp",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Mélèzes",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Saaga",
+   "parent": "Visp",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Schafweg",
+   "parent": "Visp",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Schalbweg",
+   "parent": "Visp",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Schaliweg",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Spielbodenweg",
+   "parent": "Visp",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sportplatz",
+   "parent": "Visp",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Steinschlagweg",
+   "parent": "Visp",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Talstrasse",
+   "parent": "Visp",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Teel / Lufu-Trail",
+   "parent": "Visp",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Termerweg",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Trift",
+   "parent": "Visp",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tschangerangstrasse",
+   "parent": "Visp",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "UNESCO Promenade",
+   "parent": "Visp",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Schleif",
+   "parent": "Visp",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Unterstalden",
+   "parent": "Visp",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Varner Leitern",
+   "parent": "Visp",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Walchgrabenweg",
+   "parent": "Visp",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Waldäruweg",
+   "parent": "Visp",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wiggerscha",
+   "parent": "Visp",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wildigasse",
+   "parent": "Visp",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Wolftole",
+   "parent": "Visp",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ze Hiischinu",
+   "parent": "Visp",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Zen Hütten Weg",
+   "parent": "Visp",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Zeneggenweg",
+   "parent": "Visp",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Zentriegengasse",
+   "parent": "Visp",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Zugang BergHuesli",
+   "parent": "Visp",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Seilbahn",
+   "parent": "Visp",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Aebiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse Meschler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahnstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Gasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alti Süe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anbaustrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arvenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Attermenzenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bannwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bargjitrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Basweri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Wurzelkapälli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bielweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blasiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blattuweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blauherd Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodmenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bratschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitmattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brentschenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruchegg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Prosper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fortoûna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Animaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cascades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hombes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Bisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chipfeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Engerschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Europaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faldumalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail Grächen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Funiculaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Furggji - Tufteren",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gafina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gampelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ganterhöhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gebidumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geimerblatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geissweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gemmistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Giblättleisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gietji",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ginalsstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gratweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gringjistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grundstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüebe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsponer Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gäwerwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hannigweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hockenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hofleisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holzeggaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg Montana-Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jeiziweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalterbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kapellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klüüs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzbodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Landbord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Morasses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loichitrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lufu Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lunggi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lüogjerusüeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lüsga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martibielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Militärweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mischiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moos Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niedergampelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nivenalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niwenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Chilchwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Schitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Faldumstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberi Täätsche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pfyfolturu-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planetenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plattjenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Preissenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prilet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prilett",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Quellenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Restialpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Retinenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riffelberg-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinderhütte - Folljeret - Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ritzengrat",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rohrliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rottenpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rottenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gilliou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gozan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Nava",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Navetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Ponchèt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Sorebois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Soreboix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Tsirouc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Irette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Lé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Tsoucdanna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Bouesses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Crêts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Girettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Barmé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Perrec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Toûno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Tsapé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route à Gozan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rufiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Safran-Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sattle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheitwäga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schreetergasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sotscherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinmannliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sunnegga Trail Zermatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Südrampe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talweg Ganter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teelwaldweg / Lufu-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Phoenix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torrenttrail 1st Part",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traverse obere Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treberweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triftalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tschingereweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Turbinaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Täholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Törbelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unner Chilchwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unner Moos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Faldumstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindung Eischoll-Unterbäch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vispastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vita Parcour",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg Ried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wellness & Genussweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windeggastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfstritt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wüorleisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Wald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "alter Saumpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "meretschytrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äbiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ägertenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Üewand",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "regionId": "ch-district-raron",
+ "region": "Raron",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.29401,
+  8.00098,
+  46.47514,
+  8.21084
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 50 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-raron-raron",
+   "slug": "ch-district-raron-raron",
+   "name": "Raron",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-raron-gommer-hohenweg",
+   "slug": "gommer-hohenweg",
+   "name": "Gommer Höhenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Raron",
+   "parentAreaId": "ch-district-raron-raron",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 2.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Raron, MTB scale 2, 2.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-raron-rottenpromenade",
+   "slug": "rottenpromenade",
+   "name": "Rottenpromenade",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Raron",
+   "parentAreaId": "ch-district-raron-raron",
+   "routes": [
+    "MTB route 1860125"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Raron, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Bachtoli",
+   "parent": "Raron",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Baderstrasse",
+   "parent": "Raron",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bawaldweg",
+   "parent": "Raron",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bienengasse",
+   "parent": "Raron",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bineltiweg",
+   "parent": "Raron",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Birchiweg",
+   "parent": "Raron",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bärnerweg",
+   "parent": "Raron",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Deischbach",
+   "parent": "Raron",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Drosselbachweg",
+   "parent": "Raron",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Flüeweg",
+   "parent": "Raron",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Forststrasse",
+   "parent": "Raron",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Furenweg",
+   "parent": "Raron",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Furestrasse",
+   "parent": "Raron",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Geissgasse",
+   "parent": "Raron",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Goms Bridge",
+   "parent": "Raron",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Grummelaweg",
+   "parent": "Raron",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Haselweg",
+   "parent": "Raron",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Hohle Gasse",
+   "parent": "Raron",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzweg",
+   "parent": "Raron",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Lischa",
+   "parent": "Raron",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lochriedweg",
+   "parent": "Raron",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Massaweg",
+   "parent": "Raron",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Max-Häuptli-Weg",
+   "parent": "Raron",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mittlenweg",
+   "parent": "Raron",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Murmeltierlehrpfad",
+   "parent": "Raron",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Niederwalderweg",
+   "parent": "Raron",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Pistengasse",
+   "parent": "Raron",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Riederfurkaweg",
+   "parent": "Raron",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ritena",
+   "parent": "Raron",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Schulhausweg",
+   "parent": "Raron",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sesselbahnweg",
+   "parent": "Raron",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Steinenalpweg",
+   "parent": "Raron",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Sustenweg",
+   "parent": "Raron",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "UNESCO Promenade",
+   "parent": "Raron",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Wichelwaldweg",
+   "parent": "Raron",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ze Binne",
+   "parent": "Raron",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Aebnimattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Basweri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bettmeralp Singletrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blausee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodmestrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breithornstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bächerhäusernstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fiescherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forest Bump",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ganterhöhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goppisberg Singletrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gopplerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gratweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guferstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haltaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herrenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hostattgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Into the Wild",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kulturweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laggeraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Meilistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risihorn - Spilsee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risihorn-Gipfelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saflischmattaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlittenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönbiel - Bettmerhorn (Bergstation)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trinemattaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunetschalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twingistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tälligrattunnel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vast & Furious",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg Ried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzenbordstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzenbordweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zen Hütten Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "alter Saumpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

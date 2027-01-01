@@ -1,0 +1,916 @@
+{
+ "regionId": "ch-district-raron",
+ "region": "Raron",
+ "country": "Switzerland",
+ "trails": [
+  {
+   "id": "ch-district-raron-gommer-hohenweg",
+   "slug": "gommer-hohenweg",
+   "name": "Gommer Höhenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Raron",
+   "parentAreaId": "ch-district-raron-raron",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 2.33,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Raron, MTB scale 2, 2.3 km.",
+   "accessSourceId": "osm",
+   "regionId": "ch-district-raron",
+   "region": "Raron",
+   "country": "Switzerland",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 8.19918,
+    "lat": 46.45091
+   },
+   "geometryFile": "ch-district-raron.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  },
+  {
+   "id": "ch-district-raron-rottenpromenade",
+   "slug": "rottenpromenade",
+   "name": "Rottenpromenade",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Raron",
+   "parentAreaId": "ch-district-raron-raron",
+   "routes": [
+    "MTB route 1860125"
+   ],
+   "trailType": "cycleway",
+   "difficulty": null,
+   "lengthKm": 0.44,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Raron, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm",
+   "regionId": "ch-district-raron",
+   "region": "Raron",
+   "country": "Switzerland",
+   "accessSource": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "start": {
+    "lon": 8.01035,
+    "lat": 46.32675
+   },
+   "geometryFile": "ch-district-raron.json",
+   "sourceId": "osm",
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "published": true
+  }
+ ],
+ "areas": [
+  {
+   "id": "ch-district-raron-raron",
+   "slug": "ch-district-raron-raron",
+   "name": "Raron",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 2,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   },
+   "regionId": "ch-district-raron",
+   "region": "Raron",
+   "country": "Switzerland"
+  }
+ ],
+ "withheld": [
+  {
+   "name": "Bachtoli",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Baderstrasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.31,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Bawaldweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.21,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Bienengasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.31,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Bineltiweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.06,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Birchiweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Bärnerweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.32,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Deischbach",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.11,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Drosselbachweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.21,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Flüeweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.35,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Forststrasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.08,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Furenweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.29,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Furestrasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.31,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Geissgasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.17,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Goms Bridge",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.27,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Grummelaweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.28,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Haselweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.28,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Hohle Gasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.27,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Kreuzweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.34,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Lischa",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.14,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Lochriedweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.02,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Massaweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.1,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Max-Häuptli-Weg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.13,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Mittlenweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.32,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Murmeltierlehrpfad",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.25,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Niederwalderweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.03,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Pistengasse",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.27,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Riederfurkaweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.31,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Ritena",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.31,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Schulhausweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.1,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sesselbahnweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.22,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Steinenalpweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.11,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Sustenweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.01,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "UNESCO Promenade",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.25,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Wichelwaldweg",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.21,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Ze Binne",
+   "region": "Raron",
+   "parentArea": "Raron",
+   "lengthKm": 0.12,
+   "reasons": [
+    "length"
+   ]
+  },
+  {
+   "name": "Aebnimattweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Basweri",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Bergweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Bergweg Panoramaweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Bettmeralp Singletrail",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Blausee Trail",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Bodmestrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Breithornstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Bächerhäusernstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Eggerweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Fiescherweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Forest Bump",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Gandweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Ganterhöhenweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Goppisberg Singletrail",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Gopplerstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Gratweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Guferstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Haltaweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Heerstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Herrenweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Hostattgasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Into the Wild",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Kirchweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Kulturweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Laggeraweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Meilistrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Panoramaweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Planier",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Planierweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Riedweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Risihorn - Spilsee",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Risihorn-Gipfelweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Römerweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Saflischmattaweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Schlittenweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Schönbiel - Bettmerhorn (Bergstation)",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Trinemattaweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Tunetschalpweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Twingistrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Tälligrattunnel",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Vast & Furious",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Waldstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Wanderweg Ried",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Wangweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Wiler",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Wurzenbordstrasse",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Wurzenbordweg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "Zen Hütten Weg",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  },
+  {
+   "name": "alter Saumpfad",
+   "region": "Raron",
+   "parentArea": null,
+   "lengthKm": null,
+   "reasons": [
+    "duplicate of an existing region record at the same point"
+   ]
+  }
+ ]
+}

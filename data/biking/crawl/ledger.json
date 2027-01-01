@@ -8,167 +8,17 @@
  },
  "counts": {
   "regions": 9879,
-  "done": 9430,
+  "done": 9460,
   "failed": 0,
-  "queued": 449,
-  "trails": 145877,
+  "queued": 419,
+  "trails": 145920,
   "official": 10164,
-  "mapOnly": 135713,
-  "withheld": 422407,
-  "areas": 3692,
-  "empty": 6467
+  "mapOnly": 135756,
+  "withheld": 425270,
+  "areas": 3710,
+  "empty": 6479
  },
  "queued": [
-  {
-   "id": "ch-district-vallemaggia",
-   "region": "Vallemaggia",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-brig",
-   "region": "Brig",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-conthey",
-   "region": "Conthey",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-entremont",
-   "region": "Entremont",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-goms",
-   "region": "Goms",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-herens",
-   "region": "Hérens",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-leuk",
-   "region": "Leuk",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-martigny",
-   "region": "Martigny",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-monthey",
-   "region": "Monthey",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-raron",
-   "region": "Raron",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-saint-maurice",
-   "region": "Saint-Maurice",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-sierre",
-   "region": "Sierre",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-sion",
-   "region": "Sion",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-visp",
-   "region": "Visp",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-west-raron",
-   "region": "West Raron",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-aigle",
-   "region": "Aigle",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-broye-vully",
-   "region": "Broye-Vully",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-gros-de-vaud",
-   "region": "Gros-de-Vaud",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-jura-north-vaudois",
-   "region": "Jura-North Vaudois",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-lausanne",
-   "region": "Lausanne",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-lavaux-oron",
-   "region": "Lavaux-Oron",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-morges",
-   "region": "Morges",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-nyon",
-   "region": "Nyon",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-ouest-lausannois",
-   "region": "Ouest lausannois",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-pays-d-enhaut",
-   "region": "Pays-d'Enhaut",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-affoltern",
-   "region": "Affoltern",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-andelfingen",
-   "region": "Andelfingen",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-bulach",
-   "region": "Bülach",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-dielsdorf",
-   "region": "Dielsdorf",
-   "country": "Switzerland"
-  },
-  {
-   "id": "ch-district-dietikon",
-   "region": "Dietikon",
-   "country": "Switzerland"
-  },
   {
    "id": "ch-district-hinwil",
    "region": "Hinwil",
@@ -20014,6 +19864,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-affoltern",
+   "region": "Affoltern",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.21226,
+    8.39223,
+    47.35851,
+    8.58185
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "source": null,
+   "trails": 8,
+   "official": 0,
+   "mapOnly": 8,
+   "withheld": 171,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 8 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-aigle",
+   "region": "Aigle",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.18981,
+    6.82639,
+    46.44417,
+    7.23246
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 73,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-albula",
    "region": "Albula",
    "country": "Switzerland",
@@ -20035,6 +19933,30 @@
    "withheld": 253,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Bern (36 trails, map-only); Fribourg (1 trails, map-only); Graubünden (13 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-andelfingen",
+   "region": "Andelfingen",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.53225,
+    8.56864,
+    47.69899,
+    8.82978
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 96,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -20350,6 +20272,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-brig",
+   "region": "Brig",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.09507,
+    7.87524,
+    46.46658,
+    8.16924
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 150,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-broye-vully",
+   "region": "Broye-Vully",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.58175,
+    6.71298,
+    46.98795,
+    7.09369
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 64,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-brugg",
    "region": "Brugg",
    "country": "Switzerland",
@@ -20395,6 +20365,30 @@
    "withheld": 42,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Schwyz (4 trails, map-only); Solothurn (1 trails, map-only); Thurgau (5 trails, map-only); Ticino (2 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-bulach",
+   "region": "Bülach",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.41005,
+    8.45639,
+    47.63432,
+    8.6786
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 263,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -20446,6 +20440,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-conthey",
+   "region": "Conthey",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.06369,
+    7.1348,
+    46.31768,
+    7.37185
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 50,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-courtelary",
    "region": "Courtelary",
    "country": "Switzerland",
@@ -20494,6 +20512,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-dielsdorf",
+   "region": "Dielsdorf",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.42376,
+    8.35893,
+    47.57347,
+    8.56027
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 183,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-diessenhofen",
    "region": "Diessenhofen",
    "country": "Switzerland",
@@ -20515,6 +20557,30 @@
    "withheld": 10,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Schwyz (4 trails, map-only); Solothurn (1 trails, map-only); Thurgau (5 trails, map-only); Ticino (2 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-dietikon",
+   "region": "Dietikon",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    47.3295,
+    8.36444,
+    47.44319,
+    8.48873
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
+   "source": null,
+   "trails": 5,
+   "official": 0,
+   "mapOnly": 5,
+   "withheld": 149,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 5 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -20587,6 +20653,30 @@
    "withheld": 21,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Graubünden (13 trails, map-only); Jura (3 trails, map-only); Luzern (? trails, map-only); Neuchâtel (1 trails, map-only); St. Gallen (? trails, map-only); Schaffhausen (8 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-entremont",
+   "region": "Entremont",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    45.86148,
+    7.01447,
+    46.1268,
+    7.48872
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 45,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -20734,6 +20824,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-goms",
+   "region": "Goms",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.30529,
+    7.93218,
+    46.65651,
+    8.48248
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 139,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-gosgen",
    "region": "Gösgen",
    "country": "Switzerland",
@@ -20755,6 +20869,54 @@
    "withheld": 37,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Schwyz (4 trails, map-only); Solothurn (1 trails, map-only); Thurgau (5 trails, map-only); Ticino (2 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-gros-de-vaud",
+   "region": "Gros-de-Vaud",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.56117,
+    6.51503,
+    46.74438,
+    6.80789
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 37,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-herens",
+   "region": "Hérens",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    45.95913,
+    7.34723,
+    46.38589,
+    7.61737
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 141,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -20899,6 +21061,30 @@
    "withheld": 30,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Bern (36 trails, map-only); Fribourg (1 trails, map-only); Graubünden (13 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-jura-north-vaudois",
+   "region": "Jura-North Vaudois",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.52377,
+    6.11295,
+    46.93549,
+    6.8015
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 115,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -21286,6 +21472,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-lausanne",
+   "region": "Lausanne",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.45696,
+    6.57849,
+    46.60307,
+    6.72347
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 31,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-lavaux-oron",
+   "region": "Lavaux-Oron",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.43681,
+    6.64263,
+    46.60063,
+    6.90201
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 48,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-le-locle",
    "region": "Le Locle",
    "country": "Switzerland",
@@ -21379,6 +21613,30 @@
    "withheld": 9,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Graubünden (13 trails, map-only); Jura (3 trails, map-only); Luzern (? trails, map-only); Neuchâtel (1 trails, map-only); St. Gallen (? trails, map-only); Schaffhausen (8 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-leuk",
+   "region": "Leuk",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.11122,
+    7.53471,
+    46.44567,
+    7.76839
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
+   "source": null,
+   "trails": 4,
+   "official": 0,
+   "mapOnly": 4,
+   "withheld": 131,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 4 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -21550,6 +21808,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-martigny",
+   "region": "Martigny",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    45.98109,
+    6.95209,
+    46.23922,
+    7.29886
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 61,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-mendrisio",
    "region": "Mendrisio",
    "country": "Switzerland",
@@ -21595,6 +21877,54 @@
    "withheld": 23,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Graubünden (13 trails, map-only); Jura (3 trails, map-only); Luzern (? trails, map-only); Neuchâtel (1 trails, map-only); St. Gallen (? trails, map-only); Schaffhausen (8 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-monthey",
+   "region": "Monthey",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.1329,
+    6.77128,
+    46.42697,
+    6.98066
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 24,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-morges",
+   "region": "Morges",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.41358,
+    6.24331,
+    46.69019,
+    6.57268
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 64,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -21718,6 +22048,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-nyon",
+   "region": "Nyon",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.28593,
+    6.06401,
+    46.54818,
+    6.39471
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 68,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-oberhasli",
    "region": "Oberhasli",
    "country": "Switzerland",
@@ -21814,6 +22168,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-ouest-lausannois",
+   "region": "Ouest lausannois",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.45694,
+    6.53039,
+    46.57687,
+    6.61494
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 17,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-pays-d-enhaut",
+   "region": "Pays-d'Enhaut",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.37694,
+    6.78722,
+    46.55428,
+    7.25217
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 52,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-plessur",
    "region": "Plessur",
    "country": "Switzerland",
@@ -21883,6 +22285,30 @@
    "withheld": 245,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Graubünden (13 trails, map-only); Jura (3 trails, map-only); Luzern (? trails, map-only); Neuchâtel (1 trails, map-only); St. Gallen (? trails, map-only); Schaffhausen (8 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-raron",
+   "region": "Raron",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.29401,
+    8.00098,
+    46.47514,
+    8.21084
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "source": null,
+   "trails": 2,
+   "official": 0,
+   "mapOnly": 2,
+   "withheld": 86,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -22054,6 +22480,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-saint-maurice",
+   "region": "Saint-Maurice",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.04592,
+    6.84834,
+    46.25998,
+    7.08967
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 22,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-sarganserland",
    "region": "Sarganserland",
    "country": "Switzerland",
@@ -22198,6 +22648,30 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-sierre",
+   "region": "Sierre",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.02991,
+    7.41793,
+    46.38795,
+    7.72054
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 172,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-signau",
    "region": "Signau",
    "country": "Switzerland",
@@ -22219,6 +22693,30 @@
    "withheld": 17,
    "areas": 0,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Bern (36 trails, map-only); Fribourg (1 trails, map-only); Graubünden (13 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-sion",
+   "region": "Sion",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.19294,
+    7.20722,
+    46.37593,
+    7.43192
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 26,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
@@ -22534,6 +23032,54 @@
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {
+   "id": "ch-district-vallemaggia",
+   "region": "Vallemaggia",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.19052,
+    8.42494,
+    46.50161,
+    8.8031
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "source": null,
+   "trails": 0,
+   "official": 0,
+   "mapOnly": 0,
+   "withheld": 5,
+   "areas": 0,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. No map-data trails were found.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-visp",
+   "region": "Visp",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    45.92365,
+    7.57871,
+    46.41692,
+    8.0401
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "source": null,
+   "trails": 3,
+   "official": 0,
+   "mapOnly": 3,
+   "withheld": 270,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 3 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
    "id": "ch-district-waldenburg",
    "region": "Waldenburg",
    "country": "Switzerland",
@@ -22651,6 +23197,30 @@
    "withheld": 114,
    "areas": 1,
    "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Graubünden (13 trails, map-only); Jura (3 trails, map-only); Luzern (? trails, map-only); Neuchâtel (1 trails, map-only); St. Gallen (? trails, map-only); Schaffhausen (8 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 2 mapped trails stay map-only.",
+   "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
+  },
+  {
+   "id": "ch-district-west-raron",
+   "region": "West Raron",
+   "country": "Switzerland",
+   "extract": "europe/switzerland/switzerland",
+   "bbox": [
+    46.21845,
+    7.6953,
+    46.49697,
+    7.97223
+   ],
+   "batch": "2027-01-01",
+   "finished": "2027-01-01",
+   "access": "map-only",
+   "accessScope": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
+   "source": null,
+   "trails": 1,
+   "official": 0,
+   "mapOnly": 1,
+   "withheld": 110,
+   "areas": 1,
+   "note": "Switzerland has an official open-licensed feed, SchweizMobil Mountainbikeland stages (ASTRA open data, opendata.swiss BY), but those official stages are already held in the parent switzerland record and are not republished at district level; private trail sites with GPX are not official; the parent admin1 records (Ticino (2 trails, map-only); Valais (8 trails, map-only); Vaud (2 trails, map-only); Zürich (28 trails, map-only)) already hold the mapped trails from the same OSM extracts and are not republished; OSM map-only candidates stay map-only unless the overlap filter matches an existing record (including the parent admin1 records) at the same name and point, so heavy overlap with the parent records is withheld as duplicates; no duplicate slugs; the extract guard and all filters are unchanged. Map fallback: 1 mapped trails stay map-only.",
    "sourceType": "the parent admin1 records already hold the mapped trails and any official routes and are not republished at district level; OSM map-only trails stay map-only unless an existing-record duplicate is found"
   },
   {

@@ -1,0 +1,750 @@
+{
+ "regionId": "ch-district-leuk",
+ "region": "Leuk",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.11122,
+  7.53471,
+  46.44567,
+  7.76839
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 96 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-leuk-leuk",
+   "slug": "ch-district-leuk-leuk",
+   "name": "Leuk",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 4,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-leuk-bisse-neuf",
+   "slug": "bisse-neuf",
+   "name": "Bisse neuf",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Leuk",
+   "parentAreaId": "ch-district-leuk-leuk",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1+",
+    "values": [
+     "1+"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Leuk, MTB scale 1+, 0.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-leuk-rottenweg",
+   "slug": "rottenweg",
+   "name": "Rottenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Leuk",
+   "parentAreaId": "ch-district-leuk-leuk",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.36,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Leuk, difficulty not published, 1.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-leuk-route-de-la-le",
+   "slug": "route-de-la-le",
+   "name": "Route de la Lé",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Leuk",
+   "parentAreaId": "ch-district-leuk-leuk",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Leuk, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-leuk-route-des-alpages",
+   "slug": "route-des-alpages",
+   "name": "Route des Alpages",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Leuk",
+   "parentAreaId": "ch-district-leuk-leuk",
+   "routes": [
+    "Valais Alpine Bike - Stage 1"
+   ],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.1,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Leuk, difficulty not published, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Blumattstrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Brentjongweg",
+   "parent": "Leuk",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Brentschen",
+   "parent": "Leuk",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Miège",
+   "parent": "Leuk",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bâ de la St-Jean",
+   "parent": "Leuk",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Choli",
+   "parent": "Leuk",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Gartenweg",
+   "parent": "Leuk",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Gemmiweg",
+   "parent": "Leuk",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Grichtinaheechistrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Gsteistrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Landbord",
+   "parent": "Leuk",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Larschy",
+   "parent": "Leuk",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Le Poyo",
+   "parent": "Leuk",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Loichitrail",
+   "parent": "Leuk",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Lüogjerusüeweg",
+   "parent": "Leuk",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Meidhornstrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Meidmattenstrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Meiggweg",
+   "parent": "Leuk",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Obere Abschlacht",
+   "parent": "Leuk",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Resilsteiweg",
+   "parent": "Leuk",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Chapelle",
+   "parent": "Leuk",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Fortouna",
+   "parent": "Leuk",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Proprija",
+   "parent": "Leuk",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Mélèzes",
+   "parent": "Leuk",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Sampelèts",
+   "parent": "Leuk",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Varnec",
+   "parent": "Leuk",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de Saint-Gothard",
+   "parent": "Leuk",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Schafweg",
+   "parent": "Leuk",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sunnbüel",
+   "parent": "Leuk",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Talstrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Tschallongstrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Tschangerangstrasse",
+   "parent": "Leuk",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Varner Leitern",
+   "parent": "Leuk",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Zugang BergHuesli",
+   "parent": "Leuk",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Seilbahn",
+   "parent": "Leuk",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse Meschler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahnstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anbaustrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bannwaldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bielweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisse de St-Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bratschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brentschenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Prosper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fortoûna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Raspille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Animaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Cascades",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hombes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Grand Bisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Engerschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faldumalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flantheystrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flowtrail Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Funiculaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gampelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geissweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gemmistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gietji",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grundstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hockenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg Montana-Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jeiziweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kalterbergstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Klüüs",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Morasses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lunggi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martibielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martschenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mischiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niedergampelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nivenalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niwenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Faldumstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pfyfolturu-Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Preissenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prilet",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Prilett",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Restialpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rinderhütte - Folljeret - Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Avoin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Créhé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gilliou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gozan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Nava",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Navetta",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Ponchèt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Prarion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Sorebois",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Soreboix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Tsirouc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Alpage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Irette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Tsoucdanna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Bouesses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Crêts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Devins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Girettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Mayens de Pinsec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Tsoucdires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Ban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Barmé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Perrec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Toûno",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Tsapé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route à Gozan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rufiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sotscherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Steinmannliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torrenttrail 1st Part",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traverse obere Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treberweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tschingereweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Täholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Faldumstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindung Eischoll-Unterbäch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wolfstritt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "bisse de marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "meretschytrail",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

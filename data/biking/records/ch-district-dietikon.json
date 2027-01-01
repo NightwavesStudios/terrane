@@ -1,0 +1,915 @@
+{
+ "regionId": "ch-district-dietikon",
+ "region": "Dietikon",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  47.3295,
+  8.36444,
+  47.44319,
+  8.48873
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 80 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-dietikon-dietikon",
+   "slug": "ch-district-dietikon-dietikon",
+   "name": "Dietikon",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 5,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-dietikon-fischerweg",
+   "slug": "fischerweg",
+   "name": "Fischerweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dietikon",
+   "parentAreaId": "ch-district-dietikon-dietikon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 1.49,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dietikon, difficulty not published, 1.5 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-dietikon-gratstrasse",
+   "slug": "gratstrasse",
+   "name": "Gratstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dietikon",
+   "parentAreaId": "ch-district-dietikon-dietikon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.35,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dietikon, difficulty not published, 0.3 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-dietikon-katzenseestrasse",
+   "slug": "katzenseestrasse",
+   "name": "Katzenseestrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dietikon",
+   "parentAreaId": "ch-district-dietikon-dietikon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.84,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dietikon, difficulty not published, 0.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-dietikon-polenweg",
+   "slug": "polenweg",
+   "name": "Polenweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dietikon",
+   "parentAreaId": "ch-district-dietikon-dietikon",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.6,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Dietikon, difficulty not published, 0.6 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-dietikon-triemlitrail",
+   "slug": "triemlitrail",
+   "name": "Triemlitrail",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Dietikon",
+   "parentAreaId": "ch-district-dietikon-dietikon",
+   "routes": [
+    "Triemlitrail"
+   ],
+   "trailType": "cycleway",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "lengthKm": 0.68,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "compacted",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Cycleway in Dietikon, MTB scale 2, 0.7 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Altbergsteig",
+   "parent": "Dietikon",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Altschwangstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Altstetter-Weg",
+   "parent": "Dietikon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Baderströssli",
+   "parent": "Dietikon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Baumgartenweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Bollenhofweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Bollweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Breitenstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Breiteweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Breitlooweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Brunnenhölzliweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Brunnenäckerstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Bündelstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chriesihogerweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Dettenbühlstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Dirtline",
+   "parent": "Dietikon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Engstringerweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Gratwegli",
+   "parent": "Dietikon",
+   "lengthKm": 0,
+   "reason": "length"
+  },
+  {
+   "name": "Grenzweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Gärtliweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Hagelacherweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Hagenwiesenstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Haslernweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Hohensteinweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Honeretweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Hubstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Huebweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Hätschenweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Häxegässli",
+   "parent": "Dietikon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Im Brunnenhölzli",
+   "parent": "Dietikon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Im Vogelsang",
+   "parent": "Dietikon",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "In Churzenteilen",
+   "parent": "Dietikon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "In den Schanzen",
+   "parent": "Dietikon",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Inselibrücke",
+   "parent": "Dietikon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Inselspitz-Steg",
+   "parent": "Dietikon",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Jurablick",
+   "parent": "Dietikon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Jurablickweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Kohlenplatzwegli",
+   "parent": "Dietikon",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Lachernweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Lanzenrainstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Lerzenbachstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Lettenhauweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Lettenmösli",
+   "parent": "Dietikon",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Lindenbühlstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Luberzenweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Läufeweg-Stutz",
+   "parent": "Dietikon",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Plenterstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Portalweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Radackerstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Rainweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Regensdorferweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Reinhold-Frei-Strasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Riedweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Risistrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Römergasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Schlüechtistrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Schreberstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sonnenhofweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Spanisch-Brötli-Bahn-Weg",
+   "parent": "Dietikon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Sparrenbergerhau",
+   "parent": "Dietikon",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Strumbergweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Torweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Trockenlooweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Vogelauweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Weingartenstrasse",
+   "parent": "Dietikon",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Werdhölzlisteg",
+   "parent": "Dietikon",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Wolfgalgenweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Zelgliweg",
+   "parent": "Dietikon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Zum Jurablick",
+   "parent": "Dietikon",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Aegertenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altberg Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Aescherstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Altenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ankenhofstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Arthur-Rohn-Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bachtobelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bekenhausstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bike Trail Altberg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Binzerliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bittenlohweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenwiesenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Buchenrainweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chilespitzsteig",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dunkelhölzlistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Erlenhaustrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eschenholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldmoosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Forsthausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fuchsrain",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gaisstegweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Glanzenbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gratweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grossackerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grünwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grüttweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gutweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Güpfweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hasleren Gratweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haslernstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hegiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hessenweidweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hilariusweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hochrütiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hohensteinstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Holenbachstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hurdäckerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Chöpfli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Im Ried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kehrplatz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzwegstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Libiseggweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limmatschanzenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limmatuferweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Limmatweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lyrenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lärchenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lättenmöslistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lättenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Läufeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mannshäuliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mittlerer Weidgang",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Moosweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mösliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober-Kalberhauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Haslerenring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberer Weiningerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obermattweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rainstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Reservatweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ringstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rosshauweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rotrisstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schibliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schwendenholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schützenhausweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sonderistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stadthallenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tannenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uetlibergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Uitikonerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Altbergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unterer Haslerenring",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Urdorferstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vulkanstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldegg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiesentäliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wüeritalstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wühretalstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

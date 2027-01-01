@@ -1,0 +1,789 @@
+{
+ "regionId": "ch-district-herens",
+ "region": "Hérens",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  45.95913,
+  7.34723,
+  46.38589,
+  7.61737
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 95 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-herens-herens",
+   "slug": "ch-district-herens-herens",
+   "name": "Hérens",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-herens-chemin-du-grand-bisse",
+   "slug": "chemin-du-grand-bisse",
+   "name": "Chemin du Grand Bisse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hérens",
+   "parentAreaId": "ch-district-herens-herens",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 1.75,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hérens, difficulty not published, 1.8 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-herens-route-du-tsape",
+   "slug": "route-du-tsape",
+   "name": "Route du Tsapé",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hérens",
+   "parentAreaId": "ch-district-herens-herens",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 3.37,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "fine_gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in Hérens, difficulty not published, 3.4 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-herens-romerweg",
+   "slug": "romerweg",
+   "name": "Römerweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Hérens",
+   "parentAreaId": "ch-district-herens-herens",
+   "routes": [
+    "Dala Kultur Bike"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "lengthKm": 1.13,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Hérens, MTB scale 1, 1.1 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Chemin Paul Hindemith",
+   "parent": "Hérens",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin d'Itravers",
+   "parent": "Hérens",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Chermignon",
+   "parent": "Hérens",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Coloé",
+   "parent": "Hérens",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Fontanache",
+   "parent": "Hérens",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Miège",
+   "parent": "Hérens",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Montana",
+   "parent": "Hérens",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Nan",
+   "parent": "Hérens",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Ritte",
+   "parent": "Hérens",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Trédouchè",
+   "parent": "Hérens",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de Vernantse",
+   "parent": "Hérens",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Arnouva",
+   "parent": "Hérens",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Montagne",
+   "parent": "Hérens",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Pierre des Enfants",
+   "parent": "Hérens",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Scierie",
+   "parent": "Hérens",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bouillet",
+   "parent": "Hérens",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bruhélan",
+   "parent": "Hérens",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Bâ de la St-Jean",
+   "parent": "Hérens",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Lac des Dix",
+   "parent": "Hérens",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Grichtinaheechistrasse",
+   "parent": "Hérens",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Gsteistrasse",
+   "parent": "Hérens",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Impasse de la Vèreilla",
+   "parent": "Hérens",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "La Forey",
+   "parent": "Hérens",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "La Montagnette",
+   "parent": "Hérens",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Larschy",
+   "parent": "Hérens",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Le Tsandoubouè",
+   "parent": "Hérens",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Les Planches",
+   "parent": "Hérens",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Les Rousses",
+   "parent": "Hérens",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Mouchannes",
+   "parent": "Hérens",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Pfyfolturu-Weg",
+   "parent": "Hérens",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Place de la Tsena",
+   "parent": "Hérens",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Pradoussey",
+   "parent": "Hérens",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Route de Sorebois",
+   "parent": "Hérens",
+   "lengthKm": 0.3,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Fortouna",
+   "parent": "Hérens",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Proprija",
+   "parent": "Hérens",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Grillesses",
+   "parent": "Hérens",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Mélèzes",
+   "parent": "Hérens",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Sampelèts",
+   "parent": "Hérens",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Route des Varnec",
+   "parent": "Hérens",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Rte du Barati",
+   "parent": "Hérens",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Rue de Bretton",
+   "parent": "Hérens",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rue des Marèches",
+   "parent": "Hérens",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Ruelle de Saint-Gothard",
+   "parent": "Hérens",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sentier des Gouilles",
+   "parent": "Hérens",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Tschallongstrasse",
+   "parent": "Hérens",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Tschangerangstrasse",
+   "parent": "Hérens",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Alpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Bahnstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alter Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ancien chemin de Loye",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisse de Clavau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisse de St-Jean",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisse du Ro",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisse du Sillonin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bisse neuf",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Bisse de Sion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Er de Lens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Allèves",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin d'Ossona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Bisse d'Ayent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Cry d'Er",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Maressouey",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Pra Riond",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Prosper",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Ravouéné",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Sarmona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de St-Maurice",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Tsahé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vendes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Volovron",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Crête",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fortoûna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Raspille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Alpages",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Animaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Arpilles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Hombes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Nauyes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Peupliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Toules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Virès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bisse de Clavau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Mirador",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Vignoble",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin la Planie",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue de la Borgne",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Digue des Cavaliers",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Flantheystrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Funiculaire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grand Bisse de Lens",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Höhenweg Montana-Leukerbad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Impasse du Bisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "La Reichiauge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Morasses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martschenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Bleue",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste Noire",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rampe des Bouillès",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Roua du Leigier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route d'Avoin",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Chemeuille",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Créhé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gilliou",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Gozan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Nava",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Plan Manau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Ponchèt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Pramont",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Prarion",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Tsirouc",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de Vissigen",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Alpage",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Irette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de l'Ormy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Combe d'Arbaz",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Combe de Duez",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Forêt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route de la Meina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Alpages",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Bouesses",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Crêts",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Devins",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Girettes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Mayens de Pinsec",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Tsoucdires",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Ban",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Barati",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Barmé",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Bisse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route à Gozan",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rte de Poutafontana",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rue Planège",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier de Vendes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Pas de Lona",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sotscherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "backside greppon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "bisse de marais",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "little red",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "mtb_red_freeride",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

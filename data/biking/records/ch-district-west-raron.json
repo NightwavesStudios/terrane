@@ -1,0 +1,615 @@
+{
+ "regionId": "ch-district-west-raron",
+ "region": "West Raron",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.21845,
+  7.6953,
+  46.49697,
+  7.97223
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 64 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-west-raron-west-raron",
+   "slug": "ch-district-west-raron-west-raron",
+   "name": "West Raron",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-west-raron-nivenalpstrasse",
+   "slug": "nivenalpstrasse",
+   "name": "Nivenalpstrasse",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "West Raron",
+   "parentAreaId": "ch-district-west-raron-west-raron",
+   "routes": [
+    "Ferden-Leukerbad",
+    "Torrenttrail Bike",
+    "Valais Alpine Bike - Stage 2"
+   ],
+   "trailType": "track",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "gravel",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in West Raron, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alpweg",
+   "parent": "West Raron",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Bargjitrail",
+   "parent": "West Raron",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Bodo",
+   "parent": "West Raron",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Bächmatte",
+   "parent": "West Raron",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Chittumatta",
+   "parent": "West Raron",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chorbacher",
+   "parent": "West Raron",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chrumpferbodu",
+   "parent": "West Raron",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Furini",
+   "parent": "West Raron",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Furuweg",
+   "parent": "West Raron",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Gartenweg",
+   "parent": "West Raron",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Goopjini",
+   "parent": "West Raron",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Gspon",
+   "parent": "West Raron",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Haguweg",
+   "parent": "West Raron",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Harteweideweg",
+   "parent": "West Raron",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Innerer Milibachweg",
+   "parent": "West Raron",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Jänischhüs",
+   "parent": "West Raron",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Kapellenweg",
+   "parent": "West Raron",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Laldnerigasse",
+   "parent": "West Raron",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Lüegilwäg",
+   "parent": "West Raron",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Meiggweg",
+   "parent": "West Raron",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Milibachweg",
+   "parent": "West Raron",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Mundgasse",
+   "parent": "West Raron",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Müürini",
+   "parent": "West Raron",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Naturbrücke",
+   "parent": "West Raron",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Nässilbodeweg",
+   "parent": "West Raron",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Nässilbodeweg / Lufu-Trail",
+   "parent": "West Raron",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Oberlufu",
+   "parent": "West Raron",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Parmili",
+   "parent": "West Raron",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pfammatte",
+   "parent": "West Raron",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Resilsteiweg",
+   "parent": "West Raron",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Rooruhüs",
+   "parent": "West Raron",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Saaga",
+   "parent": "West Raron",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Schafweg",
+   "parent": "West Raron",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Sportplatz",
+   "parent": "West Raron",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Steinschlagweg",
+   "parent": "West Raron",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Sättle",
+   "parent": "West Raron",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Teel / Lufu-Trail",
+   "parent": "West Raron",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Unterer Schleif",
+   "parent": "West Raron",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Unterstalden",
+   "parent": "West Raron",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Walchgrabenweg",
+   "parent": "West Raron",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Waldäruweg",
+   "parent": "West Raron",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Wolftole",
+   "parent": "West Raron",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ze Hiischinu",
+   "parent": "West Raron",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Zeneggenweg",
+   "parent": "West Raron",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Zentriegengasse",
+   "parent": "West Raron",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Zur Seilbahn",
+   "parent": "West Raron",
+   "lengthKm": 0.05,
+   "reason": "length"
+  },
+  {
+   "name": "Aebiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alti Süe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Anbaustrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bielweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bifigweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodmenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bratschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breitmattenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bärgweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dammstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Engerschweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Faldumalpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Feldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gampelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gebidumweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Giblättleisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ginalsstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gringjistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grundstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gäwerwaldweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hockenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hofleisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jeiziweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Landbord",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Loichitrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lufu Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lunggi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lüogjerusüeweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Martibielstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mischiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niedergampelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Niwenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Chilchwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Schitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Obere Faldumstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planetenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Restialpstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rohrliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Safran-Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheitwäga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schreetergasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Südrampe",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Teelwaldweg / Lufu-Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Phoenix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Traverse obere Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Treberweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Täholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Törbelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unner Chilchwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Untere Faldumstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Verbindung Eischoll-Unterbäch",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vispastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Windeggastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wüorleisa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Wald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Äbiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ägertenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Üewand",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

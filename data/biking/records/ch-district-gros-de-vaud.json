@@ -1,0 +1,245 @@
+{
+ "regionId": "ch-district-gros-de-vaud",
+ "region": "Gros-de-Vaud",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.56117,
+  6.51503,
+  46.74438,
+  6.80789
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 28 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-gros-de-vaud-gros-de-vaud",
+   "slug": "ch-district-gros-de-vaud-gros-de-vaud",
+   "name": "Gros-de-Vaud",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-gros-de-vaud-chemin-du-larrit",
+   "slug": "chemin-du-larrit",
+   "name": "Chemin du Larrit",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Gros-de-Vaud",
+   "parentAreaId": "ch-district-gros-de-vaud-gros-de-vaud",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "lengthKm": 0.38,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Gros-de-Vaud, MTB scale 0, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Allée du Bicentenaire",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de l'Ecluse",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin de la Montagne",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Pâqueret",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin du Refuge",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Le Pontet-Dessus",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Les Bioleyres",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Parcours Vita Lausanne-Chalet-à-Gobet",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Route de la Croix",
+   "parent": "Gros-de-Vaud",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Chemin Gras",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin Sur Ville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Manand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Mauvernay",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Miville",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Moille-Saugeon",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Villars",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Villars-le-Terroir",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de Vorzy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fayette",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Fontaine-des-Meules",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin de la Palud",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grandes-Côtes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Grassis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Liaises",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Pierrailles",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Serres",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin des Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Bas-de-Lavaux",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Déjau",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chemin du Stand",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Le Riondi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Les Grassis",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Piste cross/VTT Ronge-Talons",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route des Censières",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Route du Refuge",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sentier du Talent",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sous les Vignes",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

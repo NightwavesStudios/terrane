@@ -1,0 +1,878 @@
+{
+ "regionId": "ch-district-brig",
+ "region": "Brig",
+ "country": "Switzerland",
+ "generated": "2027-01-01",
+ "bbox": [
+  46.09507,
+  7.87524,
+  46.46658,
+  8.16924
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 80 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "ch-district-brig-brig",
+   "slug": "ch-district-brig-brig",
+   "name": "Brig",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 3,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "ch-district-brig-aebnimattweg",
+   "slug": "aebnimattweg",
+   "name": "Aebnimattweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Brig",
+   "parentAreaId": "ch-district-brig-brig",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 5.01,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Brig, difficulty not published, 5.0 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-brig-forest-bump",
+   "slug": "forest-bump",
+   "name": "Forest Bump",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Brig",
+   "parentAreaId": "ch-district-brig-brig",
+   "routes": [
+    "Flowtrail Forest Bump"
+   ],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "lengthKm": 1.17,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "dirt",
+   "direction": "one-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Brig, MTB scale 1, 1.2 km.",
+   "accessSourceId": "osm"
+  },
+  {
+   "id": "ch-district-brig-panoramaweg",
+   "slug": "panoramaweg",
+   "name": "Panoramaweg",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "Brig",
+   "parentAreaId": "ch-district-brig-brig",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": {
+    "system": "mtb:scale",
+    "value": "2",
+    "values": [
+     "2",
+     "3"
+    ]
+   },
+   "lengthKm": 0.94,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "ground",
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in Brig, MTB scale 2, 0.9 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Alpjen",
+   "parent": "Brig",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Alter Talweg",
+   "parent": "Brig",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Bachtoli",
+   "parent": "Brig",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Baderstrasse",
+   "parent": "Brig",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bawaldweg",
+   "parent": "Brig",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Bienengasse",
+   "parent": "Brig",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Bineltiweg",
+   "parent": "Brig",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Birchiweg",
+   "parent": "Brig",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Bodo",
+   "parent": "Brig",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Bortelalpweg",
+   "parent": "Brig",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Bächmatte",
+   "parent": "Brig",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Carl-Zuckmayer-Weg",
+   "parent": "Brig",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Chittumatta",
+   "parent": "Brig",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Chorbacher",
+   "parent": "Brig",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "Deischbach",
+   "parent": "Brig",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Drosselbachweg",
+   "parent": "Brig",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Finilu",
+   "parent": "Brig",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Flüeweg",
+   "parent": "Brig",
+   "lengthKm": 0.35,
+   "reason": "length"
+  },
+  {
+   "name": "Forststrasse",
+   "parent": "Brig",
+   "lengthKm": 0.08,
+   "reason": "length"
+  },
+  {
+   "name": "Furenweg",
+   "parent": "Brig",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Furestrasse",
+   "parent": "Brig",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Furini",
+   "parent": "Brig",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Furuweg",
+   "parent": "Brig",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Geimen",
+   "parent": "Brig",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Geissgasse",
+   "parent": "Brig",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Goms Bridge",
+   "parent": "Brig",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Goopjini",
+   "parent": "Brig",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Grummelaweg",
+   "parent": "Brig",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Gspon",
+   "parent": "Brig",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Harteweideweg",
+   "parent": "Brig",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Haselweg",
+   "parent": "Brig",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Heimfahrtpiste Saas-Grund",
+   "parent": "Brig",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Hohle Gasse",
+   "parent": "Brig",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Into the Wild",
+   "parent": "Brig",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Jänischhüs",
+   "parent": "Brig",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Kapellenweg",
+   "parent": "Brig",
+   "lengthKm": 0.16,
+   "reason": "length"
+  },
+  {
+   "name": "Kreuzweg",
+   "parent": "Brig",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Laldnerigasse",
+   "parent": "Brig",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Leidbach",
+   "parent": "Brig",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Lischa",
+   "parent": "Brig",
+   "lengthKm": 0.14,
+   "reason": "length"
+  },
+  {
+   "name": "Lochriedweg",
+   "parent": "Brig",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "MTB Freeride",
+   "parent": "Brig",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Massaweg",
+   "parent": "Brig",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Max-Häuptli-Weg",
+   "parent": "Brig",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Mittlenweg",
+   "parent": "Brig",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Mundgasse",
+   "parent": "Brig",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Murmeltierlehrpfad",
+   "parent": "Brig",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Müürini",
+   "parent": "Brig",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Niederwalderweg",
+   "parent": "Brig",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Parmili",
+   "parent": "Brig",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Pistengasse",
+   "parent": "Brig",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Riederfurkaweg",
+   "parent": "Brig",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Ritena",
+   "parent": "Brig",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Rooruhüs",
+   "parent": "Brig",
+   "lengthKm": 0.13,
+   "reason": "length"
+  },
+  {
+   "name": "Saaga",
+   "parent": "Brig",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Schulhausweg",
+   "parent": "Brig",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Sesselbahnweg",
+   "parent": "Brig",
+   "lengthKm": 0.22,
+   "reason": "length"
+  },
+  {
+   "name": "Spielbodenweg",
+   "parent": "Brig",
+   "lengthKm": 0.09,
+   "reason": "length"
+  },
+  {
+   "name": "Sportplatz",
+   "parent": "Brig",
+   "lengthKm": 0.12,
+   "reason": "length"
+  },
+  {
+   "name": "Steinenalpweg",
+   "parent": "Brig",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Sustenweg",
+   "parent": "Brig",
+   "lengthKm": 0.01,
+   "reason": "length"
+  },
+  {
+   "name": "Termerweg",
+   "parent": "Brig",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Trift",
+   "parent": "Brig",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "UNESCO Promenade",
+   "parent": "Brig",
+   "lengthKm": 0.25,
+   "reason": "length"
+  },
+  {
+   "name": "Unterstalden",
+   "parent": "Brig",
+   "lengthKm": 0.19,
+   "reason": "length"
+  },
+  {
+   "name": "Wichelwaldweg",
+   "parent": "Brig",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Wiggerscha",
+   "parent": "Brig",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Wildigasse",
+   "parent": "Brig",
+   "lengthKm": 0.26,
+   "reason": "length"
+  },
+  {
+   "name": "Wolftole",
+   "parent": "Brig",
+   "lengthKm": 0.21,
+   "reason": "length"
+  },
+  {
+   "name": "Ze Hiischinu",
+   "parent": "Brig",
+   "lengthKm": 0.23,
+   "reason": "length"
+  },
+  {
+   "name": "Aebiweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Alte Strasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Baholzweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Basweri",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Panoramaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bergweg Wurzelkapälli",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bettmeralp Singletrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Blausee Trail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bodmestrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Breithornstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bruchegg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Brunnenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bächerhäusernstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Bäll",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Eggerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Fiescherweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gafina",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gandweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ganterhöhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Geimerblatt",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Goppisberg Singletrail",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gopplerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gratweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gringjistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsponer Höhenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gsteinweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Guferstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Haltaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hannigweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Heerstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Herrenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Hostattgasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kirchweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kreuzbodenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kulturweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Laggeraweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lüsga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Chilchwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ober Schitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Oberi Täätsche",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planier",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Planierweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Plattjenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Riedweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risihorn - Spilsee",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Risihorn-Gipfelweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rohrliweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Rottenpromenade",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Römerweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Saflischmattaweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Safran-Lehrpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sattle",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Scheitwäga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schitter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schlittenweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Schönbiel - Bettmerhorn (Bergstation)",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stockalperweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Talweg Ganter",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "The Phoenix",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Triftalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tunetschalpweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Twingistrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Tälligrattunnel",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unner Chilchwäg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Unner Moos",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vast & Furious",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Vispastrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Waldstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wanderweg Ried",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wangweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wellness & Genussweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wiler",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzenbordstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wurzenbordweg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zen Hütten Weg",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zum Wald",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "alter Saumpfad",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ägertenstrasse",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Üewand",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
