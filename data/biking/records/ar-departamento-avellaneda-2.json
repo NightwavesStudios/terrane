@@ -1,0 +1,41 @@
+{
+ "regionId": "ar-departamento-avellaneda-2",
+ "region": "Avellaneda, Río Negro",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -39.92531,
+  -67.8722,
+  -38.53794,
+  -65.21366
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Caminito",
+   "parent": "Avellaneda, Río Negro",
+   "lengthKm": 0.06,
+   "reason": "length"
+  },
+  {
+   "name": "camino a casa Alonso",
+   "parent": "Avellaneda, Río Negro",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "recta antena",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
