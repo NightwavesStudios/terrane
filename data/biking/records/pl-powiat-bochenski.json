@@ -1,0 +1,47 @@
+{
+ "regionId": "pl-powiat-bochenski",
+ "region": "powiat bocheński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  49.77726,
+  20.2325,
+  50.14351,
+  20.63208
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Załętownia",
+   "parent": "powiat bocheński",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Leślna droga zakładowa \"Łopusze\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leśna droga zakładaowa \"Kamionna\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Leśna droga zakładowa \"Kamionna\"",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Stara Droga Kościelna",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

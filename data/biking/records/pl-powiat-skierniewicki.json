@@ -1,0 +1,51 @@
+{
+ "regionId": "pl-powiat-skierniewicki",
+ "region": "powiat skierniewicki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.73859,
+  19.86853,
+  52.1513,
+  20.51883
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 5 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Kamienna",
+   "parent": "powiat skierniewicki",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Akacjowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gajoska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kubusia Puchatka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wspólna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka Zakochanych w Pomaganiu",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

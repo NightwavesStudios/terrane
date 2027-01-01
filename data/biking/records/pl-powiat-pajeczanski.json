@@ -1,0 +1,43 @@
+{
+ "regionId": "pl-powiat-pajeczanski",
+ "region": "powiat pajęczański",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  50.98242,
+  18.73998,
+  51.29991,
+  19.31252
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Mostek nad Wartą",
+   "parent": "powiat pajęczański",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Droga Dankowska",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Droga pożarowa nr 40",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trakt Działoszyński",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

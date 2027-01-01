@@ -1,0 +1,59 @@
+{
+ "regionId": "pl-powiat-piotrkowski",
+ "region": "powiat piotrkowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.107,
+  19.41175,
+  51.64954,
+  20.06744
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Zakochanych",
+   "parent": "powiat piotrkowski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Lipowa",
+   "parent": "powiat piotrkowski",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Wjazd do \"Dresso\"",
+   "parent": "powiat piotrkowski",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Za Młynem",
+   "parent": "powiat piotrkowski",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Żeglarska",
+   "parent": "powiat piotrkowski",
+   "lengthKm": 0.18,
+   "reason": "length"
+  },
+  {
+   "name": "Źródlana",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

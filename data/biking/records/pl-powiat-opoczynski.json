@@ -1,0 +1,53 @@
+{
+ "regionId": "pl-powiat-opoczynski",
+ "region": "powiat opoczyński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.18395,
+  19.8546,
+  51.60123,
+  20.534
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Za Młynem",
+   "parent": "powiat opoczyński",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "Zamkowa",
+   "parent": "powiat opoczyński",
+   "lengthKm": 0.2,
+   "reason": "length"
+  },
+  {
+   "name": "Powstańców Wielkopolskich",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Torowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wymysłów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Źródlana",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

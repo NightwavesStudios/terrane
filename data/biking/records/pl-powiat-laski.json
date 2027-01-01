@@ -1,0 +1,55 @@
+{
+ "regionId": "pl-powiat-laski",
+ "region": "powiat łaski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.33958,
+  18.80295,
+  51.7781,
+  19.27341
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Letnia",
+   "parent": "powiat łaski",
+   "lengthKm": 0.17,
+   "reason": "length"
+  },
+  {
+   "name": "Oliwkowa",
+   "parent": "powiat łaski",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Torfowa",
+   "parent": "powiat łaski",
+   "lengthKm": 0.33,
+   "reason": "length"
+  },
+  {
+   "name": "Dębowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Miętowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pasaż Błogosławionego Księdza Franciszka Drzewieckiego",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
