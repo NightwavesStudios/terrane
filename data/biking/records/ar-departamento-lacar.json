@@ -1,0 +1,39 @@
+{
+ "regionId": "ar-departamento-lacar",
+ "region": "Lacar",
+ "country": "Argentina",
+ "generated": "2027-01-01",
+ "bbox": [
+  -40.59923,
+  -71.83113,
+  -40.02364,
+  -70.53223
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Acceso a La Islita",
+   "parent": "Lacar",
+   "lengthKm": 0.31,
+   "reason": "length"
+  },
+  {
+   "name": "Acceso Camping lago Queñi",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sendero Ruca Ñire",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
