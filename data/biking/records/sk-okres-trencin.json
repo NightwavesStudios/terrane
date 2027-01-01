@@ -1,0 +1,43 @@
+{
+ "regionId": "sk-okres-trencin",
+ "region": "Trenčín",
+ "country": "Slovakia",
+ "generated": "2027-01-01",
+ "bbox": [
+  48.73593,
+  17.83072,
+  49.06928,
+  18.33252
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Vitekov chodník",
+   "parent": "Trenčín",
+   "lengthKm": 0.24,
+   "reason": "length"
+  },
+  {
+   "name": "1 - Testovací okruh XC",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "RZ4 Enduro 2020",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Sychrov",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
