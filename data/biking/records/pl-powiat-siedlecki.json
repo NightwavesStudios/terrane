@@ -1,0 +1,39 @@
+{
+ "regionId": "pl-powiat-siedlecki",
+ "region": "powiat siedlecki",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.97315,
+  21.86782,
+  52.41053,
+  22.74066
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Ścieżka dydaktyczna pieszo - rowerowa \"Wyspa Majówka\"",
+   "parent": "powiat siedlecki",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Bulwar",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Trasy narciarskie Siedlce - Sekuła",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

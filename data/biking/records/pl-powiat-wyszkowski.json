@@ -1,0 +1,65 @@
+{
+ "regionId": "pl-powiat-wyszkowski",
+ "region": "powiat wyszkowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  52.46288,
+  21.11762,
+  52.83981,
+  21.77302
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 4 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Do Białej Góry",
+   "parent": "powiat wyszkowski",
+   "lengthKm": 0.27,
+   "reason": "length"
+  },
+  {
+   "name": "Droga do slipu Zbigniewa W.",
+   "parent": "powiat wyszkowski",
+   "lengthKm": 0.29,
+   "reason": "length"
+  },
+  {
+   "name": "Konopki",
+   "parent": "powiat wyszkowski",
+   "lengthKm": 0.07,
+   "reason": "length"
+  },
+  {
+   "name": "Słowicza",
+   "parent": "powiat wyszkowski",
+   "lengthKm": 0.15,
+   "reason": "length"
+  },
+  {
+   "name": "Singletrack Bagno Pulwy",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Spacerowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka Stowarzyszenia Miłośników Rybienka Leśnego i Okolic",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Ścieżka WojtKa",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

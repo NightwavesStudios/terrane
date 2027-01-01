@@ -1,0 +1,55 @@
+{
+ "regionId": "pl-powiat-radom",
+ "region": "powiat Radom",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.34735,
+  21.05319,
+  51.48585,
+  21.25907
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Aleja Profesora Leszka Kołakowskiego",
+   "parent": "powiat Radom",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Władysława Wagnera",
+   "parent": "powiat Radom",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Koralowa",
+   "parent": "powiat Radom",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Tajnej Organizacji Nauczycielskiej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chabrowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pawia",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

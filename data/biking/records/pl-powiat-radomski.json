@@ -1,0 +1,159 @@
+{
+ "regionId": "pl-powiat-radomski",
+ "region": "powiat radomski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.08029,
+  20.75718,
+  51.59137,
+  21.5666
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 14 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-radomski-powiat-radomski",
+   "slug": "pl-powiat-radomski-powiat-radomski",
+   "name": "powiat radomski",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-radomski-spacerowa",
+   "slug": "spacerowa",
+   "name": "Spacerowa",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat radomski",
+   "parentAreaId": "pl-powiat-radomski-powiat-radomski",
+   "routes": [],
+   "trailType": "track",
+   "difficulty": null,
+   "lengthKm": 0.39,
+   "ascentM": null,
+   "descentM": null,
+   "surface": null,
+   "direction": null,
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Track in powiat radomski, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aleja 600-lecia",
+   "parent": "powiat radomski",
+   "lengthKm": 0.34,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Profesora Leszka Kołakowskiego",
+   "parent": "powiat radomski",
+   "lengthKm": 0.04,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Władysława Wagnera",
+   "parent": "powiat radomski",
+   "lengthKm": 0.02,
+   "reason": "length"
+  },
+  {
+   "name": "Koralowa",
+   "parent": "powiat radomski",
+   "lengthKm": 0.28,
+   "reason": "length"
+  },
+  {
+   "name": "Rodzinna",
+   "parent": "powiat radomski",
+   "lengthKm": 0.32,
+   "reason": "length"
+  },
+  {
+   "name": "Aleja Artura Tabora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Dariusza Cielniaka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Dębów",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Aleja Tajnej Organizacji Nauczycielskiej",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Chabrowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Czarna Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd Pożarowy 201",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Dojazd pożarowy 8",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Gościniec Królewski",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Grań Wydmy cd",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jastrzębia Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Linia Strażowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Nadrzeczna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Pawia",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

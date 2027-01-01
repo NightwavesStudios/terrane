@@ -1,0 +1,61 @@
+{
+ "regionId": "pl-powiat-zyrardowski",
+ "region": "powiat żyrardowski",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.84428,
+  20.1985,
+  52.15634,
+  20.6671
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 6 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Leśna",
+   "parent": "powiat żyrardowski",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Ścieżka edukacyjna",
+   "parent": "powiat żyrardowski",
+   "lengthKm": 0.03,
+   "reason": "length"
+  },
+  {
+   "name": "Dojazd pożarowy nr 42",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Kubusia Puchatka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Lipowa",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Mazowiecka",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Wspólna",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Zarzeczna",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "regionId": "pl-powiat-zwolenski",
+ "region": "powiat zwoleński",
+ "country": "Poland",
+ "generated": "2027-01-01",
+ "bbox": [
+  51.22072,
+  21.32547,
+  51.50084,
+  21.86011
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 2 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-01"
+ },
+ "areas": [
+  {
+   "id": "pl-powiat-zwolenski-powiat-zwolenski",
+   "slug": "pl-powiat-zwolenski-powiat-zwolenski",
+   "name": "powiat zwoleński",
+   "kind": "riding-area",
+   "activities": [
+    "mountain-biking"
+   ],
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "trails": 1,
+   "source": {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "tier": 2,
+    "licence": "ODbL-1.0",
+    "retrieved": "2026-12-14"
+   }
+  }
+ ],
+ "trails": [
+  {
+   "id": "pl-powiat-zwolenski-nadrzeczna",
+   "slug": "nadrzeczna",
+   "name": "Nadrzeczna",
+   "kind": "trail",
+   "activities": [
+    "mountain-biking"
+   ],
+   "parentArea": "powiat zwoleński",
+   "parentAreaId": "pl-powiat-zwolenski-powiat-zwolenski",
+   "routes": [],
+   "trailType": "path",
+   "difficulty": null,
+   "lengthKm": 0.41,
+   "ascentM": null,
+   "descentM": null,
+   "surface": "asphalt",
+   "direction": "two-way",
+   "accessKind": "map-only",
+   "status": "unverified",
+   "statusBasis": "No official land-manager or operator page states that mountain biking is allowed on this trail, so the record is map data only.",
+   "accessNote": "Map data only: the name, line and tags come from OpenStreetMap. Check the local land rules and any closure before you ride.",
+   "summary": "Singletrack in powiat zwoleński, difficulty not published, 0.4 km.",
+   "accessSourceId": "osm"
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Aleja Artura Tabora",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jastrzębia Droga",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
