@@ -1,0 +1,43 @@
+{
+ "regionId": "id-regency-kapuas",
+ "region": "Kapuas",
+ "country": "Indonesia",
+ "generated": "2027-01-02",
+ "bbox": [
+  -3.46089,
+  113.65038,
+  -0.37509,
+  114.79392
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 3 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-02"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Jembatan Pulau Bromo",
+   "parent": "Kapuas",
+   "lengthKm": 0.1,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Pelita",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Jalan Trans Harawung",
+   "reason": "duplicate of an existing region record at the same point"
+  },
+  {
+   "name": "Komplek Kota Citra Graha",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
