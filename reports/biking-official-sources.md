@@ -7928,3 +7928,23 @@ Totals after batch 302 (from `data/biking/meta.json` and `npm run validate:bikin
 
 **Build.** `free -m` before the build showed 15988 MB total and 14862 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 55 s and was **not killed** for memory; the peak node memory seen by the monitor was **8868812 KB (about 8.46 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
 
+## Batch 303: next 30 Indonesia districts (queue-admin2-world)
+
+**Box check and names.** Before the crawl, all 30 entries (`id-regency-kepulauan-sangihe` through `id-regency-kota-bekasi`) were checked against the Geofabrik country polygons (Indonesia: `ID.poly`): 30 matched their country, 0 mismatches and no box was changed. None of the new region names collides with an existing region (duplicate and colliding names in the queue were qualified with the parent district/region name when the queue was built).
+
+**Crawl.** The crawl worked the next 30 queued regions of `data/biking/crawl/queue-admin2-world.json`: 30 districts in Indonesia (parents: North Sulawesi, South Sulawesi, Java, North Maluku, Papua, Jambi, West Kalimantan, Central Java, Bali, Southeast Sulawesi, Maluku, East Kalimantan, Aceh, Lampung, West Java, South Kalimantan, Riau Islands, East Java), from `id-regency-kepulauan-sangihe` to `id-regency-kota-bekasi`. It started at 01:33 UTC on 2027-01-02 with 4 workers; the extracts (asia/indonesia/indonesia) passed their MD5 checks; an extract with regions still queued stays cached for the next batch and is deleted when its last queued region is done. **30 of 30 done, 0 failed**. The crawl finished at 01:53 UTC; the round from the first check to the last gate took about 01:33 to 01:53 UTC.
+
+**Official-first check and access.** All 30 entries publish as **map-only** (0 official trails): no national or provincial open-licensed bulk feed of named mountain-bike route lines was found in Indonesia; data.go.id, BPS and KLHK publish administrative, forest and statistical layers, not MTB trails. The parent admin1 records (North Sulawesi, South Sulawesi, Java, North Maluku, Papua, Jambi, West Kalimantan, Central Java, Bali, Southeast Sulawesi, Maluku, East Kalimantan, Aceh, Lampung, West Java, South Kalimantan, Riau Islands, East Java) already hold the mapped trails from the same extracts and are not republished, so the published trails are OpenStreetMap map-only candidates. Each entry has a tier-3 official-check source (30 new sources; `data/biking/sources.json` now has 10633).
+
+**Overlap filter and results.** The overlap filter withheld **3** candidates as duplicates of an existing region record (mostly the parent admin1 records), and **6** candidates were under the 0.35 km minimum. That left **0 new published trails (all map-only) and 0 riding areas**; **0 of the 30 entries published at least one trail and 30 entries were empty**. No duplicate trail id, trail slug or duplicate name at the same point remains; `npm run validate:biking` passed all 41 checks.
+
+- 0 entries with trails: none — 0 trails and 0 areas in total.
+- 30 entries with none: Kepulauan Sangihe, Kepulauan Selayar, Kepulauan Seribu, Kepulauan Sula, Kepulauan Talaud, Kepulauan Yapen, Kerinci, Ketapang, Klaten, Klungkung, Kolaka, Kolaka Timur, Kolaka Utara, Konawe, Konawe Kepulauan, Konawe Selatan, Konawe Utara, Kota Ambon, Kota Balikpapan, Kota Banda Aceh, Kota Bandar Lampung, Kota Bandung, Kota Banjar, Kota Banjar Baru, Kota Banjarmasin, Kota Baru, Kota Batam, Kota Batu, Kota Baubau, Kota Bekasi.
+- Existing trail files changed: **0**.
+
+Withheld entries for this batch, split by reason: **duplicates 3, under 0.35 km 6, over 60 km 0, other 0** (9 in total). No candidate was rejected by the 60 km guard.
+
+Totals after batch 303 (from `data/biking/meta.json` and `npm run validate:biking`): **146934 published trails** (10272 official, 136662 map-only), **3900 riding areas**, **466719 withheld**, **10633 sources**, **338155.3 km**. The batch adds 0 trails, 0 areas, 30 sources. Queue: **8168 regions — 864 done, 0 failed, 7304 queued**; the ledger records **10743 done regions in total**, and the next queued region is `id-regency-kota-bengkulu` (Kota Bengkulu, Bengkulu).
+
+**Build.** `free -m` before the build showed 15988 MB total and 14823 MB available. `npm run biking:build` passed (exit 0) and `npm run validate:biking` passed 41 checks. `NODE_OPTIONS=--max-old-space-size=3072 npm run build` ended **exit 0** in 54 s and was **not killed** for memory; the peak node memory seen by the monitor was **9478816 KB (about 9.04 GiB)**. No build config, guard, gate or test was edited to survive a memory kill.
+

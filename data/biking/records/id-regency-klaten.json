@@ -1,0 +1,35 @@
+{
+ "regionId": "id-regency-klaten",
+ "region": "Klaten",
+ "country": "Indonesia",
+ "generated": "2027-01-02",
+ "bbox": [
+  -7.80864,
+  110.44608,
+  -7.54096,
+  110.79975
+ ],
+ "method": "OpenStreetMap ways grouped by name. Overlap filter: 1 published trails duplicate an existing region record at the same name and point; they stay in the audit list and are not published twice.",
+ "source": {
+  "id": "osm",
+  "name": "OpenStreetMap",
+  "url": "https://www.openstreetmap.org/copyright",
+  "licence": "ODbL-1.0",
+  "tier": 2,
+  "retrieved": "2027-01-02"
+ },
+ "areas": [],
+ "trails": [],
+ "rejected": [
+  {
+   "name": "Girpasang",
+   "parent": "Klaten",
+   "lengthKm": 0.11,
+   "reason": "length"
+  },
+  {
+   "name": "Jalan Istiqomah",
+   "reason": "duplicate of an existing region record at the same point"
+  }
+ ]
+}
